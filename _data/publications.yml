@@ -1,0 +1,36 @@
+# Newest first. The first link is used for the title.
+# Your name in "authors" is shown in bold automatically.
+
+- title: "DOTA: Deformable Optimized Transformer Architecture for End-to-End Text Recognition with Retrieval-Augmented Generation"
+  authors: [Naphat Nithisopa, Teerapong Panboonyuen]
+  venue: IEEE KST 2025
+  year: 2025
+  summary: Hybrid ResNet + Vision Transformer with deformable convolutions, adaptive dropout and CRF decoding. State-of-the-art results on six OCR benchmarks (IC13, IC15, SVT, IIIT5K, SVTP, CUTE80).
+  links:
+    # TODO: add the IEEE Xplore link as the first entry.
+    - label: Code
+      url: https://github.com/pection/DOTA
+
+- title: Deconstructing GPT Geopolitical Bias with Fairness in the 2025 Thailand Cambodia Border Conflict
+  # TODO: authors, venue, year, link.
+  summary: Study of geopolitical bias in GPT models, using the 2025 Thailand–Cambodia border conflict as a case.
+
+- title: "DABertAttn: A Diversity-Aware BertAttention for Reducing the Systematicity Gap in VQA"
+  # TODO: authors, venue, year, link.
+  summary: Attention design that reduces the systematicity gap in visual question answering.
+
+- title: "MARS: Mask Attention Refinement with Sequential Quadtree Nodes for Car Damage Instance Segmentation"
+  authors: [Teerapong Panboonyuen, Naphat Nithisopa, Panin Pienroj, Laphonchai Jirachuphun, Chaiwasut Watthanasirikrit, Naruepon Pornwiriyakul]
+  venue: ICIAP 2023 Workshops · LNCS 14365
+  year: 2023
+  summary: Quadtree transformer with self-attention refinement for car damage instance segmentation. +1.3 to +2.3 mask AP over Mask R-CNN, PointRend and Mask Transfiner on Thai car damage datasets.
+  links:
+    - label: Paper
+      url: https://link.springer.com/chapter/10.1007/978-3-031-51023-6_3
+    - label: arXiv
+      url: https://arxiv.org/abs/2305.04743
+
+- title: Lens Quality Inspection using Image Processing and Machine Learning
+  venue: 2nd Int. Conf. on Management Science and Industrial Engineering
+  year: 2020
+  summary: Polarization-based lens inspection system that replaces visual checks by skilled operators. 97.75% accuracy with data augmentation and image preprocessing.

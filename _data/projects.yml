@@ -1,0 +1,21 @@
+# 4-6 best projects. The whole card links to "url".
+
+- name: DOTA — end-to-end text recognition
+  description: Code for the IEEE KST 2025 paper. ResNet + Vision Transformer OCR with deformable convolutions and retrieval-augmented generation.
+  url: https://github.com/pection/DOTA
+  tags: [OCR, Vision Transformer, PyTorch]
+
+- name: SPLINT — sparse learning for interpretable tuning
+  description: Sparse fine-tuning of T5 / UnifiedQA models that jointly generate predictions and natural-language explanations. Extends SparseFit (ACL 2024) with custom loss functions and a cleaner training workflow.
+  url: https://github.com/pection/PARAPHASE_EMNLP
+  tags: [NLP, T5, Explainability]
+
+- name: Systematicity gap in VQA
+  description: Experiments with LXMERT on the CLEVR-HOPE dataset to measure and reduce the systematicity gap in visual question answering.
+  url: https://github.com/pection/ICCAI
+  tags: [VQA, Multimodal, LXMERT]
+
+- name: Lens quality inspection
+  description: Machine vision system that checks lens stress patterns under polarized light and classifies lenses as OK or NG with 97.75% accuracy.
+  url: https://github.com/pection/Lenquality-MachineLearning
+  tags: [Industrial AI, Image processing]

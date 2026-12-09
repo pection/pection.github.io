@@ -1,0 +1,55 @@
+name: Naphat Nithisopa
+headline: Machine Learning Engineer
+tagline: Computer vision · Instance segmentation · OCR · Vision Transformers
+location: Bangkok, Thailand
+email: pection.naphat@gmail.com
+open_to: Machine Learning, Computer Vision and AI Engineer roles
+
+# Browser tab and Google result title.
+seo_title: Naphat Nithisopa — Machine Learning Engineer, Computer Vision | Bangkok
+
+# Optional. Put the file in assets/img/ and set e.g. /assets/img/profile.jpg
+photo: ""
+# Optional. Put the file in assets/ and set e.g. /assets/Naphat_Nithisopa_CV.pdf
+cv_pdf: ""
+# Link preview image (1200x630) used by LinkedIn, Slack, etc.
+og_image: /assets/img/og-image.png
+
+# display = short text shown on the printed CV.
+links:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/naphat-nithisopa/
+    display: linkedin.com/in/naphat-nithisopa
+    icon: linkedin
+  - label: GitHub
+    url: https://github.com/pection
+    display: github.com/pection
+    icon: github
+
+# Four numbers shown under the header.
+highlights:
+  - value: "+2.3 mask AP"
+    label: Car damage segmentation over Mask R-CNN, PointRend, Mask Transfiner
+  - value: "6 benchmarks"
+    label: State-of-the-art text recognition with DOTA (IEEE KST 2025)
+  - value: "97.75%"
+    label: Accuracy of automated lens quality inspection
+  - value: "7+ years"
+    label: Machine learning engineering, after 4 years of robotics research
+
+summary: |
+  I build computer vision systems that go from research paper to production. Since 2019 I have worked as a Machine Learning Engineer on instance segmentation, object detection, OCR and industrial inspection, and I publish the methods I develop.
+
+  At **MARS (Motor AI Recognition Solution)** I develop the deep learning models behind automated car damage inspection for insurance. Before that I automated lens quality inspection at Thai Optical Group. I started in humanoid robotics at KMUTT, where I won 3rd prize at RoboCup Asia-Pacific 2017.
+
+# Used in the structured data that search engines read.
+knows_about:
+  - Machine Learning
+  - Deep Learning
+  - Computer Vision
+  - Instance Segmentation
+  - Object Detection
+  - Optical Character Recognition
+  - Vision Transformers
+  - Visual Question Answering
+  - Robotics

@@ -1,0 +1,22 @@
+# Site settings. Resume content lives in _data/*.yml, not here.
+title: Naphat Nithisopa
+description: >-
+  Machine Learning Engineer in Bangkok focused on computer vision: instance
+  segmentation, object detection and OCR. Published at ICIAP and IEEE KST.
+url: https://pection.github.io
+baseurl: ""
+lang: en
+
+# Paste the content value of Google Search Console's HTML-tag verification here.
+google_site_verification: ""
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - scripts
+  - vendor
+  - .jekyll-cache

@@ -1,0 +1,10 @@
+- group: Deep learning
+  items: [PyTorch, TensorFlow, CUDA, Ultralytics YOLO]
+- group: Computer vision
+  items: [Instance segmentation, Object detection, OCR / text recognition, Vision Transformers, Image processing]
+- group: Multimodal & NLP
+  items: [Visual question answering, LXMERT, T5, Retrieval-augmented generation, LLM bias evaluation]
+- group: Languages & tools
+  items: [Python, MATLAB, Git, Linux]
+- group: Robotics
+  items: [Humanoid robots, Localization, Thermal imaging]

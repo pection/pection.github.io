@@ -1,0 +1,15 @@
+<nav class="nav" aria-label="Main">
+  <div class="container nav-inner">
+    <a class="brand" href="{{ '/' | relative_url }}#top">{{ site.data.profile.name }}</a>
+    {% if page.url == "/" %}
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    {% endif %}
+  </div>
+</nav>

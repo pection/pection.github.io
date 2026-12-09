@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body>
+{% include nav.html %}
+<main>
+{{ content }}
+</main>
+<footer class="footer">
+  <div class="container">
+    <p>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }} · Last updated {{ site.time | date: "%-d %B %Y" }}</p>
+  </div>
+</footer>
+</body>
+</html>
