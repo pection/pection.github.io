@@ -10,9 +10,9 @@
   url: https://github.com/pection/PARAPHASE_EMNLP
   tags: [NLP, T5, Explainability]
 
-- name: Systematicity gap in VQA
-  description: Experiments with LXMERT on the CLEVR-HOPE dataset to measure and reduce the systematicity gap in visual question answering.
-  url: https://github.com/pection/ICCAI
+- name: DABertAttn — systematicity gap in VQA
+  description: Code for DABertAttn (ACM ICCAI 2026), a diversity-aware attention layer for LXMERT that reduces the systematicity gap on the CLEVR-HOPE dataset.
+  url: https://github.com/pection/DABertAttn
   tags: [VQA, Multimodal, LXMERT]
 
 - name: Lens quality inspection

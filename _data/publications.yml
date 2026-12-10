@@ -27,6 +27,8 @@
   links:
     - label: Paper
       url: https://doi.org/10.1145/3821244.3821312
+    - label: Code
+      url: https://github.com/pection/DABertAttn
 
 - title: "DOTA: Deformable Optimized Transformer Architecture for End-to-End Text Recognition with Retrieval-Augmented Generation"
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]
