@@ -11,15 +11,19 @@ layout: default
     <p class="headline">{{ p.headline }}</p>
     <p class="tagline">{{ p.tagline }}</p>
     <p class="print-only print-contact">
-      {{ p.email }} · {{ site.url | remove: "https://" }}{% for l in p.links %} · {{ l.display | default: l.url }}{% endfor %}
+      {{ p.email }} · {{ site.url | remove: "https://" }}{% for l in p.links %}{% if l.display %} · {{ l.display }}{% endif %}{% endfor %}
     </p>
     {% if p.open_to != "" %}<p class="status"><span class="dot" aria-hidden="true"></span>Open to {{ p.open_to }}</p>{% endif %}
     <div class="actions">
       <a class="btn btn-primary" href="mailto:{{ p.email }}">{% include icon.html name="mail" %}<span>Email me</span></a>
-      {% for l in p.links %}<a class="btn" href="{{ l.url }}" rel="me noopener" target="_blank">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
-      {% endfor %}
+      {% for l in p.links %}{% unless l.secondary %}<a class="btn" href="{{ l.url }}" rel="me noopener" target="_blank">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
+      {% endunless %}{% endfor %}
       {% if p.cv_pdf != "" %}<a class="btn" href="{{ p.cv_pdf | relative_url }}" download>{% include icon.html name="download" %}<span>Download CV</span></a>{% endif %}
     </div>
+    {% assign more = p.links | where: "secondary", true %}
+    {% if more.size > 0 %}
+    <p class="more-links">Also on {% for l in more %}<a href="{{ l.url }}" rel="me noopener" target="_blank">{{ l.label }}</a>{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</p>
+    {% endif %}
   </div>
 </header>
 
@@ -139,8 +143,8 @@ layout: default
     <p>I'm open to {{ p.open_to }}. The fastest way to reach me is email.</p>
     <div class="actions center">
       <a class="btn btn-primary" href="mailto:{{ p.email }}">{% include icon.html name="mail" %}<span>{{ p.email }}</span></a>
-      {% for l in p.links %}<a class="btn" href="{{ l.url }}" rel="me noopener" target="_blank">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
-      {% endfor %}
+      {% for l in p.links %}{% unless l.secondary %}<a class="btn" href="{{ l.url }}" rel="me noopener" target="_blank">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
+      {% endunless %}{% endfor %}
     </div>
   </div>
 </section>

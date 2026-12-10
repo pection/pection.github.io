@@ -12,15 +12,21 @@
 
 - title: Deconstructing GPT Geopolitical Bias with Fairness in the 2025 Thailand Cambodia Border Conflict
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]
-  # Venue read from Google Scholar ("Proceedings of the 2026 12th International Conference on Computing and ...").
-  venue: ICCAI 2026
+  venue: ACM ICCAI 2026
   year: 2026
-  # TODO: add the paper link.
   summary: Study of geopolitical bias in GPT models, using the 2025 Thailand–Cambodia border conflict as a case.
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3821244.3821371
 
 - title: "DABertAttn: A Diversity-Aware BertAttention for Reducing the Systematicity Gap in VQA"
-  # TODO: authors, venue, year, link.
+  authors: [Naphat Nithisopa, Teerapong Panboonyuen]
+  venue: ACM ICCAI 2026
+  year: 2026
   summary: Attention design that reduces the systematicity gap in visual question answering.
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3821244.3821312
 
 - title: "DOTA: Deformable Optimized Transformer Architecture for End-to-End Text Recognition with Retrieval-Augmented Generation"
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]

@@ -15,7 +15,7 @@ cv_pdf: ""
 # Link preview image (1200x630) used by LinkedIn, Slack, etc.
 og_image: /assets/img/og-image.png
 
-# display = short text shown on the printed CV.
+# display = short text shown on the printed CV (links without it are left off the CV).
 links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/naphat-nithisopa/
@@ -25,6 +25,19 @@ links:
     url: https://github.com/pection
     display: github.com/pection
     icon: github
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=Lund2YgAAAAJ
+    icon: scholar
+  # secondary = small text link under the buttons instead of a button.
+  - label: ORCID
+    url: https://orcid.org/0009-0007-4288-8799
+    secondary: true
+  - label: Semantic Scholar
+    url: https://www.semanticscholar.org/author/Naphat-Nithisopa/2216555766
+    secondary: true
+  - label: DBLP
+    url: https://dblp.org/pid/346/9063
+    secondary: true
 
 # Four numbers shown under the header.
 highlights:

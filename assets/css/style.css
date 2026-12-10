@@ -84,6 +84,7 @@ h1 { font-size: clamp(2.4rem, 6vw, 3.4rem); line-height: 1.05; letter-spacing: -
 
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
 .actions.center { justify-content: center; }
+.more-links { margin: 14px 0 0; color: var(--muted); font-size: .9rem; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 9px 16px; border-radius: 10px;
@@ -213,7 +214,9 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); }
   }
   html { font-size: 9.2pt; }
   body { line-height: 1.4; }
-  .nav, .actions, .status, .contact, .footer, .avatar, .links, .card .tags, .eyebrow { display: none !important; }
+  .nav, .actions, .status, .contact, .footer, .avatar, .links, .card .tags, .eyebrow, .more-links { display: none !important; }
+  /* Projects repeat the papers; leave them off the printed CV to keep it at 2 pages. */
+  #projects { display: none !important; }
   .print-only { display: block; }
   .print-contact { margin: 6px 0 0; font-size: .95rem; color: var(--muted); }
   .container { max-width: none; padding: 0; }
