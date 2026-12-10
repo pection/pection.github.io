@@ -3,7 +3,7 @@
 - group: Computer vision
   items: [Instance segmentation, Object detection, OCR / text recognition, Vision Transformers, Image processing]
 - group: Multimodal & NLP
-  items: [Visual question answering, LXMERT, T5, Retrieval-augmented generation, LLM bias evaluation]
+  items: [Parameter-efficient fine-tuning, Explainable AI, Visual question answering, LXMERT, T5, Retrieval-augmented generation, LLM bias evaluation]
 - group: Languages & tools
   items: [Python, MATLAB, Git, Linux]
 - group: Robotics
