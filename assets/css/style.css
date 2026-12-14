@@ -150,6 +150,15 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); }
 .links { display: flex; flex-wrap: wrap; gap: 16px; margin: 10px 0 0; font-size: .88rem; font-weight: 550; }
 .links a { display: inline-flex; align-items: center; gap: 4px; }
 .links .icon { width: .8em; height: .8em; }
+/* Paper figure: thumbnail on the left, opens the full-size image. Figures are drawn on white, so keep a white frame in dark mode too. */
+.pub.has-figure { display: grid; grid-template-columns: 208px minmax(0, 1fr); gap: 20px; align-items: start; }
+.pub-figure { display: block; background: #fff; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; transition: border-color .15s ease; }
+.pub-figure:hover { border-color: var(--accent); }
+.pub-figure img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; padding: 6px; }
+@media (max-width: 640px) {
+  .pub.has-figure { grid-template-columns: 1fr; gap: 14px; }
+  .pub-figure img { aspect-ratio: 16 / 9; }
+}
 
 /* ---------- Projects ---------- */
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
@@ -200,7 +209,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .card, .btn { transition: none; }
+  .card, .btn, .pub-figure { transition: none; }
   .card:hover { transform: none; }
 }
 
@@ -241,6 +250,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); }
 
   .pubs { gap: 8px; }
   .pub { border: none; border-radius: 0; padding: 0; break-inside: avoid; }
+  .pub.has-figure { display: block; }
+  .pub-figure { display: none !important; }
   .pub-meta { margin-bottom: 1px; }
   .badge { padding: 0; }
   .authors, .pub-summary { margin-top: 1px; font-size: .92rem; }

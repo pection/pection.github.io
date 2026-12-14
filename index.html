@@ -69,7 +69,13 @@ layout: default
   <h2>Publications</h2>
   <ol class="pubs">
     {% for pub in site.data.publications %}
-    <li class="pub">
+    <li class="pub{% if pub.image %} has-figure{% endif %}">
+      {% if pub.image %}
+      <a class="pub-figure" href="{{ pub.image.full | default: pub.image.src | relative_url }}" target="_blank" rel="noopener" title="Open the full-size figure">
+        <img src="{{ pub.image.src | relative_url }}" alt="{{ pub.image.alt | escape }}" width="720" height="540" loading="lazy" decoding="async">
+      </a>
+      {% endif %}
+      <div class="pub-body">
       {% if pub.venue or pub.year %}
       <p class="pub-meta">{% if pub.venue %}<span class="badge">{{ pub.venue }}</span>{% endif %}{% if pub.year %}<span class="year">{{ pub.year }}</span>{% endif %}</p>
       {% endif %}
@@ -81,6 +87,7 @@ layout: default
       {% if pub.links and pub.links.size > 0 %}
       <p class="links">{% for l in pub.links %}<a href="{{ l.url }}">{{ l.label }}{% include icon.html name="external" %}</a>{% endfor %}</p>
       {% endif %}
+      </div>
     </li>
     {% endfor %}
   </ol>

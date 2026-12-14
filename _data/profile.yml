@@ -9,7 +9,7 @@ open_to: Machine Learning, Computer Vision and AI Engineer roles
 seo_title: Naphat Nithisopa — Machine Learning Engineer, Computer Vision | Bangkok
 
 # Optional. Put the file in assets/img/ and set e.g. /assets/img/profile.jpg
-photo: ""
+photo: /assets/img/profile.jpg
 # Optional. Put the file in assets/ and set e.g. /assets/Naphat_Nithisopa_CV.pdf
 cv_pdf: ""
 # Link preview image (1200x630) used by LinkedIn, Slack, etc.
