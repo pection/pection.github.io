@@ -12,7 +12,7 @@
     - "OCR for VIN, license plate and mileage reading."
     - Table extraction with LLMs.
     - Instance segmentation for car damage and car parts.
-    - "I have four first-author papers from this role: [**CAREF**](#pub-caref) (arXiv 2026), [**DABertAttn**](#pub-dabertattn) and [**Deconstructing GPT Geopolitical Bias**](#pub-geobias) (ACM ICCAI 2026), and [**DOTA**](#pub-dota) (IEEE KST 2025)."
+    - "I have four first-author papers from this role: [**DOTA**](#pub-dota) (IEEE KST 2025), [**DABertAttn**](#pub-dabertattn) and [**Deconstructing GPT Geopolitical Bias**](#pub-geobias) (ACM ICCAI 2026), and [**CAREF**](#pub-caref) (arXiv 2026)."
     - "I have also co-authored [**MARS**](#pub-mars) (ICIAP 2023 Workshops), a paper on car damage instance segmentation."
 
 - company: Super AI Engineer Thailand 2026
