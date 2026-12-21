@@ -69,7 +69,7 @@ layout: default
   <h2>Publications</h2>
   <ol class="pubs">
     {% for pub in site.data.publications %}
-    <li class="pub{% if pub.image %} has-figure{% endif %}">
+    <li class="pub{% if pub.image %} has-figure{% endif %}"{% if pub.id %} id="pub-{{ pub.id }}"{% endif %}>
       {% if pub.image %}
       <a class="pub-figure" href="{{ pub.image.full | default: pub.image.src | relative_url }}" target="_blank" rel="noopener" title="Open the full-size figure">
         <img src="{{ pub.image.src | relative_url }}" alt="{{ pub.image.alt | escape }}" width="720" height="540" loading="lazy" decoding="async">
