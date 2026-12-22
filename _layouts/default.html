@@ -4,14 +4,14 @@
 {% include head.html %}
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 {% include nav.html %}
-<main>
+<main id="main">
 {{ content }}
 </main>
 <footer class="footer">
-  <div class="container">
-    <p>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }} · Last updated {{ site.time | date: "%-d %B %Y" }}</p>
-  </div>
+  <p>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }}. Last updated {{ site.time | date: "%-d %B %Y" }}.</p>
+  <p>Built with Jekyll and Claude Code. Set in Atkinson Hyperlegible Next, a typeface the Braille Institute made for readers with low vision.</p>
 </footer>
 </body>
 </html>

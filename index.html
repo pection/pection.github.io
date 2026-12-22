@@ -2,156 +2,181 @@
 layout: default
 ---
 {% assign p = site.data.profile %}
+{% assign lenses = site.data.projects | where_exp: "w", "w.more != true" %}
+{% assign more = site.data.projects | where: "more", true %}
+
+{% comment %} Only on paper: the header and numbers of the printed CV. {% endcomment %}
+<div class="print-only print-head">
+  <p class="print-name">{{ p.name }}</p>
+  <p class="print-role">{{ p.headline }}, {{ p.location }}</p>
+  <p>{{ p.tagline }}</p>
+  <p><a href="mailto:{{ p.email }}">{{ p.email }}</a>, <a href="{{ site.url }}">{{ site.url | remove: "https://" }}</a>{% for l in p.links %}{% if l.display %}, <a href="{{ l.url }}">{{ l.display }}</a>{% endif %}{% endfor %}</p>
+</div>
+<ul class="print-only print-numbers">
+  {% for h in p.highlights %}<li><strong>{{ h.value }}</strong> {{ h.label }}</li>
+  {% endfor %}
+</ul>
 
 <header class="hero" id="top">
-  <div class="container">
-    {% if p.photo != "" %}<img class="avatar" src="{{ p.photo | relative_url }}" alt="Photo of {{ p.name }}" width="104" height="104">{% endif %}
-    <p class="eyebrow">{% include icon.html name="pin" %}<span>{{ p.location }}</span></p>
-    <h1>{{ p.name }}</h1>
-    <p class="headline">{{ p.headline }}</p>
-    <p class="tagline">{{ p.tagline }}</p>
-    <p class="print-only print-contact">
-      {{ p.email }} · {{ site.url | remove: "https://" }}{% for l in p.links %}{% if l.display %} · {{ l.display }}{% endif %}{% endfor %}
-    </p>
-    {% if p.open_to != "" %}<p class="status"><span class="dot" aria-hidden="true"></span>Open to {{ p.open_to }}</p>{% endif %}
-    <div class="actions">
-      <a class="btn btn-primary" href="mailto:{{ p.email }}">{% include icon.html name="mail" %}<span>Email me</span></a>
-      {% for l in p.links %}{% unless l.secondary %}<a class="btn" href="{{ l.url }}" rel="me noopener" target="_blank">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
-      {% endunless %}{% endfor %}
-      {% if p.cv_pdf != "" %}<a class="btn" href="{{ p.cv_pdf | relative_url }}" download>{% include icon.html name="download" %}<span>Download CV</span></a>{% endif %}
+  <div class="hero-stage">
+    <h1>{% assign words = p.name | split: " " %}{% for word in words %}<span>{{ word }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}</h1>
+    {% if p.photo != "" %}
+    <div class="lens lens-home">
+      <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="832" height="832" fetchpriority="high">
+      <canvas aria-hidden="true"></canvas>
     </div>
-    {% assign more = p.links | where: "secondary", true %}
-    {% if more.size > 0 %}
-    <p class="more-links">Also on {% for l in more %}<a href="{{ l.url }}" rel="me noopener" target="_blank">{{ l.label }}</a>{% unless forloop.last %}<span aria-hidden="true"> · </span>{% endunless %}{% endfor %}</p>
+    {% endif %}
+    <div class="lens loupe" aria-hidden="true"><canvas></canvas></div>
+  </div>
+  <script>
+    /* Safari applies page zoom twice to a font size in cqw, so give the name its size in pixels. */
+    {
+      const stage = document.querySelector('.hero-stage');
+      const setUnit = () => stage.style.setProperty('--unit', stage.getBoundingClientRect().width / 100 + 'px');
+      setUnit();
+      addEventListener('resize', setUnit);
+    }
+  </script>
+
+  <div class="hero-foot">
+    <div class="pitch">
+      <p class="lead">{{ p.intro }}</p>
+      <p class="actions">
+        <a class="button" href="mailto:{{ p.email }}">Email me</a>
+        {% if p.cv_pdf != "" %}<a class="button quiet" href="{{ p.cv_pdf | relative_url }}" download>Download CV</a>{% endif %}
+        <span class="profiles">{% for l in p.links %}{% unless l.secondary %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a> {% endunless %}{% endfor %}</span>
+      </p>
+      {% if p.open_to != "" %}<p class="open-to">Open to {{ p.open_to }}.</p>{% endif %}
+    </div>
+    {% if p.photo != "" %}
+    <div class="demo">
+      <label for="detail">Detail</label>
+      <input type="range" id="detail" min="0" max="5" step="1" value="5" autocomplete="off">
+      <p>Point at my name to see it as a machine does: squares that split only along an edge. <output id="detail-report" for="detail"></output></p>
+      <p><a href="#work-mars">MARS</a>, a paper I co-authored, sharpens car damage masks with the same kind of squares.</p>
+    </div>
     {% endif %}
   </div>
 </header>
 
-{% if p.highlights %}
-<section class="container" aria-label="Highlights">
-  <ul class="highlights">
-    {% for h in p.highlights %}
-    <li class="stat"><span class="stat-value">{{ h.value }}</span><span class="stat-label">{{ h.label }}</span></li>
-    {% endfor %}
-  </ul>
-</section>
-{% endif %}
+<section class="section" id="work">
+  <h2>Selected work</h2>
+  {% for w in lenses %}
+  <article class="work" id="work-{{ w.name | split: ' ' | first | slugify }}">
+    <header>
+      <h3>{{ w.title }}</h3>
+      <p class="by"><strong>{{ w.name }}</strong>. {{ w.role }}, {{ w.venue }}.</p>
+    </header>
+    <figure class="work-lens">
+      {% if w.image %}
+      <div class="lens"><img src="{{ w.image | relative_url }}" alt="{{ w.alt | escape }}" loading="lazy"></div>
+      {% else %}
+      <div class="lens lens-{{ w.lens }}" data-lens="{{ w.lens }}"{% if w.lens == "quadtree" %} data-photo="{{ '/assets/img/work/car-hood.webp' | relative_url }}"{% endif %}><canvas aria-hidden="true"></canvas></div>
+      {% endif %}
+      {% if w.views %}
+      <fieldset class="switch">
+        <legend>Lens setting for {{ w.name }}</legend>
+        {% for v in w.views %}<label><input type="radio" name="view-{{ forloop.parentloop.index }}" autocomplete="off"{% if forloop.last %} checked{% endif %}><span>{{ v.label }}</span></label>{% endfor %}
+      </fieldset>
+      {% endif %}
+      <figcaption>
+        <span class="notes" aria-live="polite">{% for v in w.views %}<span class="note{% unless forloop.last %} off{% endunless %}"{% if v.note contains "{" %} data-count{% endif %}>{{ v.note }}</span>{% endfor %}</span>
+        <span class="credit">{{ w.credit }}</span>
+      </figcaption>
+    </figure>
+    <div class="work-text">
+      <p>{{ w.description }}</p>
+      <p class="result">{{ w.result }}</p>
+      <p class="links">{% for l in w.links %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}<span class="sr"> for {{ w.name }}</span></a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+    </div>
+  </article>
+  {% endfor %}
 
-<section class="section container" id="about">
-  <h2>About</h2>
-  <div class="prose">{{ p.summary | markdownify }}</div>
+  {% if more.size > 0 %}
+  <div class="row more-work">
+    <h3 class="key">More code</h3>
+    <ul class="value">
+      {% for w in more %}<li><a href="{{ w.url }}" rel="noopener">{{ w.name }}</a><br>{{ w.description }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
 </section>
 
-<section class="section container" id="experience">
+<section class="section" id="experience">
   <h2>Experience</h2>
-  <ol class="timeline">
+  <ol class="rows">
     {% for job in site.data.experience %}
-    <li class="entry">
-      <div class="entry-head">
-        <div>
-          <h3>{{ job.role }}</h3>
-          <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}{% if job.location %}<span class="sep"> · </span><span class="loc">{{ job.location }}</span>{% endif %}</p>
-        </div>
-        <p class="dates">{{ job.start }}{% if job.end and job.end != job.start %} – {{ job.end }}{% endif %}</p>
+    <li class="row">
+      <div class="key">
+        <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}</p>
+        <p>{{ job.start }}{% if job.end and job.end != job.start %} to {{ job.end | replace: "Present", "present" }}{% endif %}{% if job.location %}, {{ job.location }}{% endif %}</p>
       </div>
-      {% if job.bullets and job.bullets.size > 0 %}
-      <ul class="bullets">
-        {% for b in job.bullets %}<li>{{ b | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
-        {% endfor %}
-      </ul>
-      {% endif %}
+      <div class="value">
+        <h3>{{ job.role }}<span class="sr"> at {{ job.company }}</span></h3>
+        {% if job.bullets and job.bullets.size > 0 %}
+        <ul>
+          {% for b in job.bullets %}<li>{{ b | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
     </li>
     {% endfor %}
   </ol>
 </section>
 
-<section class="section container" id="publications">
+<section class="section" id="publications">
   <h2>Publications</h2>
-  <ol class="pubs">
+  <ol class="rows">
     {% for pub in site.data.publications %}
-    <li class="pub{% if pub.image %} has-figure{% endif %}"{% if pub.id %} id="pub-{{ pub.id }}"{% endif %}>
-      {% if pub.image %}
-      <a class="pub-figure" href="{{ pub.image.full | default: pub.image.src | relative_url }}" target="_blank" rel="noopener" title="Open the full-size figure">
-        <img src="{{ pub.image.src | relative_url }}" alt="{{ pub.image.alt | escape }}" width="720" height="540" loading="lazy" decoding="async">
-      </a>
-      {% endif %}
-      <div class="pub-body">
-      {% if pub.venue or pub.year %}
-      <p class="pub-meta">{% if pub.venue %}<span class="badge">{{ pub.venue }}</span>{% endif %}{% if pub.year %}<span class="year">{{ pub.year }}</span>{% endif %}</p>
-      {% endif %}
-      <h3>{% if pub.links and pub.links.size > 0 %}<a href="{{ pub.links.first.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
-      {% if pub.authors %}
-      <p class="authors">{% for a in pub.authors %}{% if a == p.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>
-      {% endif %}
-      {% if pub.summary %}<p class="pub-summary">{{ pub.summary }}</p>{% endif %}
-      {% if pub.links and pub.links.size > 0 %}
-      <p class="links">{% for l in pub.links %}<a href="{{ l.url }}">{{ l.label }}{% include icon.html name="external" %}</a>{% endfor %}</p>
-      {% endif %}
+    {% assign year = pub.year | append: "" %}
+    <li class="row pub"{% if pub.id %} id="pub-{{ pub.id }}"{% endif %}>
+      <p class="key">{{ pub.venue }}{% unless pub.venue contains year %}, {{ year }}{% endunless %}</p>
+      <div class="value">
+        <h3>{% if pub.links and pub.links.size > 0 %}<a href="{{ pub.links.first.url }}" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+        {% if pub.authors %}<p class="authors">{% for a in pub.authors %}{% if a == p.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+        {% if pub.summary %}<p class="summary">{{ pub.summary }}</p>{% endif %}
+        {% if pub.links and pub.links.size > 0 %}<p class="links">{% for l in pub.links %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}<span class="sr"> for {{ pub.title | split: ":" | first }}</span></a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>{% endif %}
       </div>
+      {% if pub.image %}<a class="figure" href="{{ pub.image.full | default: pub.image.src | relative_url }}"><img src="{{ pub.image.src | relative_url }}" alt="{{ pub.image.alt | escape }}"{% if pub.image.width %} width="{{ pub.image.width }}" height="{{ pub.image.height }}"{% endif %} loading="lazy" decoding="async"></a>{% endif %}
     </li>
     {% endfor %}
   </ol>
 </section>
 
-<section class="section container" id="projects">
-  <h2>Projects</h2>
-  <div class="grid">
-    {% for pr in site.data.projects %}
-    <article class="card">
-      <h3>{% if pr.url %}<a href="{{ pr.url }}">{{ pr.name }}</a>{% else %}{{ pr.name }}{% endif %}</h3>
-      <p>{{ pr.description }}</p>
-      {% if pr.tags %}<ul class="tags">{% for t in pr.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
-    </article>
-    {% endfor %}
+<section class="section" id="about">
+  <h2>About</h2>
+  <div class="row"><div class="value prose">{{ p.summary | markdownify }}</div></div>
+</section>
+
+<section class="section background" id="background" aria-label="Skills, education and awards">
+  <div class="row">
+    <h3 class="key">Skills</h3>
+    <dl class="value">
+      {% for g in site.data.skills %}<div><dt>{{ g.group }}</dt><dd>{{ g.items | join: ", " }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+  <div class="row">
+    <h3 class="key">Education</h3>
+    <ul class="value">
+      {% for e in site.data.education %}<li><strong>{{ e.degree }}</strong><br>{{ e.school }}, {{ e.start }} to {{ e.end }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="row">
+    <h3 class="key">Awards</h3>
+    <ul class="value">
+      {% for a in site.data.awards %}<li><strong>{{ a.title }}</strong><br>{{ a.event }}{% if a.year %}, {{ a.year }}{% endif %}{% if a.detail %}<br>{{ a.detail }}{% endif %}</li>
+      {% endfor %}
+    </ul>
   </div>
 </section>
 
-<section class="section container" id="skills">
-  <h2>Skills</h2>
-  <dl class="skills">
-    {% for g in site.data.skills %}
-    <div>
-      <dt>{{ g.group }}</dt>
-      <dd><ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul></dd>
-    </div>
-    {% endfor %}
-  </dl>
-</section>
-
-<div class="section container two-col">
-  <section id="awards">
-    <h2>Awards</h2>
-    <ul class="plain">
-      {% for a in site.data.awards %}
-      <li>
-        <h3>{{ a.title }}</h3>
-        <p>{{ a.event }}{% if a.year %} · {{ a.year }}{% endif %}</p>
-        {% if a.detail %}<p>{{ a.detail }}</p>{% endif %}
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-  <section id="education">
-    <h2>Education</h2>
-    <ul class="plain">
-      {% for e in site.data.education %}
-      <li>
-        <h3>{{ e.degree }}</h3>
-        <p>{{ e.school }} · {{ e.start }} – {{ e.end }}</p>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
-</div>
-
-<section class="container contact" id="contact">
-  <div class="contact-card">
-    <h2 class="contact-title">Let's talk</h2>
-    <p>I'm open to {{ p.open_to }}. The fastest way to reach me is email.</p>
-    <div class="actions center">
-      <a class="btn btn-primary" href="mailto:{{ p.email }}">{% include icon.html name="mail" %}<span>{{ p.email }}</span></a>
-      {% for l in p.links %}{% unless l.secondary %}<a class="btn" href="{{ l.url }}" rel="me noopener" target="_blank">{% include icon.html name=l.icon %}<span>{{ l.label }}</span></a>
-      {% endunless %}{% endfor %}
-    </div>
-  </div>
+<section class="section contact" id="contact">
+  <h2>Contact</h2>
+  <p class="lead">I'm open to {{ p.open_to }}. The fastest way to reach me is email.</p>
+  <p class="address"><a href="mailto:{{ p.email }}">{{ p.email }}</a> <button type="button" class="button quiet" data-copy="{{ p.email }}" aria-live="polite">Copy address</button></p>
+  <p class="links">{% for l in p.links %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
 </section>

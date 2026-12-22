@@ -1,15 +1,15 @@
-<nav class="nav" aria-label="Main">
-  <div class="container nav-inner">
+<div class="bar{% if page.url == '/' %} at-top{% endif %}">
+  <nav aria-label="Main">
     <a class="brand" href="{{ '/' | relative_url }}#top">{{ site.data.profile.name }}</a>
     {% if page.url == "/" %}
     <ul>
-      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#publications">Publications</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li class="wide-only"><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
+      {% if site.data.profile.cv_pdf != "" %}<li class="wide-only"><a href="{{ site.data.profile.cv_pdf | relative_url }}" download>Download CV</a></li>{% endif %}
     </ul>
     {% endif %}
-  </div>
-</nav>
+  </nav>
+</div>

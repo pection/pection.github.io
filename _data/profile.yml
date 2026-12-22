@@ -1,6 +1,11 @@
 name: Naphat Nithisopa
 headline: Machine Learning Engineer
-tagline: Computer vision · Instance segmentation · OCR · Vision Transformers
+# One or two sentences under your name. First thing a recruiter reads.
+intro: >-
+  Machine learning engineer in Bangkok. I build computer vision systems that go from
+  research paper to production.
+# Printed CV only.
+tagline: Computer vision, instance segmentation, OCR, vision transformers
 location: Bangkok, Thailand
 email: naphat.nithisopa@gmail.com
 open_to: Machine Learning, Computer Vision and AI Engineer roles
@@ -8,10 +13,10 @@ open_to: Machine Learning, Computer Vision and AI Engineer roles
 # Browser tab and Google result title.
 seo_title: Naphat Nithisopa — Machine Learning Engineer, Computer Vision | Bangkok
 
-# Optional. Put the file in assets/img/ and set e.g. /assets/img/profile.jpg
+# Shown in the lens next to your name. Square, 800 px or larger, on a dark background.
 photo: /assets/img/profile.jpg
-# Optional. Put the file in assets/ and set e.g. /assets/Naphat_Nithisopa_CV.pdf
-cv_pdf: ""
+# Made from the printed version of the site by scripts/make-cv.sh. Set to "" to hide the download links.
+cv_pdf: /assets/Naphat_Nithisopa_CV.pdf
 # Link preview image (1200x630) used by LinkedIn, Slack, etc.
 og_image: /assets/img/og-image.png
 
@@ -20,15 +25,12 @@ links:
   - label: LinkedIn
     url: https://www.linkedin.com/in/naphat-nithisopa/
     display: linkedin.com/in/naphat-nithisopa
-    icon: linkedin
   - label: GitHub
     url: https://github.com/pection
     display: github.com/pection
-    icon: github
   - label: Google Scholar
     url: https://scholar.google.com/citations?user=Lund2YgAAAAJ
-    icon: scholar
-  # secondary = small text link under the buttons instead of a button.
+  # secondary = listed in the contact section only.
   - label: ORCID
     url: https://orcid.org/0009-0007-4288-8799
     secondary: true
@@ -39,7 +41,7 @@ links:
     url: https://dblp.org/pid/346/9063
     secondary: true
 
-# Four numbers shown under the header.
+# Four numbers for the printed CV. On the site, _data/projects.yml carries the results.
 highlights:
   - value: "+2.3 mask AP"
     label: Car damage segmentation over Mask R-CNN, PointRend, Mask Transfiner (MARS paper, co-author)
