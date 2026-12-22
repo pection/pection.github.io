@@ -104,7 +104,8 @@ The page is a plain workbench, and colour appears only inside round lenses. The 
 | Part | File |
 |---|---|
 | Page structure | `index.html`, `_layouts/`, `_includes/` |
-| Look, dark mode and printed CV | `assets/css/style.css` |
+| Look and printed CV | `assets/css/style.css` |
+| Dark mode colours | `_includes/dark.css` (the switch is in `_includes/nav.html`) |
 | Everything drawn inside a lens | `assets/js/lens.js` |
 
 The pictures in `lens.js` are drawn in the browser, without libraries:

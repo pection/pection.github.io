@@ -1,6 +1,6 @@
 <div class="bar{% if page.url == '/' %} at-top{% endif %}">
   <nav aria-label="Main">
-    <a class="brand" href="{{ '/' | relative_url }}#top">{{ site.data.profile.name }}</a>
+    <a class="brand{% if page.url == '/' %} with-links{% endif %}" href="{{ '/' | relative_url }}#top">{{ site.data.profile.name }}</a>
     {% if page.url == "/" %}
     <ul>
       <li><a href="#work">Work</a></li>
@@ -11,5 +11,6 @@
       {% if site.data.profile.cv_pdf != "" %}<li class="wide-only"><a href="{{ site.data.profile.cv_pdf | relative_url }}" download>Download CV</a></li>{% endif %}
     </ul>
     {% endif %}
+    <button class="theme" type="button" aria-pressed="false" title="Dark mode"><span class="sr">Dark mode</span></button>
   </nav>
 </div>

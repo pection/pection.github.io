@@ -40,16 +40,7 @@
   --focus: #0058d3;
   --edge: clamp(20px, 5vw, 72px);
   --gap: clamp(32px, 5vw, 72px);
-  color-scheme: light dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --bench: #1c2225;
-    --ink: #eef2f3;
-    --soft: #a5b1b6;
-    --tint: rgb(238 242 243 / .1);
-    --focus: #83f3de;
-  }
+  color-scheme: light; /* the dark colours are in _includes/dark.css */
 }
 
 /* Large type steps up with the window. Not with vw: Safari applies page zoom twice to a font size in vw or cqw. */
@@ -102,13 +93,18 @@ a:hover { text-decoration: underline 2px currentColor; }
 .bar a:hover { text-decoration-color: currentColor; }
 .bar .brand { margin-left: -6px; font-weight: 700; transition: opacity .2s, visibility .2s; }
 .at-top .brand { opacity: 0; visibility: hidden; }
+/* The light and dark switch: a disc that turns like a polarizer. */
+.theme { display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin: 0 -11px 0 clamp(0px, 1vw, 12px); padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.theme::before { content: ""; width: 22px; height: 22px; border: 2px solid; border-radius: 50%; background: linear-gradient(90deg, currentColor 50%, transparent 0); transition: rotate .4s; }
+@media (hover: hover) { .theme:hover { background: var(--tint); } } /* touch screens would keep it after a tap */
+.theme:focus-visible { border-radius: 50%; }
 @media (max-width: 759px) { .wide-only { display: none; } }
 @media (max-width: 599px) {
   .bar li:first-child a { margin-left: -6px; }
-  .bar .brand:not(:only-child) { display: none; }
-  .bar ul { flex: 1; justify-content: space-between; margin-left: 0; }
+  .bar .with-links { display: none; }
+  .bar ul { flex: 1; justify-content: space-between; gap: 0; margin-left: 0; }
 }
-@media (max-width: 359px) { .bar li a { padding: 14px 3px; font-size: .875rem; } }
+@media (max-width: 379px) { .bar li a { padding: 14px 3px; font-size: .875rem; } }
 
 /* ---------- 3. Lens and controls ---------- */
 
@@ -213,7 +209,7 @@ a:hover { text-decoration: underline 2px currentColor; }
 /* Notes with numbers in them wait until the script has counted. */
 .note.off, .note[data-count] { visibility: hidden; }
 
-html:not(.js) :is(.demo, .loupe, [data-lens], .switch, .work-lens figcaption) { display: none; }
+html:not(.js) :is(.theme, .demo, .loupe, [data-lens], .switch, .work-lens figcaption) { display: none; }
 
 /* ---------- 6. Rows: a label on the left, the content on the right ---------- */
 
@@ -246,7 +242,6 @@ dl.value > div + div { margin-top: 14px; }
 /* Paper figures look printed on the page. Colour comes back when you reach for one. */
 .figure { display: block; width: 100%; max-width: 300px; margin-top: 10px; }
 .figure img { display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.1); mix-blend-mode: multiply; }
-@media (prefers-color-scheme: dark) { .figure img { filter: grayscale(1) invert(1) brightness(.9); mix-blend-mode: screen; } }
 .figure:is(:hover, :focus-visible) img { filter: none; mix-blend-mode: normal; }
 
 @media (min-width: 860px) {

@@ -32,7 +32,10 @@ layout: default
     /* Safari applies page zoom twice to a font size in cqw, so give the name its size in pixels. */
     {
       const stage = document.querySelector('.hero-stage');
-      const setUnit = () => stage.style.setProperty('--unit', stage.getBoundingClientRect().width / 100 + 'px');
+      const setUnit = () => {
+        const { width } = stage.getBoundingClientRect();
+        if (width) stage.style.setProperty('--unit', width / 100 + 'px'); // no width: hidden while printing
+      };
       setUnit();
       addEventListener('resize', setUnit);
     }

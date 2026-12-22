@@ -10,8 +10,8 @@
 <meta name="author" content="{{ p.name }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#dfe3e4" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1c2225" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#1c2225" media="screen and (prefers-color-scheme: dark)" data-dark>
+<meta name="theme-color" content="#dfe3e4">
 {% if site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
 
 <meta property="og:type" content="profile">
@@ -32,9 +32,22 @@
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
 <link rel="preload" href="{{ '/assets/fonts/atkinson-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-<script>document.documentElement.classList.add('js')</script>
-<script src="{{ '/assets/js/lens.js' | relative_url }}" defer></script>
+{% comment %} GitHub Pages lets browsers keep files for 10 minutes. A new address after each build keeps page and styles in step. {% endcomment %}
+{% assign version = site.time | date: "%s" %}
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ version }}">
+<style media="screen and (prefers-color-scheme: dark)" data-dark>
+{% include dark.css %}</style>
+<script>
+  document.documentElement.classList.add('js');
+  /* theme is 'dark', 'light', or null to follow the system. */
+  function setTheme(theme) {
+    const media = { dark: 'screen', light: 'not all' }[theme] || 'screen and (prefers-color-scheme: dark)';
+    document.querySelectorAll('[data-dark]').forEach(element => element.setAttribute('media', media));
+  }
+  /* What the visitor picked last time, applied before anything is drawn. */
+  try { setTheme(localStorage.getItem('theme')); } catch { /* storage is blocked, so follow the system */ }
+</script>
+<script src="{{ '/assets/js/lens.js' | relative_url }}?v={{ version }}" defer></script>
 
 <script type="application/ld+json">
 {

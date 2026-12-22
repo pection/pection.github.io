@@ -5,7 +5,7 @@
  *   2. Squares    a quadtree: squares that split only where there is an edge
  *   3. Hero       the name, the portrait, the loupe and the detail slider
  *   4. Figures    the four "Selected work" lenses
- *   5. Page       small behaviour: the name in the bar and the copy button
+ *   5. Page       small behaviour: the name in the bar, the light and dark switch, the copy button
  */
 (() => {
   'use strict';
@@ -196,7 +196,7 @@
       unit = type * .295 / SIZES[0];
       area = {
         x: box.left - from.left, y: box.top - from.top,
-        w: Math.ceil(box.width / unit), h: Math.ceil((box.height + type * .1) / unit),
+        w: Math.max(1, Math.ceil(box.width / unit)), h: Math.max(1, Math.ceil((box.height + type * .1) / unit)), // 1 if hidden
       };
       const [g] = offscreen(area.w, area.h);
       g.font = `800 ${type / unit}px ${FONT}`;
@@ -321,7 +321,7 @@
     stage.classList.add('ready');
     if (performance.now() < 2500) arrive(); else rest(); // on a slow connection the portrait is already showing
     new ResizeObserver(() => {
-      if (stage.offsetWidth === width) return;
+      if (!stage.offsetWidth || stage.offsetWidth === width) return; // no width: hidden while printing
       width = stage.offsetWidth;
       land();
       measure();
@@ -598,6 +598,22 @@
   /* The big name is enough at the top of the page; show the small one once it scrolls away. */
   const title = $('.hero-stage h1');
   if (title) new IntersectionObserver(([entry]) => $('.bar').classList.toggle('at-top', entry.isIntersecting)).observe(title);
+
+  /* The light and dark switch. setTheme is in head.html, where it also restores the pick on the next visit.
+     Picking what the system already uses clears the pick, so the page follows the system again. */
+  const theme = $('.theme'), system = matchMedia('(prefers-color-scheme: dark)');
+  const isDark = () => matchMedia($('style[data-dark]').media).matches;
+  const showTheme = () => theme.setAttribute('aria-pressed', isDark());
+  theme.addEventListener('click', () => {
+    const dark = !isDark(), pick = dark === system.matches ? null : dark ? 'dark' : 'light';
+    setTheme(pick);
+    showTheme();
+    try {
+      if (pick) localStorage.setItem('theme', pick); else localStorage.removeItem('theme');
+    } catch { /* storage is blocked: the pick lasts until the page is closed */ }
+  });
+  system.addEventListener('change', showTheme);
+  showTheme();
 
   $$('[data-copy]').forEach(button => {
     const label = button.textContent;
