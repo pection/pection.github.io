@@ -4,7 +4,7 @@
  *   1. Colour     one scale for every lens, taken from optics
  *   2. Squares    a quadtree: squares that split only where there is an edge
  *   3. Hero       the name, the portrait, the loupe and the detail slider
- *   4. Figures    the four "Selected work" lenses
+ *   4. Figures    the "Selected work" lenses
  *   5. Page       small behaviour: the name in the bar, the light and dark switch, the copy button
  */
 (() => {
@@ -13,6 +13,7 @@
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
   const FONT = '"Atkinson Next", "Atkinson Fallback", Arial, sans-serif'; // the same list as in style.css
+  const fontLoaded = () => document.fonts.load(`800 100px ${FONT}`).catch(() => {});
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
   const clamp = (v, lo = 0, hi = 1) => Math.min(hi, Math.max(lo, v));
@@ -182,7 +183,7 @@
     const photo = $('img', home), slider = $('#detail'), report = $('#detail-report');
     const SIZES = [64, 32, 16, 8, 4, 2], FINEST = SIZES.length - 1, FACE = 256;
 
-    await Promise.allSettled([document.fonts.load(`800 100px ${FONT}`), photo.decode()]);
+    await Promise.allSettled([fontLoaded(), photo.decode()]);
     const face = photo.naturalWidth ? photoSquares(photo, FACE, SIZES.slice(0, FINEST)) : null;
     await pause();
 
@@ -334,12 +335,13 @@
   /* ---------- 4. Figures ---------- */
 
   /* Each figure returns draw(g, size, setting, pointer). "setting" goes from 0 to 1 when the reader
-     switches the lens. "counts" fills the {words} in the two notes. */
+     switches the lens. "counts" fills the {words} in the two notes. "moves" is the setting from which
+     the figure follows the pointer. */
   const figures = {
 
     /* DOTA: nine sampling points per letter, on a fixed grid or moved onto the strokes. */
     async sampling() {
-      await document.fonts.load(`800 100px ${FONT}`).catch(() => {});
+      await fontLoaded();
       const N = 480, WORD = 'OPEN', TYPE = 200, CAP = TYPE * .668, RADIUS = 250, SPAN = 1.34, PIVOT = N / 2 + RADIUS + 50;
       const [flat, sheet] = offscreen(TYPE * 4, TYPE);
       flat.font = `800 ${TYPE}px ${FONT}`;
@@ -416,6 +418,126 @@
       };
     },
 
+    /* DABertAttn: the scene in Figure 2 of the paper, as four solids on a table. A solid is a ring of
+       narrow strips, each lit on its own. A cube is the same thing with a ring of only four corners. */
+    async scene() {
+      await fontLoaded();
+      const N = 400, STRIPS = 160;
+      const EYE = { x: 0, y: -9.9, z: 5.3 }, SIN = .474, COS = .88, ZOOM = 1.62; // the reader's eye, looking down at 28 degrees
+      const SOLIDS = [ // from far to near. "shade" and "light" are its colours, in nanometres
+        { x: .2, y: 2.15, r: .5, high: .92, metal: true, shade: 780, light: 800 }, // small green cylinder
+        { x: -1.72, y: .75, r: .5, high: .92, metal: true, shade: 712, light: 738 }, // small cyan cylinder
+        { x: 1.34, y: -1.1, r: .84, high: 1.55, shade: 585, light: 632 }, // large blue cylinder
+        { x: -.78, y: -2.75, r: .62, high: .88, sides: 4, turn: .55, shade: 505, light: 488 }, // small red cube
+      ];
+      /* Where a point lands in the lens. x runs to the right, y away from the reader, z up from the table. */
+      const see = (x, y, z) => {
+        const far = (y - EYE.y) * COS - (z - EYE.z) * SIN, up = (y - EYE.y) * SIN + (z - EYE.z) * COS;
+        return [N * (.5 + ZOOM * x / far), N * (.5 - ZOOM * (up / far + .03))];
+      };
+      const solids = SOLIDS.map(({ sides = STRIPS, turn = 0, ...solid }) => {
+        const { x, y, r, high } = solid, angle = k => turn + k / sides * 2 * Math.PI;
+        const edge = i => { // strip i of the way around, along straight sides
+          const k = i / STRIPS * sides, a = angle(Math.floor(k)), b = angle(Math.floor(k) + 1);
+          return [x + r * mix(Math.cos(a), Math.cos(b), k % 1), y + r * mix(Math.sin(a), Math.sin(b), k % 1)];
+        };
+        const strips = Array.from({ length: STRIPS }, (_, i) => {
+          const a = edge(i), b = edge(i + 1.6), out = angle(Math.floor(i / STRIPS * sides) + .5); // wider than needed, so no gaps show
+          return {
+            at: a, out, seen: Math.cos(out) * (EYE.x - a[0]) + Math.sin(out) * (EYE.y - a[1]) > 0,
+            side: [see(...a, 0), see(...b, 0), see(...b, high), see(...a, high)], top: [see(...a, high), see(...b, high), see(x, y, high)],
+          };
+        });
+        return { ...solid, strips, shadow: r * (sides > 4 ? 2 : 1.5) };
+      });
+
+      return {
+        moves: 0,
+        draw(g, size, setting, pointer) {
+          const lamp = pointer ? { x: pointer.x * 6, y: -pointer.y * 6 - 3, z: 5.5 } : { x: -3.4, y: -6.4, z: 5.5 };
+          const fill = (style, points) => {
+            g.fillStyle = style;
+            g.beginPath();
+            points.forEach(point => g.lineTo(...point));
+            g.fill();
+          };
+          /* Draw flat on the table, with x, y as the origin and the units of the scene. */
+          const onTable = (x, y, print) => {
+            const [ox, oy] = see(x, y, 0), [ax, ay] = see(x + 1, y, 0), [bx, by] = see(x, y + 1, 0);
+            g.save();
+            g.transform(ax - ox, ay - oy, bx - ox, by - oy, ox, oy);
+            print();
+            g.restore();
+          };
+
+          g.scale(size / N, size / N);
+          const under = see(lamp.x * .3, lamp.y * .3, 0), pool = g.createRadialGradient(...under, 0, ...under, N * .6);
+          [[0, '#3a474e'], [.35, '#242e33'], [.75, '#0c1012'], [1, '#000']].forEach(stop => pool.addColorStop(...stop));
+          g.fillStyle = pool;
+          g.fillRect(0, 0, N, N);
+          for (const { x, y, high, shadow } of solids) {
+            onTable(x, y, () => {
+              const reach = high / (lamp.z - high) * 1.3, dx = (x - lamp.x) * reach, dy = (y - lamp.y) * reach;
+              const fade = g.createLinearGradient(0, 0, dx, dy);
+              fade.addColorStop(0, 'rgb(0 0 0 / .85)');
+              fade.addColorStop(1, 'rgb(0 0 0 / 0)');
+              g.strokeStyle = fade;
+              g.lineCap = 'round';
+              g.lineWidth = shadow;
+              g.beginPath();
+              g.moveTo(0, 0);
+              g.lineTo(dx, dy);
+              g.stroke();
+            });
+          }
+          /* The answer each model gives. */
+          for (const [answer, alpha] of [['2', 1 - setting], ['1', setting]]) {
+            onTable(.95, -3.2, () => {
+              g.scale(.01, -.01);
+              g.globalAlpha = alpha;
+              g.fillStyle = '#e6f6ff';
+              g.font = `800 150px ${FONT}`;
+              g.textAlign = 'center';
+              g.fillText(answer, 0, 50);
+            });
+          }
+
+          for (const { x, y, r, high, metal, shade, light, strips } of solids) {
+            const lit = metal ? mix(1, .28, setting) : 1;
+            const toLamp = Math.atan2(lamp.y - y, lamp.x - x), toEye = Math.atan2(EYE.y - y, EYE.x - x);
+            /* Light passes the coloured skin twice, on its way in and on its way out, so the colour is squared. */
+            const colour = (bright, shine = 0) => `rgb(${fringe(mix(shade, light, clamp(bright))).map(v =>
+              Math.round(mix(Math.min(v * v / 189, 255) * clamp(bright), 255, clamp(shine)) * lit)).join(' ')})`;
+            /* How directly the lamp shines on a spot that faces nx, ny, nz. */
+            const facing = (px, py, pz, nx, ny, nz) => {
+              const to = [lamp.x - px, lamp.y - py, lamp.z - pz];
+              return Math.max(0, (nx * to[0] + ny * to[1] + nz * to[2]) / Math.hypot(...to));
+            };
+            /* Metal is a mirror: a streak halfway between lamp and eye, and two faint ones from the room. */
+            const between = toEye + Math.atan2(Math.sin(toLamp - toEye), Math.cos(toLamp - toEye)) / 2;
+            for (const { at, out, seen, side } of strips) {
+              if (!seen) continue;
+              const mirror = (angle, sharp) => Math.max(0, Math.cos(out - angle)) ** sharp;
+              fill(metal
+                ? colour(.12 + .6 * mirror(between, 8) + .55 * mirror(toEye + 1.1, 40) + .4 * mirror(toEye - 1.2, 60), .95 * mirror(between, 120))
+                : colour(.16 + 1.05 * facing(...at, high / 2, Math.cos(out), Math.sin(out), 0)), side);
+            }
+            if (metal) { // turned on a lathe: two bright rays, toward the lamp and away from it
+              for (const { out, top } of strips) {
+                const ray = Math.abs(Math.cos(out - toLamp));
+                fill(colour(.3 + .7 * ray ** 8, .8 * ray ** 40), top);
+              }
+            } else {
+              const across = k => [x + k * r * Math.cos(toLamp), y + k * r * Math.sin(toLamp), high];
+              const top = g.createLinearGradient(...see(...across(1)), ...see(...across(-1)));
+              for (const k of [1, 0, -1]) top.addColorStop((1 - k) / 2, colour(.2 + 1.05 * facing(...across(k), 0, 0, 1)));
+              fill(top, strips.map(strip => strip.top[0]));
+            }
+          }
+        },
+      };
+    },
+
     /* MARS: the outline of a bent hood, as coarse squares or as squares refined along the edge. */
     async quadtree() {
       const N = 512, SIZES = [64, 32, 16, 8, 4], WIDE = N * .98, HIGH = WIDE * 710 / 950;
@@ -473,7 +595,7 @@
       const colours = Array.from({ length: 901 }, (_, nm) => fringe(nm));
 
       return {
-        moves: true,
+        moves: 1,
         draw(target, size, setting, pointer) {
           const { x: px, y: py } = pointer ?? { x: -.36, y: .3 };
           for (let i = 0, row = 0; row < N; row++) {
@@ -496,6 +618,45 @@
           }
           g.putImageData(image, 0, 0);
           target.drawImage(canvas, 0, 0, size, size);
+        },
+      };
+    },
+
+    /* GeoFACT: a word cut in two. The halves are shifted by the bias score, and coloured like glass that is
+       strained that much: white at rest, then yellow, magenta and blue toward the cut. */
+    async halves() {
+      await fontLoaded();
+      const N = 400, TYPE = 116, HALF = TYPE * .334, CUT = 188, SCORES = [24.5, 8.6]; // Bias-SSC in Table I of the paper
+      return {
+        draw(g, size, setting) {
+          const score = mix(...SCORES, setting), shift = score * 1.1, foot = CUT + HALF, ruler = foot + 32;
+          g.scale(size / N, size / N);
+          g.textAlign = 'center';
+          g.font = `800 ${TYPE}px ${FONT}`;
+          const glass = g.createLinearGradient(0, CUT - HALF, 0, foot);
+          for (let i = 0; i <= 40; i++) {
+            const near = 1 - Math.abs(i / 20 - 1); // 1 at the cut, 0 at the top and the foot of the letters
+            glass.addColorStop(i / 40, paint(225 + 17 * score * near ** 1.3));
+          }
+          g.fillStyle = glass;
+          for (const [side, top] of [[-1, CUT - 2 - N], [1, CUT + 2]]) {
+            g.save();
+            g.beginPath();
+            g.rect(0, top, N, N);
+            g.clip();
+            g.fillText('FAIR', N / 2 + side * shift, foot);
+            g.restore();
+          }
+          /* The shift, measured: one point of bias is 2.2 wide. */
+          g.strokeStyle = g.fillStyle = '#e6f6ff';
+          g.lineWidth = 1.6;
+          g.beginPath();
+          for (const x of [N / 2 - shift, N / 2 + shift]) { g.moveTo(x, ruler - 7); g.lineTo(x, ruler + 7); }
+          g.moveTo(N / 2 - shift, ruler);
+          g.lineTo(N / 2 + shift, ruler);
+          g.stroke();
+          g.font = `700 26px ${FONT}`;
+          g.fillText(score.toFixed(1), N / 2, ruler + 36);
         },
       };
     },
@@ -581,7 +742,7 @@
     if (!setting) lens.style.setProperty('--turn', '45deg');
 
     const point = event => {
-      if (!figure?.moves || setting < 1) return;
+      if (!(setting >= figure?.moves)) return; // also when the figure never moves
       const box = lens.getBoundingClientRect();
       pointer = { x: (event.clientX - box.left) / box.width * 2 - 1, y: (event.clientY - box.top) / box.height * 2 - 1 };
       draw();

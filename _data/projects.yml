@@ -3,8 +3,8 @@
 # title    what the work does, in plain words
 # name, role, venue    shown under the title
 # result   one sentence with the main number
-# lens     the interactive picture: sampling, quadtree, polariscope or parameters.
-#          They are drawn in assets/js/lens.js.
+# lens     the interactive picture: sampling, scene, quadtree, polariscope, halves or
+#          parameters. They are drawn in assets/js/lens.js.
 # image    a photo to show in the lens instead, e.g. /assets/img/work/photo.webp
 # views    the two settings of the lens, each with a note.
 #          Words in {braces} are numbers the script counts and fills in.
@@ -36,6 +36,31 @@
       url: https://arxiv.org/abs/2505.04175
     - label: Code
       url: https://github.com/pection/DOTA
+
+- title: Answering visual questions about new combinations
+  name: DABertAttn
+  role: First author
+  venue: ACM ICCAI 2026
+  description: >-
+    A model that has learned large cubes and small cylinders can still stumble over a large
+    cylinder. DABertAttn is an attention layer for LXMERT, a model that answers questions about
+    images. It takes into account how many combinations each attribute appeared in during
+    training, to make the model rely less on familiar pairings.
+  result: >-
+    90.07% accuracy on a combination kept out of training, up from 85.91%. The gap to familiar
+    combinations shrinks from 4.31 to 1.71 points.
+  lens: scene
+  views:
+    - label: LXMERT
+      note: How many things share the large blue cylinder's material? LXMERT says two, which is wrong.
+    - label: DABertAttn
+      note: "How many things share the large blue cylinder's material? DABertAttn says one, which is right: the red cube."
+  credit: Example from Figure 2 of the paper, scene redrawn. Point at it to move the light.
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3821244.3821312
+    - label: Code
+      url: https://github.com/pection/DABertAttn
 
 - title: Sharper outlines for car damage
   name: MARS
@@ -81,6 +106,28 @@
     - label: Code
       url: https://github.com/pection/Lenquality-MachineLearning
 
+- title: Finding and reducing geopolitical bias in GPT
+  name: GeoFACT
+  role: First author
+  venue: ACM ICCAI 2026
+  description: >-
+    Ask GPT-4 whether a statement takes a side in a conflict, and its verdict can change with the
+    tone of the text, or when the two country names are swapped. This paper studies the effect on
+    the 2025 Thailand–Cambodia border conflict, with 10,000 labelled statements. GeoFACT corrects
+    the verdict by testing rewritten versions of each statement, without access to the model's
+    weights.
+  result: Bias score of 8.6, against 24.5 for GPT-4 (lower is fairer), with F1 up from 67.3 to 72.4.
+  lens: halves
+  views:
+    - label: GPT-4
+      note: The tone of a statement sways the verdict. Bias score 24.5.
+    - label: GeoFACT
+      note: Tone matters far less. Bias score 8.6. At zero, the halves would line up.
+  credit: The halves are shifted by the paper's bias score (Bias-SSC), to scale.
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3821244.3821371
+
 - title: Language models that explain their answers
   name: CAREF
   role: First author
@@ -107,10 +154,3 @@
     Sparse fine-tuning of T5 and UnifiedQA models that predict and explain at the same time.
     Extends SparseFit (ACL 2024) with custom loss functions and a cleaner training workflow.
   url: https://github.com/pection/PARAPHASE_EMNLP
-
-- name: DABertAttn
-  more: true
-  description: >-
-    A diversity-aware attention layer for LXMERT that reduces the systematicity gap in visual
-    question answering on the CLEVR-HOPE dataset.
-  url: https://github.com/pection/DABertAttn

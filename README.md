@@ -87,6 +87,16 @@ Smaller projects need only `name`, `description`, `url` and `more: true`. They a
 - Photo: save a square image, 800 px or larger, as `assets/img/profile.jpg`. A dark background blends into the lens.
 - CV PDF: start the preview, then run `./scripts/make-cv.sh`. It prints the site to `assets/Naphat_Nithisopa_CV.pdf`. You can also press Cmd+P in Chrome and choose "Save as PDF". Check that it is still two pages.
 
+### Google Search
+
+Google finds a new site faster when you tell it about the site, and again after a big change:
+
+1. In [Google Search Console](https://search.google.com/search-console), add the property `https://pection.github.io/` (type "URL prefix") and choose "HTML tag".
+2. Paste the `content` value of that tag into `google_site_verification` in `_config.yml` and push. A minute later, press "Verify".
+3. Under "Sitemaps", submit `sitemap.xml`. Under "URL inspection", enter the address and press "Request indexing".
+
+Links from your other profiles (GitHub, Google Scholar, LinkedIn, ORCID) help too.
+
 ## Preview locally (optional)
 
 Needs Docker:
@@ -112,8 +122,10 @@ The pictures in `lens.js` are drawn in the browser, without libraries:
 
 - **Name and portrait**: a quadtree built from the real letters and photo. The square counts next to the slider are counted, not typed in.
 - **Reading curved text** (`sampling`): nine sampling points per letter, on a fixed grid or moved to the nearest stroke. An illustration, not model output.
+- **Visual questions** (`scene`): four solids drawn from narrow strips, each lit on its own. The question and both answers are from Figure 2 of the paper. The scene is redrawn, and the pointer moves the light.
 - **Car damage** (`quadtree`): a traced outline of the hood in the paper's photo, as coarse or refined squares. The overlap is measured against that outline.
 - **Lens inspection** (`polariscope`): a simulation of stress in a lens under polarized light.
+- **Bias in GPT** (`halves`): a word cut in two and shifted by the bias score in Table I of the paper, to scale. The numbers are in `lens.js`.
 - **Explaining answers** (`parameters`): 1,000 squares, with 6.4% of them lit.
 
 Without JavaScript the text, portrait and links still work. With "reduce motion" turned on, nothing moves by itself.

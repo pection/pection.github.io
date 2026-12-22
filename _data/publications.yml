@@ -30,7 +30,7 @@
     height: 529
     full: /assets/img/papers/geofact-full.webp
     alt: "GeoFACT framework: social media and news inputs are preprocessed, then pass through LLM stance detection, bias detection and GeoFACT calibration, guided by sentiment analysis and the 10K-THAC dataset, to give the final stance."
-  summary: Study of geopolitical bias in GPT models, using the 2025 Thailand–Cambodia border conflict as a case.
+  summary: Measures how language models judge statements about the 2025 Thailand–Cambodia border conflict, and introduces GeoFACT, a correction that needs no access to the model's weights. Bias score of 8.6 against 24.5 for GPT-4, with a new dataset of 10,000 labelled statements.
   links:
     - label: Paper
       url: https://doi.org/10.1145/3821244.3821371
@@ -46,7 +46,7 @@
     height: 546
     full: /assets/img/papers/dabertattn-full.webp
     alt: "Model overview: text and visual encoders feed DABertAttn, then a multimodal fusion transformer and a reasoning head answer a CLEVR question. The inset shows DABertAttn's FiLM-modulated multi-head attention."
-  summary: Attention design that reduces the systematicity gap in visual question answering.
+  summary: Attention layer for LXMERT that accounts for how varied each attribute was in training. On CLEVR-HOPE questions about a held-out combination, accuracy rises from 85.91% to 90.07% and the systematicity gap shrinks from 4.31 to 1.71 points.
   links:
     - label: Paper
       url: https://doi.org/10.1145/3821244.3821312

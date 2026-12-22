@@ -29,7 +29,9 @@
 <meta name="twitter:title" content="{{ page_title }}">
 <meta name="twitter:description" content="{{ page_desc }}">
 
-<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+{% comment %} Google does not list SVG among the icon formats it supports, so it gets a PNG. {% endcomment %}
+<link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png" sizes="192x192">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
 <link rel="preload" href="{{ '/assets/fonts/atkinson-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 {% comment %} GitHub Pages lets browsers keep files for 10 minutes. A new address after each build keeps page and styles in step. {% endcomment %}
@@ -49,20 +51,33 @@
 </script>
 <script src="{{ '/assets/js/lens.js' | relative_url }}?v={{ version }}" defer></script>
 
+{% if page.url == "/" %}
+{% comment %} For search engines: the name of the site, and the person it is about. {% endcomment %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": {{ p.name | jsonify }},
-  "jobTitle": {{ p.headline | jsonify }},
-  "description": {{ page_desc | jsonify }},
-  "url": {{ site.url | jsonify }},
-  "email": {{ p.email | prepend: "mailto:" | jsonify }},
-  {% if p.photo != "" %}"image": {{ p.photo | absolute_url | jsonify }},{% endif %}
-  "address": { "@type": "PostalAddress", "addressLocality": "Bangkok", "addressCountry": "TH" },
-  {% if current %}"worksFor": { "@type": "Organization", "name": {{ current.company | jsonify }} },{% endif %}
-  {% if school %}"alumniOf": { "@type": "CollegeOrUniversity", "name": {{ school.school | jsonify }} },{% endif %}
-  "knowsAbout": {{ p.knows_about | jsonify }},
-  "sameAs": {{ p.links | map: "url" | jsonify }}
+  "@graph": [
+    { "@type": "WebSite", "name": {{ p.name | jsonify }}, "url": {{ "/" | absolute_url | jsonify }} },
+    {
+      "@type": "ProfilePage",
+      "url": {{ "/" | absolute_url | jsonify }},
+      "dateModified": {{ site.time | date_to_xmlschema | jsonify }},
+      "mainEntity": {
+        "@type": "Person",
+        "name": {{ p.name | jsonify }},
+        "jobTitle": {{ p.headline | jsonify }},
+        "description": {{ page_desc | jsonify }},
+        "url": {{ "/" | absolute_url | jsonify }},
+        "email": {{ p.email | prepend: "mailto:" | jsonify }},
+        {% if p.photo != "" %}"image": {{ p.photo | absolute_url | jsonify }},{% endif %}
+        "address": { "@type": "PostalAddress", "addressLocality": "Bangkok", "addressCountry": "TH" },
+        {% if current %}"worksFor": { "@type": "Organization", "name": {{ current.company | jsonify }} },{% endif %}
+        {% if school %}"alumniOf": { "@type": "CollegeOrUniversity", "name": {{ school.school | jsonify }} },{% endif %}
+        "knowsAbout": {{ p.knows_about | jsonify }},
+        "sameAs": {{ p.links | map: "url" | jsonify }}
+      }
+    }
+  ]
 }
 </script>
+{% endif %}

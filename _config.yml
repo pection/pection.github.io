@@ -1,8 +1,8 @@
 # Site settings. Resume content lives in _data/*.yml, not here.
 title: Naphat Nithisopa
 description: >-
-  Machine Learning Engineer in Bangkok focused on computer vision: instance
-  segmentation, object detection and OCR. Published at ICIAP, IEEE KST and ACM ICCAI.
+  Naphat Nithisopa, Machine Learning Engineer in Bangkok. Computer vision: instance
+  segmentation, object detection and OCR. Papers at ICIAP, IEEE KST, ACM ICCAI.
 url: https://pection.github.io
 baseurl: ""
 lang: en
