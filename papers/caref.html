@@ -1,7 +1,7 @@
 ---
 layout: paper
 paper: caref
-order: 1
+order: 4
 permalink: /CAREF/
 short: CAREF
 title: "CAREF: language models that explain their answers better"
@@ -10,10 +10,10 @@ description: >-
   answers, without rationale labels. Best average accuracy (89.04) and explanation score (81.00) of the
   methods compared, with 6.43% of the weights trained. By Naphat Nithisopa and Teerapong Panboonyuen.
 tagline: Language models that explain their answers better
-theme_color: "#eef2f8"
+theme_color: { light: "#eef2f8", dark: "#0e1529" }
 font: literata-latin.woff2
 og_image: /assets/img/papers/caref/og.png
-sheet: { color: "#ff9fd0", ink: "#121b3c" }
+sheet: { color: "#ff9fd0", ink: "#121b3c", dark: "#510d3a", dark_ink: "#ffc4e2" }
 sections:
   - { id: questions, label: Questions }
   - { id: loss, label: The loss }
@@ -35,7 +35,6 @@ bibtex: |
     archivePrefix = {arXiv},
     url           = {https://arxiv.org/abs/2605.27835}
   }
-credits: Questions and model answers are from the paper, under CC BY-NC-SA 4.0. Set in Literata and Atkinson Hyperlegible Next.
 
 # One example per benchmark, from the appendix of the paper. "caref" is what CAREF-AQ wrote, "person" the human explanation in the dataset.
 questions:

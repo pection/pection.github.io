@@ -1,7 +1,7 @@
 ---
 layout: paper
 paper: mars
-order: 4
+order: 6
 permalink: /MARS/
 short: MARS
 title: "MARS: sharper outlines for car damage"
@@ -10,10 +10,10 @@ description: >-
   squares of a rough mask into a quadtree and redraws only those. 36.2 to 37.5 mask AP on Thai car
   damage. ICIAP 2023 Workshops, by Teerapong Panboonyuen, Naphat Nithisopa and co-authors.
 tagline: Sharper outlines for car damage
-theme_color: "#a93f2a"
+theme_color: { light: "#a93f2a", dark: "#7d2f1f" }
 font: chakra-petch-latin.woff2
 og_image: /assets/img/papers/mars/og.png
-sheet: { color: "#a93f2a", ink: "#ffffff" }
+sheet: { color: "#a93f2a", ink: "#ffffff", dark: "#7d2f1f", dark_ink: "#ffffff" }
 sections:
   - { id: edges, label: Photos }
   - { id: method, label: Method }
@@ -44,7 +44,6 @@ bibtex: |
     year      = {2024},
     doi       = {10.1007/978-3-031-51023-6_3}
   }
-credits: Photos and figures are from the arXiv version of the paper and its source files, under CC BY 4.0; photos cropped, one licence plate blurred. Set in Chakra Petch and Atkinson Hyperlegible Next.
 
 # Photos with the output of two methods. They come with the source files of the paper on arXiv.
 photos:

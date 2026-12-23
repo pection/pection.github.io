@@ -40,15 +40,8 @@
 <style media="screen and (prefers-color-scheme: dark)" data-dark>
 {% include dark.css %}</style>
 <script>
-  document.documentElement.classList.add('js');
-  /* theme is 'dark', 'light', or null to follow the system. */
-  function setTheme(theme) {
-    const media = { dark: 'screen', light: 'not all' }[theme] || 'screen and (prefers-color-scheme: dark)';
-    document.querySelectorAll('[data-dark]').forEach(element => element.setAttribute('media', media));
-  }
-  /* What the visitor picked last time, applied before anything is drawn. */
-  try { setTheme(localStorage.getItem('theme')); } catch { /* storage is blocked, so follow the system */ }
-</script>
+document.documentElement.classList.add('js');
+{% include theme.js %}</script>
 <script src="{{ '/assets/js/lens.js' | relative_url }}?v={{ version }}" defer></script>
 
 {% if page.url == "/" %}

@@ -1,7 +1,7 @@
 ---
 layout: paper
 paper: lens
-order: 6
+order: 5
 permalink: /LensInspection/
 redirect_from: /Lens/
 short: Lens inspection
@@ -11,8 +11,7 @@ description: >-
   prototype machine that photographs lenses this way and a model that sorts them into OK and NG, with
   97.75% accuracy. MSIE 2020, by Suriya Natsupakpong and Naphat Nithisopa.
 tagline: Finding bad lenses with polarized light
-theme_color: "#08080a"
-scheme: dark
+theme_color: { light: "#eceeee", dark: "#08080a" }
 og_image: /assets/img/papers/lens/og.png
 sheet: { color: "linear-gradient(#08080a 0 86%, #0000 0), linear-gradient(90deg, #000, #333c49 4%, #657288 8%, #8e9fb9 12%, #b1c3da 16%, #ccdcec 20%, #e0ebed 24%, #ecefde 28%, #efe7be 32%, #ebd590 36%, #ddb753 40%, #c88e02 44%, #aa5a3c 48%, #830d7d 52%, #5100b0 56%, #0050d4 60%, #0087e9 64%, #1ab2ee 68%, #65d2e2 72%, #96e6c8 76%, #bdf0a0 80%, #daed6c 84%, #efde36 88%, #f9c53a 92%, #f9a070 96%, #ee72a1)", ink: "#f4f5f5" }
 sections:
@@ -42,7 +41,6 @@ bibtex: |
     year      = {2020},
     doi       = {10.1145/3396743.3396778}
   }
-credits: The lenses are simulated in your browser. Set in Atkinson Hyperlegible Next, a typeface made for people with low vision.
 
 kinds:
   - { id: good, name: Good lens, say: "Even stress draws a clean, dark cross, with rings of colour around it." }
@@ -76,7 +74,7 @@ route:
   </div>
 </section>
 
-<section class="section field bright about">
+<section class="section field alt about">
   <div class="wrap duo">
     <div>
       {% include paper/title.html %}
@@ -90,7 +88,7 @@ route:
   </div>
 </section>
 
-<section class="section field dark" id="light">
+<section class="section field" id="light">
   <div class="wrap">
     <h2>How light shows stress</h2>
     <ol class="path">
@@ -116,7 +114,7 @@ route:
   </div>
 </section>
 
-<section class="section field bright" id="machine">
+<section class="section field alt" id="machine">
   <div class="wrap">
     <div class="duo">
       <h2>From photo to decision</h2>
@@ -134,7 +132,7 @@ route:
   </div>
 </section>
 
-<section class="section field dark" id="result">
+<section class="section field" id="result">
   <div class="wrap">
     <div class="duo verdict">
       <h2><strong>97.75%</strong> sorted right</h2>
@@ -142,7 +140,7 @@ route:
     </div>
     <figure class="tray live">
       <canvas id="tray" role="img" aria-label="400 small lenses. Nine of them have a white ring: the share that is sorted wrong."></canvas>
-      <figcaption>The rate as a tray of 400 lenses, with the nine that are sorted wrong in a ring. The lenses, and the mix of good and bad, are simulated.</figcaption>
+      <figcaption>The rate as a tray of 400 lenses, with the nine that are sorted wrong in a white ring. The lenses, and the mix of good and bad, are simulated.</figcaption>
     </figure>
     <div class="basis">
       <h3>What this page is based on</h3>

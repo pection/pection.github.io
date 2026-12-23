@@ -176,7 +176,8 @@ void main() {
   result = vec4(mix(12.92 * c, 1.055 * pow(max(c, 1e-5), vec3(1. / 2.4)) - .055, step(.0031308, c)), 1.);
 }`;
 
-/* Set up a canvas. Returns null when the browser has no WebGL 2 or cannot store fine enough colours. */
+/* Set up a canvas. "page" is the colour of the page around it, and of the floor.
+   Returns null when the browser has no WebGL 2 or cannot store fine enough colours. */
 export function studio(canvas, page) {
   const trace = shader(canvas, TRACE, { powerPreference: 'high-performance' });
   if (!trace) return null;
@@ -239,11 +240,13 @@ export function studio(canvas, page) {
     gl.uniform2f(at('size'), w, h);
     gl.uniform1i(at('count'), solids.length);
     gl.uniform3fv(at('floorColour'), page.map(linear));
+    /* Metal mirrors the floor. When that is dark, a part of the metal is satin instead, so that its colour can be seen. */
+    const night = linear(page[1]) < .1, mirror = night ? .55 : 1;
     const place = [], skin = [], kind = [];
     for (const s of solids) {
-      const grow = s.grow ?? 1, vivid = s.vivid ?? 1, colour = COLOURS[s.colour].map(linear), plaster = page.map(c => linear(c) * .82);
+      const grow = s.grow ?? 1, vivid = s.vivid ?? 1, colour = COLOURS[s.colour].map(linear), plaster = page.map(c => linear(c) * (night ? 3 : .82));
       place.push(s.x, s.y, SIZES[s.size] * grow, (s.lift ?? 0));
-      skin.push(...colour.map((c, k) => plaster[k] + (c - plaster[k]) * vivid), s.metal ? vivid : 0);
+      skin.push(...colour.map((c, k) => plaster[k] + (c - plaster[k]) * vivid), s.metal ? vivid * mirror : 0);
       kind.push(SHAPES[s.shape], Math.cos(s.turn ?? 0), Math.sin(s.turn ?? 0), vivid);
     }
     if (solids.length) { gl.uniform4fv(at('place'), place); gl.uniform4fv(at('skin'), skin); gl.uniform4fv(at('kind'), kind); }
@@ -279,6 +282,7 @@ export function studio(canvas, page) {
     wake();
   };
   self.set = next => { solids = next; frames = 0; wake(); };
+  self.floor = next => { page = next; frames = 0; wake(); };
 
   /* Which solid is at this spot of the canvas, in CSS pixels from its top left corner. */
   self.pick = (x, y) => {

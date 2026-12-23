@@ -1,0 +1,11 @@
+/* The studio with a dark floor. The same three lamps light the solids: see paper in clevr.js. */
+:root {
+  --page: #1c1e21; --ink: #eef0f2; --soft: #aab0b8; --line: #3d4148; --accent: #8ea2ff; --red: #ff9a90;
+  --focus: #ffee33; --foot: #1c1e21;
+  --mark: #737880; --mark-ours: #8792ff;
+}
+.label { background: #eef0f2; color: #17191c; }
+.answers > div, .why .pick { background: #2b2e33; --pick: #2b2e33; }
+.answers .right { background: var(--blue); }
+.blue { --page: #213cb4; --ink: #fff; --soft: #d5dcfb; }
+.cite { --code: #2b2e33; }

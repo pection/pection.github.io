@@ -9,8 +9,9 @@
 <meta name="description" content="{{ page.description | escape }}">
 <meta name="author" content="{{ pub.authors | join: ', ' }}">
 <link rel="canonical" href="{{ url }}">
-<meta name="color-scheme" content="{{ page.scheme | default: 'light' }}">
-<meta name="theme-color" content="{{ page.theme_color }}">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="{{ page.theme_color.dark }}" media="screen and (prefers-color-scheme: dark)" data-dark>
+<meta name="theme-color" content="{{ page.theme_color.light }}">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="{{ site.data.profile.name }}">
@@ -42,7 +43,12 @@
 {% endif %}<link rel="preload" href="{{ '/assets/fonts/atkinson-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/paper.css' | relative_url }}?v={{ version }}">
 <link rel="stylesheet" href="{{ page.paper | prepend: '/assets/css/papers/' | append: '.css' | relative_url }}?v={{ version }}">
-<script>document.documentElement.classList.add('js');</script>
+<style media="screen and (prefers-color-scheme: dark)" data-dark>
+{% include paper/dark/all.css %}
+{% include paper/dark/{{ page.paper }}.css %}</style>
+<script>
+document.documentElement.classList.add('js');
+{% include theme.js %}</script>
 <script type="importmap">{ "imports": { "paper": "{{ '/assets/js/paper.js' | relative_url }}?v={{ version }}"{% for m in page.modules %}, "{{ m }}": "{{ m | prepend: '/assets/js/papers/' | append: '.js' | relative_url }}?v={{ version }}"{% endfor %} } }</script>
 <script type="module" src="{{ page.paper | prepend: '/assets/js/papers/' | append: '.js' | relative_url }}?v={{ version }}"></script>
 

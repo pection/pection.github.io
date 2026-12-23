@@ -1,0 +1,14 @@
+/* The wall at night. The blue plates stay, and the white one is a black one. */
+:root {
+  --page: #101726; --ink: #e8eefa; --soft: #a5b2cd; --line: #2b3854; --accent: #8fabff; --card-soft: #a5b2cd;
+  --focus: #ffcf33; --wrong: #ff8d78;
+  --btn: var(--enamel); --on-btn: var(--cobalt);
+  --mark: #646f84; --mark-ours: #7598ff;
+}
+.plate { box-shadow: 0 3px 0 var(--deep), 0 30px 50px -22px rgb(0 0 0 / .7); }
+.plate.white { background: linear-gradient(176deg, rgb(255 255 255 / .13), transparent 30%) #0a0f1b; color: var(--enamel); box-shadow: 0 3px 0 #000, 0 30px 50px -22px rgb(0 0 0 / .7); }
+.facts strong { color: var(--accent); }
+.wall { background: #18233a; --page: #18233a; --soft: #aab8d4; --line: #3a4a6c; }
+.equation { border-color: #3d5cc4; }
+.equation .offset { color: #0d1c44; }
+.thumbs img { outline-color: var(--yellow); }

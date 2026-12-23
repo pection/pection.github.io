@@ -1,0 +1,6 @@
+/* The same two hues, both at a lower lightness, so again neither side looks stronger. */
+:root {
+  --a: #454d15; --b: #563674; /* oklch(40% .078 117) and oklch(40% .105 306) */
+  --page: #141119; --ink: #f4f0fa; --soft: #b6adc1; --line: #3b3445; --focus: #f4f0fa;
+  --mark: #7f7889; --code: #221d2a;
+}

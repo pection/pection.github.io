@@ -18,6 +18,7 @@
       {% for s in page.sections %}<li><a href="#{{ s.id }}">{{ s.label }}</a></li>
       {% endfor %}<li><a href="#cite">Cite</a></li>
     </ul>
+    <button class="theme live" type="button" aria-pressed="false" title="Dark mode"><span class="sr">Dark mode</span></button>
   </nav>
 </header>
 <main id="main">
@@ -28,7 +29,6 @@
 <footer class="foot">
   <div class="wrap">
     <p>© {{ site.time | date: "%Y" }} <a href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a>. <a href="{{ '/' | relative_url }}#publications">All publications</a>, <a href="https://github.com/pection">GitHub</a>, <a href="mailto:{{ site.data.profile.email }}">Email</a>.</p>
-    <p>{{ page.credits }} Built with Jekyll and Claude Code.</p>
   </div>
 </footer>
 </body>

@@ -1,7 +1,7 @@
 ---
 layout: paper
 paper: dabertattn
-order: 2
+order: 1
 permalink: /DABertAttn/
 redirect_from: /DaBert/
 short: DABertAttn
@@ -11,11 +11,11 @@ description: >-
   it never saw in training. On CLEVR-HOPE it cuts the systematicity gap from 4.31 to 1.71 points.
   ACM ICCAI 2026, by Naphat Nithisopa and Teerapong Panboonyuen.
 tagline: Answering visual questions about new combinations
-theme_color: "#d9dbdd"
+theme_color: { light: "#d9dbdd", dark: "#1c1e21" }
 font: rubik-latin.woff2
 modules: [clevr]
 og_image: /assets/img/papers/dabertattn/og.png
-sheet: { color: "#ffee33", ink: "#17191c" }
+sheet: { color: "#ffee33", ink: "#17191c", dark: "#33363b", dark_ink: "#ffee33" }
 sections:
   - { id: gap, label: The gap }
   - { id: method, label: Method }
@@ -41,7 +41,6 @@ bibtex: |
     publisher = {ACM},
     doi       = {10.1145/3821244.3821312}
   }
-credits: Figures are from the paper, under CC BY 4.0. The scenes are rebuilt from its Figure 2 and drawn live by a path tracer in your browser. Set in Rubik and Atkinson Hyperlegible Next.
 
 # Figure 2 of the paper. "show" lists the solids that keep their colour, counted from 0 in the order of assets/js/papers/clevr.js.
 questions:
@@ -96,7 +95,7 @@ gaps:
       - { name: DABertAttn, familiar: 95.96, new: 100, gap: 4.04, ours: true }
 ---
 <section class="hero" id="hero">
-  <img class="still" src="{{ '/assets/img/papers/dabertattn/scene.webp' | relative_url }}" width="1800" height="900" alt="{{ page.questions[0].scene }}">
+  <picture><source srcset="{{ '/assets/img/papers/dabertattn/scene-dark.webp' | relative_url }}" media="screen and (prefers-color-scheme: dark)" data-dark><img class="still" src="{{ '/assets/img/papers/dabertattn/scene.webp' | relative_url }}" width="1800" height="900" alt="{{ page.questions[0].scene }}"></picture>
   <canvas class="live" id="scene" role="img" aria-label="{{ page.questions[0].scene }}"></canvas>
   <div class="wrap">
     <div class="intro">
@@ -155,8 +154,8 @@ gaps:
       </div>
     </div>
     <ul class="pairs">
-      {% for p in page.pairs %}<li{% if p.size == "large" and p.shape == "cylinder" %} class="held"{% endif %}>
-        <img src="{{ '/assets/img/papers/dabertattn/' | append: p.size | append: '-' | append: p.shape | append: '.webp' | relative_url }}" width="840" height="660" alt="" loading="lazy">
+      {% for p in page.pairs %}{% assign file = p.size | append: "-" | append: p.shape | prepend: "/assets/img/papers/dabertattn/" | relative_url %}<li{% if p.size == "large" and p.shape == "cylinder" %} class="held"{% endif %}>
+        <picture><source srcset="{{ file }}-dark.webp" media="screen and (prefers-color-scheme: dark)" data-dark><img src="{{ file }}.webp" width="840" height="660" alt="" loading="lazy"></picture>
         <p><b>{{ p.size | capitalize }} {{ p.shape }}</b> {% if p.gap %}<span class="gap">{{ p.gap }}<span class="sr"> points</span></span>{% else %}<span class="none">Not in the paper</span>{% endif %}</p>
       </li>{% endfor %}
     </ul>

@@ -99,18 +99,30 @@ Every paper also has a page of its own, with its own colours and drawings:
 |---|---|
 | Text, numbers, reference and BibTeX | `papers/*.html` |
 | Colours and type of one page | `assets/css/papers/<id>.css` |
+| The same colours in dark mode | `_includes/paper/dark/<id>.css`, and `all.css` for every page |
 | Drawings of one page | `assets/js/papers/<id>.js` |
 | Images, and `og.png` for shared links (1200 × 630) | `assets/img/papers/`, one folder per paper |
 | Shared by all paper pages | `_layouts/paper.html`, `_includes/paper/`, `assets/css/paper.css`, `assets/js/paper.js` |
 | Links on the authors' names | `_data/people.yml` |
+| Order under "More papers" | `order` at the top of `papers/*.html`: 1 comes first |
 
 `<id>` is the `id` of the paper in `_data/publications.yml`, which gives the authors and links. To make a page for a new paper:
 
-1. Copy the page in `papers/` that is closest to what you need. Change everything between the two `---` lines: `paper` is the `<id>`, and `permalink` is the address.
-2. Add `<id>.css` and `<id>.js` in the two folders above. Start from an existing pair.
+1. Copy the page in `papers/` that is closest to what you need. Change everything between the two `---` lines: `paper` is the `<id>`, `permalink` is the address, `sheet` is the tile of the paper on the other pages, and `theme_color` colours the browser's own bar on a phone. The last two have a light and a dark value.
+2. Add the two `<id>.css` files and `<id>.js` in the folders above. Start from an existing set. A drawing that depends on the mode asks `isDark()` and draws again on the event `themechange`.
 3. Add `page: /Address/` to the paper in `_data/publications.yml` and in `_data/projects.yml`. The home page then shows "Project page".
 
 Addresses are case-sensitive. `404.html` sends `/dota` or `/Dota/` to `/DOTA/`, and `redirect_from` in a page adds a second address.
+
+Where the pictures and examples on these pages come from:
+
+| Page | Source and licence |
+|---|---|
+| DABertAttn, GeoFACT | Figures of the paper, CC BY 4.0. The scenes of DABertAttn are rebuilt from its Figure 2. |
+| DOTA | Photos and figures of the arXiv version, CC BY 4.0. |
+| MARS | Photos and figures of the arXiv version and its source files, CC BY 4.0. Photos are cropped, and one licence plate is blurred. |
+| CAREF | Questions and model answers from the paper, CC BY-NC-SA 4.0. There are no pictures. |
+| Lens inspection | None. Every lens is simulated. |
 
 ### Photo and CV PDF
 
@@ -145,7 +157,8 @@ The page is a plain workbench, and colour appears only inside round lenses. The 
 |---|---|
 | Page structure | `index.html`, `_layouts/`, `_includes/` |
 | Look and printed CV | `assets/css/style.css` |
-| Dark mode colours | `_includes/dark.css` (the switch is in `_includes/nav.html`) |
+| Dark mode colours | `_includes/dark.css` |
+| Light and dark switch, also on the paper pages | `_includes/theme.js` |
 | Everything drawn inside a lens | `assets/js/lens.js` |
 
 The pictures in `lens.js` are drawn in the browser, without libraries:

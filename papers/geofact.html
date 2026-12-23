@@ -1,7 +1,7 @@
 ---
 layout: paper
 paper: geobias
-order: 3
+order: 2
 permalink: /GeoFACT/
 short: GeoFACT
 title: "GeoFACT: measuring and reducing geopolitical bias in language models"
@@ -10,10 +10,10 @@ description: >-
   names are swapped. GeoFACT corrects this without access to the model: bias score 8.6, against
   24.5 for GPT-4. ACM ICCAI 2026, by Naphat Nithisopa and Teerapong Panboonyuen.
 tagline: Finding and reducing geopolitical bias in language models
-theme_color: "#c2d180"
+theme_color: { light: "#c2d180", dark: "#454d15" }
 font: besley-latin.woff2
 og_image: /assets/img/papers/geofact/og.png
-sheet: { color: "linear-gradient(98.6deg, #c2d180 50%, #d7b7fb 50.3%)", ink: "#1c1626" }
+sheet: { color: "linear-gradient(98.6deg, #c2d180 50%, #d7b7fb 50.3%)", ink: "#1c1626", dark: "linear-gradient(98.6deg, #454d15 50%, #563674 50.3%)", dark_ink: "#f4f0fa" }
 sections:
   - { id: test, label: The test }
   - { id: method, label: Method }
@@ -39,7 +39,6 @@ bibtex: |
     publisher = {ACM},
     doi       = {10.1145/3821244.3821371}
   }
-credits: The figure is from the paper, under CC BY 4.0. Set in Besley and Atkinson Hyperlegible Next.
 
 # Table II of the paper, from the most to the least biased. "full" is the name in the paper.
 models:

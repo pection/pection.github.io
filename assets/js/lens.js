@@ -760,22 +760,6 @@
   const title = $('.hero-stage h1');
   if (title) new IntersectionObserver(([entry]) => $('.bar').classList.toggle('at-top', entry.isIntersecting)).observe(title);
 
-  /* The light and dark switch. setTheme is in head.html, where it also restores the pick on the next visit.
-     Picking what the system already uses clears the pick, so the page follows the system again. */
-  const theme = $('.theme'), system = matchMedia('(prefers-color-scheme: dark)');
-  const isDark = () => matchMedia($('style[data-dark]').media).matches;
-  const showTheme = () => theme.setAttribute('aria-pressed', isDark());
-  theme.addEventListener('click', () => {
-    const dark = !isDark(), pick = dark === system.matches ? null : dark ? 'dark' : 'light';
-    setTheme(pick);
-    showTheme();
-    try {
-      if (pick) localStorage.setItem('theme', pick); else localStorage.removeItem('theme');
-    } catch { /* storage is blocked: the pick lasts until the page is closed */ }
-  });
-  system.addEventListener('change', showTheme);
-  showTheme();
-
   $$('[data-copy]').forEach(button => {
     const label = button.textContent;
     button.hidden = !navigator.clipboard;

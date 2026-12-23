@@ -11,7 +11,7 @@
   --focus: #0b4d9e; --round: 8px; --corner: 22px;
   --bar: var(--primer); --on-bar: #fff; --foot: var(--gap-line); --on-foot: #dccfca;
   --pick-round: 10px; --btn-round: 10px; --thumb-round: 5px; --axis: var(--ink);
-  --mark: #767f85; --mark-ours: var(--tape); --code: #fff;
+  --mark: #767f85; --mark-ours: var(--tape); --code: #fff; --pick: #c5cdd2; --paint: var(--primer);
 }
 body { background: var(--gap-line); }
 h1, h2, h3, .facts strong { font-weight: 700; }
@@ -21,7 +21,7 @@ h2 { letter-spacing: -.03em; }
 .js .top.clear { background: transparent; } /* at the very top the photo runs behind the bar */
 
 .panel, .cite, .others { margin-top: 5px; border-radius: var(--corner); background: var(--page); color: var(--ink); }
-.white, .cite { --page: #f5f7f8; --line: #cdd4d8; }
+.white, .cite { --page: #f5f7f8; --line: #cdd4d8; --pick: #dde3e7; }
 .red { --page: var(--primer); --ink: #fff; --soft: #fbe3db; --focus: #fff; --tape-here: var(--tape-light); }
 .blue { --page: var(--tape-light); --ink: #0c1f38; --soft: #23405f; --line: #6fb0e6; --focus: #0c1f38; }
 .others { overflow: hidden; }
@@ -135,8 +135,7 @@ html:not(.js) .walk { display: block; }
 .first .value.high { translate: 17px 50%; }
 .ours .value { font-weight: 750; }
 .key { margin-top: 20px; }
-#net { margin-top: clamp(64px, 8vw, 120px); --pick: #c5cdd2; }
-.looks .pick { --pick: #dde3e7; }
+#net { margin-top: clamp(64px, 8vw, 120px); }
 .pair { margin-top: 36px; gap: 56px var(--gap); }
 .pair h3 { margin-bottom: 26px; }
 .sizes { --names: 5rem; }
@@ -152,5 +151,5 @@ html:not(.js) .walk { display: block; }
 #results tr > :first-child { padding-left: 12px; } #results tr > :last-child { padding-right: 12px; }
 #results .scroll .ours > * { background: linear-gradient(var(--tape-light), var(--tape-light)) 0 50% / 100% 82% no-repeat; }
 .data { margin-top: var(--space); }
-.data .bars { --mark: var(--primer); }
+.data .bars { --mark: var(--paint); }
 .data .bars i { width: calc((100% - 5.4rem) * var(--v) / var(--max)); }

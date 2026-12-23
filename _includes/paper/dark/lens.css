@@ -1,0 +1,11 @@
+/* The whole page is behind the two filters. At the top, it is as bright as they let it be. */
+:root {
+  --page: #08080a; --ink: #f4f5f5; --soft: #b9bdc0; --line: #3a3d42; --accent: #f4f5f5;
+  --focus: #6cc4ff; --code: #1e2024; --disc: #17181c; --pick: #2a2c31;
+}
+.alt, .cite { --page: #141518; }
+.hero { --page: var(--field, #08080a); --ink: var(--on-field, #f4f5f5); --soft: var(--ink); --thumb: var(--ink); --focus: var(--ring, #6cc4ff); --pick: color-mix(in srgb, currentColor 12%, transparent); }
+.js .hero:not([style]) { --field: #08080a; }
+.top.clear { color: var(--on-field, #f4f5f5); --focus: var(--ring, #6cc4ff); }
+.glass { --rim: 0%; }
+.glass::before, .glass::after { content: none; }

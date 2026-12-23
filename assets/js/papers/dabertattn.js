@@ -7,7 +7,8 @@ import { $, $$, animate, calm, clamp, mix, smooth } from 'paper';
 import { SCENES, studio } from 'clevr';
 
 const hero = $('#hero'), canvas = $('#scene'), label = $('#label'), articles = $$('#questions article');
-const stage = studio(canvas, [217, 219, 221]);
+const floor = () => (isDark() ? [28, 30, 33] : [217, 219, 221]); // --page in light and dark mode
+const stage = studio(canvas, floor());
 
 if (stage) {
   hero.classList.add('live-scene');
@@ -92,6 +93,7 @@ if (stage) {
   for (const type of ['pointerup', 'pointercancel']) canvas.addEventListener(type, () => { drag = null; });
   canvas.addEventListener('pointerleave', () => { if (!drag) label.hidden = true; });
 
+  addEventListener('themechange', () => stage.floor(floor())); // from _includes/theme.js, like isDark
   new ResizeObserver(measure).observe(canvas);
   document.fonts.ready.then(measure);
   measure();

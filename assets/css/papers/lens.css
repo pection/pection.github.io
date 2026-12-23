@@ -1,26 +1,24 @@
 /*
- * Lens quality inspection. The page is seen through two polarizing filters. Crossed, the field is dark
- * and only stress shines; parallel, the field is bright. The title is set like an optician's chart.
+ * Lens quality inspection. A lens is seen between two polarizing filters. Crossed, the field is dark and only
+ * stress shines; parallel, the field is bright. In light mode the filters are a disc around the lens, on a bright
+ * bench. In dark mode the whole page is behind them. The title is set like an optician's chart.
  * All colour on the page comes from the optics: see assets/js/papers/lens.js.
  */
 :root {
-  --page: #08080a; --ink: #f4f5f5; --soft: #b9bdc0; --line: #3a3d42; --accent: #f4f5f5;
-  --focus: #6cc4ff; --round: 6px; --bar: #08080a; --on-bar: #f4f5f5; --foot: #08080a; --on-foot: #b9bdc0;
+  --page: #eceeee; --ink: #0d0e11; --soft: #4a4f55; --line: #c2c7c9; --accent: #0d0e11;
+  --focus: #0b57a8; --round: 6px; --code: #fff; --disc: #d8dcde; --thumb: var(--ink); --pick: #d3d8da;
   --colours: linear-gradient(90deg, #000, #333c49 4%, #657288 8%, #8e9fb9 12%, #b1c3da 16%, #ccdcec 20%, #e0ebed 24%, #ecefde 28%, #efe7be 32%, #ebd590 36%, #ddb753 40%, #c88e02 44%, #aa5a3c 48%, #830d7d 52%, #5100b0 56%, #0050d4 60%, #0087e9 64%, #1ab2ee 68%, #65d2e2 72%, #96e6c8 76%, #bdf0a0 80%, #daed6c 84%, #efde36 88%, #f9c53a 92%, #f9a070 96%, #ee72a1);
 }
 h2 { font-weight: 750; letter-spacing: -.035em; }
-.bright, .cite { --page: #eceeee; --ink: #0d0e11; --soft: #4a4f55; --line: #c2c7c9; --accent: #0d0e11; --focus: #0b57a8; background: var(--page); color: var(--ink); }
-.cite { --code: #fff; }
-.dark { --thumb: #f4f5f5; }
+.alt, .cite { --page: #fafbfb; background: var(--page); }
 .pick { --pick-round: 26px; }
 
 /* ---------- The two filters ---------- */
 
 /* --field is the light that gets through both filters. The script sets it from their angle. */
-.hero { --page: var(--field, #08080a); --ink: var(--on-field, #f4f5f5); --soft: var(--ink); --thumb: var(--ink); --focus: var(--ring, #6cc4ff);
-  margin-top: -60px; padding: 84px 0 clamp(40px, 5vw, 72px); background: var(--page); color: var(--ink); }
-@media (prefers-reduced-motion: no-preference) { .js .hero:not([style]) { --field: #eceeee; --on-field: #0d0e11; } } /* the page starts bright, then the second filter turns */
-.top.clear { background: transparent; color: var(--on-field, #f4f5f5); --focus: var(--ring, #6cc4ff); }
+.hero { margin-top: -60px; padding: 84px 0 clamp(40px, 5vw, 72px); background: var(--page); color: var(--ink); }
+.top.clear { background: transparent; }
+@media (prefers-reduced-motion: no-preference) { .js .hero:not([style]) { --field: #eceeee; } } /* it starts bright, then the second filter turns */
 .hero .wrap { display: grid; gap: 36px var(--gap); }
 .hero h1 { --w: 17.4rem; width: var(--w); text-transform: uppercase; }
 .hero h1 span { display: block; font-weight: 800; letter-spacing: 0; line-height: .7; white-space: nowrap; }
@@ -32,8 +30,11 @@ h2 { font-weight: 750; letter-spacing: -.035em; }
 .hero .lead { max-width: 25em; margin: 34px 0 28px; }
 .intro { display: contents; }
 .hero h1 { order: 1; } .scope { order: 2; } .hero .lead { order: 3; margin-block: 8px 0; } .hero .actions { order: 4; }
-.glass { position: relative; aspect-ratio: 1; }
-.glass img, .glass canvas { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 50%; }
+/* The lens, in the middle of the filters. The notch in their rim turns with the second one. */
+.glass { --rim: 5.5%; position: relative; aspect-ratio: 1; }
+.glass::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--field, #08080a); box-shadow: inset 0 0 0 2px var(--ink); }
+.glass::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: 50%; background: conic-gradient(from -.9deg, var(--on-field, #fff) 1.8deg, #0000 0); mask: radial-gradient(closest-side, #0000 95.6%, #000 0); -webkit-mask: radial-gradient(closest-side, #0000 95.6%, #000 0); rotate: var(--angle, 90deg); }
+.glass img, .glass canvas { position: absolute; inset: var(--rim); width: calc(100% - 2 * var(--rim)); height: calc(100% - 2 * var(--rim)); border-radius: 50%; }
 .glass canvas:focus-visible { outline-offset: 6px; border-radius: 50%; }
 .drawn img { visibility: hidden; }
 #lens.held { cursor: grab; touch-action: none; } #lens.held:active { cursor: grabbing; }
@@ -62,7 +63,7 @@ html:not(.js) .says { display: none; }
 .path li { position: relative; display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 22px; align-items: center; }
 .path svg { position: relative; z-index: 1; width: 100%; background: var(--page); }
 .path svg * { fill: none; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
-.path svg circle, .path svg rect { fill: #17181c; }
+.path svg circle, .path svg rect { fill: var(--disc); }
 .path svg .thin { stroke-width: 1.6; }
 .path li + li::before { content: ""; position: absolute; left: 42px; top: -27px; height: 28px; border-left: 3px solid var(--ink); } /* the beam */
 .path p { color: var(--soft); }
@@ -98,7 +99,7 @@ html:not(.js) .says { display: none; }
 
 /* ---------- Four steps ---------- */
 
-#send { margin-top: clamp(28px, 4vw, 48px); --pick: #d3d8da; }
+#send { margin-top: clamp(28px, 4vw, 48px); }
 .recipe { display: grid; gap: 40px clamp(20px, 2.6vw, 40px); margin-top: 28px; padding: 0; list-style: none; counter-reset: step; }
 @media (min-width: 640px) { .recipe { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1200px) { .recipe { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
@@ -134,3 +135,9 @@ html:not(.js) .shot:not(.net) { display: none; }
 .basis p { margin-top: 10px; color: var(--soft); }
 
 .others h2 { padding-top: clamp(48px, 7vw, 96px); }
+
+@media print { /* the picture of the good lens, without its filters */
+  .glass, .read .glass { width: 320px; min-width: 0; break-inside: avoid; }
+  .glass::before, .glass::after { content: none; }
+  .glass.drawn img { visibility: visible; }
+}

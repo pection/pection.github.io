@@ -1,0 +1,11 @@
+/* The workshop at night: the primer and the photo in it are dimmed by the same amount, the silver panels are dark steel. */
+:root {
+  --primer: #7d2f1f; --gap-line: #060303; --silver: #23292c;
+  --ink: #eef1f2; --soft: #adb5b9; --line: #434b50; --accent: #5aa7ff; --focus: #9bd2ff;
+  --mark: #6a7379; --mark-ours: #49a2fe; --code: #12161a; --pick: #363f44; --paint: #d9705a;
+}
+.white, .cite { --page: #191d20; --line: #3a4247; --pick: #2c3337; }
+.red { --page: var(--primer); }
+.blue { --page: #0e375c; --ink: #eaf4ff; --soft: #bcd5ec; --line: #2f618f; --focus: #9bd2ff; }
+.car::before { filter: brightness(.74); }
+#results .scroll .ours > * { background-image: linear-gradient(#164a7c, #164a7c); }

@@ -1,0 +1,16 @@
+/* The exam, taken in the evening: dark blue sheets, the same pink highlighter, and dark words where it has been. */
+:root {
+  --rose: #ff72b4; --sheet: #1b243e;
+  --page: #0e1529; --ink: #e9edf9; --soft: #a7b1cb; --line: #38435f; --focus: #ff9fd0;
+  --mark: #646f87; --code: #1b243e;
+}
+mark { background-position: 0 90%; background-size: 100% 87%; color: #121b3c; } /* tall enough for the tails of g and y, which are dark too */
+@keyframes stroke { from { background-size: 0 87%; color: var(--ink); } } /* light words until the marker comes */
+.sheet { box-shadow: 0 1px 2px rgb(0 0 0 / .4), 0 18px 44px -14px rgb(0 0 0 / .6); }
+#sheet::before, .paper::before { border-color: #b0578a; }
+.pick, .exam .pick { --pick: #2a3557; }
+.pink { --page: #510d3a; --ink: #ffe9f4; --soft: #f0c3dc; background: var(--page); color: var(--ink); }
+.pink .new:is(mrow, .big *) { background: var(--pink); color: #121b3c; }
+.lab { --ink: #e9edf9; --soft: #a7b1cb; color: var(--ink); }
+.knobs { --thumb-edge: var(--sheet); }
+.numbers .ours > *, .numbers .ours small { color: #121b3c; }

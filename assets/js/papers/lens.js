@@ -106,7 +106,6 @@ if (chip) {
   gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, COUNT, 1, 0, gl.RGBA, gl.FLOAT, tints);
   for (const side of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D, side, gl.NEAREST);
-  gl.uniform1f(at('rim'), RIM);
 }
 const HOME = { circle: [-.4, -.34], line: [.16, .56] };
 const good = { kind: 'good', at: [0, 0], power: 0, first: 0, second: Math.PI / 2 };
@@ -118,6 +117,7 @@ function draw(g, x, y, w, h, lens = good, grid = [1, 1], finer = 1) {
   gl.viewport(0, 0, pw, ph);
   gl.uniform2f(at('box'), pw, ph);
   gl.uniform2f(at('grid'), ...grid);
+  gl.uniform1f(at('rim'), RIM * (lens.load ?? 1));
   gl.uniform1f(at('first'), lens.first);
   gl.uniform1f(at('second'), lens.second);
   gl.uniform1f(at('field'), light(lens.second - lens.first));
@@ -134,9 +134,11 @@ const clear = () => bar.classList.toggle('clear', scrollY < 8);
 addEventListener('scroll', clear, { passive: true });
 clear();
 
-/* The field behind the lens is the light that passes both filters, and the text turns black or white to match. */
+/* The field behind the lens is the light that passes both filters. In dark mode the whole page is behind them, and
+   the text turns black or white to match. */
 function field(angle) {
   const v = light(angle), level = Math.round(encode(v)), bright = v > .18;
+  hero.style.setProperty('--angle', `${angle * 180 / Math.PI}deg`);
   for (const part of [hero, bar]) {
     part.style.setProperty('--field', `rgb(${level} ${level} ${level})`);
     part.style.setProperty('--on-field', bright ? '#000' : '#fff'); // at least 4.5 to 1, even at the grayest point
@@ -160,7 +162,7 @@ if (!chip) { // no graphics chip: the pictures in the page stay
     draw(g, 0, 0, w, h, lens);
   };
   let rest = () => {};
-  angle.addEventListener('input', () => { rest(); show(); });
+  angle.addEventListener('input', () => { rest(); lens.load = 1; show(); });
   onResize(canvas, show);
 
   let settle = () => {};
@@ -198,12 +200,11 @@ if (!chip) { // no graphics chip: the pictures in the page stay
     place(lens.at[0] + way[0] * .05, lens.at[1] + way[1] * .05);
   });
 
-  /* The page opens with parallel filters. Then the second one turns, the light goes out and the stress appears. */
-  if (!calm.matches) {
-    angle.value = 0;
-    show();
-    rest = animate(3000, t => { angle.value = 90 * smooth(clamp((t - .18) / .82)); show(); });
-  } else show();
+  /* In light mode the page opens with parallel filters. Then the second one turns, the light goes out and the stress
+     appears. In dark mode the filters are crossed from the start, so nothing flashes: there the stress itself grows. */
+  if (calm.matches) show();
+  else if (isDark()) rest = animate(3000, t => { lens.load = smooth(t); show(); });
+  else rest = animate(3000, t => { angle.value = 90 * smooth(clamp((t - .18) / .82)); show(); });
 
   /* The ruler, and the lens that is read with it. */
   whenNear($('#light'), () => {
@@ -222,6 +223,7 @@ if (!chip) { // no graphics chip: the pictures in the page stay
       dial.value = behind;
       $('output', mark).textContent = `${behind} nm`;
       $('[for=turn] ~ output').textContent = `${turn.value}°`;
+      $('#glass2').style.setProperty('--angle', `${+turn.value + 90}deg`);
     };
     onResize(probe, read);
     turn.addEventListener('input', read);
@@ -304,17 +306,20 @@ if (!chip) { // no graphics chip: the pictures in the page stay
     let shown = calm.matches ? 1 : 0;
     const fill = () => {
       const [g, w, h] = fit(tray), columns = w / h > 2 ? 40 : 20, rows = 400 / columns, cell = w / columns;
+      const circle = (x, y, r) => { g.beginPath(); g.arc((x + .5) * cell, (y + .5) * cell, r * cell, 0, 7); };
+      g.fillStyle = '#08080a'; // each lens between its two filters; in dark mode the page has the same colour
+      for (let i = 0; i < 400; i++) { circle(i % columns, Math.floor(i / columns), .48); g.fill(); }
       draw(g, 0, 0, w, h, good, [columns, rows], devicePixelRatio < 2 ? 2 : 1);
-      g.lineWidth = Math.max(2, cell * .09);
       WRONG.forEach((place, i) => {
         const on = smooth(clamp(shown * 9 - i));
         if (!on) return;
-        const x = (place * 7 % columns + .5) * cell, y = (Math.floor(place / columns) + .5) * cell;
-        g.globalAlpha = on;
-        g.strokeStyle = '#08080a';
-        g.beginPath(); g.arc(x, y, cell * .43, 0, 7); g.stroke();
-        g.strokeStyle = '#fff';
-        g.beginPath(); g.arc(x, y, cell * mix(1.1, .52, on), 0, 7); g.stroke();
+        for (const [colour, wide] of [['#08080a', .24], ['#fff', .09]]) { // a white ring with a dark edge
+          g.globalAlpha = on;
+          g.strokeStyle = colour;
+          g.lineWidth = Math.max(wide * 22, cell * wide);
+          circle(place * 7 % columns, Math.floor(place / columns), mix(1.1, .52, on));
+          g.stroke();
+        }
       });
       g.globalAlpha = 1;
     };

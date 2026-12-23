@@ -23,10 +23,11 @@
   --round: 0px;
   --h2: 2.1rem; --h3: 1.35rem; --lead: 1.25rem; --big: 2.4rem;
 
-  /* Every page overrides these. */
+  /* Every page overrides these. The dark colours are in _includes/paper/dark/. */
   --page: #fff; --ink: #111; --soft: #555; --line: #ddd; --accent: #0058d3; --on-accent: #fff;
   --card: #fff; --on-card: #111; --card-soft: #555; --card-line: #ddd;
   --focus: #0058d3;
+  color-scheme: light;
 }
 /* Type steps up with the window. Not with vw: Safari applies page zoom twice to a font size in vw. */
 @media (min-width: 600px) { :root { --h2: 2.6rem; --big: 3rem; } }
@@ -51,6 +52,7 @@ p { text-wrap: pretty; }
 strong { font-weight: 700; }
 img, svg, canvas, video { display: block; max-width: 100%; }
 img { height: auto; }
+picture { display: contents; } /* only there to pick a file for light or dark mode */
 math { font-size: 1.12em; }
 .math { padding-block: 6px; overflow-x: auto; overflow-y: hidden; } /* a long equation scrolls on a small phone */
 .math[style*="--ems"] { container-type: inline-size; } /* or, when the page gives its width in --ems, it shrinks to fit */
@@ -94,13 +96,20 @@ h2 + .lead, h2 + .prose, h2 + p { margin-top: clamp(18px, 2.4vw, 30px); }
 .top .mark { margin-left: -5px; font-family: var(--display); font-size: 1.25rem; font-weight: 800; line-height: 1.1; }
 .top .home { order: 3; margin-right: -5px; padding-left: clamp(12px, 2vw, 28px); }
 .top .home .short { display: none; }
-@media (max-width: 759px) {
+/* The light and dark switch: a disc that turns like a polarizer. The same as on the home page. */
+.theme { order: 4; display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin: 0 -11px 0 clamp(-16px, -1vw, -6px); padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.theme::before { content: ""; width: 22px; height: 22px; border: 2px solid; border-radius: 50%; background: linear-gradient(90deg, currentColor 50%, transparent 0); transition: rotate .4s; }
+@media (hover: hover) { .theme:hover { background: color-mix(in srgb, currentColor 12%, transparent); } } /* touch screens would keep it after a tap */
+.theme:focus-visible { border-radius: 50%; outline-offset: 0; }
+@media (max-width: 759px) { /* everything in one row, evenly spread */
+  .top nav { flex-wrap: wrap; justify-content: space-between; gap: 0; } /* it only wraps when the reader has made the text larger */
+  .top ul { display: contents; }
   .top .mark, .top .home .full { display: none; }
   .top .home { order: 0; margin: 0 0 0 -5px; padding-left: 5px; }
   .top .home .short { display: inline; }
-  .top ul { flex: 1; justify-content: space-between; margin-right: -5px; }
 }
-@media (max-width: 379px) { .top a { padding-inline: 2px; font-size: .9rem; } .top nav { gap: 8px; } }
+@media (max-width: 379px) { .top a { padding-inline: 2px; font-size: .9rem; } .top .home { margin-left: -2px; padding-left: 2px; } }
+@media (max-width: 339px) { .top li:last-child { display: none; } } /* no room for "Cite", which is the last part of the page */
 
 /* ---------- 4. Controls ---------- */
 
