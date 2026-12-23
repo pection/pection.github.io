@@ -6,6 +6,7 @@ description: >-
 url: https://pection.github.io
 baseurl: ""
 lang: en
+timezone: Asia/Bangkok # a new day of the Kickstart project starts at midnight here
 
 # Paste the content value of Google Search Console's HTML-tag verification here.
 google_site_verification: "6WBPyyC3AI2-lUPcVUUNIhnz2O3fKcmS4du2v8oq7Lo"
@@ -13,6 +14,11 @@ google_site_verification: "6WBPyyC3AI2-lUPcVUUNIhnz2O3fKcmS4du2v8oq7Lo"
 plugins:
   - jekyll-sitemap
   - jekyll-redirect-from # redirect_from in papers/*.html
+
+collections:
+  days: # the Kickstart project, one file per day. Shown on /Kickstart/ and on the home page.
+    output: false
+strict_front_matter: true # a file with a mistake at the top stops the build, and the live site stays as it is
 
 exclude:
   - README.md

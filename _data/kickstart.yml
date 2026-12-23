@@ -1,0 +1,51 @@
+# The projects on /Kickstart/. You do not tick steps here: a step is done when a file in _days/ names it,
+# for example  steps: { harness: [3] }  for the third step of the mini harness.
+
+- id: harness
+  name: Mini harness
+  about: The code around a model that turns it into an agent.
+  steps:
+    - Agent loop with a scripted model
+    - Four tools that check every request
+    - Files locked to one folder, commands in Docker
+    - Limits on tool calls and time
+    - Shorter output and history
+    - Every step saved to a log file
+    - More tests for failures
+    - A real model
+
+- id: radar
+  name: AI radar
+  about: Reads seven news sources and keeps what matches my topics.
+  steps:
+    - Seven sources in one list
+    - No copies, nothing shown twice
+    - Ranked by my topics
+    - A daily diary in two languages, with one task
+    - Measure how many of the top 10 were useful
+    - A scan every morning, without being asked
+
+- id: monitor
+  name: Mac monitor
+  about: CPU, GPU, temperature and power in the terminal, at almost no cost.
+  steps:
+    - A live screen
+    - Readings saved to a CSV file
+    - History lines, and the command mac-smi
+    - Performance and efficiency cores apart
+    - A warning when the Mac gets too hot
+    - Power readings checked on battery
+
+- id: camp
+  name: Agent camp
+  about: A hands-on course in RAG and agents. For now it is a plan.
+  steps:
+    - Simple RAG on the radar's articles
+    - Measure it
+    - Improve it
+    - Give search to an agent
+    - Share the tool through MCP
+    - Test the agent
+    - Attack it
+    - Run it for real
+    - A research assistant that shows its sources

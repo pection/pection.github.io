@@ -1,0 +1,114 @@
+---
+layout: paper
+paper: kickstart
+permalink: /Kickstart/
+short: Kickstart project
+title: "Kickstart project: small AI tools, built one numbered day at a time"
+description: >-
+  Four small AI tools by Naphat Nithisopa: an agent harness, a news radar, a Mac monitor and a course on
+  agents. Every day gets a number, a list of what got done, and a note on what broke.
+theme_color: { light: "#f0f1f5", dark: "#131318" }
+font: chonburi.woff2
+og_image: /assets/img/papers/kickstart/og.png
+sections:
+  - { id: days, label: Days }
+  - { id: projects, label: Projects }
+  - { id: routine, label: Routine }
+
+# Nothing here changes from day to day. A new day is a new file in _days/, see "Kickstart project" in the README.
+thai: [วันอาทิตย์, วันจันทร์, วันอังคาร, วันพุธ, วันพฤหัสบดี, วันศุกร์, วันเสาร์]
+---
+{% assign days = site.days | sort: "slug" %}{% assign last = days | last %}{% assign n = last.slug | plus: 0 %}{% assign eve = days.size | minus: 2 %}{% assign eve = days[eve] %}{% assign two = days.size | minus: 3 %}
+<section class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1>Kickstart project</h1>
+      <p class="lead">Daily practice in AI engineering: four small tools, built one step at a time together with Claude. Every day gets a number, a list of what got done, and a note on what broke.</p>
+    </div>
+    <div class="calendar" id="calendar" data-thai="{{ page.thai | join: ' ' }}">
+      <div class="edges d{{ last.date | date: '%w' }}"></div>
+      {% include kickstart/sheet.html day=last %}
+      {% include kickstart/sheet.html day=eve kind="off first" %}
+      {% for day in days offset: two limit: 2 %}<i class="stub paper d{{ day.date | date: '%w' }}"></i>{% endfor %}
+      <div class="tin"></div>
+    </div>
+    <div class="controls">
+      <p class="actions live"><button class="btn" type="button" id="tear">Tear off day {{ n }}</button> <button class="btn quiet" type="button" id="back">Put back day {{ n | minus: 1 }}</button></p>
+      <ol class="week" aria-label="Days">
+        {% assign names = "Sun,Mon,Tue,Wed,Thu,Fri,Sat" | split: "," %}{% for name in names %}<li class="name" aria-hidden="true">{{ name }}</li>{% endfor %}
+        {% comment %} One tile for each date, by week. The newest five weeks fit here; every day is in the list below. {% endcomment %}
+        {% capture dates %}{% for day in days %}{{ day.date | date: "%Y-%m-%d" }}:{{ forloop.index0 }}|{% endfor %}{% endcapture %}
+        {% assign back = days.first.date | date: "%w" | times: 86400 %}{% assign sunday = days.first.date | date: "%s" | minus: back %}
+        {% assign weeks = last.date | date: "%s" | minus: sunday | divided_by: 604800 | plus: 1 %}
+        {% assign from = weeks | minus: 5 | at_least: 0 | times: 7 %}{% assign to = weeks | times: 7 | minus: 1 %}
+        {% for i in (from..to) %}{% assign key = i | times: 86400 | plus: sunday | date: "%Y-%m-%d:" %}{% assign parts = dates | split: key %}{% assign color = i | modulo: 7 %}{% if parts.size > 1 %}{% assign k = parts.last | split: "|" | first | plus: 0 %}{% assign day = days[k] %}{% assign num = day.slug | plus: 0 %}<li><a class="tile paper d{{ color }}" href="#day-{{ num }}" data-n="{{ num }}" style="--digits: {{ num | append: '' | size }}"{% if num == n %} aria-current="true"{% endif %}><span class="sr">Day </span>{{ num }}<span class="sr">: {{ day.title | escape }}</span></a></li>
+        {% else %}<li class="tile blank d{{ color }}" aria-hidden="true"></li>
+        {% endif %}{% endfor %}
+      </ol>
+      <p class="note">In Thailand every weekday has a colour. Sunday is red, Monday is yellow, Tuesday is pink. The sheets follow it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section field days" id="days">
+  <div class="wrap duo">
+    <h2>Day by day</h2>
+    <p class="lead">What got done, what I measured and what went wrong. The newest day is on top.</p>
+  </div>
+  {% for day in days reversed %}{% assign num = day.slug | plus: 0 %}{% assign w = day.date | date: "%w" | plus: 0 %}
+  <details class="day paper d{{ w }}" id="day-{{ num }}" data-n="{{ num }}" data-day="{{ w }}"{% if day.tomorrow %} data-tomorrow="{{ day.tomorrow | markdownify | strip_html | strip | escape_once }}"{% endif %}{% if forloop.index <= 7 %} open{% endif %}>
+    <summary class="wrap">
+      <span class="n" style="--digits: {{ num | append: '' | size }}"><i>Day</i> {{ num }}</span>
+      <hgroup class="head"><h3>{{ day.title | escape }}</h3> <p><time datetime="{{ day.date | date: '%Y-%m-%d' }}">{{ day.date | date: "%A, %-d %B %Y" }}</time></p></hgroup>
+    </summary>
+    <div class="wrap body"><div>
+      {% if day.done %}<ul class="done">
+        {% for item in day.done %}{% for part in item %}<li>{% if part[0] %}{% assign tool = site.data.kickstart | where: "id", part[0] | first %}<strong>{{ tool.name | default: part[0] }}.</strong> {{ part[1] | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% else %}{{ part | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</li>{% endfor %}
+        {% endfor %}
+      </ul>{% endif %}
+      {% if day.measured %}<p class="measured"><strong>{{ day.measured.value }}</strong> <span>{{ day.measured.label | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></p>{% endif %}
+      {% if day.broke or day.tomorrow %}<dl class="after">
+        {% if day.broke %}<div><dt>What broke</dt><dd>{{ day.broke | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>{% endif %}
+        {% if day.tomorrow %}<div><dt>Next</dt><dd>{{ day.tomorrow | markdownify | remove: "<p>" | remove: "</p>" | strip }}</dd></div>{% endif %}
+      </dl>{% endif %}
+      {{ day.content }}
+    </div></div>
+  </details>
+  {% endfor %}
+</section>
+
+<section class="section" id="projects">
+  <div class="wrap">
+    <div class="duo">
+      <h2>Four small tools</h2>
+      <div class="prose"><p class="lead">The harness runs agents, the radar collects what to read, and the camp will teach with both. The monitor watches the Mac while they work.</p>
+      <p>The number on a step is the day it was finished.</p></div>
+    </div>
+    <ul class="tools">
+      {% for tool in site.data.kickstart %}{% capture list %}{% for step in tool.steps %}{% assign s = forloop.index %}{% assign on = nil %}{% for day in days %}{% if day.steps[tool.id] contains s %}{% assign on = day %}{% break %}{% endif %}{% endfor %}
+        {% if on %}{% assign num = on.slug | plus: 0 %}<li class="is-done"><a class="tile paper d{{ on.date | date: '%w' }}" href="#day-{{ num }}" style="--digits: {{ num | append: '' | size }}"><span class="sr">Done on day </span>{{ num }}</a> {{ step }}</li>{% else %}<li><span class="tile"></span> {{ step }}</li>{% endif %}{% endfor %}{% endcapture %}{% assign count = list | split: "is-done" | size | minus: 1 %}
+      <li>
+        <h3>{{ tool.name }} <small>{{ count }} of {{ tool.steps.size }} steps</small></h3>
+        <p class="about">{{ tool.about }}</p>
+        <ol class="steps">{{ list }}
+        </ol>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section routine" id="routine">
+  <div class="wrap duo">
+    <h2>How a day goes</h2>
+    <div>
+      <dl>
+        <div><dt>Read</dt><dd>The radar scans the news. I open the best items and keep three at most.</dd></div>
+        <div><dt>Try</dt><dd>One small task by hand, with a guess before the result.</dd></div>
+        <div><dt>Build</dt><dd>The next step of one project, with tests.</dd></div>
+        <div><dt>Write it down</dt><dd>What got done, what broke, and what comes next.</dd></div>
+      </dl>
+      <p>A project is finished when it has all five: code with tests, a website that explains it in English and Thai, measured results, a design note, and a note on what failed.</p>
+    </div>
+  </div>
+</section>

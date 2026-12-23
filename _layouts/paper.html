@@ -1,6 +1,7 @@
 {%- comment -%}
   One page per paper, at its own address such as /DOTA/. The files are in papers/.
   Authors and links come from _data/publications.yml: "paper" in the page is the "id" over there.
+  The Kickstart project uses this layout too. It is not a paper, so it has no "pub".
 {%- endcomment -%}
 {% assign pub = site.data.publications | where: "id", page.paper | first %}
 <!DOCTYPE html>
@@ -16,14 +17,14 @@
     <a class="home" href="{{ '/' | relative_url }}"><span class="full">{{ site.data.profile.name }}</span><span class="short">Home</span></a>
     <ul>
       {% for s in page.sections %}<li><a href="#{{ s.id }}">{{ s.label }}</a></li>
-      {% endfor %}<li><a href="#cite">Cite</a></li>
+      {% endfor %}{% if pub %}<li><a href="#cite">Cite</a></li>{% endif %}
     </ul>
     <button class="theme live" type="button" aria-pressed="false" title="Dark mode"><span class="sr">Dark mode</span></button>
   </nav>
 </header>
 <main id="main">
 {{ content }}
-{% include paper/cite.html %}
+{% if pub %}{% include paper/cite.html %}{% endif %}
 </main>
 {% include paper/others.html %}
 <footer class="foot">

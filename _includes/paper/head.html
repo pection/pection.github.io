@@ -7,13 +7,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ page.description | escape }}">
-<meta name="author" content="{{ pub.authors | join: ', ' }}">
+<meta name="author" content="{{ pub.authors | join: ', ' | default: site.data.profile.name }}">
 <link rel="canonical" href="{{ url }}">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="{{ page.theme_color.dark }}" media="screen and (prefers-color-scheme: dark)" data-dark>
 <meta name="theme-color" content="{{ page.theme_color.light }}">
 
-<meta property="og:type" content="article">
+<meta property="og:type" content="{% if pub %}article{% else %}website{% endif %}">
 <meta property="og:site_name" content="{{ site.data.profile.name }}">
 <meta property="og:title" content="{{ page.title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
@@ -26,7 +26,7 @@
 <meta name="twitter:description" content="{{ page.description | escape }}">
 <meta name="twitter:image" content="{{ image }}">
 
-{% comment %} For Google Scholar and reference managers. {% endcomment %}
+{% if pub %}{% comment %} For Google Scholar and reference managers. {% endcomment %}
 <meta name="citation_title" content="{{ pub.title | escape }}">
 {% for a in pub.authors %}<meta name="citation_author" content="{{ a }}">
 {% endfor %}<meta name="citation_publication_date" content="{{ page.cited.date }}">
@@ -34,7 +34,7 @@
 {% endif %}{% if page.cited.pages %}{% assign pp = page.cited.pages | split: "-" %}<meta name="citation_firstpage" content="{{ pp[0] }}">
 <meta name="citation_lastpage" content="{{ pp[1] }}">
 {% endif %}{% if page.cited.doi %}<meta name="citation_doi" content="{{ page.cited.doi }}">
-{% endif %}{% if arxiv != "" %}<meta name="citation_arxiv_id" content="{{ arxiv | split: '/abs/' | last }}">{% endif %}
+{% endif %}{% if arxiv != "" %}<meta name="citation_arxiv_id" content="{{ arxiv | split: '/abs/' | last }}">{% endif %}{% endif %}
 
 <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png" sizes="192x192">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
@@ -52,7 +52,7 @@ document.documentElement.classList.add('js');
 <script type="importmap">{ "imports": { "paper": "{{ '/assets/js/paper.js' | relative_url }}?v={{ version }}"{% for m in page.modules %}, "{{ m }}": "{{ m | prepend: '/assets/js/papers/' | append: '.js' | relative_url }}?v={{ version }}"{% endfor %} } }</script>
 <script type="module" src="{{ page.paper | prepend: '/assets/js/papers/' | append: '.js' | relative_url }}?v={{ version }}"></script>
 
-<script type="application/ld+json">
+{% if pub %}<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
@@ -67,3 +67,18 @@ document.documentElement.classList.add('js');
   "sameAs": {{ pub.links | map: "url" | jsonify }}
 }
 </script>
+{% else %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "name": {{ page.short | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ url | jsonify }},
+  "image": {{ image | jsonify }},
+  "author": { "@type": "Person", "name": {{ site.data.profile.name | jsonify }}, "url": {{ "/" | absolute_url | jsonify }} },
+  "blogPost": [{% assign skip = site.days.size | minus: 10 | at_least: 0 %}{% for day in site.days reversed offset: skip %}{% assign n = day.slug | plus: 0 %}
+    { "@type": "BlogPosting", "headline": {{ day.title | prepend: ": " | prepend: n | prepend: "Day " | jsonify }}, "datePublished": {{ day.date | date: "%Y-%m-%d" | jsonify }}, "url": {{ url | append: "#day-" | append: n | jsonify }} }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
+}
+</script>
+{% endif %}

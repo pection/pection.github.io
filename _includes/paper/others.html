@@ -1,6 +1,6 @@
-{% assign papers = site.pages | where: "layout", "paper" | sort: "order" %}
-{% if papers.size > 1 %}<nav class="others" aria-label="More papers">
-  <h2 class="wrap">More papers</h2>
+{% assign papers = site.pages | where: "layout", "paper" | where_exp: "p", "p.order" | sort: "order" %}{% assign heading = "Papers" %}{% if pub %}{% assign heading = "More papers" %}{% endif %}
+{% if papers.size > 1 %}<nav class="others" aria-label="{{ heading }}">
+  <h2 class="wrap">{{ heading }}</h2>
   <ul>
     {% for other in papers %}{% unless other.url == page.url %}<li style="--sheet: {{ other.sheet.color }}; --on-sheet: {{ other.sheet.ink }}{% if other.sheet.dark %}; --dark-sheet: {{ other.sheet.dark }}; --on-dark-sheet: {{ other.sheet.dark_ink }}{% endif %}"><a href="{{ other.url | relative_url }}"><strong>{{ other.short }}</strong> <span>{{ other.tagline }}</span></a></li>
     {% endunless %}{% endfor %}

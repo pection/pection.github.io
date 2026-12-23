@@ -1,0 +1,9 @@
+{%- comment -%} One sheet of the calendar: {% raw %}{% include kickstart/sheet.html day=day kind="off" %}{% endraw %}. The script prints other days on the same parts. {%- endcomment -%}
+{%- assign num = include.day.slug | plus: 0 -%}{%- assign w = include.day.date | date: "%w" | plus: 0 -%}{%- assign under = w | plus: 1 | modulo: 7 -%}
+<div class="sheet paper d{{ w }}{% if include.kind %} {{ include.kind }}" aria-hidden="true"{% else %}" id="sheet" aria-live="polite" aria-atomic="true"{% endif %}>
+        <p class="when"><span aria-hidden="true">Day</span> <span><span class="weekday">{{ include.day.date | date: "%A" }}</span> <span class="thai" lang="th">{{ page.thai[w] }}</span></span></p>
+        <p class="n" style="--digits: {{ num | append: '' | size }}"><span class="sr">Day </span><span>{{ num }}</span></p>
+        <p class="what">{% if include.kind %}{{ include.day.title | escape }}{% else %}<a href="#day-{{ num }}">{{ include.day.title | escape }}</a>{% endif %}</p>
+        <p class="date">{{ include.day.date | date: "%-d %B %Y" }}</p>
+        <i class="corner" aria-hidden="true"><i class="paper d{{ under }}"></i></i>
+      </div>

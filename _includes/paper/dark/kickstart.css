@@ -1,0 +1,8 @@
+/* The calendar at night: the same seven papers, printed the other way round. */
+:root {
+  --page: #131318; --ink: #eeedf4; --soft: #a9a7b8; --line: #34333f; --accent: #eeedf4; --focus: #eeedf4;
+  --tin: linear-gradient(#777b8b, #555968 45%, #3e414e); --shade: rgb(0 0 0 / .7);
+  --stack: #8f2620 0 4px, #8a6a00 0 8px, #93335f 0 12px, #1d6a3d 0 16px, #93450b 0 20px, #20608c 0 24px, #57409e 0 28px;
+}
+.paper { --print: var(--bright); background: var(--deep); }
+.week .blank { background: color-mix(in srgb, var(--deep) 45%, var(--page)); }
