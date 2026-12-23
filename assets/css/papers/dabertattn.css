@@ -1,0 +1,102 @@
+/*
+ * DABertAttn. The page is the floor of a CLEVR scene: pale grey, with colour only on the solids and on what
+ * they stand for. All colours are the ones CLEVR paints its objects with.
+ */
+@font-face { font-family: "Rubik"; src: url("../../fonts/rubik-latin.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+
+:root {
+  --blue: #2a4bd7; --yellow: #ffee33; --red: #9f2020;
+  --display: "Rubik", "Atkinson Fallback", Arial, sans-serif;
+  --page: #d9dbdd; --ink: #17191c; --soft: #484d54; --line: #b4b8bd; --accent: var(--blue);
+  --focus: #2a4bd7; --round: 18px; --foot: #d9dbdd;
+  --pick-round: 16px; --btn-round: 16px;
+  --mark: #757a82; --mark-ours: var(--blue);
+}
+h2 { font-weight: 800; }
+
+/* ---------- The scene ---------- */
+
+.hero { position: relative; margin-top: -60px; padding-top: 60px; overflow: hidden; }
+.hero canvas, .still { position: absolute; inset: 0; width: 100%; height: 100%; }
+.still { object-fit: cover; object-position: 78% 50%; }
+.hero.live-scene .still { display: none; }
+.hero:not(.live-scene) canvas { opacity: 0; }
+.hero canvas { cursor: grab; touch-action: pan-y; }
+.hero canvas:active { cursor: grabbing; }
+.hero .wrap { position: relative; display: flex; align-items: center; min-height: clamp(560px, 50vw, 760px); pointer-events: none; }
+.intro { max-width: 34rem; padding-block: 24px 40px; }
+.intro a { pointer-events: auto; }
+.intro h1 { font-size: 3rem; font-weight: 900; line-height: .95; letter-spacing: -.045em; }
+.intro .lead { max-width: 24em; margin: 24px 0 30px; }
+@media (min-width: 600px) { .intro h1 { font-size: 4.4rem; } }
+@media (min-width: 860px) { .intro .lead { max-width: min(24em, 52vw - var(--edge)); } } /* clear of the small cylinder */
+@media (min-width: 1100px) { .intro h1 { font-size: 5.7rem; margin-left: -.04em; } }
+@media (max-width: 859px) { /* text first, then the scene */
+  .hero .wrap { align-items: flex-start; min-height: 0; }
+  .intro { padding-block: 28px 0; }
+  .hero canvas, .still { position: relative; inset: auto; display: block; height: 78vw; }
+  .hero:not(.live-scene) canvas { position: absolute; bottom: 0; } /* over the picture until the scene is drawn */
+  .hero { display: flex; flex-direction: column; }
+  .hero .wrap { order: -1; }
+}
+.label { position: absolute; left: 0; top: 0; padding: 6px 12px; border-radius: 10px; background: var(--ink); color: #fff; font-size: 1rem; line-height: 1.35; pointer-events: none; white-space: nowrap; }
+
+/* ---------- The question ---------- */
+
+.ask { padding-bottom: var(--space); }
+.ask h2 { max-width: 19em; margin: 30px 0 34px; font-size: var(--big); font-weight: 750; line-height: 1.08; }
+@media (min-width: 900px) { .ask h2 { font-size: 3.1rem; } }
+#questions article + article { margin-top: 64px; }
+.js #questions article + article { margin-top: 0; }
+.answers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 2vw, 24px); }
+.answers > div { position: relative; padding: clamp(16px, 2vw, 26px) clamp(18px, 2.4vw, 34px) clamp(18px, 2.4vw, 30px); border-radius: 24px; background: #c5c8cc; }
+.answers .right { background: var(--blue); color: #fff; }
+.answers dt { font-weight: 600; }
+.answers dd { font: 900 clamp(2.6rem, 1.6rem + 4.4vw, 5.5rem)/1.05 var(--display); letter-spacing: -.03em; }
+.answers .verdict { position: absolute; right: clamp(14px, 2vw, 28px); top: clamp(14px, 2vw, 26px); display: flex; align-items: center; gap: 8px; font: 650 1rem/1.5 var(--text); letter-spacing: 0; }
+.verdict::before { content: ""; width: 22px; height: 22px; background: currentColor; --cross: polygon(18% 6%, 50% 38%, 82% 6%, 94% 18%, 62% 50%, 94% 82%, 82% 94%, 50% 62%, 18% 94%, 6% 82%, 38% 50%, 6% 18%); clip-path: var(--cross); }
+.right .verdict::before { clip-path: polygon(8% 52%, 20% 40%, 40% 60%, 82% 14%, 94% 26%, 41% 86%); }
+.wrong .verdict { color: var(--red); }
+.why { display: grid; gap: 12px 28px; align-items: center; margin-top: 22px; }
+.why .pick { --pick: #c5c8cc; }
+.step-notes p { font-weight: 500; }
+.js .step-notes .off, .js .unscripted { display: none; }
+html:not(.js) .why { margin-top: 18px; }
+@media (min-width: 1100px) { .why { grid-template-columns: auto minmax(0, 1fr); } }
+@media (max-width: 599px) { .why .pick { flex-direction: column; width: 100%; } .answers dd { font-size: 2.6rem; } .answers .verdict { position: static; margin-top: 4px; } }
+.ask .note { margin-top: 26px; }
+.paper-facts { padding-top: 0; }
+
+/* ---------- Six pairs ---------- */
+
+.pairs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(8px, 1.6vw, 24px); margin: clamp(36px, 5vw, 64px) 0 22px; padding: 0; list-style: none; }
+.pairs p { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 12px; padding: 0 clamp(10px, 1.8vw, 26px) clamp(14px, 1.8vw, 22px); }
+.pairs b { font-weight: 600; }
+.pairs .gap { font: 800 1.6rem/1.2 var(--display); letter-spacing: -.02em; }
+.pairs .none { color: var(--soft); }
+.pairs .held { position: relative; }
+.pairs .held::after { content: ""; position: absolute; inset: 0; border: 3px dashed var(--ink); border-radius: 24px; }
+@media (min-width: 700px) { .pairs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Method ---------- */
+
+.blue { --page: #2a4bd7; --ink: #fff; --soft: #dde4ff; --focus: var(--yellow); background: var(--page); color: var(--ink); }
+.big { margin-top: clamp(44px, 6vw, 84px); padding-block: 14px; font-size: clamp(1.15rem, .5rem + 3vw, 3.1rem); }
+.big math { width: fit-content; margin-inline: 0; }
+.added { padding: .12em .2em; border-radius: .22em; background: var(--yellow); color: #17191c; }
+.under-math { margin-top: 10px; }
+.inside { align-items: center; margin-top: clamp(44px, 6vw, 80px); }
+.terms { display: grid; gap: clamp(26px, 3vw, 40px); }
+.terms dt { margin-bottom: 10px; font-size: 1.5rem; line-height: 1.4; }
+.terms dd { max-width: 24rem; }
+
+/* ---------- Results ---------- */
+
+.gaps { display: grid; gap: 56px var(--gap); margin-top: clamp(40px, 6vw, 80px); }
+@media (min-width: 900px) { .gaps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.gaps figure { display: grid; grid-template-rows: auto auto 1fr; align-content: start; }
+.gaps h3 + p { margin: 8px 0 22px; max-width: 30rem; color: var(--soft); }
+.key { margin: 30px 0 44px; }
+.scroll table { min-width: 640px; }
+#results .note { margin-top: 16px; }
+.cite { --code: #c5c8cc; }

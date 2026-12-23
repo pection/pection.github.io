@@ -1,0 +1,220 @@
+---
+layout: paper
+paper: dabertattn
+order: 2
+permalink: /DABertAttn/
+redirect_from: /DaBert/
+short: DABertAttn
+title: "DABertAttn: visual questions about new combinations"
+description: >-
+  DABertAttn is an attention layer that helps a visual question answering model with combinations
+  it never saw in training. On CLEVR-HOPE it cuts the systematicity gap from 4.31 to 1.71 points.
+  ACM ICCAI 2026, by Naphat Nithisopa and Teerapong Panboonyuen.
+tagline: Answering visual questions about new combinations
+theme_color: "#d9dbdd"
+font: rubik-latin.woff2
+modules: [clevr]
+og_image: /assets/img/papers/dabertattn/og.png
+sheet: { color: "#ffee33", ink: "#17191c" }
+sections:
+  - { id: gap, label: The gap }
+  - { id: method, label: Method }
+  - { id: results, label: Results }
+cited:
+  date: 2026/04/24
+  conference: 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI)
+  pages: 429-434
+  doi: 10.1145/3821244.3821312
+reference: >-
+  Naphat Nithisopa and Teerapong Panboonyuen. 2026. DABertAttn: A Diversity-Aware BertAttention for
+  Reducing the Systematicity Gap in VQA. In Proceedings of the 2026 12th International Conference on
+  Computing and Artificial Intelligence (ICCAI 2026), Okinawa, Japan. ACM, pp. 429–434.
+bibtex: |
+  @inproceedings{nithisopa2026dabertattn,
+    title     = {{DABertAttn}: A Diversity-Aware {BertAttention} for Reducing the
+                 Systematicity Gap in {VQA}},
+    author    = {Nithisopa, Naphat and Panboonyuen, Teerapong},
+    booktitle = {Proceedings of the 2026 12th International Conference on Computing
+                 and Artificial Intelligence (ICCAI)},
+    pages     = {429--434},
+    year      = {2026},
+    publisher = {ACM},
+    doi       = {10.1145/3821244.3821312}
+  }
+credits: Figures are from the paper, under CC BY 4.0. The scenes are rebuilt from its Figure 2 and drawn live by a path tracer in your browser. Set in Rubik and Atkinson Hyperlegible Next.
+
+# Figure 2 of the paper. "show" lists the solids that keep their colour, counted from 0 in the order of assets/js/papers/clevr.js.
+questions:
+  - ask: What number of things have the same material as the large blue cylinder?
+    scene: "A scene with a small cyan metal cylinder, a small green metal cylinder, a large blue rubber cylinder and a small red rubber cube."
+    lxmert: 2
+    ours: 1
+    steps:
+      - { label: Find the large blue cylinder, show: "2", note: It is rubber. }
+      - { label: Find its material elsewhere, show: "3", note: "Only the red cube is rubber too. The two small cylinders are metal." }
+  - ask: How many green things are balls or big cylinders?
+    scene: "A scene with two large yellow rubber cubes, a large green rubber cylinder, a large green metal cylinder, a large cyan metal sphere and a large brown rubber cylinder."
+    lxmert: 1
+    ours: 2
+    steps:
+      - { label: Find the green things, show: "2,3", note: "There are two, one in rubber and one in metal." }
+      - { label: Keep balls and big cylinders, show: "2,3", note: Both are big cylinders. }
+  - ask: What is the size of the gray cylinder in front of the large metal cylinder?
+    scene: "A scene with ten things. At the back left is a large gray metal cylinder, with a large gray rubber cylinder in front of it."
+    lxmert: small
+    ours: large
+    steps:
+      - { label: Find the large metal cylinder, show: "0", note: It stands at the back on the left. }
+      - { label: Find the gray cylinder in front, show: "2", note: It is as big as the one behind it. }
+
+# Tables I and II of the paper: LXMERT when each pair is the one left out. The gap is new minus familiar, in points.
+pairs:
+  - { size: large, shape: cube, gap: "−9.34", familiar: 91.37, new: 82.03 }
+  - { size: large, shape: cylinder, gap: "−4.31", familiar: 90.22, new: 85.91 }
+  - { size: large, shape: sphere }
+  - { size: small, shape: cube, gap: "−7.55", familiar: "90.80", new: 83.25 }
+  - { size: small, shape: cylinder, gap: "−9.32", familiar: 91.33, new: 82.01 }
+  - { size: small, shape: sphere, gap: "−7.83", familiar: 91.28, new: 83.45 }
+
+# Tables III to V, for the pair "large cylinder".
+gaps:
+  - split: Complex questions
+    text: Several objects and relations. New pairs are harder, so the model falls below its own level.
+    x0: 84
+    x1: 94
+    ticks: [84, 86, 88, 90, 92, 94]
+    rows:
+      - { name: LXMERT, familiar: 90.22, new: 85.91, gap: 4.31 }
+      - { name: DABertAttn, familiar: 91.78, new: 90.07, gap: 1.71, ours: true }
+  - split: Minimal questions
+    text: One pair of attributes at a time. Here the new pair happens to be easier, and the gap points the other way.
+    x0: 90
+    x1: 101
+    ticks: [90, 92, 94, 96, 98, 100]
+    rows:
+      - { name: LXMERT, familiar: 91.27, new: 98.52, gap: 7.25 }
+      - { name: DABertAttn, familiar: 95.96, new: 100, gap: 4.04, ours: true }
+---
+<section class="hero" id="hero">
+  <img class="still" src="{{ '/assets/img/papers/dabertattn/scene.webp' | relative_url }}" width="1800" height="900" alt="{{ page.questions[0].scene }}">
+  <canvas class="live" id="scene" role="img" aria-label="{{ page.questions[0].scene }}"></canvas>
+  <div class="wrap">
+    <div class="intro">
+      <h1>DABertAttn</h1>
+      <p class="lead">A model that knows large cubes and small cylinders should understand a large cylinder. Often it does not. This attention layer helps it rely less on familiar pairs.</p>
+      {% include paper/links.html %}
+    </div>
+  </div>
+  <p class="label live" id="label" hidden></p>
+</section>
+
+<section class="ask">
+  <div class="wrap">
+    <fieldset class="pick live" data-shows="#questions"><legend>Question</legend>
+      {% for q in page.questions %}<label><input type="radio" name="question" value="{{ forloop.index0 }}" autocomplete="off"{% if forloop.first %} checked{% endif %}><span>Question {{ forloop.index }}</span></label>{% endfor %}
+    </fieldset>
+    <div id="questions">
+      {% for q in page.questions %}{% assign n = forloop.index0 %}
+      <article data-scene="{{ q.scene }}">
+        <h2>{{ q.ask }}</h2>
+        <dl class="answers">
+          <div class="wrong"><dt>LXMERT</dt><dd>{{ q.lxmert }}</dd><dd class="verdict">Wrong</dd></div>
+          <div class="right"><dt>DABertAttn</dt><dd>{{ q.ours }}</dd><dd class="verdict">Right</dd></div>
+        </dl>
+        <div class="why">
+          <fieldset class="pick live"><legend>What to show in the scene</legend>
+            <label><input type="radio" name="step{{ n }}" value="" autocomplete="off" checked><span>Whole scene</span></label>{% for s in q.steps %}<label><input type="radio" name="step{{ n }}" value="{{ s.show }}" autocomplete="off"><span>{{ s.label }}</span></label>{% endfor %}
+          </fieldset>
+          <div class="step-notes" aria-live="polite"><p class="live">Drag the scene to look around. Point at a solid to name it.</p>{% for s in q.steps %}<p><span class="unscripted">{{ s.label }}. </span>{{ s.note }}</p>{% endfor %}</div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="note">The three examples and both answers are from Figure 2 of the paper, chosen by the authors to show the difference.</p>
+  </div>
+</section>
+
+<section class="section paper-facts">
+  <div class="wrap duo">
+    <div>
+      {% include paper/title.html %}
+      {% include paper/authors.html %}
+      <p class="venue">12th International Conference on Computing and Artificial Intelligence (ACM ICCAI 2026), Okinawa. Pages 429 to 434.</p>
+    </div>
+    <p class="lead">Both models share the same vision and language encoders. Only the attention that joins picture and question changes.</p>
+  </div>
+</section>
+
+<section class="section" id="gap">
+  <div class="wrap">
+    <div class="duo">
+      <h2>Six pairs, one left out</h2>
+      <div class="prose">
+        <p>The CLEVR-HOPE benchmark hides one combination from training. The model sees large cubes, large spheres and small cylinders, but never a large cylinder. Then it is asked about large cylinders.</p>
+        <p>The difference between its accuracy on new and on familiar pairs is the <strong>systematicity gap</strong>. A model that understands “large” and “cylinder” separately would have none.</p>
+      </div>
+    </div>
+    <ul class="pairs">
+      {% for p in page.pairs %}<li{% if p.size == "large" and p.shape == "cylinder" %} class="held"{% endif %}>
+        <img src="{{ '/assets/img/papers/dabertattn/' | append: p.size | append: '-' | append: p.shape | append: '.webp' | relative_url }}" width="840" height="660" alt="" loading="lazy">
+        <p><b>{{ p.size | capitalize }} {{ p.shape }}</b> {% if p.gap %}<span class="gap">{{ p.gap }}<span class="sr"> points</span></span>{% else %}<span class="none">Not in the paper</span>{% endif %}</p>
+      </li>{% endfor %}
+    </ul>
+    <p class="note">What LXMERT loses on complex questions when each pair is the one left out, in percentage points (Table II of the paper). The paper tests DABertAttn on the framed one, large cylinder.</p>
+  </div>
+</section>
+
+<section class="section field blue" id="method">
+  <div class="wrap">
+    <div class="duo">
+      <h2>One extra term in attention</h2>
+      <p class="lead">Some attribute values appear with many partners in training, others with few. DABertAttn gives the model that number, and lets it shift attention accordingly.</p>
+    </div>
+    <div class="math big" style="--ems: 15.1"><math display="block" aria-label="alpha i j equals softmax of Q i times K j transposed over the square root of d k, plus gamma times phi of z i and z j"><msub><mi>α</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub><mo>=</mo><mi>softmax</mi><mo>(</mo><mfrac><mrow><msub><mi>Q</mi><mi>i</mi></msub><msubsup><mi>K</mi><mi>j</mi><mo>⊤</mo></msubsup></mrow><msqrt><msub><mi>d</mi><mi>k</mi></msub></msqrt></mfrac><mrow class="added"><mo>+</mo><mi>γ</mi><mspace width=".16em"/><mi>φ</mi><mo>(</mo><msub><mi>z</mi><mi>i</mi></msub><mo>,</mo><msub><mi>z</mi><mi>j</mi></msub><mo>)</mo></mrow><mo>)</mo></math></div>
+    <p class="note under-math">Without the yellow part, this is the attention of BERT and LXMERT.</p>
+    <div class="duo flip inside">
+      {% include paper/figure.html src="/assets/img/papers/dabertattn-full.webp" width="1800" height="1365" alt="Model overview: text and visual encoders feed DABertAttn, then a multimodal fusion transformer and a reasoning head answer a CLEVR question. The inset shows the steps inside DABertAttn." caption="Where the layer sits in the model, and the steps inside it. Figure 1 of the paper." %}
+    <dl class="terms">
+      <div><dt><math><msub><mi>z</mi><mi>i</mi></msub><mo>=</mo><mi>MLP</mi><mo>(</mo><msub><mi>d</mi><mi>i</mi></msub><mo>)</mo></math></dt><dd>A diversity score <math><msub><mi>d</mi><mi>i</mi></msub></math> says how varied the partners of an attribute were in training. A small network turns it into a vector.</dd></div>
+      <div><dt><math><mi>φ</mi><mo>=</mo><msubsup><mi>z</mi><mi>i</mi><mo>⊤</mo></msubsup><msub><mi>W</mi><mi>φ</mi></msub><msub><mi>z</mi><mi>j</mi></msub></math></dt><dd>A learned match between two of these vectors. It can strengthen pairs that complement each other and weaken ones that always came together.</dd></div>
+      <div><dt><math><mi>γ</mi></math></dt><dd>One learned number for the whole model. It sets how much the diversity term counts next to ordinary attention.</dd></div>
+    </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="wrap">
+    <div class="duo">
+      <h2>A smaller gap on both tests</h2>
+      <p class="lead">For the hidden pair, large cylinder, accuracy rises everywhere, and new and familiar pairs move closer together.</p>
+    </div>
+    <div class="gaps">
+      {% for g in page.gaps %}
+      <figure>
+        <h3>{{ g.split }}</h3>
+        <p>{{ g.text }}</p>
+        <div class="dumbbells" role="img" aria-label="{% for r in g.rows %}{{ r.name }}: {{ r.familiar }}% on familiar pairs, {{ r.new }}% on the new pair, a gap of {{ r.gap }} points. {% endfor %}">
+          {% for r in g.rows %}
+          {% if r.new > r.familiar %}{% assign from = r.familiar %}{% assign to = r.new %}{% else %}{% assign from = r.new %}{% assign to = r.familiar %}{% endif %}
+          <div class="dumbbell{% if r.ours %} ours{% endif %}"><b>{{ r.name }}</b>
+            <div class="plot" style="--x0: {{ g.x0 }}; --x1: {{ g.x1 }}; --y0: 0; --y1: 2; --h: 74px"><span class="grid-y" style="--y: 1"></span><span class="span" style="--x: {{ from }}; --to: {{ to }}"><em>{{ r.gap }} points</em></span><i class="dot open" style="--x: {{ r.familiar }}; --y: 1" data-tip="Familiar pairs|{{ r.familiar }}%"></i><i class="dot" style="--x: {{ r.new }}; --y: 1" data-tip="New pair|{{ r.new }}%"></i></div>
+          </div>
+          {% endfor %}
+          <div class="dumbbell axis" aria-hidden="true"><b></b><div class="plot" style="--x0: {{ g.x0 }}; --x1: {{ g.x1 }}; --h: 22px">{% for t in g.ticks %}{% assign odd = forloop.index | modulo: 2 %}<span class="tick-x{% if odd == 0 %} odd{% endif %}" style="--x: {{ t }}">{{ t }}%</span>{% endfor %}</div></div>
+        </div>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="key"><span><i class="dot open"></i> Familiar pairs</span> <span><i class="dot"></i> New pair, large cylinder</span></p>
+    <div class="scroll"><table>
+      <caption>Accuracy in %, for the hidden pair large cylinder. Tables III to V of the paper.</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Minimal, all</th><th scope="col">Minimal, familiar</th><th scope="col">Minimal, new</th><th scope="col">Complex, familiar</th><th scope="col">Complex, new</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">LXMERT</th><td>88.77</td><td>91.27</td><td>98.52</td><td>90.22</td><td>85.91</td></tr>
+        <tr class="ours"><th scope="row">DABertAttn</th><td>92.87</td><td>95.96</td><td>100.00</td><td>91.78</td><td>90.07</td></tr>
+      </tbody>
+    </table></div>
+    <p class="note">“Minimal, familiar” is the paper's IID-filtered test set. LXMERT is the strongest baseline reported for CLEVR-HOPE by Berlot-Attwell et al. (EMNLP 2024).</p>
+  </div>
+</section>

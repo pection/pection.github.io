@@ -1,0 +1,2 @@
+{%- assign pub = site.data.publications | where: "id", page.paper | first -%}
+<p class="actions">{% for l in pub.links %}<a class="btn{% unless forloop.first %} quiet{% endunless %}" href="{{ l.url }}" rel="noopener">{{ l.label | replace: "Paper", "Read the paper" }}</a> {% endfor %}{% for l in page.more_links %}<a class="btn quiet" href="{{ l.url }}" rel="noopener">{{ l.label }}</a> {% endfor %}</p>

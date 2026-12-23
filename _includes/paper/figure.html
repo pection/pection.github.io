@@ -1,0 +1,8 @@
+{%- comment -%}
+  A figure from the paper. A click opens the large version.
+  src, full, width, height, alt, caption
+{%- endcomment -%}
+<figure class="figure{% if include.class %} {{ include.class }}{% endif %}">
+  <a href="{{ include.full | default: include.src | relative_url }}" data-zoom><img src="{{ include.src | relative_url }}" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async"><span class="zoom-hint">Enlarge</span></a>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>

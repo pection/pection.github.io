@@ -2,6 +2,7 @@
 #
 # title    what the work does, in plain words
 # name, role, venue    shown under the title
+# page     optional page about the project on this site, made in papers/
 # result   one sentence with the main number
 # lens     the interactive picture: sampling, scene, quadtree, polariscope, halves or
 #          parameters. They are drawn in assets/js/lens.js.
@@ -14,6 +15,7 @@
 
 - title: Reading curved and distorted text
   name: DOTA
+  page: /DOTA/
   role: First author
   venue: IEEE KST 2025
   description: >-
@@ -39,6 +41,7 @@
 
 - title: Answering visual questions about new combinations
   name: DABertAttn
+  page: /DABertAttn/
   role: First author
   venue: ACM ICCAI 2026
   description: >-
@@ -64,6 +67,7 @@
 
 - title: Sharper outlines for car damage
   name: MARS
+  page: /MARS/
   role: Co-author
   venue: ICIAP 2023 Workshops
   description: >-
@@ -86,6 +90,7 @@
 
 - title: Finding bad lenses with polarized light
   name: Lens quality inspection
+  page: /LensInspection/
   role: Co-author
   venue: MSIE 2020
   description: >-
@@ -108,6 +113,7 @@
 
 - title: Finding and reducing geopolitical bias in GPT
   name: GeoFACT
+  page: /GeoFACT/
   role: First author
   venue: ACM ICCAI 2026
   description: >-
@@ -130,6 +136,7 @@
 
 - title: Language models that explain their answers
   name: CAREF
+  page: /CAREF/
   role: First author
   venue: arXiv 2026
   description: >-

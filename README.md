@@ -82,6 +82,36 @@ New selected work with a photo in the lens (in `_data/projects.yml`):
 
 Smaller projects need only `name`, `description`, `url` and `more: true`. They are listed as text under "More code".
 
+### Paper pages
+
+Every paper also has a page of its own, with its own colours and drawings:
+
+| Address | File | Drawing at the top |
+|---|---|---|
+| `/DOTA/` | `papers/dota.html` | Letters that bend, with the sampling points of the network |
+| `/DABertAttn/`, also `/DaBert/` | `papers/dabertattn.html` | A scene to ask about, traced ray by ray |
+| `/GeoFACT/` | `papers/geofact.html` | A line that leans by a model's bias score |
+| `/CAREF/` | `papers/caref.html` | An exam sheet, answered without and with a reason |
+| `/MARS/` | `papers/mars.html` | A car hood masked with squares, coarse to fine |
+| `/LensInspection/`, also `/Lens/` | `papers/lens.html` | A lens between two polarizing filters |
+
+| Part | File |
+|---|---|
+| Text, numbers, reference and BibTeX | `papers/*.html` |
+| Colours and type of one page | `assets/css/papers/<id>.css` |
+| Drawings of one page | `assets/js/papers/<id>.js` |
+| Images, and `og.png` for shared links (1200 × 630) | `assets/img/papers/`, one folder per paper |
+| Shared by all paper pages | `_layouts/paper.html`, `_includes/paper/`, `assets/css/paper.css`, `assets/js/paper.js` |
+| Links on the authors' names | `_data/people.yml` |
+
+`<id>` is the `id` of the paper in `_data/publications.yml`, which gives the authors and links. To make a page for a new paper:
+
+1. Copy the page in `papers/` that is closest to what you need. Change everything between the two `---` lines: `paper` is the `<id>`, and `permalink` is the address.
+2. Add `<id>.css` and `<id>.js` in the two folders above. Start from an existing pair.
+3. Add `page: /Address/` to the paper in `_data/publications.yml` and in `_data/projects.yml`. The home page then shows "Project page".
+
+Addresses are case-sensitive. `404.html` sends `/dota` or `/Dota/` to `/DOTA/`, and `redirect_from` in a page adds a second address.
+
 ### Photo and CV PDF
 
 - Photo: save a square image, 800 px or larger, as `assets/img/profile.jpg`. A dark background blends into the lens.
@@ -130,4 +160,4 @@ The pictures in `lens.js` are drawn in the browser, without libraries:
 
 Without JavaScript the text, portrait and links still work. With "reduce motion" turned on, nothing moves by itself.
 
-The typeface is [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), used under the SIL Open Font License (`assets/fonts/OFL.txt`).
+The typeface is [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/). The paper pages add [Anybody](https://github.com/Etcetera-Type-Co/Anybody) (DOTA), [Rubik](https://github.com/googlefonts/rubik) (DABertAttn), [Besley](https://github.com/indestructible-type/Besley) (GeoFACT), [Literata](https://github.com/googlefonts/literata) (CAREF) and [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch) (MARS). All are used under the SIL Open Font License (`assets/fonts/OFL.txt`).

@@ -1,0 +1,278 @@
+---
+layout: paper
+paper: dota
+order: 5
+permalink: /DOTA/
+short: DOTA
+title: "DOTA: reading curved and distorted text in photos"
+description: >-
+  DOTA is a text recognition model that moves its sampling points onto the strokes of bent and
+  distorted letters. 97.32% word accuracy on IC13. IEEE KST 2025, by Naphat Nithisopa and
+  Teerapong Panboonyuen.
+tagline: Reading curved and distorted text in photos
+theme_color: "#dfe8f3"
+font: anybody-latin.woff2
+og_image: /assets/img/papers/dota/og.png
+sheet: { color: "#14389b", ink: "#f5f8fc" }
+sections:
+  - { id: readings, label: Readings }
+  - { id: method, label: Method }
+  - { id: results, label: Results }
+cited:
+  date: 2025/02/26
+  conference: 2025 17th International Conference on Knowledge and Smart Technology (KST)
+  pages: 301-306
+  doi: 10.1109/KST65016.2025.11003289
+reference: >-
+  N. Nithisopa and T. Panboonyuen, “DOTA: Deformable Optimized Transformer Architecture for
+  End-to-End Text Recognition with Retrieval-Augmented Generation,” in 2025 17th International
+  Conference on Knowledge and Smart Technology (KST), Bangkok, Thailand, 2025, pp. 301–306.
+bibtex: |
+  @inproceedings{nithisopa2025dota,
+    title     = {{DOTA}: Deformable Optimized Transformer Architecture for End-to-End
+                 Text Recognition with Retrieval-Augmented Generation},
+    author    = {Nithisopa, Naphat and Panboonyuen, Teerapong},
+    booktitle = {2025 17th International Conference on Knowledge and Smart Technology (KST)},
+    pages     = {301--306},
+    year      = {2025},
+    doi       = {10.1109/KST65016.2025.11003289}
+  }
+credits: Photos and figures are from the arXiv version of the paper, under CC BY 4.0. Set in Anybody and Atkinson Hyperlegible Next.
+
+# Figure 3 of the paper. In a reading, [x] marks a wrong or extra letter and _ a missing one.
+# "NaN" in the paper means that the system gave no reading.
+words:
+  - { file: parisian, w: 93, h: 22, text: PARISIAN, svtr: "Paris[h]an", apple: "PARI[-]SIAN" }
+  - { file: brothers, w: 109, h: 25, text: BROTHERS, svtr: "[R]ROT[I]ERS", apple: "B[B]OTHERS" }
+  - { file: state, w: 67, h: 31, text: STATE, svtr: "STA[I]E", apple: "" }
+  - { file: carp, w: 55, h: 31, text: Carp, svtr: "C_rp", apple: "Car[e]" }
+  - { file: express, w: 33, h: 41, text: EXPRESS, svtr: "[Aka]", apple: "[CA]P_E[R]S" }
+  - { file: india, w: 46, h: 29, text: INDIA, svtr: "INd_a", apple: "" }
+  - { file: market, w: 80, h: 32, text: MARKET, svtr: "M[NN]___", apple: "MARKE_" }
+  - { file: meat, w: 54, h: 27, text: MEAT, svtr: "MEAT", apple: "[N]EA[L]" }
+  - { file: taqueria, w: 62, h: 23, text: TAQUERIA, svtr: "[R]AQUERI_", apple: "[K]AQUERIA" }
+  - { file: mosser, w: 54, h: 32, text: MOSSER, svtr: "_[I]SSER", apple: "[H]OS_ER" }
+
+# Figure 4 of the paper.
+signs:
+  - { file: a11, text: A11 }
+  - { file: exodus, text: EXODUS }
+  - { file: opening, text: Opening }
+  - { file: exit, text: EXIT }
+  - { file: know, text: KNOW }
+  - { file: peninjau, text: Peninjau }
+  - { file: kaffee, text: Kaffee }
+  - { file: sale, text: SALE }
+  - { file: walcott, text: WALCOTT }
+  - { file: door, text: door }
+
+# Table 1 of the paper: word accuracy on IC13.
+ic13:
+  - { name: CRNN, year: 2016, score: 86.7, label: right }
+  - { name: FocusAtten, year: 2017, score: 93.3 }
+  - { name: ASTER, year: 2018, score: 91.8 }
+  - { name: MaskTextSpotter, year: 2018, score: 95.3 }
+  - { name: ESIR, year: 2019, score: 91.3 }
+  - { name: 2D-Attention, year: 2019, score: 92.7 }
+  - { name: SAR, year: 2019, score: 91.0 }
+  - { name: NRTR, year: 2019, score: 95.8 }
+  - { name: SE-ASTER, year: 2020, score: 92.8 }
+  - { name: Textscanner, year: 2020, score: 92.9 }
+  - { name: SRN, year: 2020, score: 95.5 }
+  - { name: DAN, year: 2021, score: 93.9 }
+  - { name: RobustScanner, year: 2021, score: 94.8 }
+  - { name: VisionLAN, year: 2021, score: 95.7 }
+  - { name: JVSR, year: 2022, score: 95.5 }
+  - { name: Pren2D, year: 2023, score: 96.4 }
+  - { name: S-GTR, year: 2023, score: 96.8 }
+  - { name: TrOCR-Base, year: 2023, score: 96.3 }
+  - { name: TrOCR-Large, year: 2023, score: 97.0, label: left }
+  - { name: DOTA without CRF, year: 2024, score: 96.9 }
+  - { name: DOTA, year: 2024, score: 97.3, ours: true, label: top }
+
+# Table 2 of the paper, in the order of "sets".
+sets: [IC15, SVT, IIIT5K, SVTP, CUTE80]
+backbones:
+  - { name: RES50-ViT, scores: ["51.08", "84.85", "67.17", "76.28", "56.94"] }
+  - { name: RES50-DEF (L3 to L4), scores: ["50.22", "82.23", "65.30", "72.25", "51.39"] }
+  - { name: RES50-ViT, scores: ["53.01", "85.16", "71.03", "77.05", "61.81"] }
+  - { name: RES50-ATT, scores: ["42.90", "71.87", "58.80", "59.84", "44.44"] }
+  - { name: RES50-ATT-ViT, scores: ["53.88", "85.78", "70.93", "78.14", "62.50"] }
+  - { name: RES50-ViT-PE, scores: ["57.05", "87.33", "73.33", "81.09", "65.97"] }
+  - { name: ResNext, scores: ["47.47", "78.52", "66.50", "67.60", "53.47"] }
+  - { name: RES50-ATT, scores: ["50.51", "79.13", "67.93", "69.61", "52.78"] }
+  - { name: RES50-ATT-Adaptive, scores: ["51.32", "80.99", "69.50", "72.25", "55.90"] }
+  - { name: RES50-DEF (L4)-ViT-Adaptive, scores: ["57.20", "87.79", "73.83", "81.86", "64.24"] }
+  - { name: DOTA without CRF, scores: ["58.02", "88.10", "74.00", "82.02", "66.67"] }
+  - { name: DOTA, ours: true, scores: ["58.26", "88.10", "74.13", "82.17", "66.67"] }
+---
+<section class="hero">
+  <div class="wrap">
+    <div class="plate sign" id="sign">
+      <h1>DOTA</h1>
+      <canvas class="live" aria-hidden="true"></canvas>
+      <form class="sign-controls live" onsubmit="return false">
+        <p class="field-word"><label for="word">Word</label> <input id="word" type="text" value="DOTA" maxlength="10" autocomplete="off" autocapitalize="characters" spellcheck="false"></p>
+        <div class="slide"><label for="bend">Bend</label><input id="bend" type="range" min="-100" max="100" value="58" autocomplete="off"></div>
+        <fieldset class="pick"><legend>Sampling points</legend>
+          <label><input type="radio" name="grid" value="0" autocomplete="off"><span>Fixed grid</span></label><label><input type="radio" name="grid" value="1" autocomplete="off" checked><span>Deformable</span></label>
+        </fieldset>
+      </form>
+    </div>
+    <p class="note sign-note live"><output id="hits" for="word bend">36 of 36 sampling points land on a letter.</output> Type a word and bend it. This shows the idea and is not model output.</p>
+    <div class="duo hero-foot">
+      <div>
+        <p class="lead">Text in photos bends, stretches and blurs, but a standard network samples it on a fixed grid. DOTA learns where to look.</p>
+        {% include paper/links.html %}
+      </div>
+      <div>
+        {% include paper/title.html %}
+        {% include paper/authors.html %}
+        <p class="venue">17th International Conference on Knowledge and Smart Technology (IEEE KST 2025), Bangkok. Pages 301 to 306.</p>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><strong>97.32%</strong> <span>word accuracy on IC13, the highest of the methods the paper compares</span></li>
+      <li><strong>77.77%</strong> <span>word accuracy on average over six public benchmarks</span></li>
+      <li><strong>19</strong> <span>published methods compared on IC13, from CRNN (2016) to TrOCR (2023)</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section field wall" id="readings">
+  <div class="wrap">
+    <div class="duo">
+      <h2>Ten signs, three readers</h2>
+      <p class="lead"><span class="live">Pick a sign.</span> The crops are as small as they look: most have fewer than 35 rows of pixels.</p>
+    </div>
+    <fieldset class="thumbs live" data-shows="#words"><legend>Sign</legend>
+      {% for w in page.words %}<label><input type="radio" name="crop" autocomplete="off"{% if forloop.first %} checked{% endif %}><img src="{{ '/assets/img/papers/dota/word-' | append: w.file | append: '.png' | relative_url }}" width="{{ w.w }}" height="{{ w.h }}" alt="{{ w.text }}"></label>{% endfor %}
+    </fieldset>
+    <div class="plate white" id="words">
+      {% for w in page.words %}
+      <article class="reading">
+        <figure>
+          <img src="{{ '/assets/img/papers/dota/word-' | append: w.file | append: '.png' | relative_url }}" width="{{ w.w }}" height="{{ w.h }}" alt="Photo crop of a sign that says {{ w.text }}" loading="lazy">
+          <figcaption>{{ w.w }} by {{ w.h }} pixels. The sign says {{ w.text }}.</figcaption>
+        </figure>
+        <dl>
+          {% assign svtr = w.svtr | replace: "[", "<del>" | replace: "]", "</del>" | replace: "_", "<i></i>" %}
+          {% assign apple = w.apple | replace: "[", "<del>" | replace: "]", "</del>" | replace: "_", "<i></i>" %}
+          <div><dt>SVTR</dt><dd><span class="sr">{{ w.svtr | remove: "[" | remove: "]" | remove: "_" }}</span><span aria-hidden="true">{{ svtr }}</span></dd></div>
+          <div><dt>Apple Vision</dt><dd>{% if w.apple == "" %}<em>No reading</em>{% else %}<span class="sr">{{ w.apple | remove: "[" | remove: "]" | remove: "_" }}</span><span aria-hidden="true">{{ apple }}</span>{% endif %}</dd></div>
+          <div class="ours"><dt>DOTA</dt><dd>{{ w.text }}</dd></div>
+        </dl>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="note">A red underline marks a wrong or extra letter, a dashed box a missing one. These ten are the paper's own examples, so they show DOTA at its best. The <a href="#results">benchmarks</a> cover every test word.</p>
+    <details class="twin">
+      <summary>All ten readings as a table</summary>
+      <div class="scroll"><table>
+        <thead><tr><th scope="col">Sign</th><th scope="col">SVTR</th><th scope="col">Apple Vision</th><th scope="col">DOTA</th></tr></thead>
+        <tbody>{% for w in page.words %}<tr><th scope="row">{{ w.text }}</th><td>{{ w.svtr | remove: "[" | remove: "]" | remove: "_" }}</td><td>{% if w.apple == "" %}No reading{% else %}{{ w.apple | remove: "[" | remove: "]" | remove: "_" }}{% endif %}</td><td>{{ w.text }}</td></tr>{% endfor %}</tbody>
+      </table></div>
+    </details>
+  </div>
+</section>
+
+<section class="section" id="method">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        <h2>How DOTA reads a word</h2>
+        <p class="lead">Local detail first, then the whole word, then a check that the letters make sense together.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Look where the strokes are</h3><p>A ResNet-50 extracts features. In its third and fourth blocks, deformable convolutions replace the standard ones: each sampling point gets a learned offset, so the grid can follow a curve.</p></li>
+        <li><h3>Read in context</h3><p>The features become patches with positions, and a Vision Transformer encoder relates every patch to all the others.</p></li>
+        <li><h3>Hold back while training</h3><p>Adaptive dropout changes how many units are switched off as training goes on, which limits overfitting.</p></li>
+        <li><h3>Choose the most likely word</h3><p>A conditional random field (CRF) scores neighbouring characters together, so the final sequence is consistent. The framework also integrates retrieval-augmented generation.</p></li>
+      </ol>
+    </div>
+    <div class="equation">
+      <p>A standard convolution reads fixed positions around each point. A deformable one adds an offset, which the network learns from the image.<sup>1</sup></p>
+      <div class="math" style="--ems: 17.6"><math display="block" aria-label="y of p zero equals the sum over n of w of p n times x of p zero plus p n plus delta p n"><mi>y</mi><mo>(</mo><msub><mi>p</mi><mn>0</mn></msub><mo>)</mo><mo>=</mo><munder><mo>∑</mo><mi>n</mi></munder><mi>w</mi><mo>(</mo><msub><mi>p</mi><mi>n</mi></msub><mo>)</mo><mo>⋅</mo><mi>x</mi><mo>(</mo><msub><mi>p</mi><mn>0</mn></msub><mo>+</mo><msub><mi>p</mi><mi>n</mi></msub><mo>+</mo><mrow class="offset"><mi>Δ</mi><msub><mi>p</mi><mi>n</mi></msub></mrow><mo>)</mo></math></div>
+      <p class="note"><sup>1</sup> Dai et al., “Deformable Convolutional Networks”, ICCV 2017.</p>
+    </div>
+    <div class="figures">
+      {% include paper/figure.html src="/assets/img/papers/dota/architecture.webp" width="1359" height="717" alt="The DOTA pipeline: patches of a photo that says COFFEE are projected and given positions, pass through a Transformer encoder, and become the word coffee, which a CRF refines. A side panel shows one encoder layer." caption="The pipeline, from photo to word. Figure 1 of the paper." %}
+      {% include paper/figure.html src="/assets/img/papers/dota.webp" full="/assets/img/papers/dota-full.webp" width="720" height="391" alt="Deformable attention: a query feature predicts sampling offsets and attention weights for three heads, which sample and aggregate values from the input feature map." caption="Each head samples the feature map at its own offsets, then the results are combined. Figure 2 of the paper." %}
+    </div>
+  </div>
+</section>
+
+<section class="section field night" id="looks">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        <h2>Where DOTA looks</h2>
+        <fieldset class="pick live"><legend>View</legend>
+          <label><input type="radio" name="heat" value="0" autocomplete="off"><span>Photo</span></label><label><input type="radio" name="heat" value="1" autocomplete="off" checked><span>Attention map</span></label>
+        </fieldset>
+      </div>
+      <p class="lead">Grad-CAM shows which parts of a photo moved the prediction most, from blue for little to red for a lot. The red spots sit on the strokes.</p>
+    </div>
+    <ul class="signs heat">
+      {% for s in page.signs %}<li><img src="{{ '/assets/img/papers/dota/sign-' | append: s.file | append: '.webp' | relative_url }}" width="254" height="112" alt="Sign that says {{ s.text }}" loading="lazy"><img class="map" src="{{ '/assets/img/papers/dota/heat-' | append: s.file | append: '.webp' | relative_url }}" width="254" height="112" alt="Attention map for {{ s.text }}" loading="lazy"></li>
+      {% endfor %}
+    </ul>
+    <p class="note">Ten examples from Figure 4 of the paper.</p>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="wrap">
+    <h2>Results</h2>
+    <div class="duo flip result">
+      <figure>
+        <div class="plot years" style="--x0: 2015.5; --x1: 2024.7; --y0: 86; --y1: 98.6" role="img" aria-label="Word accuracy on IC13 by year. Methods rise from 86.7% for CRNN in 2016 to 97.0% for TrOCR-Large in 2023. DOTA reaches 97.3%.">
+          {% for t in (0..6) %}{% assign tick = t | times: 2 | plus: 86 %}<span class="grid-y" style="--y: {{ tick }}"></span><span class="tick-y" style="--y: {{ tick }}">{{ tick }}%</span>{% endfor %}
+          {% for t in (0..4) %}{% assign tick = t | times: 2 | plus: 2016 %}<span class="tick-x" style="--x: {{ tick }}">{{ tick }}</span>{% endfor %}
+          {% for m in page.ic13 %}<i class="dot{% if m.ours %} ours{% endif %}" style="--x: {{ m.year }}; --y: {{ m.score }}" data-tip="{{ m.name }}|{{ m.score }}% in {{ m.year }}"></i>{% if m.label %}<b class="name {{ m.label }}{% if m.ours %} ours{% endif %}" style="--x: {{ m.year }}; --y: {{ m.score }}">{{ m.name }} {{ m.score }}</b>{% endif %}{% endfor %}
+        </div>
+        <figcaption>Word accuracy on IC13 by year of the method. Table 1 of the paper.</figcaption>
+      </figure>
+      <div class="prose">
+        <h3>IC13: 97.3%, against 97.0% for TrOCR-Large</h3>
+        <p>The paper compares DOTA with 19 published results on IC13, a benchmark of clear, mostly straight scene text. The best of them is TrOCR-Large, a pre-trained Transformer.</p>
+        <p>Adding the CRF lifts DOTA from 96.9% to 97.3%.</p>
+      </div>
+    </div>
+
+    <div class="duo result">
+      <div class="prose">
+        <h3>First of 12 configurations on the other five</h3>
+        <p>Each grey dot is another configuration: <span class="whole">ResNet-50</span> or ResNeXt, with or without attention, deformable layers, a Vision Transformer and adaptive dropout. The complete model comes first on every benchmark, level with the version without CRF on SVT and CUTE80.</p>
+        <p>IC15 and CUTE80 stay hard. They are full of blurred, tilted and curved words, and DOTA still misses about four in ten on IC15 and one in three on CUTE80.</p>
+      </div>
+      <figure>
+        <div class="strips" role="img" aria-label="Word accuracy of DOTA on five benchmarks: IC15 58.26%, SVT 88.10%, IIIT5K 74.13%, SVTP 82.17%, CUTE80 66.67%. In each, the other configurations score lower or the same.">
+          {% for set in page.sets %}{% assign k = forloop.index0 %}
+          <div class="strip"><b>{{ set }}</b>
+            <div class="plot" style="--x0: 40; --x1: 92; --y0: 0; --y1: 2; --h: 34px"><span class="grid-y" style="--y: 1"></span>{% for m in page.backbones %}{% unless m.name == "DOTA without CRF" %}<i class="dot{% if m.ours %} ours{% endif %}" style="--x: {{ m.scores[k] }}; --y: 1" data-tip="{{ m.name }}|{{ m.scores[k] }}% on {{ set }}"></i>{% endunless %}{% endfor %}</div>
+            {% assign best = page.backbones | last %}<em>{{ best.scores[k] }}%</em></div>
+          {% endfor %}
+          <div class="strip axis" aria-hidden="true"><b></b><div class="plot" style="--x0: 40; --x1: 92; --h: 24px">{% for t in (4..9) %}{% assign tick = t | times: 10 %}{% assign odd = t | modulo: 2 %}<span class="tick-x{% if odd == 1 %} odd{% endif %}" style="--x: {{ tick }}">{{ tick }}%</span>{% endfor %}</div><em></em></div>
+        </div>
+        <figcaption>Word accuracy of DOTA (blue) and ten other configurations (grey). DOTA without CRF is only in the table, because its dots would sit behind the blue ones. Table 2 of the paper.</figcaption>
+      </figure>
+    </div>
+
+    <details class="twin">
+      <summary>All results as tables</summary>
+      <div class="duo even">
+        <div class="scroll"><table>
+          <caption>Word accuracy on IC13, in %</caption>
+          <thead><tr><th scope="col">Method</th><th scope="col">Year</th><th scope="col">IC13</th></tr></thead>
+          <tbody>{% for m in page.ic13 %}<tr{% if m.ours %} class="ours"{% endif %}><th scope="row">{{ m.name }}</th><td>{{ m.year }}</td><td>{{ m.score }}</td></tr>{% endfor %}</tbody>
+        </table></div>
+        <div class="scroll"><table>
+          <caption>Word accuracy by configuration, in %. The paper lists RES50-ViT and RES50-ATT twice, with different results.</caption>
+          <thead><tr><th scope="col">Configuration</th>{% for set in page.sets %}<th scope="col">{{ set }}</th>{% endfor %}</tr></thead>
+          <tbody>{% for m in page.backbones %}<tr{% if m.ours %} class="ours"{% endif %}><th scope="row">{{ m.name }}</th>{% for s in m.scores %}<td>{{ s }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+        </table></div>
+      </div>
+    </details>
+  </div>
+</section>

@@ -1,0 +1,152 @@
+---
+layout: paper
+paper: lens
+order: 6
+permalink: /LensInspection/
+redirect_from: /Lens/
+short: Lens inspection
+title: "Lens quality inspection: finding bad lenses with polarized light"
+description: >-
+  Stress inside a lens is invisible until polarized light turns it into colour. The paper builds a
+  prototype machine that photographs lenses this way and a model that sorts them into OK and NG, with
+  97.75% accuracy. MSIE 2020, by Suriya Natsupakpong and Naphat Nithisopa.
+tagline: Finding bad lenses with polarized light
+theme_color: "#08080a"
+scheme: dark
+og_image: /assets/img/papers/lens/og.png
+sheet: { color: "linear-gradient(#08080a 0 86%, #0000 0), linear-gradient(90deg, #000, #333c49 4%, #657288 8%, #8e9fb9 12%, #b1c3da 16%, #ccdcec 20%, #e0ebed 24%, #ecefde 28%, #efe7be 32%, #ebd590 36%, #ddb753 40%, #c88e02 44%, #aa5a3c 48%, #830d7d 52%, #5100b0 56%, #0050d4 60%, #0087e9 64%, #1ab2ee 68%, #65d2e2 72%, #96e6c8 76%, #bdf0a0 80%, #daed6c 84%, #efde36 88%, #f9c53a 92%, #f9a070 96%, #ee72a1)", ink: "#f4f5f5" }
+sections:
+  - { id: light, label: Light }
+  - { id: machine, label: Steps }
+  - { id: result, label: Result }
+more_links:
+  - { label: Code, url: "https://github.com/pection/Lenquality-MachineLearning" }
+cited:
+  date: 2020/04/07
+  conference: 2nd International Conference on Management Science and Industrial Engineering (MSIE 2020)
+  pages: 184-188
+  doi: 10.1145/3396743.3396778
+reference: >-
+  Suriya Natsupakpong and Naphat Nithisopa. 2020. Lens Quality Inspection using Image Processing and
+  Machine Learning. In 2020 2nd International Conference on Management Science and Industrial
+  Engineering (MSIE 2020), April 2020, Osaka, Japan. ACM, New York, NY, USA, 184–188.
+bibtex: |
+  @inproceedings{natsupakpong2020lens,
+    title     = {Lens Quality Inspection using Image Processing and Machine Learning},
+    author    = {Natsupakpong, Suriya and Nithisopa, Naphat},
+    booktitle = {2020 2nd International Conference on Management Science and
+                 Industrial Engineering (MSIE 2020)},
+    pages     = {184--188},
+    publisher = {Association for Computing Machinery},
+    address   = {New York, NY, USA},
+    year      = {2020},
+    doi       = {10.1145/3396743.3396778}
+  }
+credits: The lenses are simulated in your browser. Set in Atkinson Hyperlegible Next, a typeface made for people with low vision.
+
+kinds:
+  - { id: good, name: Good lens, say: "Even stress draws a clean, dark cross, with rings of colour around it." }
+  - { id: circle, name: "NG, a circle", say: "A circle in the pattern: this lens is not good. Drag the circle, or move it with the arrow keys." }
+  - { id: line, name: "NG, a line", say: "A line in the pattern: this lens is not good. Drag the line, or move it with the arrow keys." }
+
+# What the light goes through on its way to the camera.
+route:
+  - { name: Lamp, say: "White light. It swings in every direction.", art: '<path d="M50 14v72M14 50h72M24.5 24.5l51 51M75.5 24.5l-51 51"/>' }
+  - { name: First filter, say: "Lets only one direction through.", art: '<circle cx="50" cy="50" r="40"/><path class="thin" d="M26 18v64M34 13.5v73M42 11v78M50 10v80M58 11v78M66 13.5v73M74 18v64"/>' }
+  - { name: Lens, say: "Where the lens is under stress, it splits the light in two, and one half falls behind.", art: '<circle cx="50" cy="50" r="40"/><ellipse cx="50" cy="50" rx="13" ry="31" transform="rotate(38 50 50)"/>' }
+  - { name: Second filter, say: "Turned by 90 degrees. It stops all the light that the lens left unchanged.", art: '<circle cx="50" cy="50" r="40"/><path class="thin" d="M18 26h64M13.5 34h73M11 42h78M10 50h80M11 58h78M13.5 66h73M18 74h64"/>' }
+  - { name: Camera, say: "Sees only the stress, drawn in colour.", art: '<rect x="12" y="28" width="76" height="52" rx="9"/><path d="M36 28l6-11h16l6 11"/><circle cx="50" cy="54" r="16"/>' }
+---
+{%- assign img = "/assets/img/papers/lens/" | relative_url -%}
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1><span>Lens</span> <span>quality</span> <span>inspection</span></h1>
+      <p class="lead">Stress inside a lens is invisible, until polarized light turns it into colour. Then a good lens shows a clean dark cross, and a bad one gives itself away.</p>
+      {% include paper/links.html %}
+    </div>
+    <div class="scope">
+      <div class="glass" id="glass"><img src="{{ img }}good.webp" width="800" height="800" alt="A round lens between two crossed filters: a dark cross, and rings of gray, yellow, violet, blue and green toward the rim."><canvas class="live" id="lens" tabindex="0" role="application" aria-label="Lens between two filters. The arrow keys move the defect."></canvas></div>
+      <fieldset class="pick live" id="kind"><legend>Lens</legend>
+        {% for k in page.kinds %}<label><input type="radio" name="kind" value="{{ k.id }}" autocomplete="off"{% if forloop.first %} checked{% endif %} data-say="{{ k.say }}"><span>{{ k.name }}</span></label>{% endfor %}
+      </fieldset>
+      <p class="says" id="says" aria-live="polite">{{ page.kinds[0].say }}</p>
+      <div class="slide live"><label for="angle">Angle between the filters</label><input id="angle" type="range" min="0" max="90" step="1" value="90" autocomplete="off"><output for="angle">90°</output></div>
+    </div>
+  </div>
+</section>
+
+<section class="section field bright about">
+  <div class="wrap duo">
+    <div>
+      {% include paper/title.html %}
+      {% include paper/authors.html %}
+      <p class="venue">MSIE 2020, Osaka, Japan, April 2020. ACM, pages 184–188.</p>
+    </div>
+    <div class="prose">
+      <p class="lead">A skilled operator looks at every lens in polarized light and decides by eye: OK or NG, “not good”.</p>
+      <p>The paper hands that decision to a computer. It simulates and builds a prototype machine that photographs every lens in the same way, and trains a model to sort them.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section field dark" id="light">
+  <div class="wrap">
+    <h2>How light shows stress</h2>
+    <ol class="path">
+      {% for p in page.route %}<li><svg viewBox="0 0 100 100" aria-hidden="true">{{ p.art }}</svg><div><h3>{{ p.name }}</h3><p>{{ p.say }}</p></div></li>
+      {% endfor %}
+    </ol>
+    <div class="duo flip read">
+      <div class="glass" id="glass2"><img src="{{ img }}good.webp" width="800" height="800" alt="The same good lens" loading="lazy"><canvas class="live" id="probe" aria-hidden="true"></canvas></div>
+      <div class="prose">
+        <h3>The colour is a ruler</h3>
+        <p>The more stress, the further one half of the light falls behind the other. As it does, the colour always runs through the same order. <span class="live">Point at the lens, or move the marker below.</span></p>
+        <h3>The cross shows the direction</h3>
+        <p>The lens stays dark where its stress lies in line with the filters. Turn both filters together: the cross turns with them, and the rings stay where they are.</p>
+        <div class="slide live"><label for="turn">Turn both</label><input id="turn" type="range" min="0" max="90" step="1" value="0" autocomplete="off"><output for="turn">0°</output></div>
+      </div>
+    </div>
+    <figure class="ruler">
+      <div class="strip" id="strip" role="img" aria-label="The order of colours as the light falls behind, from 0 to 1,000 nanometres: black, gray, white, yellow, orange, red, violet, blue, green, yellow-green."></div>
+      <div class="read-off live" id="mark" style="--x: 230"><input type="range" id="behind" min="0" max="1000" step="10" value="230" autocomplete="off" aria-label="How far one half of the light is behind, in nanometres"><output for="behind">230 nm</output></div>
+      <div class="scale" aria-hidden="true">{% for i in (0..4) %}{% assign nm = i | times: 250 %}<span style="--x: {{ nm }}">{% if nm == 1000 %}1,000{% else %}{{ nm }}{% endif %}</span>{% endfor %}</div>
+      <figcaption>How far one half of the light is behind the other, in nanometres. The rim of this lens reaches 920.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section field bright" id="machine">
+  <div class="wrap">
+    <div class="duo">
+      <h2>From photo to decision</h2>
+      <p class="lead">Four steps, from the second author’s public code. <span class="live">Send a lens through.</span></p>
+    </div>
+    <fieldset class="pick live" id="send"><legend>Lens to send through</legend>
+      {% for k in page.kinds %}<label><input type="radio" name="send" value="{{ k.id }}" autocomplete="off"{% if k.id == "circle" %} checked{% endif %}><span>{{ k.name }}</span></label>{% endfor %}
+    </fieldset>
+    <ol class="recipe">
+      <li><div class="shot"><canvas class="live" id="raw" aria-hidden="true"></canvas></div><h3>Find the lens</h3><p>A Hough transform finds the circle in the photo. Everything outside it is cut away.</p></li>
+      <li><div class="shot"><canvas class="live dots" id="tiny" width="28" height="28" aria-hidden="true"></canvas></div><h3>Shrink it</h3><p>The picture goes down to 28 × 28 pixels, in colour. This is all the network gets to see.</p></li>
+      <li><div class="shot"><canvas class="live dots" id="vary" width="88" height="88" aria-hidden="true"></canvas><button class="btn live" type="button" id="again">Again</button></div><h3>Vary it</h3><p>In training, every picture is also turned by up to 45°, shifted, sheared, zoomed and mirrored. The network never sees quite the same lens twice.</p></li>
+      <li><div class="shot net"><svg viewBox="0 0 270 281" aria-hidden="true"><path class="top" d="M135 6.0l88.0 32.0l-88.0 32.0l-88.0 -32.0z"/><path class="left" d="M47.0 38.0l88.0 32.0v5.0l-88.0 -32.0z"/><path class="right" d="M223.0 38.0l-88.0 32.0v5.0l88.0 -32.0z"/><image id="seen" class="dots" width="1" height="1" preserveAspectRatio="none" transform="matrix(88 32 -88 32 135 6)"/><path class="top" d="M135 83.0l44.0 16.0l-44.0 16.0l-44.0 -16.0z"/><path class="left" d="M91.0 99.0l44.0 16.0v10.0l-44.0 -16.0z"/><path class="right" d="M179.0 99.0l-44.0 16.0v10.0l44.0 -16.0z"/><path class="top" d="M135 133.0l22.0 8.0l-22.0 8.0l-22.0 -8.0z"/><path class="left" d="M113.0 141.0l22.0 8.0v20.0l-22.0 -8.0z"/><path class="right" d="M157.0 141.0l-22.0 8.0v20.0l22.0 -8.0z"/><path class="top" d="M135 177.0l9.4 3.4l-9.4 3.4l-9.4 -3.4z"/><path class="left" d="M125.6 180.4l9.4 3.4v34.0l-9.4 -3.4z"/><path class="right" d="M144.4 180.4l-9.4 3.4v34.0l9.4 -3.4z"/><path class="top" d="M63 226.9h144v6h-144z"/><path class="wire" d="M135 232.9L93 247.9M135 232.9L177 247.9"/><circle class="ok" cx="93" cy="260.9" r="13"/><circle class="ng" cx="177" cy="260.9" r="13"/><text class="end" x="73" y="266.9">OK</text><text class="big" x="197" y="266.9">NG</text><text x="188" y="77.0">28 × 28 × 3</text><text x="188" y="112.0">14 × 14 × 32</text><text x="188" y="163.0">7 × 7 × 64</text><text x="188" y="204.9">3 × 3 × 128</text><text x="216" y="234.9">500</text></svg></div><h3>Decide</h3><p>Three layers of 32, 64 and 128 filters, then one of 500 units and two outputs: OK or NG. That is 836,126 weights in all.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section field dark" id="result">
+  <div class="wrap">
+    <div class="duo verdict">
+      <h2><strong>97.75%</strong> sorted right</h2>
+      <p class="lead">With image preprocessing and data augmentation, the trained model reaches 97.75% accuracy in the test. That is 391 of every 400 lenses.</p>
+    </div>
+    <figure class="tray live">
+      <canvas id="tray" role="img" aria-label="400 small lenses. Nine of them have a white ring: the share that is sorted wrong."></canvas>
+      <figcaption>The rate as a tray of 400 lenses, with the nine that are sorted wrong in a ring. The lenses, and the mix of good and bad, are simulated.</figcaption>
+    </figure>
+    <div class="basis">
+      <h3>What this page is based on</h3>
+      <p>The full text of the paper is only open to subscribers. This page uses its abstract, and the <a href="https://github.com/pection/Lenquality-MachineLearning" rel="noopener">public code</a> for the four steps, which may differ from the paper in its details. The lenses are drawn from the optics of two filters. None of the pictures come from the machine.</p>
+    </div>
+  </div>
+</section>

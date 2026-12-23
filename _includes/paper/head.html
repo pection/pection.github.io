@@ -1,0 +1,63 @@
+{% assign url = page.url | absolute_url %}
+{% assign image = page.og_image | default: site.data.profile.og_image | absolute_url %}
+{% assign version = site.time | date: "%s" %}
+{% assign doi = "" %}{% assign arxiv = "" %}
+{% for l in pub.links %}{% if l.url contains "arxiv.org/abs/" %}{% assign arxiv = l.url %}{% endif %}{% endfor %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="author" content="{{ pub.authors | join: ', ' }}">
+<link rel="canonical" href="{{ url }}">
+<meta name="color-scheme" content="{{ page.scheme | default: 'light' }}">
+<meta name="theme-color" content="{{ page.theme_color }}">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.data.profile.name }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ url }}">
+<meta property="og:image" content="{{ image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title | escape }}">
+<meta name="twitter:description" content="{{ page.description | escape }}">
+<meta name="twitter:image" content="{{ image }}">
+
+{% comment %} For Google Scholar and reference managers. {% endcomment %}
+<meta name="citation_title" content="{{ pub.title | escape }}">
+{% for a in pub.authors %}<meta name="citation_author" content="{{ a }}">
+{% endfor %}<meta name="citation_publication_date" content="{{ page.cited.date }}">
+{% if page.cited.conference %}<meta name="citation_conference_title" content="{{ page.cited.conference | escape }}">
+{% endif %}{% if page.cited.pages %}{% assign pp = page.cited.pages | split: "-" %}<meta name="citation_firstpage" content="{{ pp[0] }}">
+<meta name="citation_lastpage" content="{{ pp[1] }}">
+{% endif %}{% if page.cited.doi %}<meta name="citation_doi" content="{{ page.cited.doi }}">
+{% endif %}{% if arxiv != "" %}<meta name="citation_arxiv_id" content="{{ arxiv | split: '/abs/' | last }}">{% endif %}
+
+<link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png" sizes="192x192">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+{% if page.font %}<link rel="preload" href="{{ page.font | prepend: '/assets/fonts/' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{% endif %}<link rel="preload" href="{{ '/assets/fonts/atkinson-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/paper.css' | relative_url }}?v={{ version }}">
+<link rel="stylesheet" href="{{ page.paper | prepend: '/assets/css/papers/' | append: '.css' | relative_url }}?v={{ version }}">
+<script>document.documentElement.classList.add('js');</script>
+<script type="importmap">{ "imports": { "paper": "{{ '/assets/js/paper.js' | relative_url }}?v={{ version }}"{% for m in page.modules %}, "{{ m }}": "{{ m | prepend: '/assets/js/papers/' | append: '.js' | relative_url }}?v={{ version }}"{% endfor %} } }</script>
+<script type="module" src="{{ page.paper | prepend: '/assets/js/papers/' | append: '.js' | relative_url }}?v={{ version }}"></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "headline": {{ pub.title | jsonify }},
+  "name": {{ page.short | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "datePublished": {{ page.cited.date | replace: "/", "-" | jsonify }},
+  "author": [{% for a in pub.authors %}{ "@type": "Person", "name": {{ a | jsonify }}{% if a == site.data.profile.name %}, "url": {{ "/" | absolute_url | jsonify }}{% endif %} }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+  "isPartOf": { "@type": "PublicationIssue", "name": {{ page.cited.conference | default: pub.venue | jsonify }} },
+  "url": {{ url | jsonify }},
+  "image": {{ image | jsonify }},
+  "sameAs": {{ pub.links | map: "url" | jsonify }}
+}
+</script>

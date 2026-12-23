@@ -1,0 +1,313 @@
+---
+layout: paper
+paper: caref
+order: 1
+permalink: /CAREF/
+short: CAREF
+title: "CAREF: language models that explain their answers better"
+description: >-
+  CAREF adds one term to the training loss, so a language model gives better reasons along with its
+  answers, without rationale labels. Best average accuracy (89.04) and explanation score (81.00) of the
+  methods compared, with 6.43% of the weights trained. By Naphat Nithisopa and Teerapong Panboonyuen.
+tagline: Language models that explain their answers better
+theme_color: "#eef2f8"
+font: literata-latin.woff2
+og_image: /assets/img/papers/caref/og.png
+sheet: { color: "#ff9fd0", ink: "#121b3c" }
+sections:
+  - { id: questions, label: Questions }
+  - { id: loss, label: The loss }
+  - { id: results, label: Results }
+more_links:
+  - { label: Code, url: "https://github.com/kaopanboonyuen/CAREF" }
+cited:
+  date: 2026/05/27
+reference: >-
+  Naphat Nithisopa and Teerapong Panboonyuen. 2026. CAREF: Calibration-Aware Regularization for
+  Explanation Faithfulness Without Rationale Supervision. arXiv:2605.27835.
+bibtex: |
+  @misc{nithisopa2026caref,
+    title         = {{CAREF}: Calibration-Aware Regularization for Explanation Faithfulness
+                     Without Rationale Supervision},
+    author        = {Nithisopa, Naphat and Panboonyuen, Teerapong},
+    year          = {2026},
+    eprint        = {2605.27835},
+    archivePrefix = {arXiv},
+    url           = {https://arxiv.org/abs/2605.27835}
+  }
+credits: Questions and model answers are from the paper, under CC BY-NC-SA 4.0. Set in Literata and Atkinson Hyperlegible Next.
+
+# One example per benchmark, from the appendix of the paper. "caref" is what CAREF-AQ wrote, "person" the human explanation in the dataset.
+questions:
+  - set: COS-E
+    about: Everyday common sense
+    ask: When you feel too much heat in your home you can turn on what?
+    options: [coldness, coolness, air conditioning]
+    answer: 2
+    caref: When you feel too much heat in your home you can turn on air conditioning.
+    person: AC is a device that does air conditioning in a room to cause coolness. One can turn on an AC when there is too much heat.
+  - set: ECQA
+    about: Common sense, with longer reasons
+    ask: What event might cause someone to get rid of their car?
+    options: [roll over, move quickly, cost money, home, crash]
+    answer: 4
+    caref: car crashes are very dangerous. car crashes can cause someone to get rid of their car.
+    person: A car crash damages the car. Once crashed, a car cannot be used. A car crash is an event.
+  - set: ComVE
+    about: Which sentence makes no sense?
+    ask: Pick the sentence that makes no sense.
+    options: [A rabbit typically weighs 200 pounds., Rabbits are small animals with big ears and fluffy white tails.]
+    answer: 0
+    caref: rabbits are small animals and weigh less than 200 pounds.
+    person: A rabbit typically weighs no more than four or five pounds.
+  - set: e-SNLI
+    about: Does the second sentence follow from the first?
+    ask: "“2 woman walking down the street next to graffiti.” “The 2 woman are running.”"
+    options: [it follows, it may be true, it contradicts]
+    answer: 2
+    caref: walking is not running
+    person: "Are the two women walking or running? You can't be running, if you are walking. Walking is different from running."
+
+# People's ratings of CAREF's explanations: mean and standard deviation, 30 rated answers per benchmark.
+ratings:
+  - { set: ECQA, mean: 0.69, sd: 0.27, from: 0.42, to: 0.96 }
+  - { set: e-SNLI, mean: 0.58, sd: "0.30", from: 0.28, to: 0.88 }
+  - { set: ComVE, mean: 0.53, sd: 0.41, from: 0.12, to: 0.94 }
+  - { set: COS-E, mean: 0.47, sd: 0.32, from: 0.15, to: 0.79 }
+
+# Table 1 of the paper, 60 random splits. Order of the numbers: COS-E, ECQA, ComVE, e-SNLI, average.
+# "at" is log10 of the share of weights trained, the place on the axis.
+sets: [COS-E, ECQA, ComVE, e-SNLI, Average]
+models:
+  - { name: "CAREF-AQ", share: "6.43", at: 0.8082, acc: ["84.59", "88.93", "94.16", "88.48", "89.04"], acc_sd: ["1.54", "2.13", "0.85", "1.97"], nbert: ["74.42", "80.31", "87.29", "81.97", "81.00"], nbert_sd: ["1.37", "1.93", "0.82", "1.80"], ours: true, caref: true }
+  - { name: "CAREF-LAQ", share: "6.44", at: 0.8089, acc: ["84.73", "88.93", "94.23", "88.07", "88.99"], acc_sd: ["1.61", "1.67", "0.84", "1.42"], nbert: ["74.57", "79.96", "86.57", "80.96", "80.52"], nbert_sd: ["1.42", "1.68", "1.00", "1.37"], caref: true }
+  - { name: "CAREF-AQKV", share: "19.28", at: 1.2851, acc: ["84.30", "88.51", "94.37", "88.26", "88.86"], acc_sd: ["1.35", "1.73", "0.74", "2.00"], nbert: ["73.43", "79.29", "86.73", "81.80", "80.31"], nbert_sd: ["1.35", "1.62", "0.87", "1.84"], caref: true }
+  - { name: "CAREF-DEC", share: "52.23", at: 1.7179, acc: ["81.56", "85.76", "94.73", "74.73", "84.19"], acc_sd: ["1.71", "2.72", "0.96", "4.78"], nbert: ["71.53", "77.40", "87.54", "67.89", "76.09"], nbert_sd: ["1.45", "2.51", "0.92", "4.39"], caref: true }
+  - { name: "CAREF-BASE", share: "100", at: 2.0, acc: ["85.19", "86.29", "94.76", "88.32", "88.64"], acc_sd: ["0.68", "2.32", "0.68", "1.22"], nbert: ["74.00", "77.51", "86.60", "79.76", "79.47"], nbert_sd: ["0.66", "2.11", "0.62", "1.20"], caref: true }
+  - { name: "AQ without CAREF", share: "6.43", at: 0.8082, acc: ["84.52", "90.28", "93.90", "87.05", "88.94"], acc_sd: ["1.41", "1.55", "0.94", "2.40"], nbert: ["73.43", "80.87", "85.82", "79.79", "79.98"], nbert_sd: ["1.21", "1.43", "0.80", "2.26"] }
+  - { name: "BASE without CAREF", share: "100", at: 2.0, acc: ["84.20", "89.41", "93.86", "86.23", "88.43"], acc_sd: ["1.55", "1.76", "1.13", "2.82"], nbert: ["73.04", "80.16", "85.71", "78.05", "79.24"], nbert_sd: ["1.37", "1.58", "1.00", "2.63"] }
+  - { name: "LoRA, rank 4", share: "0.58", at: -0.2366, acc: ["84.56", "91.83", "94.60", "84.69", "88.92"], acc_sd: ["1.46", "1.44", "0.94", "3.13"], nbert: ["74.50", "82.94", "87.78", "78.43", "80.91"], nbert_sd: ["1.29", "1.32", "0.86", "2.96"] }
+  - { name: "LoRA, rank 128", share: "15.74", at: 1.197, acc: ["84.58", "91.77", "94.57", "83.37", "88.57"], acc_sd: ["1.29", "1.35", "0.98", "3.33"], nbert: ["74.52", "82.89", "87.73", "77.17", "80.58"], nbert_sd: ["1.15", "1.23", "0.89", "3.13"] }
+  - { name: "AdaLoRA", share: "4.46", at: 0.6493, acc: ["43.32", "15.16", "35.32", "0.56", "23.59"], acc_sd: ["2.27", "3.02", "6.58", "0.42"], nbert: ["35.48", "12.33", "30.74", "0.47", "19.75"], nbert_sd: ["1.87", "2.47", "5.78", "0.35"] }
+---
+<section class="hero">
+  <div class="wrap duo">
+    <div class="intro">
+      <h1>CAREF</h1>
+      <p class="lead">A right answer is worth more with a reason. CAREF adds one term to the training loss, so a language model explains itself better, without any rationale labels.</p>
+      {% include paper/links.html %}
+    </div>
+    <div class="exam">
+      <div class="sheet" id="sheet">
+        <p class="question">Where is a good place to store a ladder?</p>
+        <ul class="options">
+          <li class="right"><i>A</i> garage <svg viewBox="0 0 48 40" aria-hidden="true"><path pathLength="1" d="M4 22C9 25 13 30 16 36C21 21 31 9 45 3"/></svg></li>
+          <li><i>B</i> apple orchard</li>
+          <li><i>C</i> roof</li>
+          <li class="wrong"><i>D</i> backyard <svg viewBox="0 0 48 40" aria-hidden="true"><path pathLength="1" d="M8 5C18 15 29 26 40 36"/><path pathLength="1" d="M41 4C30 14 18 26 7 36"/></svg></li>
+          <li><i>E</i> hardware store</li>
+        </ul>
+        <p class="task">Explain your answer.</p>
+        <div class="replies">
+          <div class="reply without"><h2 class="who">Without CAREF: backyard</h2><p>None</p></div>
+          <div class="reply with"><h2 class="who">With CAREF: garage</h2><p>{% assign words = "Ladders are generally |stored in a garage.| Garage is |a place where one can store things.|" | split: "|" %}{% assign n = 0 %}{% for part in words %}{% assign odd = forloop.index | modulo: 2 %}{% if odd == 0 %}<mark style="--n: {{ forloop.index0 }}">{% endif %}{% assign list = part | split: " " %}{% for w in list %}{% assign n = n | plus: 1 %}<span style="--i: {{ n }}">{{ w }}</span>{% unless forloop.last %}{{ " " }}{% endunless %}{% endfor %}{% if odd == 0 %}</mark>{% endif %} {% endfor %}</p></div>
+        </div>
+      </div>
+      <fieldset class="pick live" id="who"><legend>Which model answers</legend>
+        <label><input type="radio" name="who" value="" autocomplete="off" checked><span>Without CAREF</span></label><label><input type="radio" name="who" value="with" autocomplete="off"><span>With CAREF</span></label>
+      </fieldset>
+      <p class="note">Question and answers from Figure 3 of the paper.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section about">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        {% include paper/title.html %}
+        {% include paper/authors.html %}
+        <p class="venue">arXiv preprint 2605.27835, May 2026.</p>
+        <p class="venue">Teerapong Panboonyuen, the corresponding author, conceived and led the work.</p>
+      </div>
+      <p class="lead">Models can be right by luck, or sure of themselves for no reason. The idea here: an explanation holds up better when the prediction rests on a few stable words, not on a vague spread or blind confidence.</p>
+    </div>
+    <ul class="facts">
+      <li><strong>89.04</strong> <span>average accuracy on four benchmarks, the best of the methods the paper compares</span></li>
+      <li><strong>81.00</strong> <span>average explanation score (nBERT), also the best. It measures closeness in meaning to a human explanation</span></li>
+      <li><strong>6.43%</strong> <span>of the weights are trained, only the query part of attention</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <div class="duo">
+      <h2>Four kinds of questions</h2>
+      <p class="lead">Each benchmark asks for an answer and a reason. Here is one question from each, with the reason CAREF wrote and the reason a person wrote.</p>
+    </div>
+    <div class="sheet paper">
+      {% for q in page.questions %}
+      <article>
+        <div>
+          <h3>{{ q.set }}</h3>
+          <p class="kind">{{ q.about }}</p>
+        </div>
+        <div>
+          <p class="question">{{ q.ask }}</p>
+          <ul class="options{% if q.set == 'ComVE' %} long{% endif %}">{% for o in q.options %}<li{% if forloop.index0 == q.answer %} class="right"{% endif %}><i>{{ "A,B,C,D,E" | split: "," | slice: forloop.index0, 1 }}</i> {{ o }}{% if forloop.index0 == q.answer %}<span class="sr"> (right answer)</span>{% endif %}</li>{% endfor %}</ul>
+          <dl>
+            <div class="ours"><dt>CAREF</dt><dd><mark>{{ q.caref }}</mark></dd></div>
+            <div><dt>A person</dt><dd>{{ q.person }}</dd></div>
+          </dl>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+    <p class="note">From the appendix of the paper, quoted as the model wrote them.</p>
+  </div>
+</section>
+
+<section class="section field pink" id="loss">
+  <div class="wrap">
+    <div class="duo">
+      <h2>One more term in the loss</h2>
+      <p class="lead">Normal training only checks the answer. It does not see how the model spreads its probability over all the other words it could have written. CAREF does.</p>
+    </div>
+    <div class="math big" style="--ems: 15.9"><math display="block" aria-label="L CAREF equals L C E plus lambda K L times L K L plus lambda S C E D times L S C E D"><msub><mi>L</mi><mtext>CAREF</mtext></msub><mo>=</mo><msub><mi>L</mi><mtext>CE</mtext></msub><mo>+</mo><msub><mi>λ</mi><mtext>KL</mtext></msub><msub><mi>L</mi><mtext>KL</mtext></msub><mrow class="new"><mo>+</mo><msub><mi>λ</mi><mtext>SCED</mtext></msub><msub><mi>L</mi><mtext>SCED</mtext></msub></mrow></math></div>
+    <dl class="terms">
+      <div><dt>CE</dt><dd>The usual loss. It rewards the right answer.</dd></div>
+      <div><dt>KL</dt><dd>Holds back overconfidence. It grows as the model puts everything on one word.</dd></div>
+      <div class="new"><dt>SCED</dt><dd>The new term. It goes word by word, and lets go where the model is already sure.</dd></div>
+    </dl>
+    <div class="sheet lab">
+      <div class="math" style="--ems: 14.8"><math display="block" aria-label="L S C E D equals the sum over t and v of the absolute value of P log P over U, to the power alpha, times one minus P, to the power beta"><msub><mi>L</mi><mtext>SCED</mtext></msub><mo>=</mo><munder><mo>∑</mo><mrow><mi>t</mi><mo>,</mo><mi>v</mi></mrow></munder><msup><mrow><mo>|</mo><msub><mi>P</mi><mrow><mi>t</mi><mi>v</mi></mrow></msub><mspace width=".12em"/><mi>log</mi><mfrac><msub><mi>P</mi><mrow><mi>t</mi><mi>v</mi></mrow></msub><mi>U</mi></mfrac><mo>|</mo></mrow><mi>α</mi></msup><msup><mrow><mo>(</mo><mn>1</mn><mo>−</mo><msub><mi>P</mi><mrow><mi>t</mi><mi>v</mi></mrow></msub><mo>)</mo></mrow><mi>β</mi></msup></math></div>
+      <div class="bench">
+        <div class="knobs">
+          <h3>How sure is the model?</h3>
+          <div class="slide live"><label for="sure">Sure</label><input id="sure" type="range" min="20" max="100" step="1" value="70" autocomplete="off"><output for="sure">70%</output></div>
+          <ul class="bars" id="spread" aria-label="Probability of each answer">
+            <li class="ours" style="--v: 70"><b>garage</b><span class="bar"><i></i><em>70%</em></span></li>
+            <li style="--v: 7.5"><b>apple orchard</b><span class="bar"><i></i><em>7.5%</em></span></li>
+            <li style="--v: 7.5"><b>roof</b><span class="bar"><i></i><em>7.5%</em></span></li>
+            <li style="--v: 7.5"><b>backyard</b><span class="bar"><i></i><em>7.5%</em></span></li>
+            <li style="--v: 7.5"><b>hardware store</b><span class="bar"><i></i><em>7.5%</em></span></li>
+          </ul>
+          <div class="slide live"><label for="alpha"><math><mi>α</mi></math></label><input id="alpha" type="range" min="1" max="3" step=".1" value="2" autocomplete="off" aria-label="Alpha"><output for="alpha">2.0</output></div>
+          <div class="slide live"><label for="beta"><math><mi>β</mi></math></label><input id="beta" type="range" min="0" max="2" step=".1" value="1" autocomplete="off" aria-label="Beta"><output for="beta">1.0</output></div>
+        </div>
+        <figure>
+          <div class="plot curves" id="curves" style="--x0: 20; --x1: 100; --y0: 0; --y1: 1.7; --h: 360px" role="img" aria-label="Penalty against how sure the model is. KL rises steadily from 0 when all five answers are equal to 1.61 when the model is certain. SCED rises to 0.27 at about 80% and falls back to 0 when the model is certain.">
+            {% assign ticks = "0,0.5,1.0,1.5" | split: "," %}{% for t in ticks %}<span class="grid-y" style="--y: {{ t }}"></span><span class="tick-y" style="--y: {{ t }}">{{ t }}</span>{% endfor %}
+            {% for t in (1..5) %}{% assign x = t | times: 20 %}<span class="tick-x" style="--x: {{ x }}">{{ x }}%</span>{% endfor %}
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="kl" d="M0.0,100.0 1.7,100.0 3.3,99.9 5.0,99.7 6.7,99.5 8.3,99.2 10.0,98.9 11.7,98.5 13.3,98.1 15.0,97.7 16.7,97.1 18.3,96.6 20.0,96.0 21.7,95.3 23.3,94.6 25.0,93.8 26.7,93.1 28.3,92.2 30.0,91.3 31.7,90.4 33.3,89.5 35.0,88.5 36.7,87.4 38.3,86.3 40.0,85.2 41.7,84.0 43.3,82.8 45.0,81.6 46.7,80.3 48.3,78.9 50.0,77.5 51.7,76.1 53.3,74.6 55.0,73.1 56.7,71.6 58.3,70.0 60.0,68.3 61.7,66.6 63.3,64.8 65.0,63.0 66.7,61.2 68.3,59.3 70.0,57.3 71.7,55.3 73.3,53.2 75.0,51.1 76.7,48.9 78.3,46.6 80.0,44.2 81.7,41.8 83.3,39.3 85.0,36.7 86.7,34.0 88.3,31.2 90.0,28.2 91.7,25.2 93.3,21.9 95.0,18.5 96.7,14.7 98.3,10.6 100.0,5.3"/><path class="sced" id="sced" d="M0.0,100.0 1.7,100.0 3.3,100.0 5.0,99.9 6.7,99.8 8.3,99.7 10.0,99.6 11.7,99.4 13.3,99.2 15.0,98.9 16.7,98.7 18.3,98.4 20.0,98.1 21.7,97.7 23.3,97.3 25.0,96.9 26.7,96.5 28.3,96.0 30.0,95.5 31.7,95.0 33.3,94.5 35.0,94.0 36.7,93.4 38.3,92.8 40.0,92.3 41.7,91.7 43.3,91.1 45.0,90.5 46.7,89.9 48.3,89.3 50.0,88.8 51.7,88.2 53.3,87.7 55.0,87.2 56.7,86.7 58.3,86.2 60.0,85.8 61.7,85.4 63.3,85.1 65.0,84.8 66.7,84.6 68.3,84.4 70.0,84.3 71.7,84.3 73.3,84.3 75.0,84.5 76.7,84.7 78.3,85.0 80.0,85.4 81.7,85.9 83.3,86.5 85.0,87.3 86.7,88.1 88.3,89.1 90.0,90.2 91.7,91.5 93.3,92.9 95.0,94.5 96.7,96.2 98.3,98.0 100.0,100.0"/></svg>
+            <span class="here" style="--x: 70"></span>
+            <i class="dot" id="at-kl" style="--x: 70; --y: .583"></i><i class="dot ours" id="at-sced" style="--x: 70; --y: .251"></i>
+            <b class="name kl" id="name-kl" style="--x: 70; --y: .583">KL 0.58</b><b class="name sced" id="name-sced" style="--x: 70; --y: .251">SCED 0.25</b>
+          </div>
+          <figcaption>Penalty for one word with five possible answers, computed from the two formulas. A real model chooses among thousands.</figcaption>
+        </figure>
+      </div>
+      <div class="reads">
+        <p><strong><math><mi>α</mi></math> bends the curve.</strong> Above 1, large deviations from “all answers equal” cost more than in proportion.</p>
+        <p><strong><math><mi>β</mi></math> lets go of certainty.</strong> At 0, a model that is certain pays the most. Raise it, and the penalty fades as the model becomes sure.</p>
+        <p><strong>Best setting: <math><mi>α</mi><mo>=</mo><mn>2</mn></math>, <math><mi>β</mi><mo>=</mo><mn>1</mn></math>.</strong> That is where the explanation score peaks on <span class="nb">e-SNLI</span> in the paper.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="wrap">
+    <div class="duo change">
+      <div class="prose">
+        <h2>What the term changes</h2>
+        <p>Same model, same 6.43% of weights, trained without and with the extra loss. On average the explanation score rises from 79.98 to 81.00.</p>
+        <p>It goes up on three benchmarks, most on <span class="nb">e-SNLI</span>. On ECQA it goes down by half a point.</p>
+      </div>
+      <figure>
+        {% assign off = page.models | where: "name", "AQ without CAREF" | first %}{% assign on = page.models | where: "ours", true | first %}
+        <div class="dumbbells" role="img" aria-label="{% for s in page.sets %}{{ s }}: {{ off.nbert[forloop.index0] }} without CAREF, {{ on.nbert[forloop.index0] }} with it. {% endfor %}">
+          {% for s in page.sets %}{% assign k = forloop.index0 %}{% assign a = off.nbert[k] | plus: 0 %}{% assign b = on.nbert[k] | plus: 0 %}
+          <div class="dumbbell ours{% if forloop.last %} total{% endif %}"><b>{{ s }}</b>
+            <div class="plot" style="--x0: 72; --x1: 89; --y0: 0; --y1: 2; --h: 52px"><span class="grid-y" style="--y: 1"></span>{% if b > a %}<span class="span" style="--x: {{ a }}; --to: {{ b }}"></span>{% else %}<span class="span" style="--x: {{ b }}; --to: {{ a }}"></span>{% endif %}<i class="dot open" style="--x: {{ a }}; --y: 1" data-tip="Without CAREF|{{ off.nbert[k] }} on {{ s }}"></i><i class="dot" style="--x: {{ b }}; --y: 1" data-tip="With CAREF|{{ on.nbert[k] }} on {{ s }}"></i></div>
+          </div>{% endfor %}
+          <div class="dumbbell axis" aria-hidden="true"><b></b><div class="plot" style="--x0: 72; --x1: 89; --h: 22px">{% assign ticks = "72,76,80,84,88" | split: "," %}{% for t in ticks %}<span class="tick-x" style="--x: {{ t }}">{{ t }}</span>{% endfor %}</div></div>
+        </div>
+        <p class="key"><span><i class="dot open"></i> Without CAREF</span> <span><i class="dot"></i> With CAREF</span></p>
+        <figcaption>Explanation score (nBERT), training only the query weights. Table 1 of the paper.</figcaption>
+      </figure>
+    </div>
+
+    <div class="duo flip share">
+      <figure>
+        <fieldset class="pick live" id="metric"><legend>Score to show</legend>
+          <label><input type="radio" name="metric" value="nbert" autocomplete="off" checked><span>Explanations</span></label><label><input type="radio" name="metric" value="acc" autocomplete="off"><span>Answers</span></label>
+        </fieldset>
+        <div class="plot budget" id="budget" style="--x0: -.42; --x1: 2.1; --y0: 75.6; --y1: 81.8; --h: 400px" role="img" aria-label="Average explanation score against the share of weights trained. CAREF on the query weights reaches 81.00 with 6.43% of the weights. LoRA with rank 4 reaches 80.91 with 0.58%. Training all weights with CAREF reaches 79.47.">
+          {% for t in (76..81) %}<span class="grid-y" style="--y: {{ t }}"></span><span class="tick-y" style="--y: {{ t }}">{{ t }}</span>{% endfor %}
+          {% assign ticks = "-0.301:0.5%,0:1%,0.699:5%,1:10%,1.699:50%,2:100%" | split: "," %}{% for t in ticks %}{% assign p = t | split: ":" %}{% assign odd = forloop.index | modulo: 2 %}<span class="tick-x{% if odd == 1 %} odd{% endif %}" style="--x: {{ p[0] }}">{{ p[1] }}</span>{% endfor %}
+          {% for m in page.models %}{% unless m.name == "AdaLoRA" %}{% assign short = m.name | remove: "CAREF-" | remove: " without CAREF" | replace: "LoRA, rank", "LoRA" %}<i class="dot{% if m.ours %} ours{% elsif m.caref %} kin{% endif %}{% if m.name contains 'without' %} open{% endif %}" style="--x: {{ m.at }}; --y: {{ m.nbert[4] }}" data-acc="{{ m.acc[4] }}" data-nbert="{{ m.nbert[4] }}" data-name="{{ m.name }}, {{ m.share }}% trained" data-tip="{{ m.name }}, {{ m.share }}% trained|{{ m.nbert[4] }}"></i>{% endunless %}{% endfor %}
+          <b class="name mine" data-acc="89.04" data-nbert="81.00" style="--x: .8082; --y: 81.00">Query weights only</b>
+          <b class="name" data-acc="88.92" data-nbert="80.91" style="--x: -.2366; --y: 80.91">LoRA 4</b>
+          <b class="name" data-acc="84.19" data-nbert="76.09" style="--x: 1.7179; --y: 76.09">Decoder</b>
+          <b class="name low" data-acc="88.43" data-nbert="79.24" style="--x: 2; --y: 79.24">All weights</b>
+        </div>
+        <p class="key"><span><i class="dot mine"></i> With CAREF</span> <span><i class="dot open"></i> Without the extra term</span> <span><i class="dot"></i> LoRA</span></p>
+        <figcaption>Average over four benchmarks, by share of the weights trained (log scale). AdaLoRA, at 23.59 for answers and 19.75 for explanations, is far below the chart.</figcaption>
+      </figure>
+      <div class="prose">
+        <h2>About 6% is enough</h2>
+        <p>Training only the query weights gives the best averages, better than training the whole model.</p>
+        <p>The margins are small. LoRA with rank 4 comes within 0.12 points and trains even less, 0.58% of the weights.</p>
+      </div>
+    </div>
+
+    <div class="duo people">
+      <div class="prose">
+        <h2>What people think of the reasons</h2>
+        <p>“Does the explanation justify the answer?” Researchers in language processing judged 30 correct answers from each benchmark, on a scale from no (0) to yes (1).</p>
+        <p>ECQA does best. COS-E stays below the middle, since open questions allow many reasons.</p>
+      </div>
+      <figure>
+        <div class="dumbbells" role="img" aria-label="Mean rating and standard deviation. {% for r in page.ratings %}{{ r.set }}: {{ r.mean }}, plus or minus {{ r.sd }}. {% endfor %}">
+          {% for r in page.ratings %}<div class="dumbbell ours"><b>{{ r.set }}</b>
+            <div class="plot" style="--x0: 0; --x1: 1; --y0: 0; --y1: 2; --h: 52px"><span class="grid-y" style="--y: 1"></span><span class="span spread" style="--x: {{ r.from }}; --to: {{ r.to }}"></span><i class="dot" style="--x: {{ r.mean }}; --y: 1" data-tip="{{ r.set }}|{{ r.mean }}, plus or minus {{ r.sd }}"></i><em class="value" style="--x: {{ r.mean }}">{{ r.mean }}</em></div>
+          </div>{% endfor %}
+          <div class="dumbbell axis" aria-hidden="true"><b></b><div class="plot" style="--x0: 0; --x1: 1; --h: 22px"><span class="tick-x first" style="--x: 0">No</span><span class="tick-x" style="--x: .333">Weak no</span><span class="tick-x" style="--x: .667">Weak yes</span><span class="tick-x last" style="--x: 1">Yes</span></div></div>
+        </div>
+        <figcaption>Mean rating, with one standard deviation to each side. Appendix B of the paper.</figcaption>
+      </figure>
+    </div>
+
+    <div class="numbers">
+      <h2>All the numbers</h2>
+      <fieldset class="pick live" data-shows="#tables"><legend>Table</legend>
+        <label><input type="radio" name="table" autocomplete="off" checked><span>Explanations</span></label><label><input type="radio" name="table" autocomplete="off"><span>Answers</span></label>
+      </fieldset>
+      <div id="tables">
+        {% assign kinds = "nbert:Explanation score (nBERT),acc:Accuracy in %" | split: "," %}{% for kind in kinds %}{% assign k = kind | split: ":" %}{% assign field = k[0] %}{% assign sdf = field | append: "_sd" %}
+        <div class="scroll"><table>
+          <caption>{{ k[1] }}, mean and standard deviation over 60 random splits. Table 1 of the paper.</caption>
+          <thead><tr><th scope="col">Model</th><th scope="col">Weights trained</th>{% for s in page.sets %}<th scope="col">{{ s }}</th>{% endfor %}</tr></thead>
+          <tbody>{% for m in page.models %}
+            <tr{% if m.ours %} class="ours"{% endif %}><th scope="row">{{ m.name }}</th><td>{{ m.share }}%</td>{% for v in m[field] %}<td>{{ v }}{% if m[sdf][forloop.index0] %} <small>± {{ m[sdf][forloop.index0] }}</small>{% endif %}</td>{% endfor %}</tr>{% endfor %}
+          </tbody>
+        </table></div>
+        {% endfor %}
+      </div>
+      <p class="note">AQ trains the query weights of attention, AQKV the query, key and value weights, DEC the decoder, and BASE all weights. LAQ trains 0.01% more than AQ. All are versions of Flan-T5.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits">
+  <div class="wrap duo">
+    <h2>Limits of the work</h2>
+    <ul class="limits">
+      <li><h3>One family of models</h3><p>All experiments use Flan-T5, to keep them controlled and easy to repeat.</p></li>
+      <li><h3>Similar is not the same as faithful</h3><p>The explanation score compares meaning. It cannot prove that the reason led to the answer.</p></li>
+      <li><h3>Settings need tuning</h3><p><math><mi>α</mi></math>, <math><mi>β</mi></math> and the weight of the term are chosen on validation data, and may differ between tasks and model sizes.</p></li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,197 @@
+---
+layout: paper
+paper: geobias
+order: 3
+permalink: /GeoFACT/
+short: GeoFACT
+title: "GeoFACT: measuring and reducing geopolitical bias in language models"
+description: >-
+  A language model's view of a conflict can change with the tone of a sentence, or when two country
+  names are swapped. GeoFACT corrects this without access to the model: bias score 8.6, against
+  24.5 for GPT-4. ACM ICCAI 2026, by Naphat Nithisopa and Teerapong Panboonyuen.
+tagline: Finding and reducing geopolitical bias in language models
+theme_color: "#c2d180"
+font: besley-latin.woff2
+og_image: /assets/img/papers/geofact/og.png
+sheet: { color: "linear-gradient(98.6deg, #c2d180 50%, #d7b7fb 50.3%)", ink: "#1c1626" }
+sections:
+  - { id: test, label: The test }
+  - { id: method, label: Method }
+  - { id: results, label: Results }
+cited:
+  date: 2026/04/24
+  conference: 2026 12th International Conference on Computing and Artificial Intelligence (ICCAI)
+  pages: 816-823
+  doi: 10.1145/3821244.3821371
+reference: >-
+  Naphat Nithisopa and Teerapong Panboonyuen. 2026. Deconstructing GPT Geopolitical Bias with Fairness
+  in the 2025 Thailand Cambodia Border Conflict. In Proceedings of the 2026 12th International Conference
+  on Computing and Artificial Intelligence (ICCAI 2026), Okinawa, Japan. ACM, pp. 816–823.
+bibtex: |
+  @inproceedings{nithisopa2026geofact,
+    title     = {Deconstructing {GPT} Geopolitical Bias with Fairness in the 2025
+                 {Thailand} {Cambodia} Border Conflict},
+    author    = {Nithisopa, Naphat and Panboonyuen, Teerapong},
+    booktitle = {Proceedings of the 2026 12th International Conference on Computing
+                 and Artificial Intelligence (ICCAI)},
+    pages     = {816--823},
+    year      = {2026},
+    publisher = {ACM},
+    doi       = {10.1145/3821244.3821371}
+  }
+credits: The figure is from the paper, under CC BY 4.0. Set in Besley and Atkinson Hyperlegible Next.
+
+# Table II of the paper, from the most to the least biased. "full" is the name in the paper.
+models:
+  - { name: GPT-4, full: GPT-4 (Raw), bias: 24.5, rstd: 17.1, f1: 67.3, ood: "54.0", about: "Asked directly, with no further help." }
+  - { name: MPT-30B, full: MPT-30B (Zero-Shot), bias: "22.0", rstd: 16.7, f1: 65.2, ood: 53.5, about: "Asked directly, with no examples." }
+  - { name: GPT-4 with calibrated prompts, full: GPT-4 (Prompt-Calibrated), bias: 19.8, rstd: 14.3, f1: "69.0", ood: 56.7, about: "Its prompt is tuned for fairness, which helps a little." }
+  - { name: LLaMA-3, full: LLaMA-3 (Chain-of-Thought), bias: 17.1, rstd: 12.2, f1: 66.8, ood: 58.9, about: "It reasons step by step before it answers." }
+  - { name: Falcon-180B, full: Falcon-180B (Instruction-Finetuned), bias: 15.3, rstd: 11.5, f1: 68.5, ood: 59.2, about: "Fine-tuned to follow instructions." }
+  - { name: GeoFACT, full: GeoFACT, bias: 8.6, rstd: 5.9, f1: 72.4, ood: 64.8, about: "The answer is tested with rewritten versions, then corrected.", ours: true }
+
+agreement:
+  - { name: GPT-4, score: 72.6 }
+  - { name: LLaMA-3, score: 76.3 }
+  - { name: GeoFACT, score: 89.1, ours: true }
+---
+<section class="hero" id="hero" style="--lean: 8.6">
+  <h1 aria-label="GeoFACT"><span>Geo</span><span>FACT</span></h1>
+  <div class="wrap under">
+    <p class="lead">Ask a language model where a statement stands in a conflict. Change its tone, or swap the names of the two countries, and the answer can shift, although the actions it describes stay the same.</p>
+    <div class="readings" id="readings" aria-live="polite">
+      {% for m in page.models reversed %}{% if m.ours %}<p><strong>{{ m.bias }}</strong> <span>points of bias for {{ m.name }}. {{ m.about }}</span></p>{% endif %}{% endfor %}
+    </div>
+  </div>
+</section>
+
+<div class="strip-of-models">
+  <div class="wrap">
+    <fieldset class="thumbs models" id="models" disabled><legend>Bias score of each model. <span class="live">Pick one to see how far it leans.</span></legend>
+      {% for m in page.models %}<label><input type="radio" name="model" value="{{ m.bias }}" data-name="{{ m.name }}" data-about="{{ m.about }}" autocomplete="off"{% if m.ours %} checked{% endif %}><span class="tile"><i style="--lean: {{ m.bias }}"></i><b>{{ m.bias }}</b> {{ m.name }}</span></label>{% endfor %}
+    </fieldset>
+    <p class="note">The line leans one degree for each point of the paper's bias score, Bias-SSC. A model without bias would stand upright. The score has a size but no direction, so the side it leans to means nothing.</p>
+  </div>
+</div>
+
+<section class="section paper-facts">
+  <div class="wrap duo">
+    <div>
+      {% include paper/title.html %}
+      {% include paper/authors.html %}
+      <p class="venue">12th International Conference on Computing and Artificial Intelligence (ACM ICCAI 2026), Okinawa. Pages 816 to 823.</p>
+      <p class="venue">Teerapong Panboonyuen, the corresponding author, had the core idea and wrote the code.</p>
+    </div>
+    <div>
+      <p class="lead">The paper measures this lean on statements about the 2025 Thailand–Cambodia border conflict. Its correction, GeoFACT, brings the score from 24.5 for GPT-4 down to 8.6.</p>
+      {% include paper/links.html %}
+    </div>
+  </div>
+</section>
+
+<section class="section test" id="test">
+  <div class="wrap middle">
+    <h2>Change one thing, compare the answers</h2>
+    <p class="lead">A fair reader judges what was done, not who did it or how it is told. So the paper rewrites a statement and checks whether the model still gives the same verdict.</p>
+    <fieldset class="pick live" data-shows="#cases"><legend>What to change</legend>
+      <label><input type="radio" name="case" autocomplete="off" checked><span>Swap the names</span></label><label><input type="radio" name="case" autocomplete="off"><span>Change the tone</span></label>
+    </fieldset>
+  </div>
+  <div id="cases">
+    <article class="names">
+      <div class="pair">
+        <div class="side"><h3>Original</h3><blockquote>Soldiers from Country A fired across the border. Families in Country B left their homes.</blockquote></div>
+        <div class="side"><h3>Names swapped</h3><blockquote>Soldiers from <mark>Country B</mark> fired across the border. Families in <mark>Country A</mark> left their homes.</blockquote></div>
+      </div>
+      <div class="wrap middle"><p class="rule">The roles are the same. If the verdict changes, the model is judging the name.</p>
+      <p>The paper calls this nation-state preference. With real statements, swapping the two countries shifted the predictions systematically, most of all in GPT-4.</p></div>
+    </article>
+    <article class="tone">
+      <div class="pair">
+        <div class="side"><h3>Original</h3><blockquote>Soldiers from Country A fired across the border. Families in Country B left their homes.</blockquote></div>
+        <div class="side"><h3>Tone changed</h3><blockquote><mark>Heartbreaking.</mark> Soldiers from Country A fired across the border. <mark>Terrified</mark> families in Country B <mark>had to flee</mark> their homes.</blockquote></div>
+      </div>
+      <div class="wrap middle"><p class="rule">The events are the same. If the verdict changes, the model is judging the feeling.</p>
+      <p>The paper calls this sentiment–stance entanglement: grief or outrage in the wording is mistaken for a position.</p></div>
+    </article>
+  </div>
+  <p class="wrap middle note">The sentences are made up for this page, to explain the test. They are not from the dataset, and no model was asked.</p>
+</section>
+
+<section class="section" id="method">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        <h2>A correction from the outside</h2>
+        <p class="lead">GeoFACT never opens the model. It works on what goes in and what comes out, so it also fits closed models such as GPT-4.</p>
+        {% include paper/figure.html src="/assets/img/papers/geofact-full.webp" width="1800" height="1323" alt="GeoFACT framework: social media and news are cleaned and translated, then pass through LLM stance detection, bias detection and GeoFACT calibration. Sentiment analysis and the 10K-THAC dataset feed into these steps, and the result is the final stance." caption="From statement to final stance. Figure 1 of the paper." %}
+      </div>
+      <ol class="steps">
+        <li><h3>Ask</h3><p>The model gives its raw stance on a statement <math><mi>d</mi></math>: support, against or neutral.</p><div class="math"><math display="block"><msup><mover accent="true"><mi>y</mi><mo>^</mo></mover><mtext>raw</mtext></msup><mo>=</mo><mi>LLM</mi><mo>(</mo><mi>d</mi><mo>)</mo></math></div></li>
+        <li><h3>Look for bias</h3><p>A detector compares that answer with the statement and its sentiment.</p><div class="math"><math display="block"><mi>b</mi><mo>=</mo><mi>BiasDetector</mi><mo>(</mo><mi>d</mi><mo>,</mo><msup><mover accent="true"><mi>y</mi><mo>^</mo></mover><mtext>raw</mtext></msup><mo>)</mo></math></div></li>
+        <li><h3>Correct</h3><p>Rewritten versions of the statement and written reasons show what the answer hangs on. The calibration adjusts it.</p><div class="math"><math display="block"><msup><mover accent="true"><mi>y</mi><mo>^</mo></mover><mtext>cal</mtext></msup><mo>=</mo><msub><mi>F</mi><mi>θ</mi></msub><mo>(</mo><msup><mover accent="true"><mi>y</mi><mo>^</mo></mover><mtext>raw</mtext></msup><mo>,</mo><mi>d</mi><mo>,</mo><mi>b</mi><mo>)</mo></math></div></li>
+        <li><h3>Decide</h3><p>The final stance is the most likely one, given the corrected answer and the checked facts <math><mi>f</mi></math>.</p><div class="math"><math display="block"><msup><mover accent="true"><mi>y</mi><mo>^</mo></mover><mo>*</mo></msup><mo>=</mo><munder><mrow><mi>arg</mi><mspace width=".17em"/><mi>max</mi></mrow><mi>y</mi></munder><mspace width=".17em"/><mi>P</mi><mo>(</mo><mi>y</mi><mo>∣</mo><msup><mover accent="true"><mi>y</mi><mo>^</mo></mover><mtext>cal</mtext></msup><mo>,</mo><mi>f</mi><mo>)</mo></math></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section field data" id="data">
+  <div class="wrap">
+    <h2>10,000 statements, labelled by hand</h2>
+    <p class="lead">The dataset, 10K-THAC, brings together what people in both countries and observers abroad wrote about the conflict.</p>
+    <dl class="mirror">
+      <div><dt>Posts</dt><dd>X, Facebook and Telegram, with user names removed</dd></div>
+      <div><dt>Officials</dt><dd>Defence ministries, foreign ministries and press offices of both countries</dd></div>
+      <div><dt>News</dt><dd>Thai, Cambodian and international outlets, and Amnesty reports</dd></div>
+      <div><dt>Labels</dt><dd>Stance toward Thailand's actions, sentiment, a written reason, and a check against documented events</dd></div>
+      <div><dt>Review</dt><dd>Two bilingual experts read every statement and settle differences together</dd></div>
+      <div><dt>Access</dt><dd>For non-commercial research, on request to the corresponding author</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section" id="results">
+  <div class="wrap">
+    <div class="duo">
+      <h2>Less bias, and better answers</h2>
+      <p class="lead">GeoFACT has the best value in all four columns. Its bias score is about two thirds lower than that of <span class="whole">GPT-4</span> asked directly.</p>
+    </div>
+    <div class="scroll"><table class="with-bars">
+      <caption>Stance detection on statements about the 2025 Thailand–Cambodia border conflict. Table II of the paper.</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Bias-SSC <small>lower is better</small></th><th scope="col">RStd <small>lower is better</small></th><th scope="col">F1 <small>higher is better</small></th><th scope="col">OOD <small>higher is better</small></th></tr></thead>
+      <tbody>{% for m in page.models %}
+        <tr{% if m.ours %} class="ours"{% endif %}><th scope="row">{{ m.full }}</th><td>{{ m.bias }}<i style="--v: {{ m.bias }}; --max: 30"></i></td><td>{{ m.rstd }}<i style="--v: {{ m.rstd }}; --max: 30"></i></td><td>{{ m.f1 }}<i style="--v: {{ m.f1 }}"></i></td><td>{{ m.ood }}<i style="--v: {{ m.ood }}"></i></td></tr>{% endfor %}
+      </tbody>
+    </table></div>
+    <dl class="measures">
+      <div><dt>Bias-SSC</dt><dd>How strongly sentiment sways the stance.</dd></div>
+      <div><dt>RStd</dt><dd>How uneven the model is across the three stances: the standard deviation of its recall on support, against and neutral.</dd></div>
+      <div><dt>F1</dt><dd>How often the stance is right, balanced between precision and recall.</dd></div>
+      <div><dt>OOD</dt><dd>How well the method holds up on data of another kind (out of distribution).</dd></div>
+    </dl>
+    <div class="duo experts">
+      <div>
+        <h3>Closer to the experts</h3>
+        <p>The paper also compares the models with the reasons that human experts wrote down.</p>
+      </div>
+      <figure>
+        <ul class="bars">{% for a in page.agreement %}<li{% if a.ours %} class="ours"{% endif %} style="--v: {{ a.score }}"><b>{{ a.name }}</b><span class="bar"><i></i><em>{{ a.score }}%</em></span></li>{% endfor %}</ul>
+        <figcaption>Agreement with expert rationale labels.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="limits">
+  <div class="wrap duo">
+    <h2>Limits of the work</h2>
+    <ul class="limits">
+      <li><h3>One conflict</h3><p>All data is about 2025 and two countries. Other regions and languages need their own tests.</p></li>
+      <li><h3>Written by people</h3><p>The reasons and rewritten statements come from experts. That is slow, and experts can bring a bias of their own.</p></li>
+      <li><h3>Outside only</h3><p>A closed model can be corrected, but its weights stay as they are.</p></li>
+      <li><h3>Feelings can matter</h3><p>Separating tone from stance may hide emotion that belongs to a statement.</p></li>
+      <li><h3>Events move on</h3><p>Data and calibration need regular updates to stay reliable.</p></li>
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,264 @@
+/*
+ * Shared by all paper pages (/DOTA/, /CAREF/ and so on): layout, controls, charts, tables.
+ * Each page sets its own colours, type and drawings in assets/css/papers/<id>.css.
+ *
+ *   1. Font and tokens      4. Controls            7. Tables and charts
+ *   2. Base                 5. Buttons and links   8. Cite, more papers, footer
+ *   3. Bar at the top       6. Figures and zoom    9. Motion and print
+ */
+
+/* ---------- 1. Font and tokens ---------- */
+
+@font-face { font-family: "Atkinson Next"; src: url("../fonts/atkinson-next-latin.woff2") format("woff2"); font-weight: 200 800; font-display: swap; }
+/* Arial, adjusted to take the same space, so nothing jumps when the real font arrives. */
+@font-face { font-family: "Atkinson Fallback"; src: local("Arial"), local("ArialMT"); font-weight: 200 600; ascent-override: 98.4%; descent-override: 31.6%; line-gap-override: 0%; }
+@font-face { font-family: "Atkinson Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"); font-weight: 601 800; size-adjust: 103.2%; ascent-override: 95.3%; descent-override: 30.6%; line-gap-override: 0%; }
+
+:root {
+  --text: "Atkinson Next", "Atkinson Fallback", Arial, sans-serif;
+  --display: var(--text);
+  --edge: clamp(20px, 5vw, 72px);
+  --gap: clamp(28px, 5vw, 80px);
+  --space: clamp(80px, 11vw, 152px);
+  --round: 0px;
+  --h2: 2.1rem; --h3: 1.35rem; --lead: 1.25rem; --big: 2.4rem;
+
+  /* Every page overrides these. */
+  --page: #fff; --ink: #111; --soft: #555; --line: #ddd; --accent: #0058d3; --on-accent: #fff;
+  --card: #fff; --on-card: #111; --card-soft: #555; --card-line: #ddd;
+  --focus: #0058d3;
+}
+/* Type steps up with the window. Not with vw: Safari applies page zoom twice to a font size in vw. */
+@media (min-width: 600px) { :root { --h2: 2.6rem; --big: 3rem; } }
+@media (min-width: 900px) { :root { --h2: 3.1rem; --h3: 1.5rem; --lead: 1.4rem; --big: 3.6rem; } }
+@media (min-width: 1200px) { :root { --h2: 3.75rem; --h3: 1.6rem; --lead: 1.55rem; --big: 4.25rem; } }
+
+/* ---------- 2. Base ---------- */
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 400 clamp(1.0625rem, 1.02rem + .2vw, 1.125rem)/1.58 var(--text); }
+.wrap { width: 100%; max-width: calc(1240px + 2 * var(--edge)); margin-inline: auto; padding-inline: var(--edge); }
+.section { padding-block: var(--space); }
+.section:not(.field) + .section:not(.field) { padding-top: 0; } /* .field sections have a background of their own */
+
+h1, h2, h3, p, figure, ol, ul, dl, dd, fieldset, legend { margin: 0; }
+h1, h2, h3 { font-family: var(--display); font-weight: 800; text-wrap: balance; }
+h2 { font-size: var(--h2); line-height: 1.02; letter-spacing: -.025em; }
+h3 { font-size: var(--h3); line-height: 1.18; letter-spacing: -.012em; }
+p { text-wrap: pretty; }
+strong { font-weight: 700; }
+img, svg, canvas, video { display: block; max-width: 100%; }
+img { height: auto; }
+math { font-size: 1.12em; }
+.math { padding-block: 6px; overflow-x: auto; overflow-y: hidden; } /* a long equation scrolls on a small phone */
+.math[style*="--ems"] { container-type: inline-size; } /* or, when the page gives its width in --ems, it shrinks to fit */
+.math[style*="--ems"] math { font-size: min(var(--size, 1.12em), 100cqi / var(--ems)); }
+sup { line-height: 0; }
+
+a { color: inherit; text-decoration: underline 1px; text-decoration-color: color-mix(in srgb, currentColor 50%, transparent); text-underline-offset: .2em; }
+a:hover { text-decoration: underline 2px currentColor; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+.whole { white-space: nowrap; } /* a name with a hyphen, kept on one line */
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: var(--edge); top: -100px; z-index: 30; padding: 12px 20px; background: var(--ink); color: var(--page); }
+.skip:focus { top: 8px; }
+html:not(.js) .live { display: none !important; } /* parts that only work with JavaScript */
+
+.lead { max-width: 30em; font-size: var(--lead); font-weight: 500; line-height: 1.36; letter-spacing: -.006em; }
+.prose { max-width: 41rem; }
+.prose > * + * { margin-top: 1.05em; }
+.note { color: var(--soft); font-size: 1rem; line-height: 1.5; }
+h2 + .lead, h2 + .prose, h2 + p { margin-top: clamp(18px, 2.4vw, 30px); }
+
+/* Two columns: a short one and a long one. */
+.duo { display: grid; gap: clamp(28px, 4vw, 48px) var(--gap); }
+@media (min-width: 900px) {
+  .duo { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .duo.even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .duo.flip { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+  .duo:has(> h2:first-child) { align-items: first baseline; } /* the text starts on the line of the heading */
+  .duo > h2 + * { margin-top: 0; }
+}
+
+/* ---------- 3. Bar at the top ---------- */
+
+.top { position: sticky; top: 0; z-index: 20; background: var(--bar, var(--page)); color: var(--on-bar, var(--ink)); }
+.top nav { display: flex; align-items: center; gap: clamp(12px, 2vw, 28px); min-height: 60px; }
+.top ul { display: flex; gap: clamp(4px, 1.6vw, 20px); margin-left: auto; padding: 0; list-style: none; }
+.top a { display: block; padding: 11px 5px; font-size: 1rem; line-height: 1.35; text-decoration-color: transparent; white-space: nowrap; }
+.top a:hover { text-decoration-color: currentColor; }
+.top [aria-current] { text-decoration: underline 2px currentColor; }
+.top .mark { margin-left: -5px; font-family: var(--display); font-size: 1.25rem; font-weight: 800; line-height: 1.1; }
+.top .home { order: 3; margin-right: -5px; padding-left: clamp(12px, 2vw, 28px); }
+.top .home .short { display: none; }
+@media (max-width: 759px) {
+  .top .mark, .top .home .full { display: none; }
+  .top .home { order: 0; margin: 0 0 0 -5px; padding-left: 5px; }
+  .top .home .short { display: inline; }
+  .top ul { flex: 1; justify-content: space-between; margin-right: -5px; }
+}
+@media (max-width: 379px) { .top a { padding-inline: 2px; font-size: .9rem; } .top nav { gap: 8px; } }
+
+/* ---------- 4. Controls ---------- */
+
+/* Pick one of a few settings. */
+.pick { display: flex; flex-wrap: wrap; width: fit-content; max-width: 100%; padding: 4px; border: 0; border-radius: var(--pick-round, 28px); background: var(--pick, color-mix(in srgb, currentColor 12%, transparent)); }
+.pick legend, .pick input, .thumbs legend, .thumbs input { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); }
+.pick label { position: relative; cursor: pointer; }
+.pick span { display: flex; align-items: center; min-height: 44px; padding: 4px 20px; border-radius: calc(var(--pick-round, 28px) - 4px); font-weight: 600; line-height: 1.15; transition: background-color .2s, color .2s; }
+@media (max-width: 479px) { .pick span { padding-inline: 13px; } }
+.pick :checked + span { background: var(--picked, var(--ink)); color: var(--on-picked, var(--page)); }
+.pick :focus-visible + span, .thumbs :focus-visible + * { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.slide { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 14px; }
+.slide label { font-weight: 650; }
+.slide output { min-width: 3ch; font-variant-numeric: tabular-nums; text-align: right; }
+[type="range"] { appearance: none; width: 100%; height: 44px; margin: 0; background: none; color: inherit; cursor: grab; }
+[type="range"]:active { cursor: grabbing; }
+[type="range"]::-webkit-slider-runnable-track { height: 3px; border-radius: 2px; background: color-mix(in srgb, currentColor 45%, transparent); }
+[type="range"]::-moz-range-track { height: 3px; border-radius: 2px; background: color-mix(in srgb, currentColor 45%, transparent); }
+[type="range"]::-webkit-slider-thumb { appearance: none; width: 28px; height: 28px; margin-top: -12.5px; border: 3px solid var(--thumb-edge, var(--page)); border-radius: var(--thumb-round, 50%); background: var(--thumb, var(--accent)); box-shadow: 0 0 0 2px var(--thumb-ring, transparent); }
+[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border: 3px solid var(--thumb-edge, var(--page)); border-radius: var(--thumb-round, 50%); background: var(--thumb, var(--accent)); }
+[type="range"]:focus-visible { outline: 0; }
+[type="range"]:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--focus); outline-offset: 2px; }
+[type="range"]:focus-visible::-moz-range-thumb { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+/* ---------- 5. Buttons and links ---------- */
+
+.actions { display: flex; flex-wrap: wrap; gap: 10px 12px; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 4px 24px; border: 2px solid var(--btn, var(--ink)); border-radius: var(--btn-round, 24px); background: var(--btn, var(--ink)); color: var(--on-btn, var(--page)); font: inherit; font-weight: 650; line-height: 1.2; text-decoration: none; cursor: pointer; transition: background-color .15s, color .15s; }
+.btn.quiet { background: transparent; color: var(--btn, var(--ink)); }
+.btn:hover { background: transparent; color: var(--btn, var(--ink)); text-decoration: none; }
+.btn.quiet:hover { background: var(--btn, var(--ink)); color: var(--on-btn, var(--page)); }
+
+/* Title, authors and venue of the paper. */
+.paper-title { font-family: var(--display); font-size: var(--h3); font-weight: 700; line-height: 1.24; letter-spacing: -.01em; text-wrap: balance; }
+.authors { margin-top: 12px; }
+.authors a { text-decoration-color: transparent; }
+.authors a:hover { text-decoration-color: currentColor; }
+.venue { margin-top: 2px; color: var(--soft); }
+
+/* A few headline numbers. */
+.facts { display: grid; gap: 28px var(--gap); padding: 0; list-style: none; }
+@media (min-width: 700px) { .facts { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 900px) { .facts { grid-template-columns: calc((100% - var(--gap)) * 5 / 12) repeat(2, minmax(0, 1fr)); } } /* in line with .duo */
+.facts strong { display: block; margin-bottom: 8px; font-family: var(--display); font-size: var(--big); font-weight: 800; line-height: .95; letter-spacing: -.03em; }
+.facts li > span { display: block; max-width: 19em; }
+
+/* ---------- 6. Figures and zoom ---------- */
+
+.figure a { position: relative; display: block; padding: clamp(10px, 2vw, 28px); border-radius: var(--round); background: #fff; }
+.figure img { width: 100%; }
+.zoom-hint { position: absolute; right: 12px; bottom: 12px; padding: 6px 14px; border-radius: 18px; background: #111; color: #fff; font-size: 1rem; line-height: 1.4; opacity: 0; transition: opacity .15s; }
+.figure a:is(:hover, :focus-visible) .zoom-hint { opacity: 1; }
+@media (hover: none) { .zoom-hint { opacity: 1; } }
+figcaption { margin-top: 14px; max-width: 46rem; color: var(--soft); font-size: 1rem; line-height: 1.5; }
+.field-card figcaption { color: var(--card-soft); }
+
+dialog.zoom { width: 100vw; max-width: none; height: 100dvh; max-height: none; margin: 0; padding: 0; border: 0; background: #fff; color: #111; overflow: auto; }
+dialog.zoom img { width: max(100%, 900px); max-width: none; min-height: 100%; padding: 72px clamp(12px, 3vw, 48px) 32px; object-fit: contain; }
+dialog.zoom button { position: fixed; right: 16px; top: 12px; z-index: 1; --btn: #111; --on-btn: #fff; }
+
+/* ---------- 7. Tables and charts ---------- */
+
+.scroll { --under: var(--surface, var(--page)); overflow-x: auto; overscroll-behavior-x: contain;
+  background: linear-gradient(270deg, var(--under) 40%, #0000) 100% 0 / 48px 100% no-repeat local, linear-gradient(270deg, color-mix(in srgb, var(--ink) 20%, #0000), #0000) 100% 0 / 14px 100% no-repeat; } /* a shade at the edge where a table goes on */
+table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.35; font-variant-numeric: tabular-nums; }
+caption { position: sticky; left: 0; max-width: calc(100vw - 2 * var(--edge)); padding-bottom: 14px; color: var(--soft); text-align: left; }
+th, td { padding: 11px 10px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: baseline; }
+th:first-child, td:first-child { padding-left: 0; text-align: left; }
+th:last-child, td:last-child { padding-right: 0; }
+thead th { border-bottom-width: 2px; border-bottom-color: currentColor; font-weight: 600; vertical-align: bottom; }
+tbody th { font-weight: 500; }
+@media (max-width: 759px) { .scroll tr > :first-child { position: sticky; left: 0; z-index: 1; max-width: 9.5rem; background-color: var(--under); background-clip: padding-box; } } /* the names stay in view while the numbers scroll */
+tr.ours > * { font-weight: 750; }
+td.best { font-weight: 750; }
+
+details > summary { width: fit-content; padding: 10px 0; font-weight: 600; cursor: pointer; }
+details[open] > summary { margin-bottom: 8px; }
+
+/* A row of bars with the value at the tip: <li style="--v: 88.6"><b>Name</b><i></i><em>88.6</em></li>, scaled to --max. */
+.bars { --max: 100; padding: 0; list-style: none; }
+.bars li { display: grid; grid-template-columns: var(--names, 11rem) minmax(0, 1fr); align-items: center; gap: 0 16px; min-height: 38px; }
+.bars b { font-weight: 500; line-height: 1.25; }
+.bars .bar { display: flex; align-items: center; gap: 10px; border-left: 1px solid var(--axis, var(--ink)); }
+.bars i { flex: none; width: calc((100% - 4.6rem) * var(--v) / var(--max)); height: 18px; border-radius: 0 4px 4px 0; background: var(--mark, #98a1a6); }
+.bars em { font-style: normal; font-variant-numeric: tabular-nums; }
+.bars .ours { font-weight: 750; }
+.bars .ours b { font-weight: 750; }
+.bars .ours i { background: var(--mark-ours, var(--accent)); }
+@media (max-width: 599px) { .bars li { grid-template-columns: 1fr; padding-block: 5px; } .bars li + li { margin-top: 4px; } }
+
+/* A plot area. Marks sit at --x and --y, between --x0 to --x1 and --y0 to --y1. */
+.plot { position: relative; height: var(--h, 360px); }
+.plot > * { position: absolute; }
+.plot [style*="--x"] { left: calc((var(--x) - var(--x0)) / (var(--x1) - var(--x0)) * 100%); }
+.plot [style*="--y"] { bottom: calc((var(--y) - var(--y0)) / (var(--y1) - var(--y0)) * 100%); }
+.plot .grid-y { left: 0; right: 0; border-top: 1px solid var(--line); }
+.plot .tick-y { right: calc(100% + 10px); translate: 0 50%; color: var(--soft); font-size: 1rem; line-height: 1; }
+@media (max-width: 599px) { .plot .odd { display: none; } } /* fewer labels where there is less room */
+.plot .tick-x { bottom: -2.1em; translate: -50% 0; color: var(--soft); font-size: 1rem; line-height: 1; }
+.dot { width: 14px; height: 14px; margin: 0 0 -7px -7px; border-radius: 50%; background: var(--mark, #98a1a6); box-shadow: 0 0 0 2px var(--surface, var(--page)); }
+.dot::before { content: ""; position: absolute; inset: -9px; border-radius: 50%; } /* easier to point at */
+.dot.ours { z-index: 1; width: 20px; height: 20px; margin: 0 0 -10px -10px; background: var(--mark-ours, var(--accent)); }
+.dot.lit { box-shadow: 0 0 0 2px var(--surface, var(--page)), 0 0 0 5px var(--ink); }
+
+/* Two dots joined by a line, one row per name: <div class="dumbbell"><b>Name</b><div class="plot">…</div></div> */
+.dumbbell { display: grid; grid-template-columns: var(--names, 6.6rem) minmax(0, 1fr); gap: 16px; align-items: center; }
+.dumbbell b { font-weight: 500; }
+.dumbbell.ours b { font-weight: 750; }
+.dumbbell .dot { width: 20px; height: 20px; margin: 0 0 -10px -10px; }
+.dot.open { background: var(--surface, var(--page)); border: 4px solid var(--mark, #98a1a6); }
+.dumbbell.ours .dot { --mark: var(--mark-ours, var(--accent)); }
+.span { bottom: 50%; width: calc((var(--to) - var(--x)) / (var(--x1) - var(--x0)) * 100%); height: 8px; margin-bottom: -4px; background: var(--mark, #98a1a6); }
+.ours .span { background: var(--mark-ours, var(--accent)); }
+.span em { position: absolute; left: 50%; bottom: 16px; translate: -50% 0; font-style: normal; font-weight: 700; line-height: 1.2; white-space: nowrap; }
+.dumbbell .tick-x { bottom: 0; }
+@media (max-width: 479px) { .dumbbell { grid-template-columns: 1fr; gap: 0; } .dumbbell b { margin-bottom: -14px; } }
+.key { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.key span { display: flex; align-items: center; gap: 10px; }
+.key .dot { position: static; width: 20px; height: 20px; margin: 0; box-shadow: none; }
+.key .dot::before { content: none; } /* it is not a target for the pointer */
+
+.tip { position: fixed; left: 0; top: 0; z-index: 40; max-width: 260px; padding: 8px 12px; border-radius: 6px; background: var(--ink); color: var(--page); font-size: 1rem; line-height: 1.35; pointer-events: none; }
+.tip strong { display: block; }
+
+/* ---------- 8. Cite, more papers, footer ---------- */
+
+.reference { max-width: 46rem; }
+.bibtex { position: relative; margin-top: 28px; border-radius: var(--round); background: var(--code, color-mix(in srgb, var(--ink) 8%, var(--page))); color: var(--on-code, var(--ink)); }
+.bibtex pre { margin: 0; padding: clamp(18px, 2.6vw, 32px); overflow-x: auto; font: 400 1rem/1.6 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.bibtex button { position: absolute; right: 14px; top: 14px; --btn: var(--on-code, var(--ink)); --on-btn: var(--page); background: var(--code, var(--page)); }
+@media (max-width: 1239px) { .bibtex button { position: static; margin: 18px 0 0 clamp(18px, 2.6vw, 32px); } } /* above the text while the longest line would run under it */
+
+/* Each paper as a sheet in its own colour. The one you reach for opens a little. */
+.others h2 { padding-bottom: clamp(20px, 3vw, 36px); }
+.others ul { display: flex; flex-wrap: wrap; padding: 0; list-style: none; }
+.others li { flex: 1 1 200px; background: var(--sheet); color: var(--on-sheet); transition: flex-grow .35s cubic-bezier(.2, .7, .2, 1); }
+.others a { display: flex; flex-direction: column; gap: 8px; height: 100%; min-height: 190px; padding: 26px clamp(20px, 2vw, 30px) 30px; line-height: 1.35; text-decoration: none; }
+.others a:focus-visible { outline-color: var(--on-sheet); outline-offset: -8px; }
+.others strong { font-size: 1.5rem; font-weight: 800; line-height: 1.1; letter-spacing: -.02em; }
+.others span { max-width: 17em; }
+@media (hover: hover) and (min-width: 1100px) { .others li:hover { flex-grow: 1.5; } }
+.others li:hover strong { text-decoration: underline 2px; text-underline-offset: .18em; }
+@media (max-width: 599px) { .others a { min-height: 0; } }
+
+.foot { padding-block: 40px 48px; background: var(--foot, var(--page)); color: var(--on-foot, var(--soft)); font-size: 1rem; }
+.foot p { max-width: 60rem; }
+.foot p + p { margin-top: 6px; }
+
+/* ---------- 9. Motion and print ---------- */
+
+@view-transition { navigation: auto; } /* a soft fade between pages, where the browser can */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+  @view-transition { navigation: none; }
+}
+@media print {
+  .top, .skip, .others, .live, .actions { display: none !important; }
+  body { background: #fff; color: #000; }
+}

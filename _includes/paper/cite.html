@@ -1,0 +1,10 @@
+<section class="section cite" id="cite">
+  <div class="wrap">
+    <h2>Cite this paper</h2>
+    <p class="reference">{{ page.reference }}</p>
+    <div class="bibtex">
+      <button class="btn quiet" type="button" data-copy="bibtex" hidden>Copy BibTeX</button>
+      <pre tabindex="0" aria-label="BibTeX entry"><code id="bibtex">{{ page.bibtex | strip | escape }}</code></pre>
+    </div>
+  </div>
+</section>

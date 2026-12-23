@@ -1,0 +1,269 @@
+---
+layout: paper
+paper: mars
+order: 4
+permalink: /MARS/
+short: MARS
+title: "MARS: sharper outlines for car damage"
+description: >-
+  MARS finds the damage on a car photo and draws a precise outline around it. It splits the doubtful
+  squares of a rough mask into a quadtree and redraws only those. 36.2 to 37.5 mask AP on Thai car
+  damage. ICIAP 2023 Workshops, by Teerapong Panboonyuen, Naphat Nithisopa and co-authors.
+tagline: Sharper outlines for car damage
+theme_color: "#a93f2a"
+font: chakra-petch-latin.woff2
+og_image: /assets/img/papers/mars/og.png
+sheet: { color: "#a93f2a", ink: "#ffffff" }
+sections:
+  - { id: edges, label: Photos }
+  - { id: method, label: Method }
+  - { id: results, label: Numbers }
+more_links:
+  - { label: Code, url: "https://github.com/kaopanboonyuen/MARS" }
+cited:
+  date: 2024/01/24
+  conference: Image Analysis and Processing - ICIAP 2023 Workshops
+  pages: 28-38
+  doi: 10.1007/978-3-031-51023-6_3
+reference: >-
+  T. Panboonyuen, N. Nithisopa, P. Pienroj, L. Jirachuphun, C. Watthanasirikrit, and N. Pornwiriyakul,
+  “MARS: Mask Attention Refinement with Sequential Quadtree Nodes for Car Damage Instance Segmentation,”
+  in Image Analysis and Processing - ICIAP 2023 Workshops, LNCS 14365. Springer, 2024, pp. 28–38.
+bibtex: |
+  @inproceedings{panboonyuen2024mars,
+    title     = {{MARS}: Mask Attention Refinement with Sequential Quadtree Nodes
+                 for Car Damage Instance Segmentation},
+    author    = {Panboonyuen, Teerapong and Nithisopa, Naphat and Pienroj, Panin and
+                 Jirachuphun, Laphonchai and Watthanasirikrit, Chaiwasut and
+                 Pornwiriyakul, Naruepon},
+    booktitle = {Image Analysis and Processing - ICIAP 2023 Workshops},
+    series    = {Lecture Notes in Computer Science},
+    volume    = {14365},
+    pages     = {28--38},
+    publisher = {Springer},
+    year      = {2024},
+    doi       = {10.1007/978-3-031-51023-6_3}
+  }
+credits: Photos and figures are from the arXiv version of the paper and its source files, under CC BY 4.0; photos cropped, one licence plate blurred. Set in Chakra Petch and Atkinson Hyperlegible Next.
+
+# Photos with the output of two methods. They come with the source files of the paper on arXiv.
+photos:
+  - id: headlight
+    name: Headlight
+    say: Both methods find the scrape. The outline from MARS is smoother, and it leaves out the small patch that Mask Transfiner marks at the top.
+  - id: fender
+    name: Fender
+    say: A large dent. Mask Transfiner also marks the headlight, which is not in the label. MARS stays on the fender.
+  - id: bumper
+    name: Bumper
+    say: A loose bumper. Both methods find the gap. Mask Transfiner adds a second one beside the headlight that is not in the label, and MARS reports the same gap twice.
+  - id: door
+    name: Door
+    say: MARS marks the scrape in one piece, across the gap of the door. It misses the dent under it, and marks a spot on the pillar that is not in the label.
+  - id: scratch
+    name: Panel
+    say: MARS follows the long scratch in one piece. It also calls the whole panel a dent, and misses the scrape on the right.
+
+# Table 2 of the paper: mask AP on the Thai car damage dataset. "fps" is images per second.
+runs:
+  - { name: Mask R-CNN,      net: 50,  ap: "31.7", ap50: "50.1", ap75: "34.7", small: "11.9", medium: "29.9", large: "41.3", fps: "8.4" }
+  - { name: PointRend,       net: 50,  ap: "33.9", ap50: "51.7", ap75: "36.4", small: "12.3", medium: "31.0", large: "42.2", fps: "4.6" }
+  - { name: Mask Transfiner, net: 50,  ap: "34.9", ap50: "52.4", ap75: "37.1", small: "13.8", medium: "32.5", large: "45.0", fps: "6.7" }
+  - { name: MARS,            net: 50,  ap: "36.2", ap50: "53.0", ap75: "38.9", small: "15.8", medium: "34.6", large: "47.3", fps: "6.8", ours: true }
+  - { name: Mask R-CNN,      net: 101, ap: "32.4", ap50: "51.5", ap75: "35.1", small: "17.6", medium: "33.6", large: "42.0", fps: "8.1" }
+  - { name: PointRend,       net: 101, ap: "34.5", ap50: "52.8", ap75: "37.0", small: "19.6", medium: "35.6", large: "43.7", fps: "5.5" }
+  - { name: Mask Transfiner, net: 101, ap: "35.1", ap50: "54.9", ap75: "37.7", small: "20.9", medium: "37.5", large: "44.4", fps: "7.1" }
+  - { name: MARS,            net: 101, ap: "37.5", ap50: "55.7", ap75: "41.2", small: "22.7", medium: "38.7", large: "45.1", fps: "7.2", ours: true }
+
+# Table 1 of the paper.
+kinds:
+  - { name: Scrape, n: 434237, show: "434,237" }
+  - { name: Dent, n: 332342, show: "332,342" }
+  - { name: Cracked paint, n: 273121, show: "273,121" }
+  - { name: Loose part, n: 114345, show: "114,345" }
+---
+{%- assign img = "/assets/img/papers/mars/" | relative_url -%}
+<section class="hero" style="--photo: url('{{ img }}hood-primer.webp')">
+  <div class="car" id="car" data-photo="{{ img }}hood.webp"><canvas class="live" aria-hidden="true"></canvas></div>
+  <div class="wrap">
+    <div class="intro">
+      <h1>MARS</h1>
+      <p class="lead">An insurer needs to see exactly where the damage starts and ends. MARS takes a rough outline and redraws only the squares it is unsure about.</p>
+      {% include paper/links.html %}
+    </div>
+    <div class="knob live">
+      <div class="slide"><label for="detail">Detail</label><input id="detail" type="range" min="0" max="4" step=".05" value="4" autocomplete="off" aria-describedby="count"></div>
+      <p id="count" class="count" aria-live="off"></p>
+    </div>
+    <p class="note"><span class="live">The idea, not the output of the model: the squares follow an edge that was traced by hand.</span> Photo from the paper.</p>
+  </div>
+</section>
+
+<section class="section field panel about">
+  <div class="wrap">
+    <div class="duo">
+      <div>
+        {% include paper/title.html %}
+        {% include paper/authors.html %}
+        <p class="venue">ICIAP 2023 Workshops, Udine, Italy. Springer LNCS 14365, pages 28–38.</p>
+        <p class="venue">The first author, Teerapong Panboonyuen, also has <a href="https://kaopanboonyuen.github.io/MARS/" rel="noopener">a page about MARS</a>.</p>
+      </div>
+      <p class="lead">Methods that find objects in photos have become good at saying where something is. Their masks have not kept pace: the edges stay coarse, and on a dented car the edge is what matters.</p>
+    </div>
+    <ul class="facts">
+      <li><strong>36.2</strong> <span>average precision with a ResNet-50 backbone, 1.3 points above the next best of the four methods compared</span></li>
+      <li><strong>37.5</strong> <span>with the larger <span class="whole">ResNet-101</span>, 2.4 points above the next best</span></li>
+      <li><strong>1.15M</strong> <span>marked damages in the Thai car damage dataset, of four kinds</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section field panel white" id="edges">
+  <div class="wrap">
+    <div class="duo flip looks">
+      <div>
+        <div class="stage" id="stage">
+          <img class="under" src="{{ img }}headlight-transfiner.webp" width="460" height="345" alt="Headlight with the outline from Mask Transfiner">
+          <img class="over" src="{{ img }}headlight-mars.webp" width="460" height="345" alt="The same headlight with the outline from MARS">
+          <i class="tape" aria-hidden="true"></i>
+          <b class="tag left" id="left">Mask Transfiner</b><b class="tag right">MARS</b>
+          <input class="live" id="wipe" type="range" min="0" max="100" step="1" value="50" autocomplete="off" aria-label="Move the tape between the two pictures">
+        </div>
+        <fieldset class="thumbs live" id="photos"><legend>Photo</legend>
+          {% for p in page.photos %}<label><input type="radio" name="photo" value="{{ p.id }}" autocomplete="off"{% if forloop.first %} checked{% endif %}><img src="{{ img }}{{ p.id }}-photo.webp" width="460" height="345" alt="{{ p.name }}" loading="lazy" decoding="async"></label>
+          {% endfor %}
+        </fieldset>
+      </div>
+      <div class="prose">
+        <h2>Pull the tape</h2>
+        <p>The same photo on both sides. MARS is on the right.</p>
+        <fieldset class="pick live" id="against"><legend>Picture on the left</legend>
+          <label><input type="radio" name="against" value="photo" autocomplete="off"><span>Photo</span></label><label><input type="radio" name="against" value="label" autocomplete="off"><span>Label</span></label><label><input type="radio" name="against" value="transfiner" autocomplete="off" checked><span>Mask Transfiner</span></label>
+        </fieldset>
+        <div class="says" id="says" aria-live="polite">{% for p in page.photos %}<p data-for="{{ p.id }}"><strong>{{ p.name }}.</strong> {{ p.say }}</p>{% endfor %}</div>
+        <p class="note">“Label” is what a person marked. The small tags show the number of the damage class and how sure the model is. These photos come with the source files of the paper on arXiv.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section field panel red" id="method">
+  <div class="wrap">
+    <h2>Spend the effort on the edge</h2>
+    <div class="walk">
+      <div class="view live"><canvas id="walk" role="img" aria-label="The damaged hood. Its rough mask of large squares is refined: the squares on the edge are marked, split, lined up in a sequence and put back with a new label."></canvas></div>
+      <ol class="steps">
+        <li><h3>Find the damage</h3><p>A standard detector draws a box around the damage and fills it with a rough mask of large squares.</p></li>
+        <li><h3>Mark the doubtful squares</h3><p>A second part of the network, the incoherence detector, points out where the rough mask is likely wrong. That is mostly along the edge.</p></li>
+        <li><h3>Split them</h3><p>Each doubtful square becomes a node of a quadtree and splits into four smaller ones. The other squares stay as they are.</p></li>
+        <li><h3>Let them compare</h3><p>The nodes line up in one sequence. With self-attention every square looks at all the others, so a clear edge in one place helps to settle a faint one somewhere else.</p></li>
+        <li><h3>Redraw the edge</h3><p>Every node gets a new label, inside or outside, and the mask is updated from coarse to fine.</p></li>
+      </ol>
+    </div>
+    <p class="note live">The drawing shows the idea on a hand-traced edge. It is not the output of the model.</p>
+  </div>
+</section>
+
+<section class="section field panel blue">
+  <div class="wrap">
+    <div class="duo">
+      <h2>Two ideas</h2>
+      <p class="lead">MARS builds on Mask Transfiner, which already keeps its doubtful squares in a quadtree. It works on how those squares talk to each other.</p>
+    </div>
+    <div class="ideas">
+      <div>
+        <h3>Attention along the sequence</h3>
+        <div class="math big"><math display="block" aria-label="Attention of Q, K, V equals softmax of Q times K transposed over the square root of d k, times V"><mi>A</mi><mo stretchy="false">(</mo><mi>Q</mi><mo>,</mo><mi>K</mi><mo>,</mo><mi>V</mi><mo stretchy="false">)</mo><mo>=</mo><mtext>softmax</mtext><mrow><mo>(</mo><mfrac><mrow><mi>Q</mi><msup><mi>K</mi><mi>T</mi></msup></mrow><msqrt><msub><mi>d</mi><mi>k</mi></msub></msqrt></mfrac><mo>)</mo></mrow><mi>V</mi></math></div>
+        <p>For every square, <math><mi>Q</mi></math> is what it looks for, <math><mi>K</mi></math> what it offers and <math><mi>V</mi></math> what it passes on. A square takes most from the squares that match it best.</p>
+      </div>
+      <div>
+        <h3>Squares that know their distance</h3>
+        <p>A sequence forgets where its members came from. MARS changes the relative position encoding inside attention, so that the distance between two squares, and how they lie to each other, counts as well.</p>
+      </div>
+    </div>
+    <div class="duo loss">
+      <div class="prose">
+        <h3>One loss for the whole network</h3>
+        <p>Everything is trained together. Four errors are added up, each with its own weight.</p>
+      </div>
+      <ul class="bars" style="--max: 1; --names: 9.5rem">
+        <li style="--v: .8"><b>Refined nodes</b><span class="bar"><i></i><em>0.8</em></span></li>
+        <li style="--v: .75"><b>Box and class</b><span class="bar"><i></i><em>0.75</em></span></li>
+        <li style="--v: .75"><b>Rough mask</b><span class="bar"><i></i><em>0.75</em></span></li>
+        <li style="--v: .5"><b>Doubtful regions</b><span class="bar"><i></i><em>0.5</em></span></li>
+      </ul>
+    </div>
+    {% include paper/figure.html src="/assets/img/papers/mars.webp" full="/assets/img/papers/mars-full.webp" width="720" height="544" alt="Diagram of MARS. A photo and the coarse mask of a base detector go into an incoherence detector and a feature pyramid network. The quadtree nodes pass through a node encoder, a sequence encoder with multi-head attention, and a pixel encoder, which gives new mask labels." caption="The whole network, Figure 2 of the paper." %}
+  </div>
+</section>
+
+<section class="section field panel" id="results">
+  <div class="wrap">
+    <div class="duo first">
+      <div class="prose">
+        <h2>The best masks of the four</h2>
+        <p>Average precision (AP) scores how well the masks match the labels, from 0 to 100. MARS is ahead with both backbones, by 1.3 and 2.4 points over Mask Transfiner.</p>
+        <p>The larger backbone helps every method, and MARS most.</p>
+      </div>
+      <figure>
+        <div class="dumbbells" role="img" aria-label="Average precision with ResNet-50 and ResNet-101. {% for i in (0..3) %}{% assign j = i | plus: 4 %}{{ page.runs[i].name }}: {{ page.runs[i].ap }} and {{ page.runs[j].ap }}. {% endfor %}">
+          {% for i in (0..3) %}{% assign j = i | plus: 4 %}{% assign a = page.runs[i] %}{% assign b = page.runs[j] %}
+          <div class="dumbbell{% if a.ours %} ours{% endif %}"><b>{{ a.name }}</b>
+            <div class="plot" style="--x0: 30.4; --x1: 38.8; --y0: 0; --y1: 2; --h: 52px"><span class="grid-y" style="--y: 1"></span><span class="span" style="--x: {{ a.ap }}; --to: {{ b.ap }}"></span><em class="value low" style="--x: {{ a.ap }}">{{ a.ap }}</em><i class="dot open" style="--x: {{ a.ap }}; --y: 1" data-tip="{{ a.name }}|{{ a.ap }} with ResNet-50"></i><i class="dot" style="--x: {{ b.ap }}; --y: 1" data-tip="{{ b.name }}|{{ b.ap }} with ResNet-101"></i><em class="value high" style="--x: {{ b.ap }}">{{ b.ap }}</em></div>
+          </div>{% endfor %}
+        </div>
+        <p class="key"><span><i class="dot open"></i> ResNet-50</span> <span><i class="dot"></i> ResNet-101</span></p>
+        <figcaption>Mask AP on the Thai car damage dataset. Table 2 of the paper.</figcaption>
+      </figure>
+    </div>
+
+    <fieldset class="pick live" id="net"><legend>Backbone for the next two charts</legend>
+      <label><input type="radio" name="net" value="50" autocomplete="off" checked><span>ResNet-50</span></label><label><input type="radio" name="net" value="101" autocomplete="off"><span>ResNet-101</span></label>
+    </fieldset>
+    <div class="duo even pair">
+      <figure>
+        <h3>Small damage is the hardest</h3>
+        <div class="dumbbells sizes" id="sizes" role="img" aria-label="AP by size of the damage with ResNet-50. Small: MARS 15.8, the others 11.9 to 13.8. Medium: MARS 34.6, the others 29.9 to 32.5. Large: MARS 47.3, the others 41.3 to 45.0.">
+          {% assign bysize = "small,medium,large" | split: "," %}{% for s in bysize %}
+          <div class="dumbbell"><b>{{ s | capitalize }}</b>
+            <div class="plot" style="--x0: 0; --x1: 50; --y0: 0; --y1: 2; --h: 56px"><span class="grid-y" style="--y: 1"></span>{% for i in (0..3) %}{% assign j = i | plus: 4 %}<i class="dot{% if page.runs[i].ours %} ours{% endif %}" style="--x: {{ page.runs[i][s] }}; --y: 1" data-50="{{ page.runs[i][s] }}" data-101="{{ page.runs[j][s] }}" data-name="{{ page.runs[i].name }}" data-tip="{{ page.runs[i].name }}|{{ page.runs[i][s] }}"></i>{% endfor %}<em class="value" style="--x: {{ page.runs[3][s] }}" data-50="{{ page.runs[3][s] }}" data-101="{{ page.runs[7][s] }}">{{ page.runs[3][s] }}</em></div>
+          </div>{% endfor %}
+          <div class="dumbbell axis" aria-hidden="true"><b></b><div class="plot" style="--x0: 0; --x1: 50; --h: 22px">{% for t in (0..5) %}{% assign x = t | times: 10 %}<span class="tick-x" style="--x: {{ x }}">{{ x }}</span>{% endfor %}</div></div>
+        </div>
+        <figcaption>AP by size of the damage. Blue is MARS, gray the other three.</figcaption>
+      </figure>
+      <figure>
+        <h3>Second fastest</h3>
+        <div class="plot speed" id="speed" style="--x0: 4; --x1: 9.2; --y0: 31; --y1: 38.4; --h: 300px" role="img" aria-label="AP against images per second with ResNet-50. MARS: 36.2 at 6.8 images per second. Mask Transfiner: 34.9 at 6.7. PointRend: 33.9 at 4.6. Mask R-CNN: 31.7 at 8.4.">
+          {% assign ticks = "32,34,36,38" | split: "," %}{% for t in ticks %}<span class="grid-y" style="--y: {{ t }}"></span><span class="tick-y" style="--y: {{ t }}">{{ t }}</span>{% endfor %}
+          {% for t in (4..9) %}<span class="tick-x" style="--x: {{ t }}">{{ t }}</span>{% endfor %}
+          {% for i in (0..3) %}{% assign j = i | plus: 4 %}{% assign a = page.runs[i] %}{% assign b = page.runs[j] %}<i class="dot{% if a.ours %} ours{% endif %}" style="--x: {{ a.fps }}; --y: {{ a.ap }}" data-50="{{ a.fps }} {{ a.ap }}" data-101="{{ b.fps }} {{ b.ap }}" data-name="{{ a.name }}" data-tip="{{ a.name }}|{{ a.ap }} at {{ a.fps }} images per second"></i><b class="name{% if a.name == 'Mask Transfiner' %} low{% endif %}" style="--x: {{ a.fps }}; --y: {{ a.ap }}" data-50="{{ a.fps }} {{ a.ap }}" data-101="{{ b.fps }} {{ b.ap }}">{{ a.name }}</b>{% endfor %}
+        </div>
+        <figcaption>AP against images per second, on an NVIDIA T4. Only Mask R-CNN is faster than MARS.</figcaption>
+      </figure>
+    </div>
+
+    <div class="scroll"><table>
+      <caption>All measurements. AP50 counts a mask as right when it overlaps the label by 50%, AP75 asks for 75%. Table 2 of the paper.</caption>
+      <thead><tr><th scope="col">Method</th><th scope="col">Backbone</th><th scope="col">AP</th><th scope="col">AP50</th><th scope="col">AP75</th><th scope="col">Small</th><th scope="col">Medium</th><th scope="col">Large</th><th scope="col">Images per second</th></tr></thead>
+      <tbody>{% for r in page.runs %}
+        <tr{% if r.ours %} class="ours"{% endif %}><th scope="row">{{ r.name }}</th><td>ResNet-{{ r.net }}</td><td>{{ r.ap }}</td><td>{{ r.ap50 }}</td><td>{{ r.ap75 }}</td><td>{{ r.small }}</td><td>{{ r.medium }}</td><td>{{ r.large }}</td><td>{{ r.fps }}</td></tr>{% endfor %}
+      </tbody>
+    </table></div>
+
+    <div class="duo data">
+      <div class="prose">
+        <h2>Four kinds of damage</h2>
+        <p>The dataset has 1,154,045 marked damages on cars in Thailand. Scrapes are almost four times as common as loose parts.</p>
+        <p>60% of it is for training, 20% for validation and 20% for the test. Photos are also turned, shifted, recoloured and made noisy, to imitate real conditions.</p>
+      </div>
+      <figure>
+        <ul class="bars" style="--max: 434237; --names: 8.5rem">
+          {% for k in page.kinds %}<li style="--v: {{ k.n }}"><b>{{ k.name }}</b><span class="bar"><i></i><em>{{ k.show }}</em></span></li>
+          {% endfor %}
+        </ul>
+        <figcaption>Marked damages of each kind. Table 1 of the paper.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>

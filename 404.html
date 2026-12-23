@@ -8,3 +8,11 @@ permalink: /404.html
   <p class="lead">The address may be mistyped, or the page has moved.</p>
   <p class="actions"><a class="button" href="{{ '/' | relative_url }}">Go to the home page</a></p>
 </section>
+<script>
+  // Addresses are case-sensitive, so send /dota or /Dota/ to /DOTA/, and so on.
+  (function () {
+    var pages = { {% assign papers = site.pages | where: "layout", "paper" %}{% for p in papers %}"{{ p.url | downcase }}": "{{ p.url | relative_url }}", {% if p.redirect_from %}"{{ p.redirect_from | downcase }}": "{{ p.url | relative_url }}", {% endif %}{% endfor %}};
+    var page = pages[location.pathname.toLowerCase().replace(/(index\.html|\.html)?\/*$/, '') + '/'];
+    if (page && page !== location.pathname) location.replace(page + location.hash);
+  })();
+</script>

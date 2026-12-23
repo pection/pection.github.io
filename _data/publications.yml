@@ -1,10 +1,12 @@
 # Newest first. The first link is used for the title.
 # Your name in "authors" is shown in bold automatically.
 # id: optional anchor; link to the paper with #pub-<id>, e.g. from experience bullets.
+# page: optional page about the paper on this site, made in papers/. Shown as "Project page".
 # image: optional paper figure. src = thumbnail (720 px wide), full = opened on click.
 
 - title: "CAREF: Calibration-Aware Regularization for Explanation Faithfulness Without Rationale Supervision"
   id: caref
+  page: /CAREF/
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]
   venue: arXiv preprint
   year: 2026
@@ -21,6 +23,7 @@
 
 - title: Deconstructing GPT Geopolitical Bias with Fairness in the 2025 Thailand Cambodia Border Conflict
   id: geobias
+  page: /GeoFACT/
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]
   venue: ACM ICCAI 2026
   year: 2026
@@ -37,6 +40,7 @@
 
 - title: "DABertAttn: A Diversity-Aware BertAttention for Reducing the Systematicity Gap in VQA"
   id: dabertattn
+  page: /DABertAttn/
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]
   venue: ACM ICCAI 2026
   year: 2026
@@ -55,6 +59,7 @@
 
 - title: "DOTA: Deformable Optimized Transformer Architecture for End-to-End Text Recognition with Retrieval-Augmented Generation"
   id: dota
+  page: /DOTA/
   authors: [Naphat Nithisopa, Teerapong Panboonyuen]
   venue: IEEE KST 2025
   year: 2025
@@ -75,6 +80,7 @@
 
 - title: "MARS: Mask Attention Refinement with Sequential Quadtree Nodes for Car Damage Instance Segmentation"
   id: mars
+  page: /MARS/
   authors: [Teerapong Panboonyuen, Naphat Nithisopa, Panin Pienroj, Laphonchai Jirachuphun, Chaiwasut Watthanasirikrit, Naruepon Pornwiriyakul]
   venue: ICIAP 2023 Workshops, LNCS 14365
   year: 2023
@@ -93,6 +99,7 @@
 
 - title: Lens Quality Inspection using Image Processing and Machine Learning
   id: lens
+  page: /LensInspection/
   authors: [Suriya Natsupakpong, Naphat Nithisopa]
   venue: 2nd Int. Conf. on Management Science and Industrial Engineering
   year: 2020

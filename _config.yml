@@ -12,6 +12,7 @@ google_site_verification: "6WBPyyC3AI2-lUPcVUUNIhnz2O3fKcmS4du2v8oq7Lo"
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from # redirect_from in papers/*.html
 
 exclude:
   - README.md
