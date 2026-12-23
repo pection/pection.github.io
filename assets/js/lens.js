@@ -12,7 +12,7 @@
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
-  const FONT = '"Atkinson Next", "Atkinson Fallback", Arial, sans-serif'; // the same list as in style.css
+  const FONT = '"Atkinson Next", "Atkinson Fallback", Arial, sans-serif'; // the same list as in lenses.css
   const fontLoaded = () => document.fonts.load(`800 100px ${FONT}`).catch(() => {});
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -749,6 +749,22 @@
     };
     lens.addEventListener('pointerdown', point);
     lens.addEventListener('pointermove', point);
+  }
+
+  /* The days of the Kickstart project. The sheets are in the page: a later day tears off the ones before it. */
+  for (const lens of $$('.lens-days')) {
+    const block = lens.closest('.work-lens'), sheets = $$('svg', lens), notes = $$('.note', block), inputs = $$('input', block);
+    const turn = choice => {
+      sheets.forEach((sheet, i) => sheet.classList.toggle('torn', i < choice));
+      notes.forEach((note, i) => note.classList.toggle('off', i !== choice));
+      lens.style.setProperty('--turn', `${(sheets.length - 1 - choice) * 45}deg`);
+    };
+    inputs.forEach((input, choice) => input.addEventListener('change', () => turn(choice)));
+    new IntersectionObserver(([entry], observer) => { // from the oldest day to the newest, once
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      turn(inputs.findIndex(input => input.checked));
+    }, { threshold: .6 }).observe(lens);
   }
 
   hero();

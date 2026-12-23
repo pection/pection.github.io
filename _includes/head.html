@@ -8,10 +8,11 @@
 <title>{{ page_title }}</title>
 <meta name="description" content="{{ page_desc }}">
 <meta name="author" content="{{ p.name }}">
-<link rel="canonical" href="{{ page.url | absolute_url }}">
+{% if page.design %}<link rel="canonical" href="{{ '/' | absolute_url }}">
+<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#1c2225" media="screen and (prefers-color-scheme: dark)" data-dark>
-<meta name="theme-color" content="#dfe3e4">
+<meta name="theme-color" content="{{ design.dark }}" media="screen and (prefers-color-scheme: dark)" data-dark>
+<meta name="theme-color" content="{{ design.light }}">
 {% if site.google_site_verification != "" %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">{% endif %}
 
 <meta property="og:type" content="profile">
@@ -33,16 +34,16 @@
 <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" type="image/png" sizes="192x192">
 <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
-<link rel="preload" href="{{ '/assets/fonts/atkinson-next-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-{% comment %} GitHub Pages lets browsers keep files for 10 minutes. A new address after each build keeps page and styles in step. {% endcomment %}
+{% for font in design.fonts %}<link rel="preload" href="{{ font | prepend: '/assets/fonts/' | append: '.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+{% endfor %}{% comment %} GitHub Pages lets browsers keep files for 10 minutes. A new address after each build keeps page and styles in step. {% endcomment %}
 {% assign version = site.time | date: "%s" %}
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ version }}">
+<link rel="stylesheet" href="{{ design_id | prepend: '/assets/css/' | append: '.css' | relative_url }}?v={{ version }}">
 <style media="screen and (prefers-color-scheme: dark)" data-dark>
-{% include dark.css %}</style>
+{% include designs/{{ design_id }}/dark.css %}</style>
 <script>
 document.documentElement.classList.add('js');
 {% include theme.js %}</script>
-<script src="{{ '/assets/js/lens.js' | relative_url }}?v={{ version }}" defer></script>
+<script src="{{ design.script | prepend: '/assets/js/' | append: '.js' | relative_url }}?v={{ version }}" defer></script>
 
 {% if page.url == "/" %}
 {% comment %} For search engines: the name of the site, and the person it is about. {% endcomment %}

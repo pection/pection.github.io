@@ -1,0 +1,2 @@
+{% comment %} The running band between sections. The words are "knows_about" in _data/profile.yml, which the page also says elsewhere. {% endcomment %}
+<div class="ticker {{ include.class }}" aria-hidden="true"><div>{% for copy in (1..4) %}<p>{% for word in site.data.profile.knows_about %}{{ word }} <b>★</b> {% endfor %}</p>{% endfor %}</div></div>

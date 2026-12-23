@@ -1,0 +1,169 @@
+{% assign p = site.data.profile %}
+{% assign works = site.data.projects | where_exp: "w", "w.more != true" %}
+{% assign more = site.data.projects | where: "more", true %}
+{% assign days = site.days | sort: "slug" %}{% assign today = days | last %}{% assign today_number = today.slug | plus: 0 %}
+
+{% comment %} Only on paper: the header and numbers of the printed CV. {% endcomment %}
+<div class="print-only print-head">
+  <p class="print-name">{{ p.name }}</p>
+  <p class="print-role">{{ p.headline }}, {{ p.location }}</p>
+  <p>{{ p.tagline }}</p>
+  <p><a href="mailto:{{ p.email }}">{{ p.email }}</a>, <a href="https://{{ p.website }}">{{ p.website }}</a>{% for l in p.links %}{% if l.display %}, <a href="{{ l.url }}">{{ l.display }}</a>{% endif %}{% endfor %}</p>
+</div>
+<ul class="print-only print-numbers">
+  {% for h in p.highlights %}<li><strong>{{ h.value }}</strong> {{ h.label }}</li>
+  {% endfor %}
+</ul>
+
+<header class="hero" id="top">
+  <div class="panel hero-text">
+    <p class="meta"><span>{{ p.headline }}</span> <span>{{ p.location }}<span class="clock" hidden>, <time></time></span></span></p>
+    <div>
+      <h1>{% assign words = p.name | split: " " %}{% for word in words %}<span>{{ word }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}</h1>
+      <p class="lead">{{ p.intro }}</p>
+      <p class="actions">
+        <a class="button" href="mailto:{{ p.email }}">Email me</a>
+        {% if p.cv_pdf != "" %}<a class="button quiet" href="{{ p.cv_pdf | relative_url }}" download>Download CV</a>{% endif %}
+        <span class="links">{% for l in p.links %}{% unless l.secondary %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a> {% endunless %}{% endfor %}</span>
+      </p>
+      <p class="today">One step on a small AI tool every day. <a href="{{ '/Kickstart/' | relative_url }}">Day {{ today_number }}: {{ today.title | escape }}</a></p>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img src="{{ p.portrait | relative_url }}" alt="Portrait of {{ p.name }}" width="1190" height="1400" fetchpriority="high">
+    {% if p.open_to != "" %}<figcaption>Open to {{ p.open_to }}</figcaption>{% endif %}
+  </figure>
+</header>
+
+<section class="section split" id="about">
+  <h2>About</h2>
+  <div class="prose">{{ p.summary | markdownify }}</div>
+</section>
+
+<section class="section" id="work">
+  <div class="heading">
+    <h2>Selected work</h2>
+    <div class="filter" role="group" aria-label="Show work by role">
+      <button type="button" aria-pressed="true" data-role="">All <sup>{{ works.size }}</sup></button>
+      {% assign roles = works | group_by: "role" %}{% for r in roles %}<button type="button" aria-pressed="false" data-role="{{ r.name }}">{{ r.name }} <sup>{{ r.items.size }}</sup></button>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="gallery">
+    {% for w in works %}
+    <article class="work" id="work-{{ w.name | split: ' ' | first | slugify }}" data-role="{{ w.role }}">
+      <div class="plate"><img src="{{ w.plate | relative_url }}" alt="{{ w.alt | escape }}" loading="lazy"></div>
+      <div class="caption">
+        <h3><a href="{{ w.page | default: w.links.first.url | relative_url }}">{{ w.name }}</a></h3>
+        <p class="venue">{{ w.venue }}</p>
+        <p class="what">{{ w.title }}. {{ w.result }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  {% for w in more %}
+  <p class="more-work"><a href="{{ w.url }}" rel="noopener">{{ w.name }}</a> {{ w.description }}</p>
+  {% endfor %}
+</section>
+
+<section class="section" id="results">
+  <div class="heading"><h2>Results in percent</h2></div>
+  <ul class="measures">
+    {% for m in p.measures %}{% assign whole = m.value | floor %}{% assign part = m.value | minus: whole %}
+    <li>
+      <p class="value-big">{{ m.value }}<span>%</span></p>
+      <svg viewBox="0 0 199 199" aria-hidden="true">{% for i in (0..99) %}{% assign x = i | modulo: 10 | times: 20 %}{% assign y = i | divided_by: 10 | times: 20 %}<rect x="{{ x }}" y="{{ y }}" width="18" height="18"{% if i < whole %} class="on"{% endif %}/>{% if i == whole and part > 0 %}<rect x="{{ x }}" y="{{ y }}" width="{{ part | times: 18 | round: 1 }}" height="18" class="on"/>{% endif %}{% endfor %}</svg>
+      <p>{{ m.label | slice: 0 | upcase }}{{ m.label | slice: 1, 200 }}. <a href="#pub-{{ m.id }}">{{ m.paper }}</a></p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section" id="experience">
+  <div class="heading"><h2>Experience</h2></div>
+  <ol class="rows">
+    {% for job in site.data.experience %}
+    <li class="row">
+      <p class="key">{{ job.start }}{% if job.end and job.end != job.start %} – {{ job.end | replace: "Present", "present" }}{% endif %}</p>
+      <div class="value">
+        <h3>{{ job.role }}</h3>
+        <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}{% if job.location %}, {{ job.location }}{% endif %}</p>
+        {% if job.bullets and job.bullets.size > 0 %}
+        <ul>
+          {% for b in job.bullets %}<li>{{ b | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section" id="publications">
+  <div class="heading"><h2>Publications</h2></div>
+  <ol class="rows">
+    {% for pub in site.data.publications %}
+    {% assign year = pub.year | append: "" %}
+    <li class="row pub"{% if pub.id %} id="pub-{{ pub.id }}"{% endif %}>
+      <p class="key">{{ pub.venue }}{% unless pub.venue contains year %}, {{ year }}{% endunless %}</p>
+      <div class="value">
+        <h3>{% if pub.links and pub.links.size > 0 %}<a href="{{ pub.links.first.url }}" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+        {% if pub.authors %}<p class="authors">{% for a in pub.authors %}{% if a == p.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+        {% if pub.summary %}<p class="summary">{{ pub.summary }}</p>{% endif %}
+        {% if pub.links and pub.links.size > 0 %}<p class="links">{% if pub.page %}<a href="{{ pub.page | relative_url }}"><strong>Project page</strong><span class="sr"> for {{ pub.title | split: ":" | first }}</span></a> {% endif %}{% for l in pub.links %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}<span class="sr"> for {{ pub.title | split: ":" | first }}</span></a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>{% endif %}
+      </div>
+      {% if pub.image %}<a class="figure" href="{{ pub.image.full | default: pub.image.src | relative_url }}"><img src="{{ pub.image.src | relative_url }}" alt="{{ pub.image.alt | escape }}"{% if pub.image.width %} width="{{ pub.image.width }}" height="{{ pub.image.height }}"{% endif %} loading="lazy" decoding="async"></a>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+{% comment %} The newest three days of the Kickstart project, from _days/. {% endcomment %}
+<section class="section" id="daily">
+  <div class="heading">
+    <h2>Every day</h2>
+    <p>Four small AI tools, one step a day: an agent harness, a news radar, a Mac monitor and a course on agents, built together with Claude. <a href="{{ '/Kickstart/' | relative_url }}">All days</a></p>
+  </div>
+  {% assign skip = days.size | minus: 3 | at_least: 0 %}
+  <ol class="days">
+    {% for day in days offset: skip %}{% assign num = day.slug | plus: 0 %}
+    <li>
+      <p class="num"><span class="sr">Day </span>{{ num }}</p>
+      <p class="date">{{ day.date | date: "%A, %-d %B" }}</p>
+      <h3><a href="{{ '/Kickstart/' | relative_url }}#day-{{ num }}">{{ day.title | escape }}</a></h3>
+      {% if day.measured %}<p class="measured"><strong>{{ day.measured.value }}</strong> {{ day.measured.label | markdownify | strip_html | strip }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section" id="background">
+  <div class="heading"><h2>Skills</h2></div>
+  <dl class="rows skills">
+    {% for g in site.data.skills %}<div class="row"><dt>{{ g.group }}</dt><dd>{{ g.items | join: ", " }}</dd></div>
+    {% endfor %}
+  </dl>
+  <div class="pair">
+    <div>
+      <h2>Education</h2>
+      <ul>
+        {% for e in site.data.education %}<li><strong>{{ e.degree }}</strong><br>{{ e.school }}, {{ e.start }} to {{ e.end }}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    <div>
+      <h2>Awards</h2>
+      <ul>
+        {% for a in site.data.awards %}<li><strong>{{ a.title }}</strong><br>{{ a.event }}{% if a.year %}, {{ a.year }}{% endif %}{% if a.detail %}<br>{{ a.detail }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="panel contact" id="contact">
+  <h2>I’m open to {{ p.open_to }}. The fastest way to reach me is email.</h2>
+  <p class="address"><a href="mailto:{{ p.email }}">{{ p.email }}</a> <button type="button" class="button" data-copy="{{ p.email }}" aria-live="polite">Copy address</button></p>
+  <p class="links">{% for l in p.links %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+</section>

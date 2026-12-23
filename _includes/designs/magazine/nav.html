@@ -1,0 +1,17 @@
+<div class="bar">
+  <nav aria-label="Main">
+    <a class="brand" href="{% unless page.home %}{{ '/' | relative_url }}{% endunless %}#top">{{ site.data.profile.name }}</a>
+    {% if page.home %}
+    <ul>
+      <li class="wide-only"><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li class="wide-only"><a href="#daily">Every day</a></li>
+      <li class="wide-only"><a href="#background">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    {% endif %}
+    <button class="theme" type="button" aria-pressed="false" title="Dark mode"><span class="sr">Dark mode</span></button>
+  </nav>
+</div>

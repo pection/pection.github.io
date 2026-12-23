@@ -13,6 +13,7 @@ All content is in `_data/`. You do not need to touch any HTML.
 | New job or new bullets | `_data/experience.yml` |
 | New paper | `_data/publications.yml` |
 | Selected work | `_data/projects.yml` |
+| A new day of the Kickstart project | `_days/`, see below |
 | Skills | `_data/skills.yml` |
 | Award | `_data/awards.yml` |
 | Degree | `_data/education.yml` |
@@ -63,24 +64,69 @@ New paper (add at the **top** of `_data/publications.yml`):
       url: https://github.com/pection/...
 ```
 
-New selected work with a photo in the lens (in `_data/projects.yml`):
+New selected work, shown in the gallery (in `_data/projects.yml`):
 
 ```yaml
 - title: What it does, in plain words
   name: Project name
   role: First author
   venue: CVPR 2027
-  description: The problem, then what you did about it.
   result: One sentence with the main number.
-  image: /assets/img/work/photo.webp   # square, 800 px or larger
-  alt: What the photo shows.
-  credit: Where the photo comes from.
+  plate: /assets/img/work/plate-short-name.webp   # for Magazine: in colour, about 1300 px wide
+  tile: /assets/img/work/tile-short-name.webp     # for Neon: in greyscale
+  alt: What the picture shows, in one sentence.
+  page: /Address/                                 # optional, or the picture opens the first link
+  image: /assets/img/work/photo.webp              # for Lenses: square, 800 px or larger
   links:
     - label: Paper
       url: https://...
 ```
 
-Smaller projects need only `name`, `description`, `url` and `more: true`. They are listed as text under "More code".
+Smaller projects need only `name`, `description`, `url` and `more: true`. They are listed as text under the others.
+
+### Kickstart project: a new day
+
+The page `/Kickstart/`, the part "Every day" on the home page and the line under the buttons there all come from `_days/`, which has one file for each day. To start a new day:
+
+```bash
+./scripts/new-day.sh "Limits on calls and time"
+```
+
+This makes the next file, for example `_days/004.md`, with today's date. Fill in what got done:
+
+```yaml
+---
+date: 2026-12-23
+title: 'Limits on calls and time'
+done:
+  - harness: What got done, one line for each thing.   # harness, radar, monitor or camp
+  - A line without a project.
+steps: { harness: [4] }   # finished today: the fourth step of the harness in _data/kickstart.yml
+measured:
+  value: 12 ms
+  label: what the number means.
+broke: What went wrong, and the fix.
+tomorrow: What comes next.
+---
+```
+
+Then commit and push. Only `date` and `title` are needed. The rest follows by itself:
+
+- **The number** is the name of the file. A day off gets no number, only an empty tile.
+- **The colour** is the Thai colour of the weekday, from `date`.
+- **The steps** under "Four small tools" get the number of the day that names them in `steps`.
+- **The newest day** is on the calendar, on the home page and open in the list. Days older than the last seven are folded.
+
+Put a text with a colon followed by a space in quotes. A file with a mistake at the top stops the build: the live site stays as it is, and the failed build is listed under "Actions" on GitHub.
+
+Text, pictures and code under the second `---` are shown below the list, in Markdown. New projects and new steps go in `_data/kickstart.yml`.
+
+| Part | File |
+|---|---|
+| Page and its text | `kickstart.html`, and `_includes/kickstart/sheet.html` for a sheet of the calendar |
+| Colours and type | `assets/css/papers/kickstart.css`, and `_includes/paper/dark/kickstart.css` for dark mode |
+| Tearing off and pulling | `assets/js/papers/kickstart.js` |
+| Image for shared links | `assets/img/papers/kickstart/og.png` |
 
 ### Paper pages
 
@@ -126,7 +172,7 @@ Where the pictures and examples on these pages come from:
 
 ### Photo and CV PDF
 
-- Photo: save a square image, 800 px or larger, as `assets/img/profile.jpg`. A dark background blends into the lens.
+- Photo: `assets/img/portrait.webp` is the one in Magazine, about 1190 × 1400 px on a black background. `assets/img/profile.jpg` is square, for Lenses, Neon and search engines.
 - CV PDF: start the preview, then run `./scripts/make-cv.sh`. It prints the site to `assets/Naphat_Nithisopa_CV.pdf`. You can also press Cmd+P in Chrome and choose "Save as PDF". Check that it is still two pages.
 
 ### Google Search
@@ -149,28 +195,42 @@ Needs Docker:
 
 Open http://localhost:4000. The page reloads when you save a file.
 
-## How the design works
+## The three designs of the home page
 
-The page is a plain workbench, and colour appears only inside round lenses. The colours are the ones that stressed glass shows between crossed polarizers, computed from optics. They come from the lens inspection project.
+The home page exists in three designs with the same content. A switch at the bottom of the page opens the others.
+
+| Design | Address | Look |
+|---|---|---|
+| Lenses | `/designs/lenses/` | A plain workbench, with interactive pictures in round lenses |
+| Neon | `/designs/neon/` | A poster in charcoal, neon yellow and orange, with running bands |
+| Magazine | `/designs/magazine/` | A Swiss grid with serif text, lilac panels and a gallery |
+
+`_data/designs.yml` decides the rest:
+
+- `main` is the design at the address of the site, on the 404 page and in the CV PDF. After a change, make the CV PDF again.
+- `switcher: false` hides the switch from every visitor.
+
+Search engines get only the main design. The other pages are marked `noindex` and are not in the sitemap.
 
 | Part | File |
 |---|---|
-| Page structure | `index.html`, `_layouts/`, `_includes/` |
-| Look and printed CV | `assets/css/style.css` |
-| Dark mode colours | `_includes/dark.css` |
+| Text and structure of one design | `_includes/designs/<id>/home.html`, and `nav.html` for the menu |
+| Look and printed CV | `assets/css/<id>.css` |
+| Dark mode colours | `_includes/designs/<id>/dark.css` |
+| The switch | `_includes/designs/switcher.html` |
 | Light and dark switch, also on the paper pages | `_includes/theme.js` |
-| Everything drawn inside a lens | `assets/js/lens.js` |
+| Scripts | `assets/js/lens.js` for Lenses, `assets/js/home.js` for Neon and Magazine |
 
-The pictures in `lens.js` are drawn in the browser, without libraries:
+To remove a design: delete its line block in `_data/designs.yml`, `designs/<id>.html`, `_includes/designs/<id>/` and `assets/css/<id>.css`. Only Neon uses `tile-*.webp`, only Magazine uses `plate-*.webp`, `portrait.webp` and `measures`, and only Lenses uses `lens.js` and the fields `lens`, `views` and `credit`.
 
-- **Name and portrait**: a quadtree built from the real letters and photo. The square counts next to the slider are counted, not typed in.
-- **Reading curved text** (`sampling`): nine sampling points per letter, on a fixed grid or moved to the nearest stroke. An illustration, not model output.
-- **Visual questions** (`scene`): four solids drawn from narrow strips, each lit on its own. The question and both answers are from Figure 2 of the paper. The scene is redrawn, and the pointer moves the light.
-- **Car damage** (`quadtree`): a traced outline of the hood in the paper's photo, as coarse or refined squares. The overlap is measured against that outline.
-- **Lens inspection** (`polariscope`): a simulation of stress in a lens under polarized light.
-- **Bias in GPT** (`halves`): a word cut in two and shifted by the bias score in Table I of the paper, to scale. The numbers are in `lens.js`.
-- **Explaining answers** (`parameters`): 1,000 squares, with 6.4% of them lit.
+Do not name a stylesheet `style.css`. The default theme of GitHub Pages has a file with that name, and it replaces yours when the preview builds again.
 
-Without JavaScript the text, portrait and links still work. With "reduce motion" turned on, nothing moves by itself.
+**Lenses.** The pictures in `lens.js` are drawn in the browser, without libraries. The name and portrait are a quadtree built from the real letters and photo. The lens inspection is a simulation of stress in a lens. The reading example is an illustration, not model output. The bias picture shifts two halves of a word by the bias score in Table I of the paper, to scale.
 
-The typeface is [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/). The paper pages add [Anybody](https://github.com/Etcetera-Type-Co/Anybody) (DOTA), [Rubik](https://github.com/googlefonts/rubik) (DABertAttn), [Besley](https://github.com/indestructible-type/Besley) (GeoFACT), [Literata](https://github.com/googlefonts/literata) (CAREF) and [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch) (MARS). All are used under the SIL Open Font License (`assets/fonts/OFL.txt`).
+**Neon.** Three tile pictures are drawings: two bars for the bias scores 24.5 and 8.6 to scale, 1,000 squares with 6.4% of them lit, and the simulated lens.
+
+**Magazine.** The gallery places six works in three rows, by their order in `_data/projects.yml`. The results in percent are `measures` in `_data/profile.yml`, each drawn as 100 squares.
+
+Without JavaScript the text, pictures of papers and links still work. With "reduce motion" turned on, nothing moves by itself.
+
+Lenses is set in Atkinson Hyperlegible Next. Neon is set in [Syne](https://gitlab.com/bonjour-monde/fonderie/syne-typeface), [DM Sans](https://github.com/googlefonts/dm-fonts) and [DM Mono](https://github.com/googlefonts/dm-mono). Magazine is set in [Inter Tight](https://github.com/rsms/inter-tight) and [Newsreader](https://github.com/productiontype/Newsreader). The paper pages use [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), and add [Anybody](https://github.com/Etcetera-Type-Co/Anybody) (DOTA), [Rubik](https://github.com/googlefonts/rubik) (DABertAttn), [Besley](https://github.com/indestructible-type/Besley) (GeoFACT), [Literata](https://github.com/googlefonts/literata) (CAREF) and [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch) (MARS). The numbers of the Kickstart project are set in [Chonburi](https://github.com/cadsondemak/chonburi). All are used under the SIL Open Font License (`assets/fonts/OFL.txt`).

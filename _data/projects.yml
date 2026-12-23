@@ -4,6 +4,10 @@
 # name, role, venue    shown under the title
 # page     optional page about the project on this site, made in papers/
 # result   one sentence with the main number
+# plate    the picture in the Magazine design, in colour. alt says what it shows.
+# tile     the picture in the Neon design, in greyscale. The tile adds the colour.
+#
+# For the Lenses design:
 # lens     the interactive picture: sampling, scene, quadtree, polariscope, halves or
 #          parameters. They are drawn in assets/js/lens.js.
 # image    a photo to show in the lens instead, e.g. /assets/img/work/photo.webp
@@ -16,6 +20,9 @@
 - title: Reading curved and distorted text
   name: DOTA
   page: /DOTA/
+  plate: /assets/img/work/plate-dota.webp
+  tile: /assets/img/work/tile-dota.webp
+  alt: The word DOTA in bent letters on a blue sign, with yellow sampling points on the strokes.
   role: First author
   venue: IEEE KST 2025
   description: >-
@@ -42,6 +49,9 @@
 - title: Answering visual questions about new combinations
   name: DABertAttn
   page: /DABertAttn/
+  plate: /assets/img/work/plate-dabertattn.webp
+  tile: /assets/img/work/tile-dabertattn.webp
+  alt: A scene with a large blue cylinder, two small cylinders and a red cube.
   role: First author
   venue: ACM ICCAI 2026
   description: >-
@@ -68,6 +78,9 @@
 - title: Sharper outlines for car damage
   name: MARS
   page: /MARS/
+  plate: /assets/img/work/plate-mars.webp
+  tile: /assets/img/work/tile-mars.webp
+  alt: The dented hood of a car, covered with squares that get smaller along the edge.
   role: Co-author
   venue: ICIAP 2023 Workshops
   description: >-
@@ -91,6 +104,9 @@
 - title: Finding bad lenses with polarized light
   name: Lens quality inspection
   page: /LensInspection/
+  plate: /assets/img/work/plate-lens.webp
+  tile: /assets/img/work/tile-lens.webp
+  alt: A round lens between two polarizing filters, with rings of colour and a dark cross.
   role: Co-author
   venue: MSIE 2020
   description: >-
@@ -114,6 +130,9 @@
 - title: Finding and reducing geopolitical bias in GPT
   name: GeoFACT
   page: /GeoFACT/
+  plate: /assets/img/work/plate-geofact.webp
+  tile: /assets/img/work/tile-geofact.webp
+  alt: The name GeoFACT across a green and a lilac field, divided by a leaning line.
   role: First author
   venue: ACM ICCAI 2026
   description: >-
@@ -137,6 +156,9 @@
 - title: Language models that explain their answers
   name: CAREF
   page: /CAREF/
+  plate: /assets/img/work/plate-caref.webp
+  tile: /assets/img/work/tile-caref.webp
+  alt: A multiple-choice question about where to store a ladder, answered with a reason.
   role: First author
   venue: arXiv 2026
   description: >-

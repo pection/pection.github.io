@@ -1,3 +1,5 @@
+{%- assign design_id = page.design | default: site.data.designs.main -%}
+{%- assign design = site.data.designs.list | where: "id", design_id | first -%}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: 'en' }}">
 <head>
@@ -5,12 +7,13 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-{% include nav.html %}
+{% include designs/{{ design_id }}/nav.html %}
 <main id="main">
 {{ content }}
 </main>
 <footer class="footer">
   <p>© {{ site.time | date: "%Y" }} {{ site.data.profile.name }}. Last updated {{ site.time | date: "%-d %B %Y" }}.</p>
 </footer>
+{% if page.home and site.data.designs.switcher %}{% include designs/switcher.html %}{% endif %}
 </body>
 </html>

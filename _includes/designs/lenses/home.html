@@ -1,0 +1,215 @@
+{% assign p = site.data.profile %}
+{% assign lenses = site.data.projects | where_exp: "w", "w.more != true" %}
+{% assign more = site.data.projects | where: "more", true %}
+{% assign days = site.days | sort: "slug" %}{% assign today = days | last %}{% assign today_number = today.slug | plus: 0 %}
+
+{% comment %} Only on paper: the header and numbers of the printed CV. {% endcomment %}
+<div class="print-only print-head">
+  <p class="print-name">{{ p.name }}</p>
+  <p class="print-role">{{ p.headline }}, {{ p.location }}</p>
+  <p>{{ p.tagline }}</p>
+  <p><a href="mailto:{{ p.email }}">{{ p.email }}</a>, <a href="https://{{ p.website }}">{{ p.website }}</a>{% for l in p.links %}{% if l.display %}, <a href="{{ l.url }}">{{ l.display }}</a>{% endif %}{% endfor %}</p>
+</div>
+<ul class="print-only print-numbers">
+  {% for h in p.highlights %}<li><strong>{{ h.value }}</strong> {{ h.label }}</li>
+  {% endfor %}
+</ul>
+
+<header class="hero" id="top">
+  <div class="hero-stage">
+    <h1>{% assign words = p.name | split: " " %}{% for word in words %}<span>{{ word }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}</h1>
+    {% if p.photo != "" %}
+    <div class="lens lens-home">
+      <img src="{{ p.photo | relative_url }}" alt="Portrait of {{ p.name }}" width="832" height="832" fetchpriority="high">
+      <canvas aria-hidden="true"></canvas>
+    </div>
+    {% endif %}
+    <div class="lens loupe" aria-hidden="true"><canvas></canvas></div>
+  </div>
+  <script>
+    /* Safari applies page zoom twice to a font size in cqw, so give the name its size in pixels. */
+    {
+      const stage = document.querySelector('.hero-stage');
+      const setUnit = () => {
+        const { width } = stage.getBoundingClientRect();
+        if (width) stage.style.setProperty('--unit', width / 100 + 'px'); // no width: hidden while printing
+      };
+      setUnit();
+      addEventListener('resize', setUnit);
+    }
+  </script>
+
+  <div class="hero-foot">
+    <div class="pitch">
+      <p class="lead">{{ p.intro }}</p>
+      <p class="actions">
+        <a class="button" href="mailto:{{ p.email }}">Email me</a>
+        {% if p.cv_pdf != "" %}<a class="button quiet" href="{{ p.cv_pdf | relative_url }}" download>Download CV</a>{% endif %}
+        <span class="profiles">{% for l in p.links %}{% unless l.secondary %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a> {% endunless %}{% endfor %}</span>
+      </p>
+      {% if p.open_to != "" %}<p class="open-to">Open to {{ p.open_to }}.</p>{% endif %}
+      <p class="today">One step on a small AI tool every day. <a href="{{ '/Kickstart/' | relative_url }}">Day {{ today_number }}: {{ today.title | escape }}</a></p>
+    </div>
+    {% if p.photo != "" %}
+    <div class="demo">
+      <label for="detail">Detail</label>
+      <input type="range" id="detail" min="0" max="5" step="1" value="5" autocomplete="off">
+      <p>Point at my name to see it as a machine does: squares that split only along an edge. <output id="detail-report" for="detail"></output></p>
+      <p><a href="#work-mars">MARS</a>, a paper I co-authored, sharpens car damage masks with the same kind of squares.</p>
+    </div>
+    {% endif %}
+  </div>
+</header>
+
+<section class="section" id="work">
+  <h2>Selected work</h2>
+  {% for w in lenses %}
+  <article class="work" id="work-{{ w.name | split: ' ' | first | slugify }}">
+    <header>
+      <h3>{{ w.title }}</h3>
+      <p class="by"><strong>{{ w.name }}</strong>. {{ w.role }}, {{ w.venue }}.</p>
+    </header>
+    <figure class="work-lens">
+      {% if w.image %}
+      <div class="lens"><img src="{{ w.image | relative_url }}" alt="{{ w.alt | escape }}" loading="lazy"></div>
+      {% else %}
+      <div class="lens lens-{{ w.lens }}" data-lens="{{ w.lens }}"{% if w.lens == "quadtree" %} data-photo="{{ '/assets/img/work/car-hood.webp' | relative_url }}"{% endif %}><canvas aria-hidden="true"></canvas></div>
+      {% endif %}
+      {% if w.views %}
+      <fieldset class="switch">
+        <legend>Lens setting for {{ w.name }}</legend>
+        {% for v in w.views %}<label><input type="radio" name="view-{{ forloop.parentloop.index }}" autocomplete="off"{% if forloop.last %} checked{% endif %}><span>{{ v.label }}</span></label>{% endfor %}
+      </fieldset>
+      {% endif %}
+      <figcaption>
+        <span class="notes" aria-live="polite">{% for v in w.views %}<span class="note{% unless forloop.last %} off{% endunless %}"{% if v.note contains "{" %} data-count{% endif %}>{{ v.note }}</span>{% endfor %}</span>
+        <span class="credit">{{ w.credit }}</span>
+      </figcaption>
+    </figure>
+    <div class="work-text">
+      <p>{{ w.description }}</p>
+      <p class="result">{{ w.result }}</p>
+      <p class="links">{% if w.page %}<a href="{{ w.page | relative_url }}"><strong>Project page</strong><span class="sr"> for {{ w.name }}</span></a> {% endif %}{% for l in w.links %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}<span class="sr"> for {{ w.name }}</span></a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+    </div>
+  </article>
+  {% endfor %}
+
+  {% if more.size > 0 %}
+  <div class="row more-work">
+    <h3 class="key">More code</h3>
+    <ul class="value">
+      {% for w in more %}<li><a href="{{ w.url }}" rel="noopener">{{ w.name }}</a><br>{{ w.description }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %}
+</section>
+
+{% comment %} The newest three days of the Kickstart project, from _days/. {% endcomment %}
+<section class="section" id="daily">
+  <h2>Every day</h2>
+  <article class="work">
+    <header>
+      <h3>Four small AI tools, one step a day</h3>
+      <p class="by"><strong>Kickstart project</strong>. Since {{ days.first.date | date: "%-d %B %Y" }}.</p>
+    </header>
+    {% assign skip = days.size | minus: 3 | at_least: 0 %}
+    <figure class="work-lens">
+      <div class="lens lens-days" role="img" aria-label="A sheet of a tear-off calendar with the number of the day">
+        {% for day in days offset: skip %}{% assign num = day.slug | plus: 0 %}{% assign digits = num | append: "" | size %}{% case digits %}{% when 1 %}{% assign size = 84 %}{% when 2 %}{% assign size = 66 %}{% else %}{% assign size = 46 %}{% endcase %}<svg class="d{{ day.date | date: '%w' }}" viewBox="0 0 100 100"><text x="50" y="{{ size | times: 0.36 | plus: 50 }}" font-size="{{ size }}" text-anchor="middle">{{ num }}</text></svg>
+        {% endfor %}
+      </div>
+      <fieldset class="switch">
+        <legend>Day of the Kickstart project</legend>
+        {% for day in days offset: skip %}<label><input type="radio" name="view-days" autocomplete="off"{% if forloop.last %} checked{% endif %}><span>Day {{ day.slug | plus: 0 }}</span></label>{% endfor %}
+      </fieldset>
+      <figcaption>
+        <span class="notes" aria-live="polite">{% for day in days offset: skip %}<span class="note{% unless forloop.last %} off{% endunless %}">{{ day.title | escape }}.</span>{% endfor %}</span>
+        <span class="credit">Every sheet has the Thai colour of its weekday.</span>
+      </figcaption>
+    </figure>
+    <div class="work-text">
+      <p>An agent harness, a news radar, a Mac monitor and a course on agents, built together with Claude. Every day gets a number, a list of what got done, and a note on what broke.</p>
+      <p class="result">Day {{ today_number }}: {{ today.title | escape }}.</p>
+      <p class="links"><a href="{{ '/Kickstart/' | relative_url }}"><strong>Project page</strong><span class="sr"> for the Kickstart project</span></a></p>
+    </div>
+  </article>
+</section>
+
+<section class="section" id="experience">
+  <h2>Experience</h2>
+  <ol class="rows">
+    {% for job in site.data.experience %}
+    <li class="row">
+      <div class="key">
+        <p class="org">{% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}</p>
+        <p>{{ job.start }}{% if job.end and job.end != job.start %} to {{ job.end | replace: "Present", "present" }}{% endif %}{% if job.location %}, {{ job.location }}{% endif %}</p>
+      </div>
+      <div class="value">
+        <h3>{{ job.role }}<span class="sr"> at {{ job.company }}</span></h3>
+        {% if job.bullets and job.bullets.size > 0 %}
+        <ul>
+          {% for b in job.bullets %}<li>{{ b | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section" id="publications">
+  <h2>Publications</h2>
+  <ol class="rows">
+    {% for pub in site.data.publications %}
+    {% assign year = pub.year | append: "" %}
+    <li class="row pub"{% if pub.id %} id="pub-{{ pub.id }}"{% endif %}>
+      <p class="key">{{ pub.venue }}{% unless pub.venue contains year %}, {{ year }}{% endunless %}</p>
+      <div class="value">
+        <h3>{% if pub.links and pub.links.size > 0 %}<a href="{{ pub.links.first.url }}" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+        {% if pub.authors %}<p class="authors">{% for a in pub.authors %}{% if a == p.name %}<strong>{{ a }}</strong>{% else %}{{ a }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}
+        {% if pub.summary %}<p class="summary">{{ pub.summary }}</p>{% endif %}
+        {% if pub.links and pub.links.size > 0 %}<p class="links">{% if pub.page %}<a href="{{ pub.page | relative_url }}"><strong>Project page</strong><span class="sr"> for {{ pub.title | split: ":" | first }}</span></a> {% endif %}{% for l in pub.links %}<a href="{{ l.url }}" rel="noopener">{{ l.label }}<span class="sr"> for {{ pub.title | split: ":" | first }}</span></a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>{% endif %}
+      </div>
+      {% if pub.image %}<a class="figure" href="{{ pub.image.full | default: pub.image.src | relative_url }}"><img src="{{ pub.image.src | relative_url }}" alt="{{ pub.image.alt | escape }}"{% if pub.image.width %} width="{{ pub.image.width }}" height="{{ pub.image.height }}"{% endif %} loading="lazy" decoding="async"></a>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="section" id="about">
+  <h2>About</h2>
+  <div class="row"><div class="value prose">{{ p.summary | markdownify }}</div></div>
+</section>
+
+<section class="section background" id="background" aria-label="Skills, education and awards">
+  <div class="row">
+    <h3 class="key">Skills</h3>
+    <dl class="value">
+      {% for g in site.data.skills %}<div><dt>{{ g.group }}</dt><dd>{{ g.items | join: ", " }}</dd></div>
+      {% endfor %}
+    </dl>
+  </div>
+  <div class="row">
+    <h3 class="key">Education</h3>
+    <ul class="value">
+      {% for e in site.data.education %}<li><strong>{{ e.degree }}</strong><br>{{ e.school }}, {{ e.start }} to {{ e.end }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  <div class="row">
+    <h3 class="key">Awards</h3>
+    <ul class="value">
+      {% for a in site.data.awards %}<li><strong>{{ a.title }}</strong><br>{{ a.event }}{% if a.year %}, {{ a.year }}{% endif %}{% if a.detail %}<br>{{ a.detail }}{% endif %}</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <h2>Contact</h2>
+  <p class="lead">I'm open to {{ p.open_to }}. The fastest way to reach me is email.</p>
+  <p class="address"><a href="mailto:{{ p.email }}">{{ p.email }}</a> <button type="button" class="button quiet" data-copy="{{ p.email }}" aria-live="polite">Copy address</button></p>
+  <p class="links">{% for l in p.links %}<a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a>{% unless forloop.last %} {% endunless %}{% endfor %}</p>
+</section>

@@ -1,9 +1,10 @@
-<div class="bar{% if page.url == '/' %} at-top{% endif %}">
+<div class="bar{% if page.home %} at-top{% endif %}">
   <nav aria-label="Main">
-    <a class="brand{% if page.url == '/' %} with-links{% endif %}" href="{{ '/' | relative_url }}#top">{{ site.data.profile.name }}</a>
-    {% if page.url == "/" %}
+    <a class="brand{% if page.home %} with-links{% endif %}" href="{% unless page.home %}{{ '/' | relative_url }}{% endunless %}#top">{{ site.data.profile.name }}</a>
+    {% if page.home %}
     <ul>
       <li><a href="#work">Work</a></li>
+      <li class="wide-only"><a href="#daily">Every day</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#publications">Publications</a></li>
       <li class="wide-only"><a href="#about">About</a></li>

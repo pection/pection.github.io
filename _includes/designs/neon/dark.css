@@ -1,15 +1,17 @@
 /*
- * Dark mode: only what differs from style.css.
+ * Dark mode: only what differs from neon.css.
  * It follows the visitor's system, until they pick light or dark with the switch in the menu.
  * head.html puts this inside the page, so a saved pick shows from the first frame. It never applies to print.
  */
 
 :root {
-  --bench: #1c2225;
-  --ink: #eef2f3;
-  --soft: #a5b1b6;
-  --tint: rgb(238 242 243 / .1);
-  --focus: #83f3de;
+  --page: #1a1a1a;
+  --text: #fff;
+  --soft: #b3b3ad;
+  --accent: #eeff4a;
+  --line: #4b4f24;
+  --chip: #2b2d1a;
+  --focus: #eeff4a;
   color-scheme: dark;
 }
 

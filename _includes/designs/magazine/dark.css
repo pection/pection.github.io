@@ -1,0 +1,22 @@
+/*
+ * Dark mode: only what differs from magazine.css.
+ * It follows the visitor's system, until they pick light or dark with the switch in the menu.
+ * head.html puts this inside the page, so a saved pick shows from the first frame. It never applies to print.
+ */
+
+:root {
+  --page: #17151a;
+  --ink: #f2f0f4;
+  --soft: #b4adba;
+  --line: #57505e;
+  --panel: #3c2547;
+  --on-panel: #f0dcf5;
+  --slate: #2c373a;
+  --sand: #3a3428;
+  --mark: #b06fc4;
+  --empty: #302c35;
+  color-scheme: dark;
+}
+
+.figure img { filter: grayscale(1) invert(1) brightness(.9); mix-blend-mode: screen; }
+.theme::before { rotate: 180deg; }

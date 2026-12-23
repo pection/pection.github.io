@@ -1,0 +1,30 @@
+# The home page exists in three designs with the same content.
+#
+# main       the design at https://pection.github.io/, on the 404 page and in the CV PDF
+# switcher   true shows the switch at the bottom of the home page, to every visitor. false hides it.
+#
+# After a change of main, make the CV PDF again: ./scripts/make-cv.sh
+main: magazine
+switcher: true
+
+# id = the name of its files: _includes/designs/<id>/ and assets/css/<id>.css. Its own address is /designs/<id>/.
+# light and dark colour the browser's own bar on a phone.
+list:
+  - id: lenses
+    label: Lenses
+    light: "#dfe3e4"
+    dark: "#1c2225"
+    fonts: [atkinson-next-latin]
+    script: lens
+  - id: neon
+    label: Neon
+    light: "#1a1a1a"
+    dark: "#1a1a1a"
+    fonts: [syne-latin, dm-sans-latin]
+    script: home
+  - id: magazine
+    label: Magazine
+    light: "#f4f3ef"
+    dark: "#17151a"
+    fonts: [inter-tight-latin, newsreader-latin]
+    script: home
