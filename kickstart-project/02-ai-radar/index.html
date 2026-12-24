@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-p="radar">
+<head>
+<meta charset="utf-8">
+<title>AI radar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How the AI radar turns hundreds of news items into three worth reading, in English and Thai.">
+<meta property="og:title" content="AI radar">
+<meta property="og:description" content="How the AI radar turns hundreds of news items into three worth reading, in English and Thai.">
+<meta name="theme-color" content="#04263a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 42 42'%3E%3Crect x='-5' y='-5' width='42' height='42' rx='10' fill='%2304263a'/%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17' fill='none' stroke='%234fd6e8' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M27.5 3.5v8.5H19' fill='none' stroke='%234fd6e8' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="../site.css">
+<script src="../lang.js"></script>
+<script src="../site.js"></script>
+<style>
+.hero{--field:repeating-radial-gradient(circle at 76% 48%,transparent 0 88px,color-mix(in srgb,var(--accent) 26%,transparent) 88px 89px),radial-gradient(circle at 76% 48%,#0b5570,transparent 46vw)}
+#scope{max-height:430px}
+.console #scope text{font-size:14px;font-weight:600}
+.console #scope .n{font-weight:450;fill:var(--muted)}
+.ring{fill:none;stroke:var(--line2)}
+.dot{fill:var(--accent);transition:opacity .5s,r .5s,fill .5s}
+.dot.off{opacity:.13}
+.dot.pick{fill:var(--second)}
+.sweep{fill:url(#beam);transform-origin:260px 236px;animation:turn 7s linear infinite}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(max-width:640px){.console #scope text{font-size:21px}}
+#note{min-height:3.4em;margin:8px 0 0;color:var(--muted)}
+.score{display:grid;gap:0}
+.score>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) 52px;gap:4px 24px;align-items:center;padding:15px 0;border-top:1px solid var(--line)}
+.score strong{text-align:right;font-variant-numeric:tabular-nums}
+.score .total{border-top:3px solid var(--paperink);font-weight:800;font-size:1.3rem}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <div class="brand"><a href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b>AI radar</b></div>
+  <nav aria-label="Sections / หัวข้อ"><a href="#how"><span lang="en">How it works</span><span lang="th">วิธีทำงาน</span></a><a href="#score"><span lang="en">Scoring</span><span lang="th">การให้คะแนน</span></a><a href="#why"><span lang="en">Why</span><span lang="th">ทำไม</span></a><a href="learn/index.html"><span lang="en">Lessons</span><span lang="th">บทเรียน</span></a><a href="#files"><span lang="en">Files</span><span lang="th">ไฟล์</span></a><a href="#run"><span lang="en">Run it</span><span lang="th">ลองรัน</span></a></nav>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="in">
+  <div class="hero-grid">
+    <div>
+      <p class="status"><b><span lang="en">In progress</span><span lang="th">กำลังทำ</span></b><span><span lang="en">5 of 7 steps built</span><span lang="th">เสร็จ 5 จาก 7 ขั้น</span></span></p>
+      <h1>AI radar</h1>
+      <p class="lede"><span lang="en">There is too much AI news to read. The radar checks seven sources, keeps what matches your topics, and leaves the last choice to a reader, not to a score.</span><span lang="th">ข่าว AI มีมากเกินกว่าจะอ่านไหว Radar จะดูเจ็ดแหล่ง เก็บเฉพาะเรื่องที่เราสนใจ แล้วให้ผู้อ่านเป็นคนเลือกขั้นสุดท้าย ไม่ใช่คะแนน</span></p>
+      <p class="soft"><span lang="en">Built together with Claude.</span><span lang="th">ทำร่วมกับ Claude</span></p>
+      <p class="acts"><a class="btn go" href="../diary/index.html"><span lang="en">Read the diary</span><span lang="th">อ่านไดอารี่</span></a><a class="btn" href="learn/index.html"><span lang="en">Learn one idea a day</span><span lang="th">เรียนวันละเรื่อง</span></a><a class="btn" href="#run"><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></a><a class="btn" data-code="02-ai-radar" hidden><span lang="en">Code</span><span lang="th">โค้ด</span></a></p>
+    </div>
+    <div class="console">
+      <header><span><span lang="en">One day of AI news</span><span lang="th">ข่าว AI หนึ่งวัน</span></span><span><span lang="en">20 December 2026</span><span lang="th">20 ธันวาคม 2569</span></span></header>
+      <svg id="scope" viewBox="0 0 520 440" role="img" aria-label="593 news items from seven sources: Hacker News 272, arXiv 200, HF Papers 50, GitHub 33, Simon Willison 19, OpenAI 11, HF Blog 8.">
+        <defs><linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="var(--accent)" stop-opacity="0"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".34"/></linearGradient></defs>
+        <circle class="ring" cx="260" cy="236" r="60"/><circle class="ring" cx="260" cy="236" r="120"/><circle class="ring" cx="260" cy="236" r="180"/>
+        <path class="sweep" d="M260 236L170 80.1A180 180 0 0 1 260 56z"/>
+        <g id="dots"></g>
+      </svg>
+      <div class="read"><span id="what" class="soft"></span><span class="num" id="left">593</span></div>
+      <p class="small" id="note"></p>
+      <div class="chips" role="group" aria-label="Filter steps / ขั้นการคัดกรอง">
+        <button type="button" class="chip" data-stage="593"><span lang="en">593 found</span><span lang="th">พบ 593</span></button>
+        <button type="button" class="chip" data-stage="247"><span lang="en">247 on topic</span><span lang="th">ตรงหัวข้อ 247</span></button>
+        <button type="button" class="chip" data-stage="20"><span lang="en">Top 20</span><span lang="th">20 อันดับแรก</span></button>
+        <button type="button" class="chip" data-stage="3"><span lang="en">3 read</span><span lang="th">อ่านจริง 3</span></button>
+      </div>
+    </div>
+  </div>
+  <dl class="metrics">
+    <div><dt><span lang="en">sources, asked at the same time</span><span lang="th">แหล่งข่าว ถามพร้อมกันทั้งหมด</span></dt><dd class="num">7</dd></div>
+    <div><dt><span lang="en">API keys and packages needed</span><span lang="th">API key และแพ็กเกจที่ต้องใช้</span></dt><dd class="num">0</dd></div>
+    <div><dt><span lang="en">tests, all passing on 23 December 2026</span><span lang="th">เทสต์ ผ่านทั้งหมดเมื่อ 23 ธันวาคม 2569</span></dt><dd class="num">50</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec" id="how"><div class="in">
+  <div class="top"><h2><span lang="en">From noise to a diary page</span><span lang="th">จากข่าวท่วม สู่ไดอารี่หนึ่งหน้า</span></h2><p><span lang="en">Four plain steps. The first three are code. The last one is reading.</span><span lang="th">สี่ขั้นง่าย ๆ สามขั้นแรกเป็นโค้ด ขั้นสุดท้ายคือการอ่าน</span></p></div>
+  <ol class="route">
+    <li><h3><span lang="en">Collect</span><span lang="th">รวบรวม</span></h3><p><span lang="en">Ask seven sources at once and turn seven formats into one. If a source is down, the rest carry on.</span><span lang="th">ถามเจ็ดแหล่งพร้อมกัน แปลงเจ็ดรูปแบบให้เป็นแบบเดียว ถ้าแหล่งไหนล่ม ที่เหลือทำงานต่อ</span></p></li>
+    <li><h3><span lang="en">Join</span><span lang="th">รวมข่าวซ้ำ</span></h3><p><span lang="en">The same paper often appears in two places. Copies become one item, and items from earlier days are dropped.</span><span lang="th">งานวิจัยเดียวกันมักโผล่หลายที่ จึงรวมเป็นรายการเดียว และตัดข่าวที่เคยแสดงในวันก่อน ๆ ออก</span></p></li>
+    <li><h3><span lang="en">Score</span><span lang="th">ให้คะแนน</span></h3><p><span lang="en">Points for your topics, for being popular in its own source, and for appearing in several.</span><span lang="th">ได้คะแนนจากหัวข้อที่สนใจ ความนิยมในแหล่งของตัวเอง และการพบในหลายแหล่ง</span></p></li>
+    <li><h3><span lang="en">Read</span><span lang="th">อ่าน</span></h3><p><span lang="en">Open the best ones, explain at most three in two languages, and set one small task.</span><span lang="th">เปิดอ่านรายการที่ดีที่สุด อธิบายไม่เกินสามข่าวเป็นสองภาษา และตั้งโจทย์เล็ก ๆ หนึ่งข้อ</span></p></li>
+  </ol>
+</div></section>
+
+<section class="sec sheet" id="score"><div class="in two">
+  <div class="top"><h2><span lang="en">How one paper scored 8.7</span><span lang="th">ทำไมงานวิจัยนี้ได้ 8.7 คะแนน</span></h2>
+  <p><a href="https://arxiv.org/abs/2612.29408">AutoCV-Bench</a> <span lang="en">was second on 20 December. Every point has a reason you can check.</span><span lang="th">ได้อันดับสองเมื่อวันที่ 20 ธันวาคม ทุกคะแนนมีที่มาที่ตรวจสอบได้</span></p></div>
+  <div class="score">
+    <div><span><span lang="en">Evaluation, in the title</span><span lang="th">Evaluation อยู่ในชื่อเรื่อง</span></span><span class="bar"><i style="width:66.7%"></i></span><strong>2.0</strong></div>
+    <div><span><span lang="en">Vision, in the title</span><span lang="th">Vision อยู่ในชื่อเรื่อง</span></span><span class="bar"><i style="width:66.7%"></i></span><strong>2.0</strong></div>
+    <div><span><span lang="en">Agents, only in the summary</span><span lang="th">Agents อยู่แค่ในบทคัดย่อ</span></span><span class="bar"><i style="width:30%"></i></span><strong>0.9</strong></div>
+    <div><span><span lang="en">Models, only in the summary</span><span lang="th">Models อยู่แค่ในบทคัดย่อ</span></span><span class="bar"><i style="width:10%"></i></span><strong>0.3</strong></div>
+    <div><span><span lang="en">More popular than 84% of its source</span><span lang="th">นิยมกว่า 84% ของแหล่งเดียวกัน</span></span><span class="bar"><i style="width:84%"></i></span><strong>2.5</strong></div>
+    <div><span><span lang="en">Also found in a second source</span><span lang="th">พบในแหล่งที่สองด้วย</span></span><span class="bar"><i style="width:33.3%"></i></span><strong>1.0</strong></div>
+    <div class="total"><span><span lang="en">Total</span><span lang="th">รวม</span></span><span></span><strong>8.7</strong></div>
+  </div>
+</div></section>
+
+<section class="sec warn"><div class="in two">
+  <h2><span lang="en">A high score does not mean it is true</span><span lang="th">คะแนนสูงไม่ได้แปลว่าเป็นเรื่องจริง</span></h2>
+  <p><span lang="en">The score only says that an item matches your topics and is popular. During the first scan, a little-known project reached fourth place by packing keywords into its description. Always open the source.</span><span lang="th">คะแนนบอกแค่ว่าตรงหัวข้อและเป็นที่นิยม ในการสแกนครั้งแรก โปรเจกต์ที่แทบไม่มีคนรู้จักขึ้นอันดับสี่ได้เพราะยัดคีย์เวิร์ดไว้ในคำอธิบาย จึงต้องเปิดอ่านต้นทางเสมอ</span></p>
+</div></section>
+
+<section class="sec" id="why"><div class="in">
+  <div class="top"><h2><span lang="en">Why it is built this way</span><span lang="th">ทำไมถึงออกแบบแบบนี้</span></h2></div>
+  <div class="pairs">
+    <div><h3><span lang="en">Rules before AI</span><span lang="th">ใช้กฎง่าย ๆ ก่อนใช้ AI</span></h3><p><span lang="en">Word matching is free, fast and easy to explain. It misses good items that use unusual words. Project 3 can compare it with search by meaning.</span><span lang="th">การจับคู่คำไม่มีค่าใช้จ่าย เร็ว และอธิบายได้ง่าย ข้อเสียคือพลาดข่าวดีที่ใช้คำไม่คุ้น โปรเจกต์ที่ 3 จะเอาไปเทียบกับการค้นหาตามความหมายได้</span></p></div>
+    <div><h3><span lang="en">Popularity is compared inside each source</span><span lang="th">เทียบความนิยมภายในแหล่งเดียวกัน</span></h3><p><span lang="en">Fifty upvotes is a lot for a paper and little on Hacker News. So the score asks how many neighbours an item beats, not how many votes it has.</span><span lang="th">50 โหวตถือว่าเยอะสำหรับงานวิจัย แต่น้อยใน Hacker News คะแนนจึงดูว่าชนะรายการอื่นในแหล่งเดียวกันกี่เปอร์เซ็นต์ ไม่ใช่ได้กี่โหวต</span></p></div>
+    <div><h3><span lang="en">A broken source is not fatal</span><span lang="th">แหล่งหนึ่งล่ม ระบบไม่ล่ม</span></h3><p><span lang="en">While we built this, GitHub blocked us for searching too often. The other six still gave a list, and the radar said which one was missing.</span><span lang="th">ระหว่างสร้าง GitHub บล็อกเราเพราะค้นถี่เกินไป อีกหกแหล่งยังให้รายการได้ และ radar บอกว่าแหล่งไหนหายไป</span></p></div>
+    <div><h3><span lang="en">One task is left for you</span><span lang="th">เหลือโจทย์หนึ่งข้อไว้ให้ลองเอง</span></h3><p><span lang="en">Reading news feels like learning, but trying something is what makes it stay. The diary shows "not tried yet" until you report a result.</span><span lang="th">การอ่านข่าวทำให้รู้สึกเหมือนได้เรียน แต่การลงมือลองทำให้จำได้จริง ไดอารี่จะขึ้นว่า "ยังไม่ได้ลอง" จนกว่าจะมีผลมารายงาน</span></p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="lessons"><div class="in">
+  <div class="top"><h2><span lang="en">One idea a day</span><span lang="th">วันละเรื่อง</span></h2><p><span lang="en">News is not enough to learn from. So the radar also has a course: 182 days, from the first loss to agents you can trust. After that it picks one new idea a day from the papers it finds.</span><span lang="th">อ่านข่าวอย่างเดียวไม่พอจะเรียนรู้ Radar จึงมีคอร์ส 182 วัน ตั้งแต่ loss ตัวแรกจนถึง agent ที่ไว้ใจได้ หลังจากนั้นจะเลือกไอเดียใหม่วันละเรื่องจากงานวิจัยที่เจอ</span></p></div>
+  <div class="pairs">
+    <div><h3><span lang="en">The graph comes from the code</span><span lang="th">กราฟมาจากโค้ดจริง</span></h3><p><span lang="en">Each lesson has a few lines of Python. The page shows them, runs them and draws its graph with them. If the text and the code disagree, a test fails.</span><span lang="th">ทุกบทมี Python ไม่กี่บรรทัด หน้าเว็บแสดงโค้ดนั้น รันจริง และใช้วาดกราฟ ถ้าข้อความกับโค้ดไม่ตรงกัน เทสต์จะไม่ผ่าน</span></p></div>
+    <div><h3><span lang="en">Guess first</span><span lang="th">ทายก่อน</span></h3><p><span lang="en">A question comes before the explanation, and another one at the end. Every seventh day compares the week: which one would you choose, and what does it cost?</span><span lang="th">มีคำถามก่อนอ่านและอีกข้อตอนจบ ทุกวันที่เจ็ดจะเทียบเรื่องของทั้งสัปดาห์ ว่าจะเลือกอันไหนและต้องแลกกับอะไร</span></p></div>
+    <div><h3><span lang="en">What Mike learned stays empty</span><span lang="th">ช่องที่ไมค์เขียนเอง</span></h3><p><span lang="en">Claude reads the source and writes the lesson. Only Mike writes what was learned. Until then the page says that this part is empty.</span><span lang="th">Claude อ่านต้นฉบับและเขียนบทเรียน แต่สิ่งที่ได้เรียนรู้ ไมค์เป็นคนเขียนเท่านั้น ถ้ายังไม่เขียน หน้าเว็บจะบอกว่ายังว่างอยู่</span></p></div>
+    <div><h3><span lang="en">What went wrong</span><span lang="th">สิ่งที่พลาด</span></h3><p><span lang="en">The first search for new ideas looked for words such as "layers" and "architecture". It came back with a music plugin and a discussion about software design. Now only research papers count.</span><span lang="th">ตอนแรกให้หาไอเดียใหม่จากคำอย่าง "layers" และ "architecture" แล้วได้ปลั๊กอินทำเพลงกับกระทู้เรื่องออกแบบซอฟต์แวร์มาแทน ตอนนี้จึงนับเฉพาะงานวิจัย</span></p></div>
+  </div>
+  <p class="acts"><a class="btn go" href="learn/index.html"><span lang="en">Open the lessons</span><span lang="th">เปิดบทเรียน</span></a></p>
+</div></section>
+
+<section class="sec" id="files"><div class="in two">
+  <div class="top"><h2><span lang="en">Where each part lives</span><span lang="th">แต่ละส่วนอยู่ในไฟล์ไหน</span></h2></div>
+  <dl class="files">
+    <div><dt><code>sources.py</code></dt><dd><span lang="en">Asks arXiv, Hugging Face (papers and blog), Hacker News, GitHub, OpenAI and Simon Willison's blog at the same time. Turns seven formats into one.</span><span lang="th">ถาม arXiv, Hugging Face (งานวิจัยและบล็อก), Hacker News, GitHub, OpenAI และบล็อกของ Simon Willison พร้อมกัน แล้วแปลงเจ็ดรูปแบบให้เป็นแบบเดียว</span></dd></div>
+    <div><dt><code>topics.toml</code></dt><dd><span lang="en">What you want to learn and how much you care. This is the file to play with.</span><span lang="th">เรื่องที่อยากเรียนและให้ความสำคัญแค่ไหน ไฟล์นี้มีไว้ให้ลองปรับเล่น</span></dd></div>
+    <div><dt><code>rank.py</code></dt><dd><span lang="en">Joins copies of the same story, scores each one, and records why.</span><span lang="th">รวมข่าวเดียวกันที่ซ้ำ ให้คะแนน และบันทึกเหตุผล</span></dd></div>
+    <div><dt><code>diary.py</code></dt><dd><span lang="en">Turns diary files into a web page. It refuses to build if English or Thai is missing.</span><span lang="th">แปลงไฟล์ไดอารี่เป็นหน้าเว็บ ถ้าขาดภาษาใดภาษาหนึ่งจะไม่ยอมสร้าง</span></dd></div>
+    <div><dt><code>learn/course.toml</code></dt><dd><span lang="en">The course: 26 weeks, each day with its question and its source.</span><span lang="th">คอร์สทั้งหมด 26 สัปดาห์ แต่ละวันมีคำถามและแหล่งอ้างอิง</span></dd></div>
+    <div><dt><code>learn/lessons/</code></dt><dd><span lang="en">Two files for each lesson: the words in two languages, and the code.</span><span lang="th">บทละสองไฟล์ คือคำอธิบายสองภาษา และโค้ด</span></dd></div>
+    <div><dt><code>learn.py</code>, <code>graph.py</code></dt><dd><span lang="en">Run the code of each lesson, draw its graph and build its page.</span><span lang="th">รันโค้ดของแต่ละบท วาดกราฟ และสร้างหน้าเว็บ</span></dd></div>
+    <div><dt><code>/daily-radar</code></dt><dd><span lang="en">A Claude Code command that runs the whole habit: scan, read, explain, set a task, write the lesson and the diary.</span><span lang="th">คำสั่งใน Claude Code ที่ทำครบทุกขั้น: สแกน อ่าน อธิบาย ตั้งโจทย์ เขียนบทเรียนและไดอารี่</span></dd></div>
+  </dl>
+</div></section>
+
+<section class="sec"><div class="in two">
+  <div class="top"><h2><span lang="en">Build steps</span><span lang="th">ขั้นตอนการสร้าง</span></h2></div>
+  <ol class="steps">
+    <li class="ok"><span><span lang="en">Read seven sources</span><span lang="th">อ่านข้อมูลจากเจ็ดแหล่ง</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li class="ok"><span><span lang="en">Remove copies and items already shown</span><span lang="th">ตัดรายการซ้ำและรายการที่เคยแสดงแล้ว</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li class="ok"><span><span lang="en">Rank by your topics</span><span lang="th">จัดอันดับตามหัวข้อที่สนใจ</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li class="ok"><span><span lang="en">Daily diary in two languages with a task</span><span lang="th">ไดอารี่รายวันสองภาษาพร้อมโจทย์</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li><span><span lang="en">Measure how many of the top 10 were useful</span><span lang="th">วัดว่า 10 อันดับแรกมีประโยชน์กี่ข่าว</span></span></li>
+    <li><span><span lang="en">Scan every morning without being asked</span><span lang="th">สแกนทุกเช้าโดยไม่ต้องสั่ง</span></span></li>
+    <li class="ok"><span><span lang="en">One lesson a day, from the basics to new ideas</span><span lang="th">วันละหนึ่งบทเรียน ตั้งแต่พื้นฐานจนถึงไอเดียใหม่</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="run"><div class="in two">
+  <div class="top"><h2><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></h2><p><span lang="en">No API key needed.</span><span lang="th">ไม่ต้องใช้ API key</span></p></div>
+  <div><div class="cmd"><pre>cd 02-ai-radar
+uv run ai-radar
+uv run ai-radar learn
+uv run ai-radar build
+uv run pytest</pre></div>
+  <p class="soft"><span lang="en">In this order: today's news, today's lesson, build the pages, run the tests.</span><span lang="th">ตามลำดับ: ข่าววันนี้ บทเรียนวันนี้ สร้างหน้าเว็บ และรันเทสต์</span></p></div>
+</div></section>
+
+<script>
+{
+  // Counts, titles and scores come from 02-ai-radar/data/2026-12-20.json.
+  const sources = Object.entries({ "Hacker News": 272, "HF Papers": 50, "arXiv": 200, "Simon Willison": 19, "HF Blog": 8, "GitHub": 33, "OpenAI": 11 });
+  const top20 = [
+    ["HF Papers", 9.4, "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Stud…"],
+    ["HF Papers", 8.72, "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"],
+    ["GitHub", 7.45, "O2eg/prompt-and-agent-engineering: A practical guide to prompt engineering and…"],
+    ["HF Papers", 7.36, "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal…"],
+    ["HF Papers", 6.84, "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Env…"],
+    ["GitHub", 6.82, "yyexee/stocks-agent: stocks agent — a benchmark and leaderboard for LLM trading…"],
+    ["GitHub", 6.64, "nexu-io/opentv: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short…"],
+    ["HF Papers", 6.6, "FEAL: The First Exam for Agentic Laboratories"],
+    ["GitHub", 6.36, "JJordan0C/owlr-ai: Watch Claude Code and Codex edit your code live in VS Code:…"],
+    ["arXiv", 6.0, "EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Produc…"],
+    ["arXiv", 5.9, "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Cre…"],
+    ["arXiv", 5.9, "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic…"],
+    ["GitHub", 5.82, "daugf2527/maiyulao-cad: Maiyulao CAD（卖鱼佬看图王）: Let any AI read, draw, edit and m…"],
+    ["arXiv", 5.3, "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Rea…"],
+    ["Hacker News", 5.24, "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index"],
+    ["Hacker News", 5.07, "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench"],
+    ["arXiv", 5.0, "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cr…"],
+    ["Hacker News", 4.94, "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark"],
+    ["Hacker News", 4.93, "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows"],
+    ["Hacker News", 4.54, "Lies, damned lies, and AI benchmarks"],
+  ];
+  const stages = {
+    593: { what: ["found in seven sources", "รายการจากเจ็ดแหล่ง"],
+      note: ["Every dot is one item, in the slice of its source. The place inside a slice has no meaning.", "หนึ่งจุดคือหนึ่งข่าว อยู่ในช่องของแหล่งนั้น ตำแหน่งในช่องไม่มีความหมาย"] },
+    247: { what: ["match your topics, copies joined", "ตรงหัวข้อที่สนใจ รวมข่าวซ้ำแล้ว"],
+      note: ["We saved only the total here, so which dots stay lit is random. The number is real.", "ขั้นนี้เราบันทึกไว้แค่ยอดรวม จุดที่ยังสว่างจึงเป็นการสุ่ม แต่จำนวนเป็นตัวเลขจริง"] },
+    20: { what: ["highest scores, at most five per source", "คะแนนสูงสุด ไม่เกินห้าข่าวต่อแหล่ง"],
+      note: ["These are the real 20. Closer to the centre means a higher score. Point at a dot to see its title.", "นี่คือ 20 ข่าวจริง ยิ่งใกล้ตรงกลางคะแนนยิ่งสูง ชี้ที่จุดเพื่อดูชื่อเรื่อง"] },
+    3: { what: ["read, explained and put in the diary", "อ่าน อธิบาย และลงไดอารี่"],
+      note: ["The best score did not win. One pick was 20th, one was 2nd, and one came from an earlier scan that day.", "คะแนนสูงสุดไม่ได้ถูกเลือก ข่าวหนึ่งอยู่อันดับ 20 อีกข่าวอันดับ 2 และอีกข่าวมาจากการสแกนรอบก่อนหน้าในวันเดียวกัน"] },
+  };
+  const picks = [1, 19]; // places in top20; the third pick is a plain arXiv dot
+  const $ = (id) => document.getElementById(id);
+  const make = (tag, set, text) => {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const k in set) node.setAttribute(k, set[k]);
+    if (text) node.textContent = text;
+    return node;
+  };
+  // The same "random" numbers on every visit, so the picture does not change.
+  let seed = 20261220;
+  const random = () => { seed = (seed * 48271) % 2147483647; return seed / 2147483647; };
+
+  const dots = [];
+  sources.forEach(([name, count], s) => {
+    const slice = (Math.PI * 2) / sources.length, middle = -Math.PI / 2 + s * slice;
+    const mine = top20.filter((t) => t[0] === name);
+    for (let i = 0; i < count; i++) {
+      const t = mine[i];
+      const angle = middle + (random() - 0.5) * slice * 0.86;
+      const radius = t ? 24 + ((9.4 - t[1]) / 4.86) * 104 : Math.sqrt(0.14 + 0.82 * random()) * 180;
+      const dot = make("circle", { class: "dot", cx: (260 + Math.cos(angle) * radius).toFixed(1), cy: (236 + Math.sin(angle) * radius).toFixed(1), r: 2.6 });
+      const rank = t ? top20.indexOf(t) : -1;
+      if (t) dot.append(make("title", {}, `${rank + 1}. ${t[2]} (${t[1].toFixed(1)})`));
+      dots.push({ dot, top: !!t, pick: picks.includes(rank) || (name === "arXiv" && i === count - 1), order: t ? -1 : random() });
+      $("dots").append(dot);
+    }
+    const x = 260 + Math.cos(middle) * 196, y = 236 + Math.sin(middle) * 196;
+    const anchor = Math.abs(Math.cos(middle)) < 0.2 ? "middle" : Math.cos(middle) > 0 ? "start" : "end";
+    const lift = Math.sin(middle) < -0.9 ? -20 : 0;
+    $("dots").append(make("text", { x, y: y + lift, "text-anchor": anchor }, name), make("text", { class: "n", x, y: y + lift, dy: "1.2em", "text-anchor": anchor }, count));
+  });
+  [...dots].sort((a, b) => a.order - b.order).forEach((d, i) => { d.onTopic = i < 247; });
+
+  const both = ([en, th]) => `<span lang="en">${en}</span><span lang="th">${th}</span>`;
+  const show = (n) => {
+    for (const d of dots) {
+      const on = n === 593 || (n === 247 && d.onTopic) || (n === 20 && d.top) || (n === 3 && d.pick);
+      d.dot.classList.toggle("off", !on);
+      d.dot.classList.toggle("pick", n === 3 && d.pick);
+      d.dot.setAttribute("r", !on || n > 20 ? 2.6 : n === 20 ? 5.5 : 9);
+    }
+    $("left").textContent = n;
+    $("what").innerHTML = both(stages[n].what);
+    $("note").innerHTML = both(stages[n].note);
+    for (const c of document.querySelectorAll("[data-stage]")) c.setAttribute("aria-pressed", +c.dataset.stage === n);
+  };
+  // Count down once when the page opens. Any click takes over.
+  let timers = [];
+  for (const c of document.querySelectorAll("[data-stage]")) c.addEventListener("click", () => { timers.forEach(clearTimeout); show(+c.dataset.stage); });
+  show(593);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) show(3);
+  else timers = [247, 20, 3].map((n, i) => setTimeout(show, 1500 * (i + 1), n));
+}
+</script>
+</main>
+
+<nav class="others" aria-label="Other pages / หน้าอื่น">
+  <a data-p="home" href="../index.html"><strong>ลองทำไมค์</strong><span><span lang="en">All projects on one page</span><span lang="th">รวมทุกโปรเจกต์ในหน้าเดียว</span></span></a>
+  <a data-p="harness" href="../01-mini-harness/index.html"><strong>Mini harness</strong><span><span lang="en">The code that turns a model into an agent</span><span lang="th">โค้ดที่ทำให้โมเดลกลายเป็น agent</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/learn/index.html"><strong><span lang="en">Lessons</span><span lang="th">บทเรียน</span></strong><span><span lang="en">One idea a day, from loss to agents</span><span lang="th">วันละเรื่อง ตั้งแต่ loss ถึง agent</span></span></a>
+  <a data-p="camp" href="../03-agent-camp/index.html"><strong>Agent camp</strong><span><span lang="en">Nine lessons in RAG and agents, planned</span><span lang="th">เก้าบทเรียน RAG และ agent ที่วางแผนไว้</span></span></a>
+  <a data-p="monitor" href="../04-mac-monitor/index.html"><strong>Mac monitor</strong><span><span lang="en">Watch the Mac for 0.1% of a core</span><span lang="th">เฝ้าดู Mac โดยใช้ 0.1% ของหนึ่งคอร์</span></span></a>
+  <a data-p="stock" href="../05-stock-zones/index.html"><strong>Stock zones</strong><span><span lang="en">Do lines on a price chart mean anything? Planned</span><span lang="th">เส้นบนกราฟหุ้นมีความหมายจริงไหม วางแผนไว้</span></span></a>
+  <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
+  <a data-p="diary" href="../diary/index.html"><strong><span lang="en">Diary</span><span lang="th">ไดอารี่</span></strong><span><span lang="en">What was read, tried and broken</span><span lang="th">อ่านอะไร ลองอะไร อะไรพัง</span></span></a>
+</nav>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed and wrote this page. Every number on it was measured or read from the project.</span><span lang="th">Claude ออกแบบและเขียนหน้านี้ ตัวเลขทุกตัวมาจากการวัดจริงหรืออ่านจากโปรเจกต์</span></p></div></footer>
+</body>
+</html>

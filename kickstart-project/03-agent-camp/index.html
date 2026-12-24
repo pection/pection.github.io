@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-p="camp">
+<head>
+<meta charset="utf-8">
+<title>Agent camp</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The plan for a hands-on course in RAG and AI agents, in English and Thai.">
+<meta property="og:title" content="Agent camp">
+<meta property="og:description" content="The plan for a hands-on course in RAG and AI agents, in English and Thai.">
+<meta name="theme-color" content="#11291f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 42 42'%3E%3Crect x='-5' y='-5' width='42' height='42' rx='10' fill='%2311291f'/%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17' fill='none' stroke='%23ff9a4a' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M27.5 3.5v8.5H19' fill='none' stroke='%23ff9a4a' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="../site.css">
+<script src="../lang.js"></script>
+<script src="../site.js"></script>
+<style>
+.hero{--field:repeating-radial-gradient(ellipse max(46vw,520px) max(22vw,250px) at 96% 12%,transparent 0 11%,color-mix(in srgb,var(--second) 24%,transparent) 11% 11.5%,transparent 11.5% 13%),radial-gradient(40vw 30vw at 80% 88%,#6b3a12,transparent 70%)}
+.contour{fill:none;stroke:var(--line2)}
+.trail{fill:none;stroke:var(--line2);stroke-width:4;stroke-dasharray:2 9;stroke-linecap:round}
+.stop{cursor:pointer}
+.stop circle{fill:var(--ground);stroke:var(--second);stroke-width:2.5;transition:fill .2s,r .2s}
+.stop.on circle{fill:var(--accent);stroke:var(--accent)}
+.console .stop.on text{fill:var(--on)}
+.lesson{min-height:7em;margin-top:14px}
+.lesson h3{font-size:1.7rem}
+.lesson p{margin:8px 0 0;color:var(--muted)}
+.chips{gap:6px}.chip{padding:6px 0;width:44px}
+.steps li{padding:18px 0}
+.steps h3{color:var(--text);font-size:1.3rem}
+.steps p{margin:4px 0 0}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <div class="brand"><a href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b>Agent camp</b></div>
+  <nav aria-label="Sections / หัวข้อ"><a href="#shape"><span lang="en">Each lesson</span><span lang="th">หนึ่งบทมีอะไร</span></a><a href="#lessons"><span lang="en">Lessons</span><span lang="th">บทเรียน</span></a><a href="#read"><span lang="en">Reading</span><span lang="th">อ่านเพิ่ม</span></a></nav>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="in">
+  <div class="hero-grid">
+    <div>
+      <p class="status plan"><b><span lang="en">Planned</span><span lang="th">วางแผนไว้</span></b><span><span lang="en">No lesson is written yet</span><span lang="th">ยังไม่ได้เขียนบทเรียน</span></span></p>
+      <h1>Agent camp</h1>
+      <p class="lede"><span lang="en">A hands-on course in RAG and AI agents. It searches the text of Thai law, runs its agents on the mini harness, and ends every lesson with a test.</span><span lang="th">คอร์สลงมือทำเรื่อง RAG และ AI agent ฝึกค้นจากตัวบทกฎหมายไทย รัน agent บน mini harness และทุกบทจบด้วยเทสต์</span></p>
+      <p class="soft"><span lang="en">This page is the plan. It will change as lessons get built.</span><span lang="th">หน้านี้คือแผน จะเปลี่ยนไปเมื่อเริ่มสร้างบทเรียนจริง</span></p>
+      <p class="acts"><a class="btn go" href="#lessons"><span lang="en">See the lessons</span><span lang="th">ดูบทเรียน</span></a><a class="btn" href="../02-ai-radar/index.html">AI radar</a><a class="btn" href="../01-mini-harness/index.html">Mini harness</a></p>
+    </div>
+    <div class="console">
+      <header><span><span lang="en">The trail</span><span lang="th">เส้นทาง</span></span><span><span lang="en">Pick a stop</span><span lang="th">เลือกจุดพัก</span></span></header>
+      <svg viewBox="0 0 480 300" role="img" aria-label="A map with nine numbered stops on one trail, from the foot of a mountain to its top."><path class="contour" d="M473 56C473 61 474 66 469 70C465 75 452 79 445 83C437 87 432 92 424 92C416 92 405 84 398 81C391 78 383 76 381 72C378 67 384 61 385 56C386 51 384 46 386 42C388 37 391 33 397 29C404 25 416 20 424 20C432 20 436 28 443 31C450 34 460 36 465 40C470 44 472 51 473 56z"/><path class="contour" d="M525 56C526 66 523 75 512 84C502 94 479 105 464 112C449 119 439 128 424 127C409 126 385 111 371 105C357 98 346 97 341 88C337 80 346 66 347 56C347 46 340 37 344 28C348 18 357 7 371 -0C384 -7 409 -16 424 -15C439 -13 449 1 463 7C478 14 500 15 510 23C521 32 525 46 525 56z"/><path class="contour" d="M581 56C580 71 567 83 551 98C534 112 503 133 482 143C461 154 447 162 424 160C401 157 363 137 344 128C324 120 313 119 307 106C301 94 309 71 307 56C306 41 291 29 297 14C304 -0 324 -21 345 -32C366 -42 401 -50 424 -47C447 -45 463 -25 485 -16C507 -8 542 -7 558 5C575 17 582 41 581 56z"/><path class="contour" d="M637 56C633 77 607 92 584 112C562 132 528 163 501 176C475 189 455 194 424 190C393 186 343 163 318 153C294 142 285 141 276 125C267 109 269 77 264 56C259 35 238 20 248 0C257 -20 293 -51 322 -64C352 -77 393 -81 424 -77C455 -73 479 -51 510 -41C540 -30 586 -30 608 -14C629 3 641 35 637 56z"/><path class="contour" d="M690 56C683 83 641 101 614 127C586 152 554 195 522 210C491 225 462 222 424 217C386 212 324 191 295 179C266 166 261 165 248 145C235 124 224 83 215 56C207 29 182 11 197 -15C211 -40 265 -83 303 -98C340 -113 385 -110 424 -104C463 -99 499 -79 537 -67C576 -55 630 -53 655 -33C681 -12 697 29 690 56z"/><path class="contour" d="M738 56C728 89 672 112 640 143C608 174 582 227 546 243C510 260 469 248 424 242C379 236 309 220 275 207C241 194 239 189 220 164C201 139 172 89 160 56C147 23 126 -0 147 -31C168 -62 240 -115 286 -131C332 -148 377 -135 424 -129C471 -123 522 -108 567 -95C613 -83 670 -77 699 -52C727 -27 748 23 738 56z"/><path class="contour" d="M779 56C767 95 699 124 665 161C631 197 614 258 574 275C534 293 477 271 424 265C371 259 298 252 259 238C219 224 217 213 190 183C163 152 112 95 98 56C83 17 73 -13 102 -49C131 -86 218 -146 272 -163C325 -180 369 -158 424 -152C479 -146 548 -140 600 -127C652 -113 706 -101 736 -71C766 -40 791 17 779 56z"/><path class="contour" d="M812 56C799 101 727 139 693 180C658 222 650 287 606 305C561 323 484 293 424 287C364 282 290 287 245 272C200 258 190 236 154 200C118 164 47 101 31 56C16 11 24 -28 62 -69C100 -111 198 -175 259 -193C319 -210 362 -180 424 -174C486 -169 575 -176 632 -161C689 -147 737 -124 767 -88C797 -51 824 11 812 56z"/><path class="trail" d="M38 262C50 257 104 248 112 232C120 216 76 182 84 166C92 150 138 134 162 136C186 138 206 164 228 180C250 196 271 229 296 232C321 235 369 215 376 196C383 177 328 142 336 118C344 94 409 63 424 52"/><g class="stop"><circle cx="38" cy="262" r="19"/><text x="38" y="267" text-anchor="middle">1</text></g><g class="stop"><circle cx="112" cy="232" r="19"/><text x="112" y="237" text-anchor="middle">2</text></g><g class="stop"><circle cx="84" cy="166" r="19"/><text x="84" y="171" text-anchor="middle">3</text></g><g class="stop"><circle cx="162" cy="136" r="19"/><text x="162" y="141" text-anchor="middle">4</text></g><g class="stop"><circle cx="228" cy="180" r="19"/><text x="228" y="185" text-anchor="middle">5</text></g><g class="stop"><circle cx="296" cy="232" r="19"/><text x="296" y="237" text-anchor="middle">6</text></g><g class="stop"><circle cx="376" cy="196" r="19"/><text x="376" y="201" text-anchor="middle">7</text></g><g class="stop"><circle cx="336" cy="118" r="19"/><text x="336" y="123" text-anchor="middle">8</text></g><g class="stop"><circle cx="424" cy="52" r="19"/><text x="424" y="57" text-anchor="middle">9</text></g></svg>
+      <div class="lesson" aria-live="polite"><h3 id="name"></h3><p id="text"></p></div>
+      <div class="chips" role="group" aria-label="Lessons / บทเรียน" id="chips"></div>
+    </div>
+  </div>
+  <dl class="metrics">
+    <div><dt><span lang="en">lessons in the plan</span><span lang="th">บทเรียนในแผน</span></dt><dd class="num">9</dd></div>
+    <div><dt><span lang="en">lessons written so far</span><span lang="th">บทเรียนที่เขียนแล้ว</span></dt><dd class="num">0</dd></div>
+    <div><dt><span lang="en">parts in each lesson: a page, a program, a test</span><span lang="th">ส่วนในแต่ละบท: หน้าเว็บ โปรแกรม และเทสต์</span></dt><dd class="num">3</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec" id="shape"><div class="in">
+  <div class="top"><h2><span lang="en">What one lesson looks like</span><span lang="th">หนึ่งบทเรียนมีอะไรบ้าง</span></h2><p><span lang="en">Small enough for one sitting, and you cannot skip ahead without passing.</span><span lang="th">เล็กพอที่จะจบในครั้งเดียว และต้องผ่านก่อนถึงจะไปต่อได้</span></p></div>
+  <ol class="route">
+    <li><h3><span lang="en">A page to read</span><span lang="th">หน้าเว็บให้อ่าน</span></h3><p><span lang="en">One idea, explained in Thai and English.</span><span lang="th">หนึ่งแนวคิด อธิบายเป็นไทยและอังกฤษ</span></p></li>
+    <li><h3><span lang="en">A small program</span><span lang="th">โปรแกรมเล็ก ๆ</span></h3><p><span lang="en">You write or change the part that matters.</span><span lang="th">ได้เขียนหรือแก้ส่วนที่สำคัญเอง</span></p></li>
+    <li><h3><span lang="en">A test to pass</span><span lang="th">เทสต์ที่ต้องผ่าน</span></h3><p><span lang="en">It passes, or you try again. Then the next lesson.</span><span lang="th">ผ่านแล้วค่อยไปบทถัดไป ไม่ผ่านก็ลองใหม่</span></p></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="lessons"><div class="in two">
+  <div class="top"><h2><span lang="en">The nine lessons</span><span lang="th">เก้าบทเรียน</span></h2><p><span lang="en">In this order, because they build on each other. Only lesson 5 can wait until later.</span><span lang="th">เรียงตามนี้ เพราะแต่ละบทต่อยอดกัน มีแค่บทที่ 5 ที่เก็บไว้ทำทีหลังได้</span></p></div>
+  <ol class="steps">
+    <li><div><h3><span lang="en">Simple RAG</span><span lang="th">RAG แบบง่าย</span></h3><p><span lang="en">Answer a question about Thai law, and name the section.</span><span lang="th">ตอบคำถามเรื่องกฎหมายไทย พร้อมบอกว่ามาจากมาตราไหน</span></p></div></li>
+    <li><div><h3><span lang="en">Measure it</span><span lang="th">วัดผล</span></h3><p><span lang="en">Did it find the right text? Is the answer supported by it?</span><span lang="th">หาข้อความถูกไหม คำตอบมีหลักฐานรองรับไหม</span></p></div></li>
+    <li><div><h3><span lang="en">Improve it</span><span lang="th">ปรับปรุง</span></h3><p><span lang="en">Search by keyword and by meaning together, then rank the results again.</span><span lang="th">ค้นด้วยคำสำคัญร่วมกับความหมาย แล้วจัดอันดับผลใหม่</span></p></div></li>
+    <li><div><h3><span lang="en">Give search to an agent</span><span lang="th">ให้ agent ค้นหาเอง</span></h3><p><span lang="en">The agent runs on the mini harness and decides when to search.</span><span lang="th">Agent รันบน mini harness และตัดสินใจเองว่าจะค้นเมื่อไร</span></p></div></li>
+    <li><div><h3><span lang="en">Share the tool</span><span lang="th">แบ่งปันเครื่องมือ</span></h3><p><span lang="en">Put the search behind an MCP server, so other agents can use it.</span><span lang="th">เปิดการค้นหาผ่าน MCP server ให้ agent ตัวอื่นใช้ได้</span></p></div></li>
+    <li><div><h3><span lang="en">Test the agent</span><span lang="th">ทดสอบ agent</span></h3><p><span lang="en">Count success rate, cost and number of steps.</span><span lang="th">นับอัตราสำเร็จ ค่าใช้จ่าย และจำนวนขั้น</span></p></div></li>
+    <li><div><h3><span lang="en">Attack it</span><span lang="th">ลองโจมตี</span></h3><p><span lang="en">Prompt injection, leaked secrets and tools that misbehave.</span><span lang="th">Prompt injection ความลับรั่ว และเครื่องมือที่ทำงานผิดพลาด</span></p></div></li>
+    <li><div><h3><span lang="en">Run it for real</span><span lang="th">ใช้งานจริง</span></h3><p><span lang="en">Tracing, alerts, and a plan for when something fails.</span><span lang="th">Tracing การแจ้งเตือน และแผนสำรองเมื่อมีอะไรล้มเหลว</span></p></div></li>
+    <li><div><h3><span lang="en">Final project</span><span lang="th">โปรเจกต์จบ</span></h3><p><span lang="en">Solve one small problem for real people, with sources and test scores.</span><span lang="th">แก้ปัญหาเล็ก ๆ หนึ่งเรื่องให้คนใช้จริง พร้อมแหล่งอ้างอิงและผลทดสอบ</span></p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="read"><div class="in two">
+  <div class="top"><h2><span lang="en">Reading while it is being built</span><span lang="th">อ่านระหว่างรอ</span></h2><p><span lang="en">Public courses and code this plan refers to.</span><span lang="th">คอร์สและโค้ดสาธารณะที่แผนนี้อ้างอิง</span></p></div>
+  <dl class="files">
+    <div><dt><span lang="en">The law text</span><span lang="th">ตัวบทกฎหมาย</span></dt><dd><a href="https://huggingface.co/datasets/VISAI-AI/nitibench-statute">NitiBench-Statute</a>. <span lang="en">5,127 sections, chosen because Thai law is hard to search and comes with test questions. The lessons are not legal advice, and the text may be out of date.</span><span lang="th">5,127 มาตรา เลือกใช้เพราะกฎหมายไทยค้นยากและมีชุดคำถามทดสอบมาให้ บทเรียนนี้ไม่ใช่คำแนะนำทางกฎหมาย และตัวบทอาจไม่ใช่ฉบับล่าสุด</span></dd></div>
+    <div><dt><span lang="en">Courses</span><span lang="th">คอร์ส</span></dt><dd><a href="https://github.com/DataTalksClub/llm-zoomcamp">LLM Zoomcamp</a>, <a href="https://github.com/huggingface/agents-course">Hugging Face Agents Course</a></dd></div>
+    <div><dt>RAG</dt><dd><a href="https://github.com/NirDiamant/RAG_Techniques">RAG Techniques</a>, <a href="https://github.com/vibrantlabsai/ragas">Ragas</a></dd></div>
+    <div><dt>MCP</dt><dd><a href="https://github.com/modelcontextprotocol/python-sdk">MCP Python SDK</a></dd></div>
+    <div><dt><span lang="en">Book</span><span lang="th">หนังสือ</span></dt><dd><a href="https://github.com/chiphuyen/aie-book">AI Engineering, resources</a></dd></div>
+  </dl>
+</div></section>
+
+<script>
+{
+  const lessons = document.querySelectorAll("#lessons .steps li");
+  const stops = document.querySelectorAll(".stop");
+  const chips = document.getElementById("chips");
+  const show = (n) => {
+    document.getElementById("name").innerHTML = lessons[n].querySelector("h3").innerHTML;
+    document.getElementById("text").innerHTML = lessons[n].querySelector("p").innerHTML;
+    stops.forEach((s, i) => s.classList.toggle("on", i === n));
+    [...chips.children].forEach((c, i) => c.setAttribute("aria-pressed", i === n));
+  };
+  lessons.forEach((lesson, i) => {
+    const chip = document.createElement("button");
+    chip.type = "button";
+    chip.className = "chip";
+    chip.textContent = i + 1;
+    chip.addEventListener("click", () => show(i));
+    chips.append(chip);
+    stops[i].addEventListener("click", () => show(i));
+  });
+  show(0);
+}
+</script>
+</main>
+
+<nav class="others" aria-label="Other pages / หน้าอื่น">
+  <a data-p="home" href="../index.html"><strong>ลองทำไมค์</strong><span><span lang="en">All projects on one page</span><span lang="th">รวมทุกโปรเจกต์ในหน้าเดียว</span></span></a>
+  <a data-p="harness" href="../01-mini-harness/index.html"><strong>Mini harness</strong><span><span lang="en">The code that turns a model into an agent</span><span lang="th">โค้ดที่ทำให้โมเดลกลายเป็น agent</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/index.html"><strong>AI radar</strong><span><span lang="en">593 news items cut down to 3</span><span lang="th">จากข่าว 593 รายการ เหลือ 3</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/learn/index.html"><strong><span lang="en">Lessons</span><span lang="th">บทเรียน</span></strong><span><span lang="en">One idea a day, from loss to agents</span><span lang="th">วันละเรื่อง ตั้งแต่ loss ถึง agent</span></span></a>
+  <a data-p="monitor" href="../04-mac-monitor/index.html"><strong>Mac monitor</strong><span><span lang="en">Watch the Mac for 0.1% of a core</span><span lang="th">เฝ้าดู Mac โดยใช้ 0.1% ของหนึ่งคอร์</span></span></a>
+  <a data-p="stock" href="../05-stock-zones/index.html"><strong>Stock zones</strong><span><span lang="en">Do lines on a price chart mean anything? Planned</span><span lang="th">เส้นบนกราฟหุ้นมีความหมายจริงไหม วางแผนไว้</span></span></a>
+  <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
+  <a data-p="diary" href="../diary/index.html"><strong><span lang="en">Diary</span><span lang="th">ไดอารี่</span></strong><span><span lang="en">What was read, tried and broken</span><span lang="th">อ่านอะไร ลองอะไร อะไรพัง</span></span></a>
+</nav>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed and wrote this page. Every number on it was measured or read from the project.</span><span lang="th">Claude ออกแบบและเขียนหน้านี้ ตัวเลขทุกตัวมาจากการวัดจริงหรืออ่านจากโปรเจกต์</span></p></div></footer>
+</body>
+</html>

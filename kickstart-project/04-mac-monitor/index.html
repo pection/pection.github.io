@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-p="monitor">
+<head>
+<meta charset="utf-8">
+<title>Mac monitor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How a small Mac monitor reads CPU, GPU, temperature and power without sudo and at almost no cost, in English and Thai.">
+<meta property="og:title" content="Mac monitor">
+<meta property="og:description" content="How a small Mac monitor reads CPU, GPU, temperature and power without sudo and at almost no cost, in English and Thai.">
+<meta name="theme-color" content="#2c1410">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 42 42'%3E%3Crect x='-5' y='-5' width='42' height='42' rx='10' fill='%232c1410'/%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17' fill='none' stroke='%23ffb638' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M27.5 3.5v8.5H19' fill='none' stroke='%23ffb638' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="../site.css">
+<script src="../lang.js"></script>
+<script src="../site.js"></script>
+<style>
+.hero{--field:radial-gradient(60vw 34vw at 84% 34%,#8a3212,transparent 70%),radial-gradient(30vw 18vw at 90% 26%,#c9611a,transparent 72%)}
+.hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.12fr)}
+.term{padding:16px 14px;border-radius:10px;background:#170a08;color:#ecdcd2;font:clamp(10.5px,1vw,12.6px)/1.22 ui-monospace,Menlo,monospace;white-space:pre;overflow-x:auto}
+.term i{font-style:normal;display:inline-block;width:1ch}
+.term .b{font-weight:700}.term .d{opacity:.68}.term .g{color:#86d9a0}.term .y{color:#ffc857}.term .r{color:#ff7d68;font-weight:700}.term .f{color:#7d5b50}.term .t{color:#ffb638;font-weight:700}
+.core{height:14px;margin-top:10px;border-radius:4px}
+.core i{border-radius:0;min-width:1px}
+.flow{padding:26px;border:1px solid var(--line2);border-radius:18px;background:var(--raise)}
+.flow svg{display:block;width:100%;max-width:560px;height:auto;margin-inline:auto}
+.flow text{font:600 14px Archivo,"Noto Sans Thai",sans-serif;fill:var(--text)}
+.flow .tag{font-weight:450;font-size:13px;fill:var(--muted)}
+.node rect{fill:var(--ground);stroke:var(--second);stroke-width:2}
+.node.m rect{fill:var(--accent);stroke:var(--accent)}.flow .node.m text{fill:var(--on)}
+.wire{fill:none;stroke:var(--muted);stroke-width:2}
+@media(max-width:640px){.flow{padding:14px}.flow text{font-size:18px}.flow .tag{font-size:15px}}
+.warn ul{margin:0;padding-left:1.1em}.warn li{margin-bottom:14px}
+@media(max-width:960px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <div class="brand"><a href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b>Mac monitor</b></div>
+  <nav aria-label="Sections / หัวข้อ"><a href="#how"><span lang="en">How it works</span><span lang="th">วิธีทำงาน</span></a><a href="#cost"><span lang="en">Cost</span><span lang="th">ต้นทุน</span></a><a href="#why"><span lang="en">Why</span><span lang="th">ทำไม</span></a><a href="#failed"><span lang="en">What failed</span><span lang="th">สิ่งที่พลาด</span></a><a href="#run"><span lang="en">Run it</span><span lang="th">ลองรัน</span></a></nav>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="in">
+  <div class="hero-grid">
+    <div>
+      <p class="status"><b><span lang="en">In progress</span><span lang="th">กำลังทำ</span></b><span><span lang="en">3 of 6 steps built</span><span lang="th">เสร็จ 3 จาก 6 ขั้น</span></span></p>
+      <h1>Mac monitor</h1>
+      <p class="lede"><span lang="en">When a model trains on the GPU, you want to know: is it busy, is memory running out, is the chip too hot? This answers in the terminal, without <code>sudo</code>, and hardly costs anything itself.</span><span lang="th">ตอนเทรนโมเดลบน GPU เราอยากรู้ว่า GPU ทำงานเต็มที่ไหม หน่วยความจำใกล้หมดหรือยัง ชิปร้อนเกินไปหรือเปล่า โปรแกรมนี้ตอบให้ในเทอร์มินัล ไม่ใช้ <code>sudo</code> และแทบไม่กินเครื่องเลย</span></p>
+      <p class="soft"><span lang="en">Claude wrote this code and measured the numbers.</span><span lang="th">Claude เป็นผู้เขียนโค้ดและวัดตัวเลข</span></p>
+      <p class="acts"><a class="btn go" href="#run"><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></a><a class="btn" href="#cost"><span lang="en">See the cost</span><span lang="th">ดูต้นทุน</span></a><a class="btn" data-code="04-mac-monitor" hidden><span lang="en">Code</span><span lang="th">โค้ด</span></a></p>
+    </div>
+    <div class="console">
+      <header><span><code>mac-smi</code></span><span><span lang="en">Real readings from this Mac</span><span lang="th">ค่าจริงจากเครื่องนี้</span></span></header>
+      <pre class="term" aria-label="Example screen: CPU, GPU and memory bars with history lines, then temperature and power."><span class="f"><i>╭</i><i>─</i> </span><span class="t">mac-smi</span>  <span class="d">Apple M5 <i>·</i> 32 GB</span> <span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span> 17:25:56<span class="f"> <i>─</i><i>╮</i></span>
+<span class="f"><i>│</i></span>                                                                <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>  <span class="b">CPU      </span><span class="g"><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i></span><span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span>         42.0 %  <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>                 <span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▃</i></span><span class="g"><i>▃</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▅</i></span><span class="y"><i>▅</i></span><span class="g"><i>▃</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▃</i></span><span class="g"><i>▃</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span><span class="g"><i>▄</i></span>  <span class="d">    last 72 s</span>  <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>           <span class="d">4 Super + 6 Efficiency cores</span>                         <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>                                                                <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>  <span class="b">GPU      </span><span class="g"><i>━</i><i>━</i><i>━</i></span><span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span>          9.0 %  <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>                 <span class="g"><i>▁</i></span><span class="g"><i>▁</i></span><span class="g"><i>▁</i></span><span class="g"><i>▁</i></span><span class="r"><i>█</i></span><span class="g"><i>▁</i></span><span class="g"><i>▁</i></span><span class="r"><i>█</i></span><span class="r"><i>█</i></span><span class="r"><i>█</i></span><span class="y"><i>▇</i></span><span class="g"><i>▁</i></span><span class="g"><i>▁</i></span><span class="r"><i>█</i></span><span class="r"><i>▇</i></span><span class="r"><i>█</i></span><span class="g"><i>▅</i></span><span class="r"><i>█</i></span><span class="r"><i>█</i></span><span class="y"><i>▆</i></span><span class="g"><i>▃</i></span><span class="g"><i>▁</i></span><span class="y"><i>▆</i></span><span class="r"><i>█</i></span><span class="r"><i>█</i></span><span class="r"><i>█</i></span><span class="r"><i>█</i></span><span class="r"><i>▇</i></span><span class="r"><i>█</i></span><span class="g"><i>▁</i></span>  <span class="d">    last 72 s</span>  <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>           <span class="d">0.8 GB memory <i>·</i> 10 cores <i>·</i> Metal / MPS</span>               <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>                                                                <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>  <span class="b">Memory   </span><span class="g"><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i></span><span class="y"><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i><i>━</i></span><span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span>   27.9 / 32 GB  <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>           <span class="d">pressure </span><span class="y"><i>●</i> warning</span><span class="d"> <i>·</i> swap 43.0 GB</span>                    <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>                                                                <span class="f"><i>│</i></span>
+<span class="f"><i>├</i><i>─</i> </span><span class="t">Temperature</span> <span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span><span class="f"><i>─</i><i>┤</i></span>
+<span class="f"><i>│</i></span>  <span class="b">Chip     </span><span class="g">62 <i>°</i>C</span><span class="d">  hottest</span>     <span class="b">Average  </span>56 <i>°</i>C                    <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>  <span class="b">SSD      </span>50 <i>°</i>C              <span class="b">Battery  </span>34 <i>°</i>C                    <span class="f"><i>│</i></span>
+<span class="f"><i>│</i></span>  <span class="b">Heat     </span><span class="y"><i>●</i> fair</span><span class="d">  slightly warm</span>                                <span class="f"><i>│</i></span>
+<span class="f"><i>├</i><i>─</i> </span><span class="t">Power</span> <span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span><span class="f"><i>─</i><i>┤</i></span>
+<span class="f"><i>│</i></span>  <span class="b">Power    </span>20.7 W<span class="d">  whole Mac</span>  <span class="b">Battery  </span><span class="g">100 %</span><span class="d"> <i>·</i> plugged in</span>       <span class="f"><i>│</i></span>
+<span class="f"><i>╰</i><i>─</i> </span><span class="d">every 2 s <i>·</i> q to quit</span> <span class="f"><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i><i>─</i></span> <span class="d">this monitor: 0.08 % CPU</span><span class="f"> <i>─</i><i>╯</i></span></pre>
+      <div class="read"><span class="soft"><span lang="en">The bar is one CPU core. The thin line at its left end is this monitor.</span><span lang="th">แถบนี้คือ CPU หนึ่งคอร์ เส้นบาง ๆ ที่ปลายซ้ายคือ monitor ตัวนี้</span></span><span class="num" id="cost-now">0.11%</span></div>
+      <span class="bar core"><i id="cost-bar" style="width:.11%"></i></span>
+      <div class="chips" role="group" aria-label="Reading speed / ความถี่ในการอ่านค่า">
+        <button type="button" class="chip" data-cost="0.18" aria-pressed="false"><span lang="en">Every 1 s</span><span lang="th">ทุก 1 วินาที</span></button>
+        <button type="button" class="chip" data-cost="0.11" aria-pressed="true"><span lang="en">Every 2 s</span><span lang="th">ทุก 2 วินาที</span></button>
+        <button type="button" class="chip" data-cost="0.05" aria-pressed="false"><span lang="en">Every 5 s</span><span lang="th">ทุก 5 วินาที</span></button>
+      </div>
+    </div>
+  </div>
+  <dl class="metrics">
+    <div><dt><span lang="en">of one CPU core, reading every 2 seconds</span><span lang="th">ของ CPU หนึ่งคอร์ เมื่ออ่านค่าทุก 2 วินาที</span></dt><dd class="num">0.1%</dd></div>
+    <div><dt><span lang="en">for one full reading, mostly waiting for sensors</span><span lang="th">ต่อการอ่านหนึ่งรอบ ส่วนใหญ่คือการรอเซนเซอร์</span></dt><dd class="num">20 ms</dd></div>
+    <div><dt><span lang="en">of memory while it runs</span><span lang="th">หน่วยความจำที่ใช้ระหว่างทำงาน</span></dt><dd class="num">25 MB</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec" id="how"><div class="in two">
+  <div class="top"><h2><span lang="en">Four places a Mac publishes its numbers</span><span lang="th">สี่แหล่งที่ Mac เปิดให้อ่านค่า</span></h2>
+  <p><span lang="en">A normal user can read all four. The monitor opens each one once, then only asks for fresh numbers and sleeps in between.</span><span lang="th">ผู้ใช้ทั่วไปอ่านได้ทั้งหมด Monitor เปิดแต่ละแหล่งแค่ครั้งเดียว จากนั้นแค่ขอค่าใหม่ และหลับระหว่างรอบ</span></p></div>
+  <div class="flow">
+    <svg viewBox="0 0 480 262" role="img" aria-label="Four sources: the Mach kernel gives CPU and memory, the IOKit registry gives GPU and power, HID sensors give temperatures, and NSProcessInfo gives the macOS heat level. All four feed the monitor. The monitor draws the screen and, with --log, also writes a CSV file.">
+      <defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--muted)"/></marker></defs>
+      <path class="wire" d="M165 28H185M165 96H185M165 164H185M165 232H185M185 28V232"/><path class="wire" d="M185 130H204" marker-end="url(#tip)"/>
+      <path class="wire" d="M322 130H342M342 84V176"/><path class="wire" d="M341 84H358" marker-end="url(#tip)"/><path class="wire" d="M341 176H358" marker-end="url(#tip)"/>
+      <g class="node"><rect x="1" y="1" width="164" height="54" rx="9"/><text x="83" y="24" text-anchor="middle">Mach kernel</text><text class="tag" x="83" y="43" text-anchor="middle" lang="en">CPU, memory</text><text class="tag" x="83" y="43" text-anchor="middle" lang="th">CPU, หน่วยความจำ</text></g>
+      <g class="node"><rect x="1" y="69" width="164" height="54" rx="9"/><text x="83" y="92" text-anchor="middle">IOKit registry</text><text class="tag" x="83" y="111" text-anchor="middle" lang="en">GPU, power</text><text class="tag" x="83" y="111" text-anchor="middle" lang="th">GPU, พลังงาน</text></g>
+      <g class="node"><rect x="1" y="137" width="164" height="54" rx="9"/><text x="83" y="160" text-anchor="middle">HID sensors</text><text class="tag" x="83" y="179" text-anchor="middle" lang="en">temperatures</text><text class="tag" x="83" y="179" text-anchor="middle" lang="th">อุณหภูมิ</text></g>
+      <g class="node"><rect x="1" y="205" width="164" height="54" rx="9"/><text x="83" y="228" text-anchor="middle">NSProcessInfo</text><text class="tag" x="83" y="247" text-anchor="middle" lang="en">macOS heat level</text><text class="tag" x="83" y="247" text-anchor="middle" lang="th">ระดับความร้อนของ macOS</text></g>
+      <g class="node m"><rect x="208" y="98" width="114" height="64" rx="9"/><text x="265" y="135" text-anchor="middle">Monitor</text></g>
+      <g class="node"><rect x="362" y="57" width="117" height="54" rx="9"/><text x="420" y="89" text-anchor="middle" lang="en">Screen</text><text x="420" y="89" text-anchor="middle" lang="th">หน้าจอ</text></g>
+      <g class="node"><rect x="362" y="149" width="117" height="54" rx="9"/><text x="420" y="172" text-anchor="middle" lang="en">CSV file</text><text x="420" y="172" text-anchor="middle" lang="th">ไฟล์ CSV</text><text class="tag" x="420" y="191" text-anchor="middle" lang="en">with --log</text><text class="tag" x="420" y="191" text-anchor="middle" lang="th">เมื่อใช้ --log</text></g>
+    </svg>
+  </div>
+</div></section>
+
+<section class="sec sheet" id="cost"><div class="in two">
+  <div class="top"><h2><span lang="en">What watching costs</span><span lang="th">การเฝ้าดูใช้พลังงานเท่าไร</span></h2>
+  <p><span lang="en">Measured by Claude on a MacBook Air (M5, 32 GB), 60 seconds per run, with <code>/usr/bin/time -l</code>.</span><span lang="th">Claude วัดบน MacBook Air (M5, 32 GB) รันครั้งละ 60 วินาที ด้วย <code>/usr/bin/time -l</code></span></p></div>
+  <div>
+    <div class="scroll"><table>
+      <thead><tr><th><span lang="en">Reading every</span><span lang="th">อ่านค่าทุก</span></th><th><span lang="en">Current screen</span><span lang="th">หน้าจอปัจจุบัน</span></th><th><span lang="en">First plain screen</span><span lang="th">หน้าจอแบบแรก</span></th><th><span lang="en">Memory</span><span lang="th">หน่วยความจำ</span></th></tr></thead>
+      <tbody>
+        <tr><th>1 s</th><td>0.18%<span class="bar"><i style="width:100%"></i></span></td><td>0.15%<span class="bar"><i style="width:83%"></i></span></td><td>25 MB</td></tr>
+        <tr><th>2 s</th><td>0.11%<span class="bar"><i style="width:61%"></i></span></td><td>0.07%<span class="bar"><i style="width:39%"></i></span></td><td>25 MB</td></tr>
+        <tr><th>5 s</th><td>0.05%<span class="bar"><i style="width:28%"></i></span></td><td>0.03%<span class="bar"><i style="width:17%"></i></span></td><td>25 MB</td></tr>
+      </tbody>
+    </table></div>
+    <p class="small soft" style="margin-top:16px"><span lang="en">CPU as a share of one core. Bars are drawn against the largest value, 0.18%. The current-screen runs ran three at a time; a 2 s run on its own measured 0.09%.</span><span lang="th">CPU คิดเป็นสัดส่วนของหนึ่งคอร์ ความยาวแถบเทียบกับค่ามากสุดคือ 0.18% การวัดหน้าจอปัจจุบันรันพร้อมกันสามตัว ถ้ารันแบบ 2 วินาทีตัวเดียววัดได้ 0.09%</span></p>
+    <p><span lang="en">Starting the <code>ioreg</code> tool once costs about 0.03 s of CPU, about what this monitor uses in a whole minute. The boxed, coloured screen costs about 1.5 times the first plain one, so drawing is a real part of the cost.</span><span lang="th">การเปิดโปรแกรม <code>ioreg</code> หนึ่งครั้งใช้ CPU ราว 0.03 วินาที เท่ากับที่ monitor นี้ใช้ทั้งนาที หน้าจอแบบมีกรอบและสีใช้ CPU มากกว่าแบบแรกราว 1.5 เท่า การวาดหน้าจอจึงเป็นต้นทุนจริงส่วนหนึ่ง</span></p>
+    <p><span lang="en">Not counted: the terminal app drawing the screen. Reading less often lowers that too.</span><span lang="th">ที่ไม่ได้นับรวม: แอปเทอร์มินัลที่วาดหน้าจอ ถ้าอ่านค่าห่างขึ้น ส่วนนี้ก็ลดลงด้วย</span></p>
+  </div>
+</div></section>
+
+<section class="sec" id="why"><div class="in">
+  <div class="top"><h2><span lang="en">Why it is built this way</span><span lang="th">ทำไมถึงออกแบบแบบนี้</span></h2></div>
+  <div class="pairs">
+    <div><h3><span lang="en">No sudo</span><span lang="th">ไม่ใช้ sudo</span></h3><p><span lang="en"><code>sudo powermetrics</code> shows more, but a program with root rights can do anything, and <code>powermetrics</code> is busy itself. Every number here can be read by a normal user, and the program never writes to the system.</span><span lang="th"><code>sudo powermetrics</code> ให้ข้อมูลมากกว่า แต่โปรแกรมที่มีสิทธิ์ root ทำอะไรก็ได้ และ <code>powermetrics</code> เองก็ทำงานหนัก ทุกค่าในที่นี้ผู้ใช้ทั่วไปอ่านได้ และโปรแกรมไม่เขียนอะไรลงระบบเลย</span></p></div>
+    <div><h3><span lang="en">One C call, not one program</span><span lang="th">เรียกฟังก์ชัน C ไม่ใช่เปิดโปรแกรม</span></h3><p><span lang="en">Starting a program costs far more than the reading. So Python's <code>ctypes</code> calls Apple's libraries directly. The libraries are loaded by full path, so no other file can be loaded in their place.</span><span lang="th">การเปิดโปรแกรมใหม่แพงกว่าการอ่านค่ามาก จึงใช้ <code>ctypes</code> ของ Python เรียกไลบรารีของ Apple ตรง ๆ และโหลดไลบรารีด้วย path เต็ม ไฟล์อื่นจึงแอบเข้ามาแทนไม่ได้</span></p></div>
+    <div><h3><span lang="en">Read only what is shown</span><span lang="th">อ่านเฉพาะค่าที่แสดง</span></h3><p><span lang="en">The Mac has 47 temperature sensors and each takes 1-2 ms to answer. Reading only the 26 on screen cut one reading from 75 ms to 20 ms.</span><span lang="th">Mac เครื่องนี้มีเซนเซอร์อุณหภูมิ 47 ตัว แต่ละตัวใช้เวลาตอบ 1-2 ms การอ่านเฉพาะ 26 ตัวที่แสดงบนจอช่วยลดเวลาต่อรอบจาก 75 ms เหลือ 20 ms</span></p></div>
+    <div><h3><span lang="en">Readable at a glance</span><span lang="th">อ่านได้ในแวบเดียว</span></h3><p><span lang="en">Thin bars turn green, yellow, then red along their length, and a history line shows the last 100 seconds. It uses the terminal's own 16 colours, so it follows your theme. Press <code>q</code> and your old screen comes back.</span><span lang="th">แถบบางเปลี่ยนสีเขียว เหลือง แดง ตามความยาว และมีเส้นประวัติ 100 วินาทีล่าสุด ใช้แค่ 16 สีของเทอร์มินัล จึงเข้ากับธีมของคุณ เมื่อกด <code>q</code> หน้าจอเดิมจะกลับมา</span></p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="in two">
+  <div class="top"><h2><span lang="en">What the numbers mean</span><span lang="th">ตัวเลขแต่ละตัวหมายถึงอะไร</span></h2></div>
+  <dl class="files">
+    <div><dt>GPU</dt><dd><span lang="en">How busy the GPU is. PyTorch on the <code>mps</code> device shows up here.</span><span lang="th">GPU ทำงานหนักแค่ไหน งาน PyTorch บน device <code>mps</code> จะแสดงที่นี่</span></dd></div>
+    <div><dt>GPU memory</dt><dd><span lang="en">Memory the GPU has in use, MPS tensors included. On Apple silicon it comes out of the same RAM as every app.</span><span lang="th">หน่วยความจำที่ GPU ใช้อยู่ รวม tensor ของ MPS บน Apple silicon หน่วยความจำนี้มาจาก RAM ก้อนเดียวกับทุกแอป</span></dd></div>
+    <div><dt>Memory pressure</dt><dd><span lang="en">macOS's own signal. <code>warning</code> means it has started to squeeze apps. Training gets slow long before memory is "full".</span><span lang="th">สัญญาณจาก macOS เอง <code>warning</code> แปลว่าเริ่มบีบหน่วยความจำของแอปแล้ว การเทรนจะช้าลงตั้งแต่ก่อนหน่วยความจำ "เต็ม"</span></dd></div>
+    <div><dt><span lang="en">macOS heat level</span><span lang="th">ระดับความร้อนของ macOS</span></dt><dd><span lang="en"><code>fair</code> means slightly warm. At <code>serious</code> the Mac may slow down, and at <code>critical</code> it is slowing down to cool off. On a MacBook Air, which has no fan, this is the line to watch.</span><span lang="th"><code>fair</code> คืออุ่นขึ้นเล็กน้อย <code>serious</code> คือร้อน เครื่องอาจช้าลง และ <code>critical</code> คือเครื่องกำลังลดความเร็วเพื่อลดความร้อน สำหรับ MacBook Air ที่ไม่มีพัดลม นี่คือบรรทัดที่ควรดูที่สุด</span></dd></div>
+    <div><dt><span lang="en">Chip</span><span lang="th">ชิป</span></dt><dd><span lang="en">The hottest and the average of the chip's die sensors. Yellow from 80 °C and red from 95 °C are our own rough lines, not Apple's.</span><span lang="th">ค่าสูงสุดและค่าเฉลี่ยของเซนเซอร์บนตัวชิป สีเหลืองตั้งแต่ 80 °C และสีแดงตั้งแต่ 95 °C เป็นเกณฑ์คร่าว ๆ ที่เราตั้งเอง ไม่ใช่ของ Apple</span></dd></div>
+    <div><dt><span lang="en">Power</span><span lang="th">พลังงาน</span></dt><dd><span lang="en">What the whole Mac draws, in watts, as reported by the battery chip.</span><span lang="th">พลังงานที่ Mac ทั้งเครื่องใช้ เป็นวัตต์ ตามที่ชิปแบตเตอรี่รายงาน</span></dd></div>
+  </dl>
+</div></section>
+
+<section class="sec warn" id="failed"><div class="in two">
+  <h2><span lang="en">What failed, and what we do not know</span><span lang="th">สิ่งที่พลาด และสิ่งที่ยังไม่รู้</span></h2>
+  <ul>
+    <li><span lang="en">The first version read all 47 sensors and took 75 ms per reading. Its leak test made the test suite take 146 s. Both are fixed: 20 ms and 9 s.</span><span lang="th">เวอร์ชันแรกอ่านเซนเซอร์ครบ 47 ตัว ใช้ 75 ms ต่อรอบ และเทสต์ตรวจ memory leak ทำให้ชุดเทสต์ใช้เวลา 146 วินาที แก้แล้วเหลือ 20 ms และ 9 วินาที</span></li>
+    <li><span lang="en">The first screen drew bars with full blocks. In a real terminal three bars merged into one grey slab. Thin lines fixed it. At 60 columns one line was one column too wide and broke the box; a test now checks every width.</span><span lang="th">หน้าจอแรกวาดแถบด้วยบล็อกเต็มช่อง ในเทอร์มินัลจริงแถบสามเส้นติดกันเป็นก้อนสีเทาก้อนเดียว เปลี่ยนเป็นเส้นบางแล้วหาย และที่ความกว้าง 60 คอลัมน์ มีบรรทัดหนึ่งเกินมาหนึ่งช่องจนกรอบเบี้ยว ตอนนี้มีเทสต์ตรวจทุกความกว้าง</span></li>
+    <li><span lang="en">Some sensors report about -22 °C because they are not connected. Values outside 0-130 °C are dropped.</span><span lang="th">เซนเซอร์บางตัวรายงานราว -22 °C เพราะไม่ได้ต่อใช้งาน ค่านอกช่วง 0-130 °C จึงถูกตัดทิ้ง</span></li>
+    <li><span lang="en">Temperatures use a part of IOKit that Apple does not document. A macOS update could break it. The rest of the screen would keep working.</span><span lang="th">อุณหภูมิใช้ส่วนของ IOKit ที่ Apple ไม่ได้เปิดเผยเป็นทางการ อัปเดต macOS อาจทำให้ใช้ไม่ได้ แต่ส่วนอื่นของหน้าจอจะยังทำงาน</span></li>
+    <li><span lang="en">We do not know which sensors belong to the CPU and which to the GPU. Power was only checked while plugged in.</span><span lang="th">เรายังไม่รู้ว่าเซนเซอร์ไหนเป็นของ CPU หรือ GPU และค่าพลังงานทดสอบเฉพาะตอนเสียบสายชาร์จ</span></li>
+  </ul>
+</div></section>
+
+<section class="sec" id="files"><div class="in two">
+  <div class="top"><h2><span lang="en">Where each part lives</span><span lang="th">แต่ละส่วนอยู่ในไฟล์ไหน</span></h2></div>
+  <dl class="files">
+    <div><dt><code>sensors.py</code></dt><dd><span lang="en">Every call into Apple's libraries. It finds each source once and returns one <code>Snapshot</code> per reading. A missing source gives <code>None</code>, not a crash.</span><span lang="th">ทุกการเรียกไลบรารีของ Apple อยู่ที่นี่ ค้นหาแหล่งข้อมูลครั้งเดียว แล้วคืนค่า <code>Snapshot</code> หนึ่งชุดต่อการอ่าน แหล่งไหนไม่มีจะได้ <code>None</code> ไม่ใช่โปรแกรมล่ม</span></dd></div>
+    <div><dt><code>view.py</code></dt><dd><span lang="en">Turns raw readings into the screen and the CSV row. No Mac calls, so it is tested on any machine.</span><span lang="th">แปลงค่าดิบเป็นหน้าจอและแถว CSV ไม่มีการเรียกระบบ Mac จึงทดสอบได้บนทุกเครื่อง</span></dd></div>
+    <div><dt><code>cli.py</code></dt><dd><span lang="en">The loop: read, draw, sleep until the next turn. It measures its own CPU use and prints it when you stop.</span><span lang="th">ลูปหลัก: อ่าน วาด แล้วหลับจนถึงรอบถัดไป วัด CPU ที่ตัวเองใช้ และแสดงเมื่อหยุด</span></dd></div>
+  </dl>
+</div></section>
+
+<section class="sec"><div class="in two">
+  <div class="top"><h2><span lang="en">Build steps</span><span lang="th">ขั้นตอนการสร้าง</span></h2></div>
+  <ol class="steps">
+    <li class="ok"><span><span lang="en">Live screen: CPU, GPU, memory, temperature, power</span><span lang="th">หน้าจอสด: CPU, GPU, หน่วยความจำ, อุณหภูมิ, พลังงาน</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li class="ok"><span><span lang="en">Save readings to a CSV file</span><span lang="th">บันทึกค่าลงไฟล์ CSV</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li class="ok"><span><span lang="en">Boxed, coloured screen with history, and the <code>mac-smi</code> command</span><span lang="th">หน้าจอมีกรอบ มีสี มีเส้นประวัติ และคำสั่ง <code>mac-smi</code></span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li><span><span lang="en">Split CPU into performance and efficiency cores</span><span lang="th">แยก CPU เป็นคอร์ประสิทธิภาพสูงและคอร์ประหยัดพลังงาน</span></span></li>
+    <li><span><span lang="en">A notification when the heat level reaches serious</span><span lang="th">แจ้งเตือนเมื่อระดับความร้อนถึง serious</span></span></li>
+    <li><span><span lang="en">Check power readings on battery</span><span lang="th">ตรวจค่าพลังงานตอนใช้แบตเตอรี่</span></span></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="run"><div class="in two">
+  <div class="top"><h2><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></h2><p><span lang="en">It needs only Python's standard library.</span><span lang="th">ใช้แค่ไลบรารีมาตรฐานของ Python</span></p></div>
+  <div><div class="cmd"><pre>cd 04-mac-monitor
+uv run mac-smi
+uv run mac-smi --every 5 --log train.csv
+uv run pytest</pre></div>
+  <p class="soft"><span lang="en">Press <code>q</code> or Ctrl-C to stop. It tells you how much CPU the watching used.</span><span lang="th">กด <code>q</code> หรือ Ctrl-C เพื่อหยุด แล้วโปรแกรมจะบอกว่าการเฝ้าดูใช้ CPU ไปเท่าไร</span></p>
+  <p class="soft"><span lang="en">To type just <code>mac-smi</code> from any folder, add this line to <code>~/.zshrc</code> and open a new terminal:</span><span lang="th">ถ้าอยากพิมพ์แค่ <code>mac-smi</code> จากโฟลเดอร์ไหนก็ได้ ให้เพิ่มบรรทัดนี้ใน <code>~/.zshrc</code> แล้วเปิดเทอร์มินัลใหม่</span></p>
+  <div class="cmd"><pre>alias mac-smi='uv run --quiet --project /path/to/kickstart-project/04-mac-monitor mac-smi'</pre></div></div>
+</div></section>
+
+<script>
+{
+  // Measured values, the same ones as in the cost table.
+  for (const chip of document.querySelectorAll("[data-cost]")) chip.addEventListener("click", () => {
+    for (const c of document.querySelectorAll("[data-cost]")) c.setAttribute("aria-pressed", c === chip);
+    document.getElementById("cost-now").textContent = `${chip.dataset.cost}%`;
+    document.getElementById("cost-bar").style.width = `${chip.dataset.cost}%`;
+  });
+}
+</script>
+</main>
+
+<nav class="others" aria-label="Other pages / หน้าอื่น">
+  <a data-p="home" href="../index.html"><strong>ลองทำไมค์</strong><span><span lang="en">All projects on one page</span><span lang="th">รวมทุกโปรเจกต์ในหน้าเดียว</span></span></a>
+  <a data-p="harness" href="../01-mini-harness/index.html"><strong>Mini harness</strong><span><span lang="en">The code that turns a model into an agent</span><span lang="th">โค้ดที่ทำให้โมเดลกลายเป็น agent</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/index.html"><strong>AI radar</strong><span><span lang="en">593 news items cut down to 3</span><span lang="th">จากข่าว 593 รายการ เหลือ 3</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/learn/index.html"><strong><span lang="en">Lessons</span><span lang="th">บทเรียน</span></strong><span><span lang="en">One idea a day, from loss to agents</span><span lang="th">วันละเรื่อง ตั้งแต่ loss ถึง agent</span></span></a>
+  <a data-p="camp" href="../03-agent-camp/index.html"><strong>Agent camp</strong><span><span lang="en">Nine lessons in RAG and agents, planned</span><span lang="th">เก้าบทเรียน RAG และ agent ที่วางแผนไว้</span></span></a>
+  <a data-p="stock" href="../05-stock-zones/index.html"><strong>Stock zones</strong><span><span lang="en">Do lines on a price chart mean anything? Planned</span><span lang="th">เส้นบนกราฟหุ้นมีความหมายจริงไหม วางแผนไว้</span></span></a>
+  <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
+  <a data-p="diary" href="../diary/index.html"><strong><span lang="en">Diary</span><span lang="th">ไดอารี่</span></strong><span><span lang="en">What was read, tried and broken</span><span lang="th">อ่านอะไร ลองอะไร อะไรพัง</span></span></a>
+</nav>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed and wrote this page. Every number on it was measured or read from the project.</span><span lang="th">Claude ออกแบบและเขียนหน้านี้ ตัวเลขทุกตัวมาจากการวัดจริงหรืออ่านจากโปรเจกต์</span></p></div></footer>
+</body>
+</html>

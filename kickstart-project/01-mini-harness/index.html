@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en" data-p="harness">
+<head>
+<meta charset="utf-8">
+<title>Mini harness</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How a small AI agent harness works, step by step, in English and Thai.">
+<meta property="og:title" content="Mini harness">
+<meta property="og:description" content="How a small AI agent harness works, step by step, in English and Thai.">
+<meta name="theme-color" content="#1a1440">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 42 42'%3E%3Crect x='-5' y='-5' width='42' height='42' rx='10' fill='%231a1440'/%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17' fill='none' stroke='%23ff7a66' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M27.5 3.5v8.5H19' fill='none' stroke='%23ff7a66' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="../site.css">
+<script src="../lang.js"></script>
+<script src="../site.js"></script>
+<style>
+.hero{--field:radial-gradient(circle at 74% 52%,transparent 0 41vw,color-mix(in srgb,var(--accent) 55%,transparent) 41vw calc(41vw + 2px),transparent calc(41vw + 2px)),radial-gradient(circle at 74% 52%,#37288a,transparent 44vw)}
+.node rect{fill:var(--ground);stroke:var(--second);stroke-width:2;transition:fill .2s}
+.node.m rect{stroke:var(--accent)}
+.node.on rect{fill:var(--second)}.node.m.on rect{fill:var(--accent)}
+.console .node.on text{fill:var(--ground)}
+.wire{fill:none;stroke:var(--muted);stroke-width:2}
+.back{stroke-dasharray:5 5}
+.console svg .tag{font-weight:450;font-size:14px;fill:var(--muted)}
+@media(max-width:640px){.console svg .tag{font-size:16px}}
+#say{min-height:3.5em;margin:18px 0 10px}
+#log{min-height:84px;padding:14px 16px;border-radius:10px;background:var(--ground);white-space:pre-wrap;overflow-wrap:anywhere}
+#log.bad{box-shadow:inset 0 0 0 2px var(--accent);color:var(--accent)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.ctl output{margin-left:auto;color:var(--muted);font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <div class="brand"><a href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b>Mini harness</b></div>
+  <nav aria-label="Sections / หัวข้อ"><a href="#how"><span lang="en">How it works</span><span lang="th">วิธีทำงาน</span></a><a href="#checked"><span lang="en">What is tested</span><span lang="th">สิ่งที่ทดสอบ</span></a><a href="#why"><span lang="en">Why</span><span lang="th">ทำไม</span></a><a href="#files"><span lang="en">Files</span><span lang="th">ไฟล์</span></a><a href="#run"><span lang="en">Run it</span><span lang="th">ลองรัน</span></a></nav>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="in">
+  <div class="hero-grid">
+    <div>
+      <p class="status"><b><span lang="en">In progress</span><span lang="th">กำลังทำ</span></b><span><span lang="en">2 of 8 steps built</span><span lang="th">เสร็จ 2 จาก 8 ขั้น</span></span></p>
+      <h1>Mini harness</h1>
+      <p class="lede"><span lang="en">A model can only write text. The harness is the code around it that opens the files, runs the tests, and decides when to stop.</span><span lang="th">โมเดลทำได้แค่เขียนข้อความ Harness คือโค้ดรอบโมเดลที่คอยเปิดไฟล์ รันเทสต์ และตัดสินว่าจะหยุดเมื่อไร</span></p>
+      <p class="soft"><span lang="en">Built together with Claude, one step at a time.</span><span lang="th">ทำร่วมกับ Claude ทีละขั้น</span></p>
+      <p class="acts"><a class="btn go" href="#run"><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></a><a class="btn" href="#how"><span lang="en">How it works</span><span lang="th">วิธีทำงาน</span></a><a class="btn" data-code="01-mini-harness" hidden><span lang="en">Code</span><span lang="th">โค้ด</span></a></p>
+    </div>
+    <div class="console">
+      <header><span><span lang="en">Watch it fix a bug</span><span lang="th">ดูมันแก้บั๊ก</span></span><span><span lang="en">From a real run</span><span lang="th">จากการรันจริง</span></span></header>
+      <svg viewBox="0 0 440 252" role="img" aria-label="Agent loop: the message history goes to the model, the model asks for a tool, the harness checks the request, runs the tool, and adds the result to the history. A failed check also goes back to the history. When the model asks for no tool, its text is the answer.">
+        <defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8z" fill="var(--muted)"/></marker></defs>
+        <path class="wire" d="M121 108H155" marker-end="url(#tip)"/><path class="wire" d="M281 108H315" marker-end="url(#tip)"/>
+        <path class="wire" d="M380 133V194" marker-end="url(#tip)"/><path class="wire" d="M60 199V137" marker-end="url(#tip)"/>
+        <path class="wire" d="M60 83V47" marker-end="url(#tip)"/><path class="wire back" d="M220 133V194" marker-end="url(#tip)"/>
+        <g class="node" data-n="answer"><rect x="1" y="2" width="119" height="40" rx="9"/><text x="60" y="28" text-anchor="middle" lang="en">Answer</text><text x="60" y="28" text-anchor="middle" lang="th">คำตอบ</text></g>
+        <g class="node m" data-n="model"><rect x="1" y="84" width="119" height="48" rx="9"/><text x="60" y="114" text-anchor="middle" lang="en">Model</text><text x="60" y="114" text-anchor="middle" lang="th">โมเดล</text></g>
+        <g class="node" data-n="check"><rect x="160" y="84" width="120" height="48" rx="9"/><text x="220" y="114" text-anchor="middle" lang="en">Check</text><text x="220" y="114" text-anchor="middle" lang="th">ตรวจสอบ</text></g>
+        <g class="node" data-n="tool"><rect x="320" y="84" width="119" height="48" rx="9"/><text x="380" y="114" text-anchor="middle" lang="en">Run tool</text><text x="380" y="114" text-anchor="middle" lang="th">รันเครื่องมือ</text></g>
+        <g class="node" data-n="history"><rect x="1" y="199" width="438" height="48" rx="9"/><text x="220" y="229" text-anchor="middle" lang="en">Message history</text><text x="220" y="229" text-anchor="middle" lang="th">ประวัติข้อความ</text></g>
+        <text class="tag" x="70" y="70" lang="en">no tool needed</text><text class="tag" x="70" y="70" lang="th">ไม่ต้องใช้เครื่องมือแล้ว</text>
+        <text class="tag" x="70" y="171" lang="en">send everything</text><text class="tag" x="70" y="171" lang="th">ส่งทั้งหมด</text>
+        <text class="tag" x="230" y="171" lang="en">error</text><text class="tag" x="230" y="171" lang="th">ผิดพลาด</text>
+        <text class="tag" x="390" y="171" lang="en">result</text><text class="tag" x="390" y="171" lang="th">ผลลัพธ์</text>
+        <rect x="262" y="8" width="13" height="13" rx="3" fill="var(--accent)"/><text class="tag" x="284" y="19" lang="en">the model</text><text class="tag" x="284" y="19" lang="th">โมเดล</text>
+        <rect x="262" y="31" width="13" height="13" rx="3" fill="var(--second)"/><text class="tag" x="284" y="42" lang="en">the harness, our code</text><text class="tag" x="284" y="42" lang="th">harness โค้ดของเรา</text>
+      </svg>
+      <div aria-live="polite">
+        <p id="say"><span lang="en" id="say-en">The demo needs JavaScript. You can also run it with: uv run mini-harness</span><span lang="th" id="say-th">เดโมนี้ต้องใช้ JavaScript หรือรันเองด้วยคำสั่ง uv run mini-harness</span></p>
+        <pre id="log"></pre>
+      </div>
+      <div class="ctl"><button type="button" class="btn" id="prev"><span lang="en">Back</span><span lang="th">ย้อนกลับ</span></button><button type="button" class="btn go" id="next"><span lang="en">Next step</span><span lang="th">ขั้นถัดไป</span></button><output id="count"></output></div>
+    </div>
+  </div>
+  <dl class="metrics">
+    <div><dt><span lang="en">tools: read, write, edit and bash</span><span lang="th">เครื่องมือ: read, write, edit และ bash</span></dt><dd class="num">4</dd></div>
+    <div><dt><span lang="en">lines of Python, and no packages to install</span><span lang="th">บรรทัดของ Python และไม่ต้องลงแพ็กเกจเพิ่ม</span></dt><dd class="num">246</dd></div>
+    <div><dt><span lang="en">tests, all passing on 23 December 2026</span><span lang="th">เทสต์ ผ่านทั้งหมดเมื่อ 23 ธันวาคม 2569</span></dt><dd class="num">17</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec" id="how"><div class="in">
+  <div class="top"><h2><span lang="en">One turn of the loop</span><span lang="th">หนึ่งรอบของลูป</span></h2><p><span lang="en">An agent is this turn, repeated. The demo above goes around it five times before the model gives its answer.</span><span lang="th">Agent คือการทำรอบนี้ซ้ำไปเรื่อย ๆ เดโมด้านบนวนห้ารอบก่อนที่โมเดลจะให้คำตอบ</span></p></div>
+  <ol class="route">
+    <li><h3><span lang="en">Send the history</span><span lang="th">ส่งประวัติ</span></h3><p><span lang="en">The model gets every message so far: your task, its own requests, and the results.</span><span lang="th">โมเดลได้ทุกข้อความที่ผ่านมา ทั้งงานของคุณ คำขอของมันเอง และผลลัพธ์</span></p></li>
+    <li><h3><span lang="en">Check the request</span><span lang="th">ตรวจคำขอ</span></h3><p><span lang="en">Is this a real tool, with the right arguments? A shell command also needs your approval.</span><span lang="th">มีเครื่องมือนี้จริงไหม อาร์กิวเมนต์ถูกไหม ถ้าเป็นคำสั่ง shell ต้องให้คุณอนุมัติก่อนด้วย</span></p></li>
+    <li><h3><span lang="en">Run the tool</span><span lang="th">รันเครื่องมือ</span></h3><p><span lang="en">The harness does the work. The model only asked for it.</span><span lang="th">Harness เป็นคนลงมือทำ โมเดลแค่ขอ</span></p></li>
+    <li><h3><span lang="en">Write it down</span><span lang="th">จดผลลัพธ์</span></h3><p><span lang="en">The result or the error joins the history, and the next turn starts. No request means stop.</span><span lang="th">ผลลัพธ์หรือข้อผิดพลาดถูกเพิ่มลงในประวัติ แล้วเริ่มรอบใหม่ ถ้าไม่มีคำขอก็หยุด</span></p></li>
+  </ol>
+</div></section>
+
+<section class="sec sheet" id="checked"><div class="in">
+  <div class="top"><h2><span lang="en">When things go wrong</span><span lang="th">เมื่อมีอะไรผิดพลาด</span></h2><p><span lang="en">Each row marked "tested" has at least one automatic test. The last two are open holes.</span><span lang="th">ทุกแถวที่เขียนว่า "ทดสอบแล้ว" มีเทสต์อัตโนมัติอย่างน้อยหนึ่งตัว สองแถวสุดท้ายยังเป็นช่องโหว่</span></p></div>
+  <div class="scroll"><table>
+    <thead><tr><th><span lang="en">The model does this</span><span lang="th">โมเดลทำแบบนี้</span></th><th><span lang="en">The harness does this</span><span lang="th">Harness ทำแบบนี้</span></th><th><span lang="en">State</span><span lang="th">สถานะ</span></th></tr></thead>
+    <tbody>
+      <tr><th><span lang="en">Asks for a tool that does not exist</span><span lang="th">ขอเครื่องมือที่ไม่มีอยู่จริง</span></th><td><span lang="en">Tells it which tools exist</span><span lang="th">บอกว่ามีเครื่องมืออะไรบ้าง</span></td><td class="yes"><span lang="en">Tested</span><span lang="th">ทดสอบแล้ว</span></td></tr>
+      <tr><th><span lang="en">Sends missing, extra or wrongly typed arguments</span><span lang="th">ส่งอาร์กิวเมนต์ขาด เกิน หรือผิดชนิด</span></th><td><span lang="en">Refuses before the tool touches anything</span><span lang="th">ปฏิเสธก่อนที่เครื่องมือจะแตะอะไร</span></td><td class="yes"><span lang="en">Tested</span><span lang="th">ทดสอบแล้ว</span></td></tr>
+      <tr><th><span lang="en">Uses a tool that crashes</span><span lang="th">ใช้เครื่องมือแล้วเครื่องมือพัง</span></th><td><span lang="en">Sends the error text back and keeps going</span><span lang="th">ส่งข้อความผิดพลาดกลับไป แล้วทำงานต่อ</span></td><td class="yes"><span lang="en">Tested</span><span lang="th">ทดสอบแล้ว</span></td></tr>
+      <tr><th><span lang="en">Edits text that appears twice, or not at all</span><span lang="th">แก้ข้อความที่มีสองจุด หรือไม่มีเลย</span></th><td><span lang="en">Refuses and leaves the file unchanged</span><span lang="th">ปฏิเสธและไม่แตะไฟล์</span></td><td class="yes"><span lang="en">Tested</span><span lang="th">ทดสอบแล้ว</span></td></tr>
+      <tr><th><span lang="en">Runs a command you did not approve</span><span lang="th">รันคำสั่งที่คุณไม่ได้อนุมัติ</span></th><td><span lang="en">Does not run it</span><span lang="th">ไม่รัน</span></td><td class="yes"><span lang="en">Tested</span><span lang="th">ทดสอบแล้ว</span></td></tr>
+      <tr><th><span lang="en">Keeps asking for tools forever</span><span lang="th">ขอใช้เครื่องมือไม่หยุด</span></th><td><span lang="en">Stops at the turn limit</span><span lang="th">หยุดเมื่อครบจำนวนรอบ</span></td><td class="yes"><span lang="en">Tested</span><span lang="th">ทดสอบแล้ว</span></td></tr>
+      <tr><th><span lang="en">Opens a file outside the work folder</span><span lang="th">เปิดไฟล์นอกโฟลเดอร์งาน</span></th><td><span lang="en">Lets it happen</span><span lang="th">ยังปล่อยให้ทำได้</span></td><td class="no"><span lang="en">Open, step 3</span><span lang="th">ยังไม่ปิด ขั้นที่ 3</span></td></tr>
+      <tr><th><span lang="en">Starts an approved command that never ends</span><span lang="th">รันคำสั่งที่อนุมัติแล้วแต่ไม่ยอมจบ</span></th><td><span lang="en">Waits forever</span><span lang="th">รอไปเรื่อย ๆ</span></td><td class="no"><span lang="en">Open, step 4</span><span lang="th">ยังไม่ปิด ขั้นที่ 4</span></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="sec warn"><div class="in two">
+  <h2><span lang="en">Do not connect a real model yet</span><span lang="th">อย่าเพิ่งต่อกับโมเดลจริง</span></h2>
+  <p><span lang="en">The file tools can still reach files outside the work folder, and an approved command can run forever. Steps 3 and 4 close those gaps.</span><span lang="th">เครื่องมือไฟล์ยังเข้าถึงไฟล์นอกโฟลเดอร์งานได้ และคำสั่งที่อนุมัติแล้วอาจรันไม่หยุด ขั้นที่ 3 และ 4 จะปิดช่องโหว่เหล่านี้</span></p>
+</div></section>
+
+<section class="sec" id="why"><div class="in">
+  <div class="top"><h2><span lang="en">Why it is built this way</span><span lang="th">ทำไมถึงออกแบบแบบนี้</span></h2></div>
+  <div class="pairs">
+    <div><h3><span lang="en">Errors go back to the model</span><span lang="th">ส่งข้อผิดพลาดกลับไปให้โมเดล</span></h3><p><span lang="en">A bad call becomes a message, not a crash. The model can read it and correct itself. The cost is extra turns, so the loop needs a limit.</span><span lang="th">การเรียกที่ผิดจะกลายเป็นข้อความ ไม่ใช่ทำให้โปรแกรมล่ม โมเดลจึงอ่านแล้วแก้ตัวเองได้ ข้อเสียคือใช้รอบมากขึ้น จึงต้องมีการจำกัดจำนวนรอบ</span></p></div>
+    <div><h3><span lang="en">Shell commands are refused by default</span><span lang="th">คำสั่ง shell ถูกปฏิเสธไว้ก่อน</span></h3><p><span lang="en"><code>bash</code> can do anything you can do. It runs only when you approve the exact command. This is safer but slower to use.</span><span lang="th"><code>bash</code> ทำได้ทุกอย่างที่คุณทำได้ จึงรันเฉพาะคำสั่งที่คุณอนุมัติเท่านั้น ปลอดภัยกว่า แต่ใช้งานช้าลง</span></p></div>
+    <div><h3><span lang="en">An edit must match exactly once</span><span lang="th">ข้อความที่จะแก้ต้องพบเพียงจุดเดียว</span></h3><p><span lang="en">If the old text appears twice, the harness cannot know which one the model meant. It refuses and leaves the file unchanged.</span><span lang="th">ถ้าข้อความเดิมมีสองจุด harness จะไม่รู้ว่าโมเดลหมายถึงจุดไหน จึงปฏิเสธและไม่แตะไฟล์</span></p></div>
+    <div><h3><span lang="en">A fake model comes first</span><span lang="th">เริ่มจากโมเดลจำลอง</span></h3><p><span lang="en">Tests give the same result every time, need no API key and cost nothing. They prove the harness works, but say nothing about how smart a real model is.</span><span lang="th">เทสต์ได้ผลเหมือนเดิมทุกครั้ง ไม่ต้องใช้ API key และไม่มีค่าใช้จ่าย พิสูจน์ได้ว่า harness ทำงานถูก แต่ไม่ได้บอกว่าโมเดลจริงเก่งแค่ไหน</span></p></div>
+  </div>
+</div></section>
+
+<section class="sec" id="files"><div class="in two">
+  <div class="top"><h2><span lang="en">Where each part lives</span><span lang="th">แต่ละส่วนอยู่ในไฟล์ไหน</span></h2></div>
+  <dl class="files">
+    <div><dt><code>loop.py</code></dt><dd><span lang="en">The whole cycle in the picture. It calls the model, runs the tools it asked for, adds the results to the history, and stops on an answer or at the turn limit.</span><span lang="th">วงจรทั้งหมดในภาพ เรียกโมเดล รันเครื่องมือที่โมเดลขอ เพิ่มผลลัพธ์ลงในประวัติ แล้วหยุดเมื่อได้คำตอบหรือครบจำนวนรอบ</span></dd></div>
+    <div><dt><code>tools.py</code></dt><dd><span lang="en">Four tools: <code>read</code>, <code>write</code>, <code>edit</code>, <code>bash</code>. It also holds the check for missing, unknown or wrongly typed arguments.</span><span lang="th">เครื่องมือสี่ตัว: <code>read</code>, <code>write</code>, <code>edit</code>, <code>bash</code> พร้อมตัวตรวจอาร์กิวเมนต์ที่ขาด เกิน หรือผิดชนิด</span></dd></div>
+    <div><dt><code>model.py</code></dt><dd><span lang="en">The small interface every model must follow, plus a scripted fake model. The fake plays back fixed replies. It does not think.</span><span lang="th">อินเทอร์เฟซเล็ก ๆ ที่ทุกโมเดลต้องทำตาม และโมเดลจำลองที่ตอบตามสคริปต์ ตัวจำลองนี้ไม่ได้คิดเอง</span></dd></div>
+    <div><dt><code>cli.py</code></dt><dd><span lang="en">The demo above. The replies are scripted, but the loop, the tools, the bug and the test run are real.</span><span lang="th">เดโมด้านบน คำตอบของโมเดลเป็นสคริปต์ แต่ลูป เครื่องมือ บั๊ก และการรันเทสต์เป็นของจริง</span></dd></div>
+  </dl>
+</div></section>
+
+<section class="sec"><div class="in two">
+  <div class="top"><h2><span lang="en">Build steps</span><span lang="th">ขั้นตอนการสร้าง</span></h2></div>
+  <ol class="steps">
+    <li class="ok"><span><span lang="en">Agent loop with a fake model</span><span lang="th">ลูปของ agent กับโมเดลจำลอง</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li class="ok"><span><span lang="en">Four tools with argument checks</span><span lang="th">เครื่องมือสี่ตัวพร้อมตรวจอาร์กิวเมนต์</span></span><b><span lang="en">Built</span><span lang="th">เสร็จแล้ว</span></b></li>
+    <li><span><span lang="en">Lock files to the workspace, run shell in Docker</span><span lang="th">จำกัดไฟล์ให้อยู่ในโฟลเดอร์งาน และรัน shell ใน Docker</span></span></li>
+    <li><span><span lang="en">Limits on tool calls and time</span><span lang="th">จำกัดจำนวนครั้งและเวลา</span></span></li>
+    <li><span><span lang="en">Shorten long output and old history</span><span lang="th">ย่อผลลัพธ์ที่ยาวและประวัติเก่า</span></span></li>
+    <li><span><span lang="en">Save every step to a log file</span><span lang="th">บันทึกทุกขั้นลงไฟล์ log</span></span></li>
+    <li><span><span lang="en">More failure tests</span><span lang="th">เพิ่มเทสต์กรณีผิดพลาด</span></span></li>
+    <li><span><span lang="en">Connect a real model</span><span lang="th">ต่อกับโมเดลจริง</span></span></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="run"><div class="in two">
+  <div class="top"><h2><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></h2><p><span lang="en">No API key needed.</span><span lang="th">ไม่ต้องใช้ API key</span></p></div>
+  <div><div class="cmd"><pre>cd 01-mini-harness
+uv run mini-harness
+uv run pytest</pre></div>
+  <p class="soft"><span lang="en">The demo asks before each shell command. It works in a temporary folder and deletes it afterwards.</span><span lang="th">เดโมจะถามก่อนรันคำสั่ง shell ทุกครั้ง ทำงานในโฟลเดอร์ชั่วคราวและลบทิ้งเมื่อจบ</span></p>
+  <p class="soft"><span lang="en">Learn more from</span><span lang="th">อ่านเพิ่มเติมที่</span> <a href="https://github.com/shareAI-lab/learn-claude-code">learn-claude-code</a>, <a href="https://github.com/SWE-agent/mini-swe-agent">mini-swe-agent</a>, <a href="https://addyosmani.com/blog/agent-harness-engineering/">Agent Harness Engineering</a></p></div>
+</div></section>
+
+<script>
+{
+  // Text copied from a real run of `uv run mini-harness`, shortened where output was long.
+  const steps = [
+    { on: ["history"], log: "test_calc.py fails. Find the bug and fix it.",
+      en: "Your task becomes the first message in the history.", th: "งานของคุณกลายเป็นข้อความแรกในประวัติ" },
+    { on: ["model"], log: 'bash {"command": "python3 -B test_calc.py"}',
+      en: "The model reads the history and asks to run the test. It only asks. Nothing has run yet.", th: "โมเดลอ่านประวัติแล้วขอรันเทสต์ ตอนนี้เป็นแค่คำขอ ยังไม่มีอะไรรัน" },
+    { on: ["check"], log: "allow python3 -B test_calc.py ? [y/N] y",
+      en: "The harness checks the arguments. Because this is a shell command, it also asks you.", th: "Harness ตรวจอาร์กิวเมนต์ และเพราะเป็นคำสั่ง shell จึงถามคุณก่อน" },
+    { on: ["tool", "history"], log: "exit code 1\nAssertionError: expected 5, got -1",
+      en: "The harness runs the command and adds the output to the history.", th: "Harness รันคำสั่ง แล้วเพิ่มผลลัพธ์ลงในประวัติ" },
+    { on: ["model"], log: 'read {"file": "calc.py"}',
+      en: "The model wants to read the code, but uses the wrong argument name.", th: "โมเดลอยากอ่านโค้ด แต่ใช้ชื่ออาร์กิวเมนต์ผิด" },
+    { on: ["check", "history"], bad: true, log: "bad arguments for read: missing 'path'; unknown 'file'",
+      en: "The check fails, so the tool never runs. The error text goes into the history like any other result.", th: "ตรวจไม่ผ่าน เครื่องมือจึงไม่ถูกรัน ข้อความผิดพลาดถูกเพิ่มลงในประวัติเหมือนผลลัพธ์อื่น" },
+    { on: ["model"], log: 'read {"path": "calc.py"}',
+      en: "The model sees the error and asks again with the right name.", th: "โมเดลเห็นข้อผิดพลาด แล้วขอใหม่ด้วยชื่อที่ถูกต้อง" },
+    { on: ["tool", "history"], log: "def add(a, b):\n    return a - b",
+      en: "Now the tool runs. The code is in the history, and the bug is visible.", th: "คราวนี้เครื่องมือทำงาน โค้ดเข้ามาอยู่ในประวัติ และเห็นบั๊กแล้ว" },
+    { on: ["model"], log: 'edit {"path": "calc.py", "old": "a - b", "new": "a + b"}',
+      en: "The model asks for a small edit instead of rewriting the file.", th: "โมเดลขอแก้เฉพาะจุดเล็ก ๆ แทนการเขียนไฟล์ใหม่ทั้งหมด" },
+    { on: ["tool", "history"], log: "edited calc.py",
+      en: "The old text appears exactly once, so the harness makes the edit.", th: "ข้อความเดิมพบเพียงจุดเดียว harness จึงแก้ให้" },
+    { on: ["model", "check", "tool", "history"], log: "exit code 0\npass",
+      en: "One more full trip around the loop: the model runs the test again, and it passes.", th: "วนครบอีกหนึ่งรอบ: โมเดลขอรันเทสต์อีกครั้ง และผ่านแล้ว" },
+    { on: ["answer"], log: "Fixed: add() used minus instead of plus. The test passes now.",
+      en: "The model asks for no tool. That is the signal to stop and show you the answer.", th: "โมเดลไม่ขอใช้เครื่องมือแล้ว นี่คือสัญญาณให้หยุดและแสดงคำตอบ" },
+  ];
+  const $ = (id) => document.getElementById(id);
+  let at = 0;
+  const draw = () => {
+    const s = steps[at];
+    $("say-en").textContent = s.en;
+    $("say-th").textContent = s.th;
+    $("log").textContent = s.log;
+    $("log").classList.toggle("bad", !!s.bad);
+    $("count").textContent = `${at + 1} / ${steps.length}`;
+    $("prev").disabled = at === 0;
+    $("next").disabled = at === steps.length - 1;
+    for (const n of document.querySelectorAll(".node")) n.classList.toggle("on", s.on.includes(n.dataset.n));
+  };
+  $("prev").addEventListener("click", () => { at--; draw(); });
+  $("next").addEventListener("click", () => { at++; draw(); });
+  draw();
+}
+</script>
+</main>
+
+<nav class="others" aria-label="Other pages / หน้าอื่น">
+  <a data-p="home" href="../index.html"><strong>ลองทำไมค์</strong><span><span lang="en">All projects on one page</span><span lang="th">รวมทุกโปรเจกต์ในหน้าเดียว</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/index.html"><strong>AI radar</strong><span><span lang="en">593 news items cut down to 3</span><span lang="th">จากข่าว 593 รายการ เหลือ 3</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/learn/index.html"><strong><span lang="en">Lessons</span><span lang="th">บทเรียน</span></strong><span><span lang="en">One idea a day, from loss to agents</span><span lang="th">วันละเรื่อง ตั้งแต่ loss ถึง agent</span></span></a>
+  <a data-p="camp" href="../03-agent-camp/index.html"><strong>Agent camp</strong><span><span lang="en">Nine lessons in RAG and agents, planned</span><span lang="th">เก้าบทเรียน RAG และ agent ที่วางแผนไว้</span></span></a>
+  <a data-p="monitor" href="../04-mac-monitor/index.html"><strong>Mac monitor</strong><span><span lang="en">Watch the Mac for 0.1% of a core</span><span lang="th">เฝ้าดู Mac โดยใช้ 0.1% ของหนึ่งคอร์</span></span></a>
+  <a data-p="stock" href="../05-stock-zones/index.html"><strong>Stock zones</strong><span><span lang="en">Do lines on a price chart mean anything? Planned</span><span lang="th">เส้นบนกราฟหุ้นมีความหมายจริงไหม วางแผนไว้</span></span></a>
+  <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
+  <a data-p="diary" href="../diary/index.html"><strong><span lang="en">Diary</span><span lang="th">ไดอารี่</span></strong><span><span lang="en">What was read, tried and broken</span><span lang="th">อ่านอะไร ลองอะไร อะไรพัง</span></span></a>
+</nav>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed and wrote this page. Every number on it was measured or read from the project.</span><span lang="th">Claude ออกแบบและเขียนหน้านี้ ตัวเลขทุกตัวมาจากการวัดจริงหรืออ่านจากโปรเจกต์</span></p></div></footer>
+</body>
+</html>

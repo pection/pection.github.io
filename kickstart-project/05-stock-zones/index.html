@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-p="stock">
+<head>
+<meta charset="utf-8">
+<title>Stock zones</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="The plan for a daily stock report that tests its own lines against chance. Play money only. In English and Thai.">
+<meta property="og:title" content="Stock zones">
+<meta property="og:description" content="The plan for a daily stock report that tests its own lines against chance. Play money only. In English and Thai.">
+<meta name="theme-color" content="#f6d9c6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 42 42'%3E%3Crect x='-5' y='-5' width='42' height='42' rx='10' fill='%23f6d9c6'/%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17' fill='none' stroke='%230b5e4c' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M27.5 3.5v8.5H19' fill='none' stroke='%230b5e4c' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="../site.css">
+<script src="../lang.js"></script>
+<script src="../site.js"></script>
+<style>
+h1{font-size:clamp(3.8rem,9.6vw,8rem)}
+.hero{--field:repeating-linear-gradient(0deg,transparent 0 31px,color-mix(in srgb,var(--text) 9%,transparent) 31px 32px)}
+.price{fill:none;stroke:var(--text);stroke-width:2.2;stroke-linejoin:round}
+.zone{fill:var(--accent);opacity:.17}
+.edge{stroke:var(--accent);stroke-width:1.2;opacity:.55}
+.split{stroke:var(--text);stroke-width:1.4;stroke-dasharray:3 5}
+.touch{fill:var(--accent);stroke:var(--raise);stroke-width:2}
+.touch.miss{fill:var(--raise);stroke:var(--accent);stroke-width:2.5}
+.console svg .side{font-size:13.5px;font-weight:600;fill:var(--muted)}
+.marks{display:flex;flex-wrap:wrap;gap:2px 20px;margin:10px 0 0;font-size:15px;color:var(--muted);max-width:none}
+.marks i{display:inline-block;width:12px;height:12px;margin-right:7px;border-radius:50%;background:var(--accent);vertical-align:-1px}
+.marks i.miss{background:none;box-shadow:inset 0 0 0 2.5px var(--accent)}
+.versus{display:grid;grid-template-columns:minmax(0,1fr) 5.2ch;gap:3px 14px;align-items:center;margin-top:14px;font-weight:600}
+.versus .num{grid-row:span 2;font-size:1.7rem;text-align:right}
+.versus .bar{height:8px}
+.after{margin:12px 0 0;max-width:none}
+.gate{margin:0;padding-left:1.3em}
+.gate li{margin-bottom:10px}
+.warn a{color:inherit}
+.steps li{padding:18px 0}
+.steps h3{color:var(--text);font-size:1.3rem}
+.steps p{margin:4px 0 0}
+@media(min-width:1000px){.route{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:640px){.console svg .side{font-size:19px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <div class="brand"><a href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b>Stock zones</b></div>
+  <nav aria-label="Sections / หัวข้อ"><a href="#day"><span lang="en">Every day</span><span lang="th">ทุกวัน</span></a><a href="#gate"><span lang="en">Before real money</span><span lang="th">ก่อนใช้เงินจริง</span></a><a href="#plan"><span lang="en">The plan</span><span lang="th">แผน</span></a></nav>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="in">
+  <div class="hero-grid">
+    <div>
+      <p class="status plan"><b><span lang="en">Planned</span><span lang="th">วางแผนไว้</span></b><span><span lang="en">Nothing is built yet</span><span lang="th">ยังไม่ได้เริ่มสร้าง</span></span></p>
+      <h1>Stock zones</h1>
+      <p class="lede"><span lang="en">Traders draw lines where a price turned before. This project will find such lines by rule, then check if they work better than lines drawn at random.</span><span lang="th">คนเล่นหุ้นชอบขีดเส้นตรงจุดที่ราคาเคยกลับตัว โปรเจกต์นี้จะให้โปรแกรมหาเส้นแบบนั้น แล้วเช็กว่าใช้ได้ดีกว่าเส้นที่ขีดมั่ว ๆ จริงไหม</span></p>
+      <p class="soft"><span lang="en">It will write one report a day and trade with play money. It will never tell anyone what to buy.</span><span lang="th">จะเขียนรายงานวันละฉบับ เทรดด้วยเงินสมมติ และจะไม่บอกใครว่าควรซื้อหุ้นตัวไหน</span></p>
+      <p class="acts"><a class="btn go" href="#plan"><span lang="en">See the plan</span><span lang="th">ดูแผน</span></a><a class="btn" href="#gate"><span lang="en">Before real money</span><span lang="th">ก่อนใช้เงินจริง</span></a></p>
+    </div>
+    <div class="console">
+      <header><span><span lang="en">Prices made by pure chance</span><span lang="th">ราคาที่สุ่มขึ้นมาล้วน ๆ</span></span><span><span lang="en">Zones appear anyway</span><span lang="th">แต่ก็ยังเห็นโซน</span></span></header>
+      <svg viewBox="0 0 480 270" role="img" aria-label="A price line made of random numbers. Shaded bands mark where it turned before. Dots mark what happened when it came back to a band." id="chart"></svg>
+      <p class="marks"><span><i></i><span lang="en">turned back at a zone</span><span lang="th">แตะโซนแล้วกลับตัว</span></span><span><i class="miss"></i><span lang="en">went through</span><span lang="th">ทะลุไป</span></span></p>
+      <div class="versus" aria-live="polite">
+        <span><span lang="en">Zones found by a rule</span><span lang="th">โซนที่หาด้วยกฎ</span></span><span class="num" id="zones"></span><span class="bar"><i id="zones-bar"></i></span>
+        <span><span lang="en">Lines put down at random</span><span lang="th">เส้นที่ขีดแบบสุ่ม</span></span><span class="num" id="lines"></span><span class="bar" style="--fill:var(--second)"><i id="lines-bar"></i></span>
+      </div>
+      <p class="soft small after" id="after"></p>
+      <div class="chips"><button type="button" class="chip" id="one"><span lang="en">New chart</span><span lang="th">กราฟใหม่</span></button><button type="button" class="chip" id="many"><span lang="en">100 more charts</span><span lang="th">เพิ่มอีก 100 กราฟ</span></button></div>
+    </div>
+  </div>
+  <dl class="metrics">
+    <div><dt><span lang="en">steps in the plan</span><span lang="th">ขั้นในแผน</span></dt><dd class="num">8</dd></div>
+    <div><dt><span lang="en">real orders it will be able to send</span><span lang="th">คำสั่งซื้อขายจริงที่โปรแกรมจะส่งได้</span></dt><dd class="num">0</dd></div>
+    <div><dt><span lang="en">of the people in <a href="https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html">a study from Brazil</a> who kept day trading futures for at least 300 days lost money</span><span lang="th">ของคนที่เทรดฟิวเจอร์สรายวันต่อเนื่องอย่างน้อย 300 วัน ใน<a href="https://ideas.repec.org/p/spa/wpaper/2019wpecon47.html">งานวิจัยจากบราซิล</a> ขาดทุน</span></dt><dd class="num">97%</dd></div>
+  </dl>
+</div></section>
+
+<section class="sec" id="day"><div class="in">
+  <div class="top"><h2><span lang="en">What it will do once a day</span><span lang="th">วันละครั้ง โปรแกรมจะทำอะไร</span></h2><p><span lang="en">It starts after the market has closed, so nothing has to be fast.</span><span lang="th">เริ่มหลังตลาดปิดแล้ว จึงไม่ต้องรีบ</span></p></div>
+  <ol class="route">
+    <li><h3><span lang="en">Get the prices</span><span lang="th">ดึงราคา</span></h3><p><span lang="en">Open, high, low, close and volume of the day. Real prices stay on Mike's Mac.</span><span lang="th">ราคาเปิด สูงสุด ต่ำสุด ปิด และปริมาณซื้อขายของวัน ข้อมูลจริงเก็บไว้ในเครื่องของไมค์เท่านั้น</span></p></li>
+    <li><h3><span lang="en">Find the zones</span><span lang="th">หาโซน</span></h3><p><span lang="en">Where did the price turn more than once? That band is a zone.</span><span lang="th">ราคาเคยกลับตัวตรงไหนมากกว่าหนึ่งครั้ง ช่วงนั้นคือโซน</span></p></li>
+    <li><h3><span lang="en">Write the report</span><span lang="th">เขียนรายงาน</span></h3><p><span lang="en">The chart, the zones, what the rule decides and what would prove it wrong.</span><span lang="th">กราฟ โซน สิ่งที่กฎตัดสินใจ และอะไรที่จะพิสูจน์ว่ากฎผิด</span></p></li>
+    <li><h3><span lang="en">Use play money</span><span lang="th">ใช้เงินสมมติ</span></h3><p><span lang="en">Orders go to a practice account, with a limit on every loss.</span><span lang="th">ส่งคำสั่งไปที่บัญชีฝึก และจำกัดการขาดทุนทุกครั้ง</span></p></li>
+    <li><h3><span lang="en">Keep score</span><span lang="th">นับคะแนน</span></h3><p><span lang="en">Against random lines, and against buying once and waiting.</span><span lang="th">เทียบกับเส้นที่ขีดแบบสุ่ม และเทียบกับการซื้อครั้งเดียวแล้วถือไว้</span></p></li>
+  </ol>
+</div></section>
+
+<section class="sec warn" id="gate"><div class="in two">
+  <div><h2><span lang="en">Before any real money</span><span lang="th">ก่อนจะใช้เงินจริง</span></h2><p style="margin-top:18px"><span lang="en">All five must be true. Then Mike decides, not the program.</span><span lang="th">ต้องครบทั้งห้าข้อ แล้วไมค์เป็นคนตัดสินใจ ไม่ใช่โปรแกรม</span></p></div>
+  <div>
+    <ol class="gate">
+      <li><span lang="en">The rule beats random lines and simple buying, after costs, on months it has never seen.</span><span lang="th">กฎชนะทั้งเส้นสุ่มและการซื้อแล้วถือ หลังหักค่าใช้จ่าย ในช่วงเดือนที่ไม่เคยเห็นมาก่อน</span></li>
+      <li><span lang="en">Three months of play money stay inside the loss limit.</span><span lang="th">ใช้เงินสมมติครบสามเดือนโดยไม่ขาดทุนเกินที่กำหนด</span></li>
+      <li><span lang="en">The stop button was tested, and it works.</span><span lang="th">ปุ่มหยุดผ่านการทดสอบแล้วว่าใช้ได้จริง</span></li>
+      <li><span lang="en">Every try is written down, the bad ones too.</span><span lang="th">จดทุกครั้งที่ลอง รวมถึงครั้งที่ผลออกมาแย่</span></li>
+      <li><span lang="en">It is an amount Mike can afford to lose.</span><span lang="th">เป็นจำนวนเงินที่เสียไปแล้วไมค์ไม่เดือดร้อน</span></li>
+    </ol>
+    <p><span lang="en">In Thailand, giving the public paid advice about buying or selling securities is <a href="https://www.tilleke.com/insights/regulation-investment-advisors-thailand/">a licensed business</a>. So these pages show invented prices and never recommend a stock.</span><span lang="th">ในไทย การแนะนำประชาชนให้ซื้อหรือขายหลักทรัพย์โดยได้ค่าตอบแทนเป็น<a href="https://www.tilleke.com/insights/regulation-investment-advisors-thailand/">ธุรกิจที่ต้องมีใบอนุญาต</a> หน้าเว็บนี้จึงใช้ราคาสมมติ และไม่แนะนำหุ้นตัวไหน</span></p>
+  </div>
+</div></section>
+
+<section class="sec" id="known"><div class="in">
+  <div class="top"><h2><span lang="en">What others already found</span><span lang="th">คนอื่นเคยพบอะไรแล้ว</span></h2></div>
+  <div class="pairs">
+    <div><h3><span lang="en">Lines can mean something</span><span lang="th">เส้นอาจมีความหมายจริง</span></h3><p><span lang="en">Six firms published such lines for three currency pairs from 1996 to 1998. Within the day, the price stopped there more often than at lines picked at random. That was currencies, not stocks, and <a href="https://www.newyorkfed.org/medialibrary/media/research/epr/00v06n2/0007osle.pdf">the paper</a> leaves open whether it could earn money.</span><span lang="th">หกบริษัทเผยแพร่เส้นแบบนี้ให้คู่เงินสามคู่ช่วงปี 1996 ถึง 1998 ราคาระหว่างวันหยุดตรงเส้นบ่อยกว่าเส้นที่เลือกแบบสุ่ม แต่นั่นคือค่าเงิน ไม่ใช่หุ้น และ<a href="https://www.newyorkfed.org/medialibrary/media/research/epr/00v06n2/0007osle.pdf">งานวิจัยนี้</a>ไม่ได้ตอบว่าทำกำไรได้ไหม</span></p></div>
+    <div><h3><span lang="en">Few people earn from day trading</span><span lang="th">น้อยคนที่ได้เงินจากการเทรดรายวัน</span></h3><p><span lang="en">98,378 people started day trading stocks in Brazil between 2013 and 2016. <a href="https://doi.org/10.12660/rbfin.v18n3.2020.81949">Only 127 of them</a> made more than 100 reais a day on average, before costs, for more than 300 days.</span><span lang="th">ช่วงปี 2013 ถึง 2016 มีคนเริ่มเทรดหุ้นรายวันในบราซิล 98,378 คน มี<a href="https://doi.org/10.12660/rbfin.v18n3.2020.81949">แค่ 127 คน</a>ที่ได้กำไรเฉลี่ยเกินวันละ 100 เรอัลก่อนหักค่าใช้จ่าย นานกว่า 300 วัน</span></p></div>
+    <div><h3><span lang="en">A good test on old prices is easy to fake</span><span lang="th">ผลทดสอบย้อนหลังสวย ๆ ทำได้ง่ายเกินไป</span></h3><p><span lang="en">Try a rule with enough settings and one of them will look great by luck. <a href="https://scholarworks.wmich.edu/math_pubs/40/">Four researchers proved</a> that a fairly small number of tries is enough. So we count our tries, and keep the last months closed until the end.</span><span lang="th">ลองปรับค่าไปเรื่อย ๆ เดี๋ยวก็มีสักแบบที่ดูดีเพราะโชค <a href="https://scholarworks.wmich.edu/math_pubs/40/">นักวิจัยสี่คนพิสูจน์แล้ว</a>ว่าลองไม่กี่แบบก็พอ เราจึงนับทุกครั้งที่ลอง และเก็บข้อมูลเดือนท้าย ๆ ไว้เปิดครั้งเดียวตอนจบ</span></p></div>
+    <div><h3><span lang="en">Practice accounts are too kind</span><span lang="th">บัญชีฝึกใจดีเกินจริง</span></h3><p><span lang="en">Alpaca writes that its practice account <a href="https://docs.alpaca.markets/docs/paper-trading">leaves out</a> regulatory fees, dividends and the price moving while your order travels. The report will add its own costs.</span><span lang="th">Alpaca บอกเองว่าบัญชีฝึก<a href="https://docs.alpaca.markets/docs/paper-trading">ไม่ได้คิด</a>ค่าธรรมเนียมหน่วยงานกำกับ เงินปันผล และราคาที่ขยับระหว่างส่งคำสั่ง รายงานของเราจะหักค่าใช้จ่ายเพิ่มเอง</span></p></div>
+  </div>
+</div></section>
+
+<section class="sec sheet" id="plan"><div class="in two">
+  <div class="top"><h2><span lang="en">The plan</span><span lang="th">แผน</span></h2><p><span lang="en">Eight steps. Mike writes the code, Claude explains and reviews.</span><span lang="th">แปดขั้น ไมค์เขียนโค้ด Claude อธิบายและช่วยรีวิว</span></p></div>
+  <ol class="steps">
+    <li><div><h3><span lang="en">Prices in, chart out</span><span lang="th">ราคาเข้า กราฟออก</span></h3><p><span lang="en">Read prices from a file, find gaps and wrong numbers, draw the chart.</span><span lang="th">อ่านราคาจากไฟล์ หาวันที่ขาดและตัวเลขที่ผิด แล้ววาดกราฟ</span></p></div></li>
+    <li><div><h3><span lang="en">Zones by rule</span><span lang="th">หาโซนด้วยกฎ</span></h3><p><span lang="en">Find the turning points and join the ones that are close.</span><span lang="th">หาจุดกลับตัว แล้วรวมจุดที่อยู่ใกล้กัน</span></p></div></li>
+    <li><div><h3><span lang="en">The daily report</span><span lang="th">รายงานรายวัน</span></h3><p><span lang="en">One page with the chart, the zones, the decision and its reason.</span><span lang="th">หนึ่งหน้า มีกราฟ โซน การตัดสินใจ และเหตุผล</span></p></div></li>
+    <li><div><h3><span lang="en">Test it against chance</span><span lang="th">ทดสอบเทียบกับความบังเอิญ</span></h3><p><span lang="en">Random lines, real costs, and test months that stay closed until the end.</span><span lang="th">ใช้เส้นสุ่ม คิดค่าใช้จ่ายจริง และเก็บเดือนทดสอบไว้เปิดตอนจบ</span></p></div></li>
+    <li><div><h3><span lang="en">Practice account</span><span lang="th">บัญชีฝึก</span></h3><p><span lang="en">Orders with play money, a loss limit and a stop button.</span><span lang="th">ส่งคำสั่งด้วยเงินสมมติ มีวงเงินขาดทุนและปุ่มหยุด</span></p></div></li>
+    <li><div><h3><span lang="en">Runs by itself</span><span lang="th">ทำงานเอง</span></h3><p><span lang="en">Once a day after the market closes, with a message when something fails.</span><span lang="th">วันละครั้งหลังตลาดปิด และส่งข้อความเมื่อมีอะไรผิดพลาด</span></p></div></li>
+    <li><div><h3><span lang="en">An agent explains the report</span><span lang="th">ให้ agent อธิบายรายงาน</span></h3><p><span lang="en">It may read the numbers. It may not change them or send orders.</span><span lang="th">อ่านตัวเลขได้ แต่แก้ตัวเลขหรือส่งคำสั่งไม่ได้</span></p></div></li>
+    <li><div><h3><span lang="en">Three months of results</span><span lang="th">ผลลัพธ์สามเดือน</span></h3><p><span lang="en">Published in full, also when they are bad.</span><span lang="th">เผยแพร่ทั้งหมด แม้ผลจะออกมาไม่ดี</span></p></div></li>
+  </ol>
+</div></section>
+
+<section class="sec" id="read"><div class="in two">
+  <div class="top"><h2><span lang="en">Where to read more</span><span lang="th">อ่านเพิ่มเติม</span></h2></div>
+  <dl class="files">
+    <div><dt><span lang="en">Thai stocks</span><span lang="th">หุ้นไทย</span></dt><dd><a href="https://developer.settrade.com/open-api/">Settrade Open API</a>. <span lang="en">Needs an account at a broker that supports it.</span><span lang="th">ต้องมีบัญชีกับโบรกเกอร์ที่รองรับ</span></dd></div>
+    <div><dt><span lang="en">US stocks</span><span lang="th">หุ้นสหรัฐ</span></dt><dd><a href="https://docs.alpaca.markets/docs/paper-trading">Alpaca paper trading</a>. <span lang="en">A free practice account that needs only an email address.</span><span lang="th">บัญชีฝึกฟรี ใช้แค่อีเมลในการสมัคร</span></dd></div>
+    <div><dt><span lang="en">Price data</span><span lang="th">ข้อมูลราคา</span></dt><dd><a href="https://github.com/ranaroussi/yfinance">yfinance</a>. <span lang="en">Its authors say that Yahoo's data is for personal use. That is why our charts here are invented.</span><span lang="th">ผู้พัฒนาบอกว่าข้อมูลของ Yahoo มีไว้ใช้ส่วนตัว กราฟในหน้านี้จึงเป็นราคาสมมติ</span></dd></div>
+    <div><dt><span lang="en">How it was written</span><span lang="th">หน้านี้เขียนอย่างไร</span></dt><dd><span lang="en">Claude read the Osler paper in part, and only the abstracts of the other three.</span><span lang="th">Claude อ่านงานของ Osler บางส่วน และอ่านเฉพาะบทคัดย่อของอีกสามงาน</span></dd></div>
+  </dl>
+</div></section>
+
+<script>
+{
+  // The project's main test, tried on prices that are pure chance.
+  // The left part of a chart is used to find zones. The right part shows what the price does when it returns to one.
+  const DAYS = 170, SPLIT = 105, NEAR = 0.008, FAR = 0.025;
+  let seed = 1657; // the first chart is the same for everyone, all others are really random
+  const fixed = () => { seed = (seed * 48271) % 2147483647; return seed / 2147483647; };
+  const prices = (random) => { let p = 100; return Array.from({ length: DAYS }, () => (p *= 1 + (random() - 0.5) * 0.04)); };
+
+  // A zone is a price where the line turned most often. Zones may not overlap.
+  const findZones = (p) => {
+    const turns = [];
+    for (let i = 4; i < SPLIT - 4; i++) {
+      const around = p.slice(i - 4, i + 5);
+      if (p[i] === Math.max(...around) || p[i] === Math.min(...around)) turns.push(p[i]);
+    }
+    const score = (level) => turns.filter((t) => Math.abs(t / level - 1) < NEAR).length;
+    const zones = [];
+    for (const level of [...turns].sort((a, b) => score(b) - score(a))) {
+      if (score(level) > 1 && zones.length < 3 && zones.every((z) => Math.abs(z / level - 1) > 2 * NEAR)) zones.push(level);
+    }
+    return zones;
+  };
+
+  // Follow the price after the split. Each time it reaches a level, wait until it is clearly away again.
+  const follow = (p, level) => {
+    const events = [];
+    let from = 0, at = -1;
+    for (let i = SPLIT; i < DAYS; i++) {
+      const gap = p[i] / level - 1, side = Math.sign(gap);
+      if (!from) { if (Math.abs(gap) > FAR) from = side; continue; }
+      if (at < 0 && (Math.abs(gap) < NEAR || side !== from)) at = i;
+      if (at >= 0 && Math.abs(gap) > FAR) { events.push({ at, back: side === from }); from = side; at = -1; }
+    }
+    return events;
+  };
+
+  const total = { charts: 0, zones: [0, 0], lines: [0, 0] };
+  const add = (sum, events) => { sum[0] += events.filter((e) => e.back).length; sum[1] += events.length; };
+  const run = (random) => {
+    const p = prices(random), zones = findZones(p), past = p.slice(0, SPLIT);
+    const low = Math.min(...past), high = Math.max(...past);
+    const events = zones.flatMap((z) => follow(p, z));
+    add(total.zones, events);
+    for (let i = 0; i < 3; i++) add(total.lines, follow(p, low + random() * (high - low)));
+    total.charts++;
+    return { p, zones, events };
+  };
+
+  const $ = (id) => document.getElementById(id);
+  const both = (en, th) => `<span lang="en">${en}</span><span lang="th">${th}</span>`;
+  const draw = ({ p, zones, events }) => {
+    const low = Math.min(...p) * 0.99, high = Math.max(...p) * 1.01;
+    const x = (i) => (i / (DAYS - 1)) * 480, y = (v) => 262 - ((v - low) / (high - low)) * 236;
+    const label = (at, anchor, en, th) => ["en", "th"].map((l, n) => `<text class="side" x="${at}" y="13" text-anchor="${anchor}" lang="${l}">${[en, th][n]}</text>`).join("");
+    $("chart").innerHTML =
+      zones.map((z) => { const top = y(z * (1 + NEAR)), bottom = y(z * (1 - NEAR)); return `<rect class="zone" x="0" y="${top}" width="480" height="${bottom - top}"/><path class="edge" d="M0 ${y(z)}H480"/>`; }).join("") +
+      `<path class="split" d="M${x(SPLIT)} 20V266"/>` + label(x(SPLIT) - 8, "end", "finds the zones", "ใช้หาโซน") + label(x(SPLIT) + 8, "start", "tests them", "ใช้ทดสอบ") +
+      `<polyline class="price" points="${p.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/>` +
+      events.map((e) => `<circle class="touch${e.back ? "" : " miss"}" cx="${x(e.at)}" cy="${y(p[e.at])}" r="6.5"/>`).join("");
+  };
+  const show = () => {
+    for (const name of ["zones", "lines"]) {
+      const [back, all] = total[name], share = all ? Math.round((back / all) * 100) : 0;
+      $(name).textContent = all ? `${share}%` : "–";
+      $(`${name}-bar`).style.width = `${share}%`;
+    }
+    const n = total.charts, z = total.zones[1];
+    const luck = Math.ceil(7.2 * Math.sqrt(101 / n)); // measured: 95 of 100 visitors see a smaller gap than this
+    $("after").innerHTML = both(
+      `How often the price turned back when it reached a line, after ${n} chart${n > 1 ? "s" : ""} (${z} time${z === 1 ? "" : "s"} at a zone). ${n < 100 ? "One chart proves nothing. Add 100 more." : `These prices are chance, so a gap of up to ${luck} points is still luck. Real prices will get this test.`}`,
+      `ราคาแตะเส้นแล้วกลับตัวบ่อยแค่ไหน จาก ${n} กราฟ (แตะโซน ${z} ครั้ง) ${n < 100 ? "กราฟเดียวพิสูจน์อะไรไม่ได้ ลองเพิ่มอีก 100 กราฟ" : `ราคานี้สุ่มล้วน ๆ ถ้าต่างกันไม่เกิน ${luck} จุดก็ยังเป็นแค่โชค ราคาจริงจะโดนทดสอบแบบเดียวกัน`}`);
+  };
+  draw(run(fixed));
+  show();
+  $("one").addEventListener("click", () => { draw(run(Math.random)); show(); });
+  $("many").addEventListener("click", () => { let last; for (let i = 0; i < 100; i++) last = run(Math.random); draw(last); show(); });
+}
+</script>
+</main>
+
+<nav class="others" aria-label="Other pages / หน้าอื่น">
+  <a data-p="home" href="../index.html"><strong>ลองทำไมค์</strong><span><span lang="en">All projects on one page</span><span lang="th">รวมทุกโปรเจกต์ในหน้าเดียว</span></span></a>
+  <a data-p="harness" href="../01-mini-harness/index.html"><strong>Mini harness</strong><span><span lang="en">The code that turns a model into an agent</span><span lang="th">โค้ดที่ทำให้โมเดลกลายเป็น agent</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/index.html"><strong>AI radar</strong><span><span lang="en">593 news items cut down to 3</span><span lang="th">จากข่าว 593 รายการ เหลือ 3</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/learn/index.html"><strong><span lang="en">Lessons</span><span lang="th">บทเรียน</span></strong><span><span lang="en">One idea a day, from loss to agents</span><span lang="th">วันละเรื่อง ตั้งแต่ loss ถึง agent</span></span></a>
+  <a data-p="camp" href="../03-agent-camp/index.html"><strong>Agent camp</strong><span><span lang="en">Nine lessons in RAG and agents, planned</span><span lang="th">เก้าบทเรียน RAG และ agent ที่วางแผนไว้</span></span></a>
+  <a data-p="monitor" href="../04-mac-monitor/index.html"><strong>Mac monitor</strong><span><span lang="en">Watch the Mac for 0.1% of a core</span><span lang="th">เฝ้าดู Mac โดยใช้ 0.1% ของหนึ่งคอร์</span></span></a>
+  <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
+  <a data-p="diary" href="../diary/index.html"><strong><span lang="en">Diary</span><span lang="th">ไดอารี่</span></strong><span><span lang="en">What was read, tried and broken</span><span lang="th">อ่านอะไร ลองอะไร อะไรพัง</span></span></a>
+</nav>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed and wrote this page. The prices are invented, and nothing here is investment advice.</span><span lang="th">Claude ออกแบบและเขียนหน้านี้ ราคาในกราฟเป็นเรื่องสมมติ และไม่มีส่วนไหนเป็นคำแนะนำการลงทุน</span></p></div></footer>
+</body>
+</html>

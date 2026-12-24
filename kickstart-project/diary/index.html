@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-p="diary">
+<head>
+<meta charset="utf-8">
+<title>ลองทำไมค์ diary</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A daily diary of learning AI engineering, in English and Thai.">
+<meta property="og:title" content="ลองทำไมค์ diary">
+<meta property="og:description" content="A daily diary of learning AI engineering, in English and Thai.">
+<meta name="theme-color" content="#f4f7fc">
+<!-- Made by `uv run ai-radar build`. Edit the files in 02-ai-radar instead. -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-5 -5 42 42'%3E%3Crect x='-5' y='-5' width='42' height='42' rx='10' fill='%23f4f7fc'/%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17' fill='none' stroke='%23c81e3a' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M27.5 3.5v8.5H19' fill='none' stroke='%23c81e3a' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
+<link rel="stylesheet" href="../site.css">
+<script src="../lang.js"></script>
+<script src="../site.js"></script>
+<style>
+.hero{--field:repeating-linear-gradient(transparent 0 35px,#c9d8f2 35px 36px)}
+.intro{padding-block:clamp(44px,6vw,84px)}
+h1{line-height:1.22;letter-spacing:0}
+.day{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:24px clamp(24px,5vw,72px);padding-block:clamp(36px,5vw,64px);border-top:3px solid var(--accent)}
+.day>h2{line-height:1}
+time{display:block;font-size:1.5rem;line-height:1.4;letter-spacing:0;color:var(--muted)}
+time b{display:block;font-size:clamp(6rem,12vw,10.5rem);line-height:.84;letter-spacing:-.04em;margin-bottom:14px;color:var(--second);font-weight:850}
+.picks>div{border-top:1px solid var(--line);padding:22px 0 10px}
+.picks>div:first-child{border-top:0;padding-top:0}
+.picks p{margin:8px 0}
+.src{color:var(--muted);font-size:15px}
+.try{margin-block:26px;padding:26px clamp(18px,2.5vw,32px);border-radius:16px;background:var(--second);color:#fff}
+.try ol{margin:12px 0;padding-left:1.3em}.try li{margin-bottom:8px;overflow-wrap:anywhere}
+.result{display:inline-block;margin:6px 0 0;padding:4px 14px;border-radius:99px;background:#fff;color:var(--text);font-weight:700}
+.log{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px clamp(24px,4vw,56px);margin:34px 0 0}
+.log div{border-top:2px solid var(--line2);padding-top:12px}
+.log dt{font-weight:750;font-size:1.15rem}.log dd{margin:4px 0 0}
+@media(max-width:820px){.day,.log{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="in">
+  <div class="brand"><a href="../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b><span lang="en">Diary</span><span lang="th">ไดอารี่</span></b></div>
+  <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+</div></header>
+
+<main>
+<section class="hero"><div class="in intro">
+  <h1 lang="th" class="keep"><span class="whole">ลองทำ</span><wbr><span class="whole">ไมค์</span></h1>
+  <p class="lede"><span lang="en">What I read, what I tried, and what broke while learning AI engineering.</span><span lang="th">อ่านอะไร ลองทำอะไร และอะไรพังบ้าง ระหว่างเรียนรู้ AI engineering</span></p>
+</div></section>
+<article class="in" id="d2026-12-20"><div class="day">
+  <h2><time datetime="2026-12-20"><b>20</b><span lang="en">Dec 2026</span><span lang="th">ธ.ค. 2569</span></time></h2>
+  <div>
+    <section class="picks"><div><h3><a href="https://hamel.dev/blog/posts/benchmarks/">Lies, Damned Lies, and AI Benchmarks</a></h3><p><span lang="en">Do not choose a model by somebody else&#x27;s score. The authors read the step-by-step records behind public benchmarks and found wrong answer keys, impossible tasks, and agents that looked up the answers. Their advice is to test models on your own work.</span><span lang="th">อย่าเลือกโมเดลจากคะแนนที่คนอื่นวัดให้ ผู้เขียนไล่อ่านบันทึกการทำงานทีละขั้นของ benchmark ดัง ๆ แล้วพบทั้งเฉลยผิด โจทย์ที่ทำไม่ได้จริง และ agent ที่แอบไปเปิดเฉลย คำแนะนำคือให้ทดสอบโมเดลกับงานของเราเอง</span></p><p class="src">Hamel Husain and Antaripa Saha, 17 Dec 2026, first part read</p></div><div><h3><a href="https://arxiv.org/abs/2612.21511">Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents</a></h3><p><span lang="en">When an agent does something you did not expect, does its final message tell you? Across 12 agents, 42% of these surprises were left out on easy tasks and 71% on hard ones. So a harness should keep its own log and not rely on the agent&#x27;s summary.</span><span lang="th">ถ้า agent ทำอะไรนอกเหนือจากที่เราคาด มันจะบอกเราในข้อความสุดท้ายไหม จากการทดสอบ agent 12 ตัว เรื่องแบบนี้ไม่ถูกบอก 42% ในงานง่าย และ 71% ในงานยาก ดังนั้น harness ควรเก็บ log เอง ไม่ใช่เชื่อแค่คำสรุปของ agent</span></p><p class="src">arXiv, abstract only</p></div><div><h3><a href="https://arxiv.org/abs/2612.29408">AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?</a></h3><p><span lang="en">Large models are still unreliable when they must be precise about images. This paper asks them to build a vision system instead, on 46 real problems. On average they reached the human reference, but noisy labels and hidden changes in the data stayed hard.</span><span lang="th">โมเดลใหญ่ยังไม่แม่นพอเมื่องานภาพต้องการความละเอียด งานวิจัยนี้เลยให้มันสร้างระบบ vision ขึ้นมาแทน กับโจทย์จริง 46 ข้อ โดยเฉลี่ยทำได้ถึงระดับที่ผู้เชี่ยวชาญทำไว้ แต่ยังติดเรื่อง label ที่มีข้อผิดพลาดปนอยู่ และข้อมูลที่เปลี่ยนไปแบบซ่อนอยู่</span></p><p class="src">arXiv, abstract only</p></div></section>
+    <section class="try"><h3><span lang="en">Try it yourself</span><span lang="th">ลองทำเอง</span>: <span lang="en">teach the radar what you care about</span><span lang="th">สอนให้ radar รู้ว่าเราสนใจอะไร</span></h3><ol><li><span lang="en">Open 02-ai-radar/topics.toml and find the models section. Its weight is 1.</span><span lang="th">เปิดไฟล์ 02-ai-radar/topics.toml แล้วหาหัวข้อ models ตอนนี้ weight เท่ากับ 1</span></li><li><span lang="en">Guess first: if you change it to 3, which item will move up? Write your guess down.</span><span lang="th">เดาก่อน: ถ้าเปลี่ยนเป็น 3 ข่าวไหนจะขยับขึ้น จดคำตอบไว้</span></li><li><span lang="en">Change it, run uv run ai-radar, and compare the list with your guess.</span><span lang="th">เปลี่ยนแล้วรัน uv run ai-radar จากนั้นเทียบรายการกับที่เดาไว้</span></li><li><span lang="en">Keep the weight you prefer and write one sentence about why.</span><span lang="th">เลือก weight ที่ชอบ แล้วเขียนเหตุผลสั้น ๆ หนึ่งประโยค</span></li></ol><p class="result"><span lang="en">Not tried yet.</span><span lang="th">ยังไม่ได้ลอง</span></p></section>
+    <dl class="log"><div><dt><span lang="en">What I built</span><span lang="th">วันนี้ทำอะไร</span></dt><dd><span lang="en">Together with Claude: the first two steps of a mini agent harness, and the first version of this radar.</span><span lang="th">ทำร่วมกับ Claude: สองขั้นแรกของ mini agent harness และ radar ตัวนี้เวอร์ชันแรก</span></dd></div><div><dt><span lang="en">What broke</span><span lang="th">อะไรพัง</span></dt><dd><span lang="en">A little-known GitHub project reached fourth place just by packing keywords into its description. New projects now need at least 50 stars. Then we searched GitHub too often and it blocked us for a while.</span><span lang="th">โปรเจกต์ GitHub ที่แทบไม่มีคนรู้จักขึ้นมาอันดับสี่ เพราะยัดคีย์เวิร์ดไว้ในคำอธิบาย ตอนนี้โปรเจกต์ใหม่ต้องมีอย่างน้อย 50 ดาว จากนั้นเราค้น GitHub ถี่เกินไปจนโดนบล็อกชั่วคราว</span></dd></div><div><dt><span lang="en">Next</span><span lang="th">พรุ่งนี้ทำอะไร</span></dt><dd><span lang="en">Lock the harness to one folder and run its commands inside Docker.</span><span lang="th">จำกัด harness ให้อยู่ในโฟลเดอร์เดียว และรันคำสั่งของมันใน Docker</span></dd></div></dl>
+  </div>
+</div></article>
+</main>
+
+<nav class="others" aria-label="Other pages / หน้าอื่น">
+  <a data-p="home" href="../index.html"><strong>ลองทำไมค์</strong><span><span lang="en">All projects on one page</span><span lang="th">รวมทุกโปรเจกต์ในหน้าเดียว</span></span></a>
+  <a data-p="harness" href="../01-mini-harness/index.html"><strong>Mini harness</strong><span><span lang="en">The code that turns a model into an agent</span><span lang="th">โค้ดที่ทำให้โมเดลกลายเป็น agent</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/index.html"><strong>AI radar</strong><span><span lang="en">593 news items cut down to 3</span><span lang="th">จากข่าว 593 รายการ เหลือ 3</span></span></a>
+  <a data-p="radar" href="../02-ai-radar/learn/index.html"><strong><span lang="en">Lessons</span><span lang="th">บทเรียน</span></strong><span><span lang="en">One idea a day, from loss to agents</span><span lang="th">วันละเรื่อง ตั้งแต่ loss ถึง agent</span></span></a>
+  <a data-p="camp" href="../03-agent-camp/index.html"><strong>Agent camp</strong><span><span lang="en">Nine lessons in RAG and agents, planned</span><span lang="th">เก้าบทเรียน RAG และ agent ที่วางแผนไว้</span></span></a>
+  <a data-p="monitor" href="../04-mac-monitor/index.html"><strong>Mac monitor</strong><span><span lang="en">Watch the Mac for 0.1% of a core</span><span lang="th">เฝ้าดู Mac โดยใช้ 0.1% ของหนึ่งคอร์</span></span></a>
+  <a data-p="stock" href="../05-stock-zones/index.html"><strong>Stock zones</strong><span><span lang="en">Do lines on a price chart mean anything? Planned</span><span lang="th">เส้นบนกราฟหุ้นมีความหมายจริงไหม วางแผนไว้</span></span></a>
+  <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
+</nav>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed this page and helps write the entries.</span><span lang="th">Claude ออกแบบหน้านี้ และช่วยเขียนบันทึก</span></p></div></footer>
+</body>
+</html>
