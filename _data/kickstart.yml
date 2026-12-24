@@ -16,7 +16,7 @@
 
 - id: radar
   name: AI radar
-  about: Reads seven news sources and keeps what matches my topics.
+  about: Reads seven news sources, keeps what matches my topics, and has one lesson a day.
   steps:
     - Seven sources in one list
     - No copies, nothing shown twice
@@ -24,6 +24,7 @@
     - A daily diary in two languages, with one task
     - Measure how many of the top 10 were useful
     - A scan every morning, without being asked
+    - One lesson a day, from the first loss to an agent
 
 - id: monitor
   name: Mac monitor
@@ -40,7 +41,7 @@
   name: Agent camp
   about: A hands-on course in RAG and agents. For now it is a plan.
   steps:
-    - Simple RAG on the radar's articles
+    - Simple RAG on the text of Thai law
     - Measure it
     - Improve it
     - Give search to an agent
@@ -48,4 +49,4 @@
     - Test the agent
     - Attack it
     - Run it for real
-    - A research assistant that shows its sources
+    - One small problem solved for real people

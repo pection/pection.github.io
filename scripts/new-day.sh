@@ -29,4 +29,4 @@ done:
 # tomorrow: What comes next.
 ---
 EOF
-echo "Day $number is in _days/$file"
+echo "Day $number is in $PWD/$file"
