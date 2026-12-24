@@ -49,7 +49,6 @@
       <p class="status"><b><span lang="en">In progress</span><span lang="th">กำลังทำ</span></b><span><span lang="en">3 of 6 steps built</span><span lang="th">เสร็จ 3 จาก 6 ขั้น</span></span></p>
       <h1>Mac monitor</h1>
       <p class="lede"><span lang="en">When a model trains on the GPU, you want to know: is it busy, is memory running out, is the chip too hot? This answers in the terminal, without <code>sudo</code>, and hardly costs anything itself.</span><span lang="th">ตอนเทรนโมเดลบน GPU เราอยากรู้ว่า GPU ทำงานเต็มที่ไหม หน่วยความจำใกล้หมดหรือยัง ชิปร้อนเกินไปหรือเปล่า โปรแกรมนี้ตอบให้ในเทอร์มินัล ไม่ใช้ <code>sudo</code> และแทบไม่กินเครื่องเลย</span></p>
-      <p class="soft"><span lang="en">Claude wrote this code and measured the numbers.</span><span lang="th">Claude เป็นผู้เขียนโค้ดและวัดตัวเลข</span></p>
       <p class="acts"><a class="btn go" href="#run"><span lang="en">Run it yourself</span><span lang="th">ลองรันเอง</span></a><a class="btn" href="#cost"><span lang="en">See the cost</span><span lang="th">ดูต้นทุน</span></a><a class="btn" data-code="04-mac-monitor" hidden><span lang="en">Code</span><span lang="th">โค้ด</span></a></p>
     </div>
     <div class="console">
@@ -111,7 +110,7 @@
 
 <section class="sec sheet" id="cost"><div class="in two">
   <div class="top"><h2><span lang="en">What watching costs</span><span lang="th">การเฝ้าดูใช้พลังงานเท่าไร</span></h2>
-  <p><span lang="en">Measured by Claude on a MacBook Air (M5, 32 GB), 60 seconds per run, with <code>/usr/bin/time -l</code>.</span><span lang="th">Claude วัดบน MacBook Air (M5, 32 GB) รันครั้งละ 60 วินาที ด้วย <code>/usr/bin/time -l</code></span></p></div>
+  <p><span lang="en">Measured on a MacBook Air (M5, 32 GB), 60 seconds per run, with <code>/usr/bin/time -l</code>.</span><span lang="th">วัดบน MacBook Air (M5, 32 GB) รันครั้งละ 60 วินาที ด้วย <code>/usr/bin/time -l</code></span></p></div>
   <div>
     <div class="scroll"><table>
       <thead><tr><th><span lang="en">Reading every</span><span lang="th">อ่านค่าทุก</span></th><th><span lang="en">Current screen</span><span lang="th">หน้าจอปัจจุบัน</span></th><th><span lang="en">First plain screen</span><span lang="th">หน้าจอแบบแรก</span></th><th><span lang="en">Memory</span><span lang="th">หน่วยความจำ</span></th></tr></thead>
@@ -214,6 +213,6 @@ uv run pytest</pre></div>
   <a data-p="video" href="../06-video-maker/index.html"><strong>Video maker</strong><span><span lang="en">From product facts to an honest video, planned</span><span lang="th">จากข้อมูลสินค้าเป็นวิดีโอที่ตรงไปตรงมา วางแผนไว้</span></span></a>
   <a data-p="diary" href="../diary/index.html"><strong><span lang="en">Diary</span><span lang="th">ไดอารี่</span></strong><span><span lang="en">What was read, tried and broken</span><span lang="th">อ่านอะไร ลองอะไร อะไรพัง</span></span></a>
 </nav>
-<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Claude designed and wrote this page. Every number on it was measured or read from the project.</span><span lang="th">Claude ออกแบบและเขียนหน้านี้ ตัวเลขทุกตัวมาจากการวัดจริงหรืออ่านจากโปรเจกต์</span></p></div></footer>
+<footer class="foot"><div class="in"><p>ลองทำไมค์</p><p><span lang="en">Every number on this page was measured or read from the project.</span><span lang="th">ตัวเลขทุกตัวบนหน้านี้มาจากการวัดจริงหรืออ่านจากโปรเจกต์</span></p></div></footer>
 </body>
 </html>
