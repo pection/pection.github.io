@@ -82,7 +82,8 @@ thai: [วันอาทิตย์, วันจันทร์, วันอ
     <div class="duo">
       <h2>Four small tools</h2>
       <div class="prose"><p class="lead">The harness runs agents, the radar collects what to read, and the camp will teach with both. The monitor watches the Mac while they work.</p>
-      <p>The number on a step is the day it was finished.</p></div>
+      <p>The number on a step is the day it was finished.</p>
+      <p><a href="{{ '/kickstart-project/' | relative_url }}">Every tool has its own page</a>, in English and Thai.</p></div>
     </div>
     <ul class="tools">
       {% for tool in site.data.kickstart %}{% capture list %}{% for step in tool.steps %}{% assign s = forloop.index %}{% assign on = nil %}{% for day in days %}{% if day.steps[tool.id] contains s %}{% assign on = day %}{% break %}{% endif %}{% endfor %}
