@@ -16,6 +16,9 @@ h1{font-size:clamp(2.9rem,6.4vw,5.4rem);line-height:.94;overflow-wrap:break-word
 .map .compare a{border-radius:50%}
 .map .written a{background:none;box-shadow:inset 0 0 0 2px var(--accent);color:var(--text);font-weight:700}
 .map .learned a{background:var(--accent);color:var(--on);font-weight:700}
+.map .passed a{background:var(--second);color:var(--on);box-shadow:none;font-weight:700}
+.days .passed>b{background:var(--second);color:#2a1d00;box-shadow:none}
+.legend .passed::before{background:var(--second)}
 .map a:hover{background:var(--second);color:var(--on);box-shadow:none}
 .legend{display:flex;flex-wrap:wrap;gap:6px 22px;margin:20px 0 0;font-size:15px;color:var(--muted)}
 .legend>span::before{content:"";display:inline-block;width:14px;height:14px;margin-right:8px;vertical-align:-2px;border-radius:4px;background:color-mix(in srgb,var(--text) 18%,transparent)}

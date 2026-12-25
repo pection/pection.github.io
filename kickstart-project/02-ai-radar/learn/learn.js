@@ -56,3 +56,10 @@ for (const graph of document.querySelectorAll(".graph")) {
 const openPart = () => document.getElementById(location.hash.slice(1))?.closest("details")?.setAttribute("open", "");
 addEventListener("hashchange", openPart);
 openPart();
+
+// A lesson whose questions were all answered on this device gets a check mark. Only this browser knows it.
+let passed = [];
+try { passed = JSON.parse(localStorage.getItem("passed") ?? "[]"); } catch {}
+for (const a of document.querySelectorAll(".map li a, .days li a")) {
+  if (passed.includes(a.getAttribute("href")?.replace(".html", ""))) a.closest("li").classList.add("passed");
+}
