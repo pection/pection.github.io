@@ -84,13 +84,15 @@ a:hover { text-decoration-color: currentColor; }
 .theme { display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin: 0 -11px 0 8px; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
 .theme::before { content: ""; width: 20px; height: 20px; border: 2px solid; border-radius: 50%; background: linear-gradient(90deg, currentColor 50%, transparent 0); transition: rotate .4s; }
 html:not(.js) :is(.theme, .filter, [data-copy]) { display: none; }
+@media (max-width: 1199px) { .long { display: none; } }
 @media (max-width: 959px) { .wide-only { display: none; } }
+@media (max-width: 699px) { .not-phone { display: none; } } /* makes room for Kickstart. The email button is right below. */
 @media (max-width: 599px) {
   .bar nav { min-height: 60px; }
   .bar .brand:not(:nth-last-child(2)) { display: none; } /* the name is right below */
   .bar ul { flex: 1; justify-content: space-between; gap: 0; margin-left: -6px; }
 }
-@media (max-width: 359px) { .bar li a { padding-inline: 2px; font-size: .875rem; } .bar ul { margin-left: -2px; } }
+@media (max-width: 389px) { .bar li a { padding-inline: 2px; font-size: .875rem; } .bar ul { margin-left: -2px; } }
 
 .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px; border: 1px solid var(--on-panel); border-radius: 2px; background: var(--on-panel); color: var(--panel); font: 500 1rem/1.2 var(--sans); text-decoration: none; cursor: pointer; transition: background-color .15s, color .15s; }
 .button.quiet, .button:hover { background: transparent; color: var(--on-panel); }

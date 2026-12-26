@@ -3,13 +3,14 @@
     <a class="brand{% if page.home %} with-links{% endif %}" href="{% unless page.home %}{{ '/' | relative_url }}{% endunless %}#top">{{ site.data.profile.name }}</a>
     {% if page.home %}
     <ul>
+      <li><a href="{{ '/kickstart-project/' | relative_url }}">Kickstart<span class="long"> project</span></a></li>
       <li><a href="#work">Work</a></li>
       <li class="wide-only"><a href="#daily">Every day</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#publications">Publications</a></li>
       <li class="wide-only"><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-      {% if site.data.profile.cv_pdf != "" %}<li class="wide-only"><a href="{{ site.data.profile.cv_pdf | relative_url }}" download>Download CV</a></li>{% endif %}
+      <li class="not-phone"><a href="#contact">Contact</a></li>
+      {% if site.data.profile.cv_pdf != "" %}<li class="wide-only long"><a href="{{ site.data.profile.cv_pdf | relative_url }}" download>Download CV</a></li>{% endif %}
     </ul>
     {% endif %}
     <button class="theme" type="button" aria-pressed="false" title="Dark mode"><span class="sr">Dark mode</span></button>

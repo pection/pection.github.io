@@ -94,12 +94,18 @@ a:hover { text-decoration: underline 2px currentColor; }
 .bar .brand:nth-last-child(2) { margin-right: auto; }
 .theme::before { content: ""; width: 20px; height: 20px; border: 2px solid; border-radius: 50%; background: linear-gradient(90deg, currentColor 50%, transparent 0); transition: rotate .4s; }
 html:not(.js) :is(.theme, [data-copy]) { display: none; }
+@media (max-width: 1199px) { .long { display: none; } }
 @media (max-width: 959px) { .wide-only { display: none; } }
+@media (max-width: 699px) { .not-phone { display: none; } } /* makes room for Kickstart. The email button is right below. */
 @media (max-width: 599px) {
   .bar nav { min-height: 60px; }
   .bar ul { flex: 1; justify-content: space-between; gap: 0; margin-left: 10px; }
   .bar li { font-size: .75rem; letter-spacing: 0; }
   .bar li a { padding: 14px 3px; }
+}
+@media (max-width: 399px) {
+  .bar .brand:not(:nth-last-child(2)) { display: none; } /* the name is right below */
+  .bar ul { margin-left: -3px; }
 }
 @media (max-width: 374px) {
   .bar li:has([href="#publications"]) { display: none; }
