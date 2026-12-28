@@ -5,6 +5,7 @@
 # page     optional page about the project on this site, made in papers/
 # result   one sentence with the main number
 # plate    the picture in the Magazine design, in colour. alt says what it shows.
+# ground, ink    the colours around that picture and of the text on them, in the Glass design
 # tile     the picture in the Neon design, in greyscale. The tile adds the colour.
 #
 # For the Lenses design:
@@ -21,6 +22,8 @@
   name: DOTA
   page: /DOTA/
   plate: /assets/img/work/plate-dota.webp
+  ground: "#1437a6"
+  ink: "#ffffff"
   tile: /assets/img/work/tile-dota.webp
   alt: The word DOTA in bent letters on a blue sign, with yellow sampling points on the strokes.
   role: First author
@@ -50,6 +53,8 @@
   name: DABertAttn
   page: /DABertAttn/
   plate: /assets/img/work/plate-dabertattn.webp
+  ground: "#d9dbdd"
+  ink: "#0c0d0e"
   tile: /assets/img/work/tile-dabertattn.webp
   alt: A scene with a large blue cylinder, two small cylinders and a red cube.
   role: First author
@@ -79,6 +84,8 @@
   name: MARS
   page: /MARS/
   plate: /assets/img/work/plate-mars.webp
+  ground: "#a93f2a"
+  ink: "#ffffff"
   tile: /assets/img/work/tile-mars.webp
   alt: The dented hood of a car, covered with squares that get smaller along the edge.
   role: Co-author
@@ -105,6 +112,8 @@
   name: Lens quality inspection
   page: /LensInspection/
   plate: /assets/img/work/plate-lens.webp
+  ground: "#eceeee"
+  ink: "#0c0d0e"
   tile: /assets/img/work/tile-lens.webp
   alt: A round lens between two polarizing filters, with rings of colour and a dark cross.
   role: Co-author
@@ -131,6 +140,8 @@
   name: GeoFACT
   page: /GeoFACT/
   plate: /assets/img/work/plate-geofact.webp
+  ground: "#d7b7fb"
+  ink: "#0c0d0e"
   tile: /assets/img/work/tile-geofact.webp
   alt: The name GeoFACT across a green and a lilac field, divided by a leaning line.
   role: First author
@@ -157,6 +168,8 @@
   name: CAREF
   page: /CAREF/
   plate: /assets/img/work/plate-caref.webp
+  ground: "#eff3f8"
+  ink: "#101a3c"
   tile: /assets/img/work/tile-caref.webp
   alt: A multiple-choice question about where to store a ladder, answered with a reason.
   role: First author

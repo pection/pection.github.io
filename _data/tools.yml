@@ -1,0 +1,47 @@
+# The projects of the Kickstart project, in the Glass design of the home page. Each one links to its own site.
+#
+# id       the id in _data/kickstart.yml, if it is there. The finished steps are then counted from _days/.
+# steps    how many steps the plan has, only for a project that is not in _data/kickstart.yml
+# ground, ink    the colours of its own site, from kickstart-project/site.css
+- name: Mini harness
+  id: harness
+  url: /kickstart-project/01-mini-harness/
+  about: The code around a model that turns it into an agent.
+  ground: "#1a1440"
+  ink: "#f5f2ff"
+  mark: "#ff7a66"
+- name: AI radar
+  id: radar
+  url: /kickstart-project/02-ai-radar/
+  about: Reads seven news sources, keeps the few items worth reading, and teaches one idea a day.
+  ground: "#04263a"
+  ink: "#eefaff"
+  mark: "#4fd6e8"
+- name: Agent camp
+  id: camp
+  url: /kickstart-project/03-agent-camp/
+  about: A hands-on course in RAG and agents, on the text of Thai law. For now it is a plan.
+  ground: "#11291f"
+  ink: "#f3f8ec"
+  mark: "#ff9a4a"
+- name: Mac monitor
+  id: monitor
+  url: /kickstart-project/04-mac-monitor/
+  about: CPU, GPU, temperature and power in the terminal, for about 0.1% of one CPU core.
+  ground: "#2c1410"
+  ink: "#fff4ec"
+  mark: "#ffb638"
+- name: Stock zones
+  steps: 8
+  url: /kickstart-project/05-stock-zones/
+  about: Tests the lines people draw on a price chart against lines put down at random. Planned.
+  ground: "#f6d9c6"
+  ink: "#2a1830"
+  mark: "#0b5e4c"
+- name: Video maker
+  steps: 8
+  url: /kickstart-project/06-video-maker/
+  about: Product facts in, a 30-second video out, checked by a person. Planned.
+  ground: "#ffd51f"
+  ink: "#1f1600"
+  mark: "#b5122f"

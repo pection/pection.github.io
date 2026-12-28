@@ -13,6 +13,7 @@ All content is in `_data/`. You do not need to touch any HTML.
 | New job or new bullets | `_data/experience.yml` |
 | New paper | `_data/publications.yml` |
 | Selected work | `_data/projects.yml` |
+| The six Kickstart projects on the home page | `_data/tools.yml` |
 | A new day of the Kickstart project | `_days/`, see below |
 | Skills | `_data/skills.yml` |
 | Award | `_data/awards.yml` |
@@ -72,8 +73,10 @@ New selected work, shown in the gallery (in `_data/projects.yml`):
   role: First author
   venue: CVPR 2027
   result: One sentence with the main number.
-  plate: /assets/img/work/plate-short-name.webp   # for Magazine: in colour, about 1300 px wide
+  plate: /assets/img/work/plate-short-name.webp   # for Glass and Magazine: in colour, about 1300 px wide
   tile: /assets/img/work/tile-short-name.webp     # for Neon: in greyscale
+  ground: "#1437a6"                               # for Glass: the colour at the edge of the plate
+  ink: "#ffffff"                                  # for Glass: the text on it
   alt: What the picture shows, in one sentence.
   page: /Address/                                 # optional, or the picture opens the first link
   image: /assets/img/work/photo.webp              # for Lenses: square, 800 px or larger
@@ -172,7 +175,7 @@ Where the pictures and examples on these pages come from:
 
 ### Photo and CV PDF
 
-- Photo: `assets/img/portrait.webp` is the one in Magazine, about 1190 × 1400 px on a black background. `assets/img/profile.jpg` is square, for Lenses, Neon and search engines.
+- Photo: `assets/img/portrait.webp` is the one in Glass and Magazine, about 1190 × 1400 px on a black background. `assets/img/profile.jpg` is square, for Lenses, Neon and search engines.
 - CV PDF: start the preview, then run `./scripts/make-cv.sh`. It prints the site to `assets/Naphat_Nithisopa_CV.pdf`. You can also press Cmd+P in Chrome and choose "Save as PDF". Check that it is still two pages.
 
 ### Google Search
@@ -195,12 +198,13 @@ Needs Docker:
 
 Open http://localhost:4000. The page reloads when you save a file.
 
-## The three designs of the home page
+## The four designs of the home page
 
-The home page exists in three designs with the same content. A switch at the bottom of the page opens the others.
+The home page exists in four designs with the same content. A switch at the bottom of the page opens the others.
 
 | Design | Address | Look |
 |---|---|---|
+| Glass | `/designs/glass/` | The name in clear plastic between polarizing filters, and every project on its own colour |
 | Lenses | `/designs/lenses/` | A plain workbench, with interactive pictures in round lenses |
 | Neon | `/designs/neon/` | A poster in charcoal, neon yellow and orange, with running bands |
 | Magazine | `/designs/magazine/` | A Swiss grid with serif text, lilac panels and a gallery |
@@ -219,11 +223,15 @@ Search engines get only the main design. The other pages are marked `noindex` an
 | Dark mode colours | `_includes/designs/<id>/dark.css` |
 | The switch | `_includes/designs/switcher.html` |
 | Light and dark switch, also on the paper pages | `_includes/theme.js` |
-| Scripts | `assets/js/lens.js` for Lenses, `assets/js/home.js` for Neon and Magazine |
+| Scripts | `assets/js/lens.js` for Lenses, `assets/js/home.js` for the others, and `assets/js/glass.js` for the name in Glass |
 
-To remove a design: delete its line block in `_data/designs.yml`, `designs/<id>.html`, `_includes/designs/<id>/` and `assets/css/<id>.css`. Only Neon uses `tile-*.webp`, only Magazine uses `plate-*.webp`, `portrait.webp` and `measures`, and only Lenses uses `lens.js` and the fields `lens`, `views` and `credit`.
+To remove a design: delete its line block in `_data/designs.yml`, `designs/<id>.html`, `_includes/designs/<id>/` and `assets/css/<id>.css`. Only Neon uses `tile-*.webp`, only Magazine uses `measures`, only Glass uses `ground`, `ink`, `_data/tools.yml` and `assets/img/glass/`, Glass and Magazine share `plate-*.webp` and `portrait.webp`, and only Lenses uses `lens.js` and the fields `lens`, `views` and `credit`.
 
 Do not name a stylesheet `style.css`. The default theme of GitHub Pages has a file with that name, and it replaces yours when the preview builds again.
+
+**Glass.** The name is a simulation. The stress inside the letters was worked out once with finite elements, by `scripts/glass-name.py`, and saved as pictures in `assets/img/glass/`. In the browser, `glass.js` turns it into the colours that show between two polarizing filters, with the same optics as the page `/LensInspection/`. In dark mode the filters are crossed. In light mode they are parallel, so every colour becomes its opposite, except in front of the black sheet with the photo. A press adds stress around the pointer. Without WebGL the page shows a still picture. After a change of the name, run the script again. The coloured line under the menu shows how far down the page you are.
+
+The number of finished steps of each Kickstart project is counted from `_days/`, as on the page `/Kickstart/`.
 
 **Lenses.** The pictures in `lens.js` are drawn in the browser, without libraries. The name and portrait are a quadtree built from the real letters and photo. The lens inspection is a simulation of stress in a lens. The reading example is an illustration, not model output. The bias picture shifts two halves of a word by the bias score in Table I of the paper, to scale.
 
@@ -233,4 +241,4 @@ Do not name a stylesheet `style.css`. The default theme of GitHub Pages has a fi
 
 Without JavaScript the text, pictures of papers and links still work. With "reduce motion" turned on, nothing moves by itself.
 
-Lenses is set in Atkinson Hyperlegible Next. Neon is set in [Syne](https://gitlab.com/bonjour-monde/fonderie/syne-typeface), [DM Sans](https://github.com/googlefonts/dm-fonts) and [DM Mono](https://github.com/googlefonts/dm-mono). Magazine is set in [Inter Tight](https://github.com/rsms/inter-tight) and [Newsreader](https://github.com/productiontype/Newsreader). The paper pages use [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), and add [Anybody](https://github.com/Etcetera-Type-Co/Anybody) (DOTA), [Rubik](https://github.com/googlefonts/rubik) (DABertAttn), [Besley](https://github.com/indestructible-type/Besley) (GeoFACT), [Literata](https://github.com/googlefonts/literata) (CAREF) and [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch) (MARS). The numbers of the Kickstart project are set in [Chonburi](https://github.com/cadsondemak/chonburi). All are used under the SIL Open Font License (`assets/fonts/OFL.txt`).
+Glass is set in Plate Sans, a smaller copy of [Mona Sans](https://github.com/github/mona-sans). Its licence reserves the name Mona, so the changed copy has a name of its own. Lenses is set in Atkinson Hyperlegible Next. Neon is set in [Syne](https://gitlab.com/bonjour-monde/fonderie/syne-typeface), [DM Sans](https://github.com/googlefonts/dm-fonts) and [DM Mono](https://github.com/googlefonts/dm-mono). Magazine is set in [Inter Tight](https://github.com/rsms/inter-tight) and [Newsreader](https://github.com/productiontype/Newsreader). The paper pages use [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), and add [Anybody](https://github.com/Etcetera-Type-Co/Anybody) (DOTA), [Rubik](https://github.com/googlefonts/rubik) (DABertAttn), [Besley](https://github.com/indestructible-type/Besley) (GeoFACT), [Literata](https://github.com/googlefonts/literata) (CAREF) and [Chakra Petch](https://github.com/m4rc1e/Chakra-Petch) (MARS). The numbers of the Kickstart project are set in [Chonburi](https://github.com/cadsondemak/chonburi). All are used under the SIL Open Font License (`assets/fonts/OFL.txt`).

@@ -1,0 +1,20 @@
+/*
+ * Dark mode: only what differs from glass.css.
+ * It follows the visitor's system, until they pick light or dark with the switch in the menu.
+ * head.html puts this inside the page, so a saved pick shows from the first frame. It never applies to print.
+ */
+
+:root {
+  --page: #000;
+  --ink: #f2f4f4;
+  --soft: #a7adaf;
+  --line: #34393b;
+  --turned: #eef2f3;
+  --on-turned: #0c0d0e;
+  --name: url("{{ '/assets/img/glass/name-dark.webp' | relative_url }}");
+  color-scheme: dark;
+}
+
+.figure img { filter: grayscale(1) invert(1) brightness(.9); mix-blend-mode: screen; }
+.theme::before { rotate: 90deg; }
+.film img { -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); } /* no edge between the photo and the page */

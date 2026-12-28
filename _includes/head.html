@@ -43,7 +43,8 @@
 <script>
 document.documentElement.classList.add('js');
 {% include theme.js %}</script>
-<script src="{{ design.script | prepend: '/assets/js/' | append: '.js' | relative_url }}?v={{ version }}" defer></script>
+{% for script in design.scripts %}<script src="{{ script | prepend: '/assets/js/' | append: '.js' | relative_url }}?v={{ version }}" defer></script>
+{% endfor %}
 
 {% if page.url == "/" %}
 {% comment %} For search engines: the name of the site, and the person it is about. {% endcomment %}
