@@ -34,7 +34,8 @@ After a content change, make the CV PDF again so it matches the site (see below)
 `templates/` holds ten trial designs of this site, live at https://pection.github.io/templates/. Each folder is a finished page,
 built from an outside template with the text and papers of this site. The licence of each template is in its `LICENSE.txt`.
 They do not read `_data/`, so a content change does not reach them. Search engines are told to skip them.
-To remove one, delete its folder and its entry in `templates/index.html` and `templates/bar.js`.
+The switch at the bottom of the home page opens them too, and `templates/bar.js` puts the same list on each of them.
+To remove one, delete its folder, its line in `_data/designs.yml` and its entry in `templates/index.html`.
 
 ### Templates
 
@@ -207,7 +208,7 @@ Open http://localhost:4000. The page reloads when you save a file.
 
 ## The four designs of the home page
 
-The home page exists in four designs with the same content. A switch at the bottom of the page opens the others.
+The home page exists in four designs with the same content. A switch at the bottom of the page opens the others, and its button "All 14" shows these four and the ten trial designs with pictures.
 
 | Design | Address | Look |
 |---|---|---|
@@ -228,7 +229,7 @@ Search engines get only the main design. The other pages are marked `noindex` an
 | Text and structure of one design | `_includes/designs/<id>/home.html`, and `nav.html` for the menu |
 | Look and printed CV | `assets/css/<id>.css` |
 | Dark mode colours | `_includes/designs/<id>/dark.css` |
-| The switch | `_includes/designs/switcher.html` |
+| The switch | `_includes/designs/switcher.html`, and `panel.html` for the list with pictures |
 | Light and dark switch, also on the paper pages | `_includes/theme.js` |
 | Scripts | `assets/js/lens.js` for Lenses, `assets/js/home.js` for the others, and `assets/js/glass.js` for the name in Glass |
 

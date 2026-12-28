@@ -1,4 +1,4 @@
-# The home page exists in four designs with the same content.
+# The home page exists in four designs with the same content, and there are ten trial designs in templates/.
 #
 # main       the design at https://pection.github.io/, on the 404 page and in the CV PDF
 # switcher   true shows the switch at the bottom of the home page, to every visitor. false hides it.
@@ -34,3 +34,16 @@ list:
     dark: "#17151a"
     fonts: [inter-tight-latin, newsreader-latin]
     scripts: [home]
+
+# The ten trial designs. id = the folder in templates/ and the picture in templates/img/small/. The switch shows them after the four above.
+templates:
+  - { id: car, label: Driving world }
+  - { id: keyboard, label: 3D keyboard }
+  - { id: computer, label: Old computer }
+  - { id: room, label: Tiny room }
+  - { id: bento, label: Dark tiles }
+  - { id: desktop, label: Desktop }
+  - { id: pixel, label: Pixel lab }
+  - { id: terminal, label: Terminal }
+  - { id: shader, label: Moving colour }
+  - { id: sideways, label: Sideways story }
