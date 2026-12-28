@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>ลองทำไมค์ · Blocks</title>
+<meta name="description" content="Six AI projects built one block at a time, and what broke. หกโปรเจกต์ AI ที่สร้างทีละบล็อก และสิ่งที่พัง">
+<meta name="theme-color" content="#09090b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M25.5 10.5A12 12 0 1 0 28 17M27.5 3.5v8.5H19' fill='none' stroke='%23ff5063' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wdth,wght@62.5..100,700..900&display=swap">
+<script src="../../lang.js"></script>
+<script src="../switch.js" defer></script>
+<style>
+:root{--ink:#09090b;--ground:#fafafa;--built:#2563eb;--go:#ffff00;--broke:#ff0000;--line:4px;--pad:clamp(16px,1.7vw,24px)}
+*,*::before,*::after{box-sizing:border-box;border-radius:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;background:var(--ink);color:var(--ink);font:700 1.0625rem/1.55 "Noto Sans Thai",Arial,sans-serif;font-stretch:88%;overflow-x:clip}
+h1,h2,h3,p,ol{margin:0;padding:0}
+ol{list-style:none}
+a{color:inherit;text-decoration-thickness:3px;text-underline-offset:.22em}
+button{font:inherit;color:inherit;border:0;cursor:pointer}
+:focus-visible{outline:4px solid currentColor;outline-offset:-10px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.big{font-weight:900;font-stretch:62.5%;line-height:1.16;letter-spacing:-.01em}
+.wall{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--line);border-bottom:var(--line) solid var(--ink)}
+.wall>*{background:var(--ground);padding:var(--pad)}
+/* top bar */
+.top>*{padding:0 var(--pad);min-height:60px;display:flex;align-items:center}
+.brand{grid-column:span 4;gap:12px;font-size:1.35rem;font-weight:900;text-decoration:none}
+.brand svg{width:26px;height:26px;color:var(--broke)}
+.brand path{stroke-linecap:butt;stroke-linejoin:miter}
+.top a.go{grid-column:span 2;justify-content:center;text-decoration:none}
+.top .langs{grid-column:span 2;padding:0;gap:0;order:1}
+.langs button{flex:1;align-self:stretch;background:none}
+.langs button[aria-pressed=true]{background:var(--ink);color:var(--ground)}
+/* name */
+.name{grid-column:1/-1;padding-block:calc(var(--fs)*.1) calc(var(--fs)*.02);overflow:hidden;--fs:min(calc((100vw - 2*var(--pad))/3.83),50vh)}
+.name h1{position:relative;font-size:var(--fs);line-height:1.08;white-space:nowrap;width:max-content}
+.name i{font-style:normal;display:block}
+.name .b,.name .c{position:absolute;inset:0}
+.name .a{clip-path:inset(-20% -20% 53.5% -20%)}
+.name .b{clip-path:inset(47.5% -20% 32% -20%)}
+.name .c{clip-path:inset(69% -20% -20% -20%)}
+.broken .b{transform:translateX(.075em)}
+.broken .c{transform:translateX(-.028em)}
+.lede{grid-column:span 5;background:var(--built)!important;color:#fff;font-size:clamp(1.3rem,1.9vw,1.85rem);line-height:1.42}
+.act{display:flex;align-items:flex-end;text-align:left;font-size:clamp(1.25rem,1.7vw,1.7rem);line-height:1.25;font-weight:900;text-decoration:none;min-height:clamp(120px,15vw,210px)}
+.act.fix{grid-column:span 2;background:var(--broke)}
+.act.fix[aria-pressed=true]{background:var(--built);color:#fff}
+.act.see{grid-column:span 3;background:var(--go)}
+.act.read{grid-column:span 2}
+a:hover:not(.lede a),.langs button:hover,.act:hover{background:var(--ink);color:var(--ground)}
+/* chapters */
+.chapter{grid-column:1/-1;background:var(--ink)!important;color:var(--ground);padding-block:clamp(40px,7vw,104px) clamp(14px,2vw,28px)}
+.chapter h2{font-size:clamp(2.75rem,8.6vw,8.25rem)}
+.chapter p{max-width:62ch;margin-top:10px;font-size:1.1rem}
+/* what broke */
+.fail{grid-column:1/-1;padding:0!important;background:var(--ink)!important;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--line)}
+.fail>*{background:var(--ground);padding:var(--pad)}
+.fail h3{font-size:1.6rem;line-height:1.3;font-weight:900}
+.fail h3+p{margin-top:8px}
+.num{display:block;font-size:clamp(3.4rem,6.8vw,6.6rem);white-space:nowrap}
+.was{background:var(--broke)!important}
+.was .num{text-decoration:line-through;text-decoration-thickness:.085em;text-decoration-skip-ink:none}
+.fail .why{align-self:stretch;display:flex;align-items:flex-end}
+/* projects */
+.stacks{grid-column:1/-1;padding:0!important;background:var(--ink)!important;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto auto;gap:0 var(--line)}
+.stack{display:grid;grid-template-rows:subgrid;grid-row:span 2;background:var(--ground)}
+.stack ol{align-self:end;display:flex;flex-direction:column-reverse;gap:var(--line);background:var(--ink);padding-block:var(--line)}
+.stack li{min-height:66px;padding:8px 10px;background:var(--ground);display:flex;align-items:center;font-size:.8125rem;line-height:1.35}
+.stack li.on{background:var(--built);color:#fff}
+.about{position:relative;padding:var(--pad)}
+.about h3{font-size:clamp(1.6rem,2.3vw,2.2rem);font-weight:900;font-stretch:62.5%;line-height:1.2}
+.about h3 a{text-decoration:none}
+.about h3 a::after{content:"";position:absolute;inset:0}
+.about h3 a:hover{background:none;color:inherit}
+.about:hover{background:var(--ink);color:var(--ground)}
+.about p{margin-top:8px;font-size:.95rem;line-height:1.5}
+.about .st{font-weight:900;font-size:1rem}
+.key{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 28px}
+.key span{display:inline-flex;align-items:center;gap:10px}
+.key i{width:26px;height:26px;border:var(--line) solid var(--ink);background:var(--ground)}
+.key i.on{background:var(--built)}
+/* finished */
+.score{grid-column:1/-1;padding:0!important;background:var(--ink)!important;overflow:hidden}
+table{width:100%;border-collapse:separate;border-spacing:var(--line) 0;margin-inline:calc(-1*var(--line));width:calc(100% + 2*var(--line));table-layout:fixed}
+th,td{padding:14px var(--pad);text-align:left;border-bottom:var(--line) solid var(--ink);background:var(--ground);font-weight:700;vertical-align:bottom;line-height:1.35}
+tbody th{font-size:1.35rem;font-weight:900;white-space:nowrap}
+td{height:76px;font-size:1.1rem}
+td.on{background:var(--built);color:#fff;font-weight:900}
+/* every day */
+.lessons{grid-column:span 7;background:var(--go)!important}
+.diary{grid-column:span 5}
+.day{display:flex;flex-direction:column;align-items:flex-start}
+.day .giant{font-size:clamp(9rem,25vw,24rem);line-height:.86;margin:0 0 .06em -.03em}
+.day h3{font-size:clamp(1.9rem,3.2vw,3rem);font-weight:900;font-stretch:62.5%;line-height:1.2}
+.day p{max-width:56ch;margin:8px 0 24px}
+.link{margin-top:auto;display:inline-block;padding:14px 20px;background:var(--ink);color:var(--ground);text-decoration:none;font-weight:900;font-size:1.15rem;border:var(--line) solid var(--ink)}
+.link:hover{background:var(--ground)!important;color:var(--ink)!important}
+.diary .plain{font-size:clamp(1.3rem,2vw,1.9rem);line-height:1.45}
+footer{padding:clamp(28px,4vw,56px) var(--pad) 120px;color:var(--ground)}
+@media (max-width:1100px){
+  .stacks{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:none}
+  .stack:nth-child(n+4) ol{border-top:0}
+  .fail{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fail .was{order:1}.fail .now{order:2}.fail .why{order:3}
+  tbody th{font-size:1.05rem;padding-inline:10px;white-space:normal}td{padding-inline:12px;font-size:1rem}
+  .lede{grid-column:1/-1}.act.fix,.act.see,.act.read{grid-column:span 4}
+}
+@media (max-width:760px){
+  .brand{grid-column:span 7}.top .langs{grid-column:span 5}.top a.go{grid-column:span 4;padding:0 4px;font-size:.95rem;order:2}
+  .name{--fs:calc((100vw - 2*var(--pad))/2.32)}
+  .name h1{line-height:1.3;width:auto}
+  .name .nb{display:block}.name wbr{display:none}
+  .name .a{clip-path:none}.name .b,.name .c{display:none}
+  .broken .nb:first-child{transform:translateX(-.05em)}.broken .nb:last-child{transform:translateX(.42em)}
+  .act{min-height:104px;font-size:1.15rem}
+  .act.see{grid-column:1/-1;order:1}.act.read{grid-column:span 7;order:2}.act.fix{grid-column:span 5;order:3}
+  .stacks{grid-template-columns:minmax(0,1fr);gap:var(--line)}
+  .stack{display:flex;flex-direction:column-reverse}
+  .stack ol{flex-direction:row;align-self:stretch;padding-bottom:0}
+  .stack li{flex:1;min-height:44px;padding:0}
+  .stack li>*{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  table,tbody,tr{display:block;width:100%;margin:0}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tbody th{display:block;font-size:1.5rem;padding-top:22px}
+  td{display:flex;justify-content:space-between;gap:16px;height:auto;padding-block:11px;font-size:1rem}
+  [data-lang=en] td::before{content:attr(data-en)}[data-lang=th] td::before{content:attr(data-th)}
+  .lessons,.diary{grid-column:1/-1}
+}
+@media (max-width:480px){.fail{grid-template-columns:minmax(0,1fr)}.num{font-size:5.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.nb{white-space:nowrap}[data-lang=en] [lang=th]:not(.keep),[data-lang=th] [lang=en]:not(.keep),html:not([data-lang]) [lang=th]:not(.keep){display:none}</style>
+</head>
+<body>
+<header class="wall top">
+  <a class="brand" href="../../index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17M27.5 3.5v8.5H19" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a>
+  <div class="langs" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
+  <a class="go" href="#broke"><span lang="en">What broke</span><span lang="th"><span class="nb">อะไรพัง</span></span></a><a class="go" href="#projects"><span lang="en">Projects</span><span lang="th"><span class="nb">โปรเจกต์</span></span></a><a class="go" href="#finished"><span lang="en">Scoreboard</span><span lang="th">ความคืบหน้า</span></a>
+</header>
+<main>
+<section class="wall">
+  <div class="name big broken" id="name"><h1 class="keep" lang="th"><span class="vh">ลองทำไมค์</span><i class="a" aria-hidden="true"><span class="nb">ลองทำ</span><wbr><span class="nb">ไมค์</span></i><i class="b" aria-hidden="true"><span class="nb">ลองทำ</span><wbr><span class="nb">ไมค์</span></i><i class="c" aria-hidden="true"><span class="nb">ลองทำ</span><wbr><span class="nb">ไมค์</span></i></h1></div>
+  <p class="lede"><span lang="en">“Mike tries it.” Learning AI engineering by building it, and showing what broke along the way.</span><span lang="th">เรียนรู้ AI engineering ด้วยการลงมือสร้าง และเล่าให้ฟังว่า<span class="nb">อะไรพัง</span>บ้างระหว่างทาง</span></p>
+  <button class="act fix" type="button" id="fix" aria-pressed="false"><span lang="en">Fix the name</span><span lang="th">ซ่อมชื่อ</span></button>
+  <a class="act see" href="#projects"><span lang="en">See the projects</span><span lang="th">ดู<span class="nb">โปรเจกต์</span></span></a>
+  <a class="act read" href="../../diary/index.html"><span lang="en">Read the diary</span><span lang="th">อ่าน<span class="nb">ไดอารี่</span></span></a>
+</section>
+
+<section class="wall" id="broke">
+  <div class="chapter"><h2 class="big"><span lang="en">1 What broke</span><span lang="th">1 <span class="nb">อะไรพัง</span></span></h2></div>
+  <article class="fail">
+    <div><h3><span lang="en">Slow sensors</span><span lang="th"><span class="nb">เซนเซอร์</span>ช้า</span></h3><p><a href="../../04-mac-monitor/index.html#failed">Mac monitor</a></p></div>
+    <p class="was"><span class="num big">75 ms</span><span lang="en">for one reading of the Mac’s sensors</span><span lang="th">ต่อการอ่าน<span class="nb">เซนเซอร์</span>ของ Mac หนึ่งรอบ</span></p>
+    <p class="now"><span class="num big">20 ms</span><span lang="en">after the fix</span><span lang="th">หลังแก้</span></p>
+    <p class="why"><span><span lang="en">It read all 47 temperature sensors, but the screen shows 26. Now it reads only those.</span><span lang="th">เดิมอ่าน<span class="nb">เซนเซอร์</span>อุณหภูมิครบ 47 ตัว ทั้งที่หน้าจอแสดงแค่ 26 ตัว ตอนนี้อ่านเฉพาะที่แสดง</span></span></p>
+  </article>
+  <article class="fail">
+    <div><h3><span lang="en">Slow tests</span><span lang="th">เทสต์ช้า</span></h3><p><a href="../../04-mac-monitor/index.html#failed">Mac monitor</a></p></div>
+    <p class="was"><span class="num big">146 s</span><span lang="en">to run the tests once</span><span lang="th">ต่อการรันเทสต์หนึ่งครั้ง</span></p>
+    <p class="now"><span class="num big">9 s</span><span lang="en">after the fix</span><span lang="th">หลังแก้</span></p>
+    <p class="why"><span><span lang="en">The memory-leak test read the slow sensors 3,000 times. Now it reads them 300 times.</span><span lang="th">เทสต์ตรวจ memory leak อ่าน<span class="nb">เซนเซอร์</span>ที่ช้าถึง 3,000 ครั้ง ตอนนี้เหลือ 300 ครั้ง</span></span></p>
+  </article>
+  <article class="fail">
+    <div><h3><span lang="en">Fooled by keywords</span><span lang="th">โดน<span class="nb">คีย์เวิร์ด</span>หลอก</span></h3><p><a href="../../02-ai-radar/index.html#score">AI radar</a></p></div>
+    <p class="was"><span class="num big"><span lang="en">4th</span><span lang="th">ที่ 4</span></span><span lang="en">place for a project almost nobody knew</span><span lang="th">คืออันดับของ<span class="nb">โปรเจกต์</span>ที่แทบไม่มีคนรู้จัก</span></p>
+    <p class="now"><span class="num big"><span lang="en">50 stars</span><span lang="th">50 ดาว</span></span><span lang="en">needed before a new project counts</span><span lang="th">คือขั้นต่ำที่<span class="nb">โปรเจกต์</span>ใหม่ต้องมี</span></p>
+    <p class="why"><span><span lang="en">It had packed keywords into its description, and the score believed them.</span><span lang="th">มันยัด<span class="nb">คีย์เวิร์ด</span>ไว้ในคำอธิบาย แล้วระบบให้คะแนนก็หลงเชื่อ</span></span></p>
+  </article>
+  <article class="fail">
+    <div><h3><span lang="en">Blocked by GitHub</span><span lang="th">โดน GitHub บล็อก</span></h3><p><a href="../../02-ai-radar/index.html#why">AI radar</a></p></div>
+    <p class="was"><span class="num big">7</span><span lang="en">sources expected</span><span lang="th">แหล่งข่าวที่ควรได้</span></p>
+    <p class="now"><span class="num big">6</span><span lang="en">still answered, so the list was made</span><span lang="th">แหล่งยังตอบ จึงยังได้รายการข่าว</span></p>
+    <p class="why"><span><span lang="en">We searched GitHub too often and it blocked us for a while. The radar carried on and said which source was missing.</span><span lang="th">เราค้น GitHub ถี่เกินไปจนโดนบล็อกชั่วคราว Radar ทำงานต่อได้ และบอกว่าแหล่งไหนหายไป</span></span></p>
+  </article>
+</section>
+
+<section class="wall" id="projects">
+  <div class="chapter"><h2 class="big"><span lang="en">2 What gets built</span><span lang="th">2 กำลังสร้างอะไร</span></h2><p><span lang="en">The harness runs the agents, the radar collects the knowledge, and the camp will teach with both. The monitor watches the Mac while it all runs. Two new plans put this to use: one tests lines on stock charts, the other makes short product videos.</span><span lang="th">Harness ใช้รัน agent, radar รวบรวม<span class="nb">ความรู้</span> และ camp จะใช้ทั้งสองอย่างในการสอน ส่วน monitor คอยดู Mac ระหว่างที่ทุกอย่างทำงาน และมีแผนใหม่อีกสองอย่างที่เอาไปใช้จริง คือทดสอบเส้นบนกราฟหุ้น และทำวิดีโอสินค้าสั้น ๆ</span></p></div>
+  <p class="key"><span><i class="on"></i><span lang="en">Step built</span><span lang="th">ขั้นที่สร้างแล้ว</span></span><span><i></i><span lang="en">Step still to build</span><span lang="th">ขั้นที่ยังไม่ได้สร้าง</span></span></p>
+  <div class="stacks">
+    <article class="stack">
+      <ol><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Agent loop with a fake model</span><span lang="th">ลูปของ agent กับโมเดลจำลอง</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Four tools with argument checks</span><span lang="th">เครื่องมือสี่ตัวพร้อมตรวจอาร์กิวเมนต์</span></span></li><li><span><span lang="en">Lock files to the workspace, run shell in Docker</span><span lang="th">จำกัดไฟล์ให้อยู่ในโฟลเดอร์งาน และรัน shell ใน Docker</span></span></li><li><span><span lang="en">Limits on tool calls and time</span><span lang="th">จำกัดจำนวนครั้งและเวลา</span></span></li><li><span><span lang="en">Shorten long output and old history</span><span lang="th">ย่อผลลัพธ์ที่ยาวและประวัติเก่า</span></span></li><li><span><span lang="en">Save every step to a log file</span><span lang="th">บันทึกทุกขั้นลงไฟล์ log</span></span></li><li><span><span lang="en">More failure tests</span><span lang="th">เพิ่มเทสต์กรณีผิดพลาด</span></span></li><li><span><span lang="en">Connect a real model</span><span lang="th">ต่อกับโมเดลจริง</span></span></li></ol>
+      <div class="about"><h3><a href="../../01-mini-harness/index.html">Mini harness</a></h3><p class="st"><span lang="en">In progress</span><span lang="th">กำลังทำ</span>, <span lang="en">2 of 8 steps</span><span lang="th">2 จาก 8 ขั้น</span></p><p><span lang="en">The code around a model that turns it into an agent. Step through it fixing a real bug.</span><span lang="th">โค้ดรอบโมเดลที่ทำให้มันกลายเป็น agent ลองกดดูมันแก้บั๊กจริงทีละขั้น</span></p></div>
+    </article>
+    <article class="stack">
+      <ol><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Read seven sources</span><span lang="th">อ่านข้อมูลจากเจ็ดแหล่ง</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Remove copies and items already shown</span><span lang="th">ตัดรายการซ้ำและรายการที่เคยแสดงแล้ว</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Rank by your topics</span><span lang="th">จัดอันดับตามหัวข้อที่สนใจ</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Daily diary in two languages with a task</span><span lang="th"><span class="nb">ไดอารี่</span>รายวันสองภาษาพร้อมโจทย์</span></span></li><li><span><span lang="en">Measure how many of the top 10 were useful</span><span lang="th">วัดว่า 10 อันดับแรกมีประโยชน์กี่ข่าว</span></span></li><li><span><span lang="en">Scan every morning without being asked</span><span lang="th">สแกนทุกเช้าโดยไม่ต้องสั่ง</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">One lesson a day, from the basics to new ideas</span><span lang="th">วันละหนึ่งบทเรียน ตั้งแต่พื้นฐานจนถึงไอเดียใหม่</span></span></li></ol>
+      <div class="about"><h3><a href="../../02-ai-radar/index.html">AI radar</a></h3><p class="st"><span lang="en">In progress</span><span lang="th">กำลังทำ</span>, <span lang="en">5 of 7 steps</span><span lang="th">5 จาก 7 ขั้น</span></p><p><span lang="en">Reads seven news sources, cuts 593 items down to the 3 worth your time, and teaches one idea a day.</span><span lang="th">อ่านข่าวเจ็ดแหล่ง คัดจาก 593 รายการเหลือ 3 ข่าวที่คุ้มเวลา และสอนวันละหนึ่งเรื่อง</span></p></div>
+    </article>
+    <article class="stack">
+      <ol><li><span><span lang="en">Simple RAG</span><span lang="th">RAG แบบง่าย</span></span></li><li><span><span lang="en">Measure it</span><span lang="th">วัดผล</span></span></li><li><span><span lang="en">Improve it</span><span lang="th">ปรับปรุง</span></span></li><li><span><span lang="en">Give search to an agent</span><span lang="th">ให้ agent ค้นหาเอง</span></span></li><li><span><span lang="en">Share the tool</span><span lang="th">แบ่งปันเครื่องมือ</span></span></li><li><span><span lang="en">Test the agent</span><span lang="th">ทดสอบ agent</span></span></li><li><span><span lang="en">Attack it</span><span lang="th">ลองโจมตี</span></span></li><li><span><span lang="en">Run it for real</span><span lang="th">ใช้งานจริง</span></span></li><li><span><span lang="en">Final project</span><span lang="th"><span class="nb">โปรเจกต์</span>จบ</span></span></li></ol>
+      <div class="about"><h3><a href="../../03-agent-camp/index.html">Agent camp</a></h3><p class="st"><span lang="en">Planned</span><span lang="th">วางแผนไว้</span>, <span lang="en">0 of 9 lessons</span><span lang="th">0 จาก 9 บท</span></p><p><span lang="en">A course in RAG and agents, in nine small lessons. For now it is a plan you can read.</span><span lang="th">คอร์ส RAG และ agent เก้าบทเล็ก ๆ ตอนนี้ยังเป็นแผนที่เปิดอ่านได้</span></p></div>
+    </article>
+    <article class="stack">
+      <ol><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Live screen: CPU, GPU, memory, temperature, power</span><span lang="th">หน้าจอสด: CPU, GPU, หน่วยความจำ, อุณหภูมิ, พลังงาน</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Save readings to a CSV file</span><span lang="th">บันทึกค่าลงไฟล์ CSV</span></span></li><li class=on><span><span class="vh"><span lang="en">Built:</span><span lang="th">สร้างแล้ว:</span></span> <span lang="en">Boxed, coloured screen with history, and the mac-smi command</span><span lang="th">หน้าจอมีกรอบ มีสี มีเส้นประวัติ และคำสั่ง mac-smi</span></span></li><li><span><span lang="en">Split CPU into performance and efficiency cores</span><span lang="th">แยก CPU เป็นคอร์ประสิทธิภาพสูงและคอร์ประหยัดพลังงาน</span></span></li><li><span><span lang="en">A notification when the heat level reaches serious</span><span lang="th">แจ้งเตือนเมื่อระดับความร้อนถึง serious</span></span></li><li><span><span lang="en">Check power readings on battery</span><span lang="th">ตรวจค่าพลังงานตอนใช้แบตเตอรี่</span></span></li></ol>
+      <div class="about"><h3><a href="../../04-mac-monitor/index.html">Mac monitor</a></h3><p class="st"><span lang="en">In progress</span><span lang="th">กำลังทำ</span>, <span lang="en">3 of 6 steps</span><span lang="th">3 จาก 6 ขั้น</span></p><p><span lang="en">CPU, GPU, temperature and power in the terminal, for about 0.1% of one CPU core.</span><span lang="th">ดู CPU, GPU, อุณหภูมิ และพลังงานใน<span class="nb">เทอร์มินัล</span> ใช้ CPU ราว 0.1% ของหนึ่งคอร์</span></p></div>
+    </article>
+    <article class="stack">
+      <ol><li><span><span lang="en">Prices in, chart out</span><span lang="th">ราคาเข้า กราฟออก</span></span></li><li><span><span lang="en">Zones by rule</span><span lang="th">หาโซนด้วยกฎ</span></span></li><li><span><span lang="en">The daily report</span><span lang="th">รายงานรายวัน</span></span></li><li><span><span lang="en">Test it against chance</span><span lang="th">ทดสอบเทียบกับความบังเอิญ</span></span></li><li><span><span lang="en">Practice account</span><span lang="th">บัญชีฝึก</span></span></li><li><span><span lang="en">Runs by itself</span><span lang="th">ทำงานเอง</span></span></li><li><span><span lang="en">An agent explains the report</span><span lang="th">ให้ agent อธิบายรายงาน</span></span></li><li><span><span lang="en">Three months of results</span><span lang="th">ผลลัพธ์สามเดือน</span></span></li></ol>
+      <div class="about"><h3><a href="../../05-stock-zones/index.html">Stock zones</a></h3><p class="st"><span lang="en">Planned</span><span lang="th">วางแผนไว้</span>, <span lang="en">0 of 8 steps</span><span lang="th">0 จาก 8 ขั้น</span></p><p><span lang="en">Do the lines people draw on a price chart mean anything? A daily report that tests them against chance, with play money.</span><span lang="th">เส้นที่คนขีดบนกราฟหุ้นมีความหมายจริงไหม รายงานรายวันที่ทดสอบเส้นเทียบกับความบังเอิญ ด้วยเงินสมมติ</span></p></div>
+    </article>
+    <article class="stack">
+      <ol><li><span><span lang="en">The facts file</span><span lang="th">ไฟล์ข้อมูล</span></span></li><li><span><span lang="en">Script and number check</span><span lang="th">บทและตัวเช็กตัวเลข</span></span></li><li><span><span lang="en">Voice and captions</span><span lang="th">เสียงและคำบรรยาย</span></span></li><li><span><span lang="en">Pictures and layout</span><span lang="th">ภาพและการจัดวาง</span></span></li><li><span><span lang="en">Build with one command</span><span lang="th">สร้างด้วยคำสั่งเดียว</span></span></li><li><span><span lang="en">Checks before posting</span><span lang="th">ตรวจก่อนโพสต์</span></span></li><li><span><span lang="en">First post</span><span lang="th">โพสต์แรก</span></span></li><li><span><span lang="en">Measure ten videos</span><span lang="th">วัดผลสิบวิดีโอ</span></span></li></ol>
+      <div class="about"><h3><a href="../../06-video-maker/index.html">Video maker</a></h3><p class="st"><span lang="en">Planned</span><span lang="th">วางแผนไว้</span>, <span lang="en">0 of 8 steps</span><span lang="th">0 จาก 8 ขั้น</span></p><p><span lang="en">Product facts in, a <span class="nb">30-second</span> video with an affiliate link out. A person checks every one before it is posted.</span><span lang="th">ใส่ข้อมูลสินค้า ได้วิดีโอ 30 วินาทีพร้อมลิงก์ affiliate และมีคนตรวจทุกคลิปก่อนโพสต์</span></p></div>
+    </article>
+  </div>
+</section>
+
+<section class="wall" id="finished">
+  <div class="chapter"><h2 class="big"><span lang="en">3 When it is finished</span><span lang="th">3 เมื่อไรถึงเรียกว่าเสร็จ</span></h2><p><span lang="en">When it has all five of these. None has every step built yet, and the gaps are shown on purpose.</span><span lang="th">เมื่อมีครบทั้งห้าอย่างนี้ ตอนนี้<span class="nb">ยังไม่มี</span><span class="nb">โปรเจกต์</span>ไหนสร้างครบทุกขั้น และเราตั้งใจแสดงช่องว่างให้เห็น</span></p></div>
+  <div class="score"><table>
+    <thead><tr><td></td><th scope="col"><span lang="en">Code with tests</span><span lang="th">โค้ดพร้อมเทสต์</span></th><th scope="col"><span lang="en">Site in two languages</span><span lang="th">เว็บสองภาษา</span></th><th scope="col"><span lang="en">Measured results</span><span lang="th">ผลที่วัดได้</span></th><th scope="col"><span lang="en">Design note</span><span lang="th">บันทึกการออกแบบ</span></th><th scope="col"><span lang="en">What failed</span><span lang="th">สิ่งที่พลาด</span></th></tr></thead>
+    <tbody><tr><th scope="row">Mini harness</th><td class=on data-en="Code with tests" data-th="โค้ดพร้อมเทสต์"><span><span lang="en">17 tests</span><span lang="th">17 เทสต์</span></span></td><td class=on data-en="Site in two languages" data-th="เว็บสองภาษา"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td data-en="Measured results" data-th="ผลที่วัดได้"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td class=on data-en="Design note" data-th="บันทึกการออกแบบ"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td data-en="What failed" data-th="สิ่งที่พลาด"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td></tr>
+<tr><th scope="row">AI radar</th><td class=on data-en="Code with tests" data-th="โค้ดพร้อมเทสต์"><span><span lang="en">50 tests</span><span lang="th">50 เทสต์</span></span></td><td class=on data-en="Site in two languages" data-th="เว็บสองภาษา"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td data-en="Measured results" data-th="ผลที่วัดได้"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td class=on data-en="Design note" data-th="บันทึกการออกแบบ"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td class=on data-en="What failed" data-th="สิ่งที่พลาด"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td></tr>
+<tr><th scope="row">Agent camp</th><td data-en="Code with tests" data-th="โค้ดพร้อมเทสต์"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td class=on data-en="Site in two languages" data-th="เว็บสองภาษา"><span><span lang="en">The plan</span><span lang="th">เฉพาะแผน</span></span></td><td data-en="Measured results" data-th="ผลที่วัดได้"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td data-en="Design note" data-th="บันทึกการออกแบบ"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td data-en="What failed" data-th="สิ่งที่พลาด"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td></tr>
+<tr><th scope="row">Mac monitor</th><td class=on data-en="Code with tests" data-th="โค้ดพร้อมเทสต์"><span><span lang="en">24 tests</span><span lang="th">24 เทสต์</span></span></td><td class=on data-en="Site in two languages" data-th="เว็บสองภาษา"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td class=on data-en="Measured results" data-th="ผลที่วัดได้"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td class=on data-en="Design note" data-th="บันทึกการออกแบบ"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td><td class=on data-en="What failed" data-th="สิ่งที่พลาด"><span><span lang="en">Yes</span><span lang="th">มี</span></span></td></tr>
+<tr><th scope="row">Stock zones</th><td data-en="Code with tests" data-th="โค้ดพร้อมเทสต์"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td class=on data-en="Site in two languages" data-th="เว็บสองภาษา"><span><span lang="en">The plan</span><span lang="th">เฉพาะแผน</span></span></td><td data-en="Measured results" data-th="ผลที่วัดได้"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td data-en="Design note" data-th="บันทึกการออกแบบ"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td data-en="What failed" data-th="สิ่งที่พลาด"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td></tr>
+<tr><th scope="row">Video maker</th><td data-en="Code with tests" data-th="โค้ดพร้อมเทสต์"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td class=on data-en="Site in two languages" data-th="เว็บสองภาษา"><span><span lang="en">The plan</span><span lang="th">เฉพาะแผน</span></span></td><td data-en="Measured results" data-th="ผลที่วัดได้"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td data-en="Design note" data-th="บันทึกการออกแบบ"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td><td data-en="What failed" data-th="สิ่งที่พลาด"><span><span lang="en">Not yet</span><span lang="th"><span class="nb">ยังไม่มี</span></span></span></td></tr>
+</tbody>
+  </table></div>
+</section>
+
+<section class="wall" id="daily">
+  <div class="chapter"><h2 class="big"><span lang="en">4 Every day</span><span lang="th">4 ทุกวัน</span></h2></div>
+  <div class="day lessons"><p class="giant big" aria-hidden="true">182</p><h3><span lang="en">One idea a day</span><span lang="th">วันละเรื่อง</span></h3><p><span lang="en">Machine learning from the first loss to agents you can trust. A lesson begins with moving pictures and asks questions until the idea is clear. The formula and a few lines of code come after that. After day 182, the radar brings one new idea a day.</span><span lang="th">Machine learning ตั้งแต่ loss ตัวแรกจนถึง agent ที่ไว้ใจได้ บทเรียนเริ่มจากภาพเคลื่อนไหว และถามจนกว่าจะเข้าใจ จากนั้นจึงเป็นสูตรและโค้ดสั้น ๆ หลัง<span class="nb">วันที่ 182</span> radar จะหาไอเดียใหม่มาให้วันละเรื่อง</span></p><a class="link" href="../../02-ai-radar/learn/index.html"><span lang="en">Open the lessons</span><span lang="th">เปิดบทเรียน</span></a></div>
+  <div class="day diary"><h3><span lang="en">The daily diary</span><span lang="th"><span class="nb">ไดอารี่</span>รายวัน</span></h3><p class="plain"><span lang="en">At most three things worth reading, one thing to try by hand, and an honest note about what broke.</span><span lang="th">ข่าวที่ควรอ่านไม่เกินสามเรื่อง สิ่งที่ลองทำเองหนึ่งอย่าง และบันทึกตามจริงว่า<span class="nb">อะไรพัง</span></span></p><a class="link" href="../../diary/index.html"><span lang="en">Read the diary</span><span lang="th">อ่าน<span class="nb">ไดอารี่</span></span></a></div>
+</section>
+</main>
+<footer><p><span lang="en">Every number on this page was measured or read from the project.</span><span lang="th">ตัวเลขทุกตัวบนหน้านี้มาจากการวัดจริงหรืออ่านจาก<span class="nb">โปรเจกต์</span></span></p></footer>
+<script>
+// The red button repairs the name, and breaks it again.
+document.getElementById("fix").addEventListener("click", (e) => {
+  const broken = document.getElementById("name").classList.toggle("broken");
+  e.currentTarget.setAttribute("aria-pressed", !broken);
+  e.currentTarget.innerHTML = broken ? `<span lang="en">Fix the name</span><span lang="th">ซ่อมชื่อ</span>` : `<span lang="en">Break it again</span><span lang="th">ทำพังอีกที</span>`;
+});
+</script>
+</body>
+</html>
