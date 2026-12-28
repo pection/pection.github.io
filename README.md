@@ -29,6 +29,13 @@ git push
 
 After a content change, make the CV PDF again so it matches the site (see below).
 
+### Trial designs
+
+`templates/` holds ten trial designs of this site, live at https://pection.github.io/templates/. Each folder is a finished page,
+built from an outside template with the text and papers of this site. The licence of each template is in its `LICENSE.txt`.
+They do not read `_data/`, so a content change does not reach them. Search engines are told to skip them.
+To remove one, delete its folder and its entry in `templates/index.html` and `templates/bar.js`.
+
 ### Templates
 
 New job (add at the **top** of `_data/experience.yml`):

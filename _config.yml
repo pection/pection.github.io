@@ -20,6 +20,10 @@ collections:
     output: false
 strict_front_matter: true # a file with a mistake at the top stops the build, and the live site stays as it is
 
+defaults:
+  - scope: { path: templates } # trial designs, not for search engines
+    values: { sitemap: false }
+
 exclude:
   - README.md
   - Gemfile

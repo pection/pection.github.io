@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Naphat Nithisopa, pixel lab</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="https://pection.github.io/"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><meta name="description" content="Machine learning engineer in Bangkok. I build computer vision systems that go from research paper to production.">
+    <style>
+      @font-face { font-family: monogram; src: url(./monogram.ttf); font-display: swap; }
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 16px/1.55 ui-sans-serif, system-ui, sans-serif; overflow: hidden; background: #1b2447; color: #1a1c2c; }
+      canvas { display: block; outline: none; }
+      header { position: fixed; inset: 0 0 auto; padding: 14px 20px; display: flex; flex-wrap: wrap; gap: 6px 26px; align-items: center; color: #fbfbf5; background: #1b2447; pointer-events: none; font-size: 15px; z-index: 1; }
+      h1 { font: 34px/1 monogram, monospace; margin: 0; }
+      header p { margin: 0; }
+      header button { margin-left: auto; pointer-events: auto; }
+      button { font: 600 15px/1 inherit; font-family: inherit; min-height: 44px; padding: 0 16px; border: 0; border-radius: 4px; background: #ffd23f; color: #1a1c2c; cursor: pointer; }
+      button:hover { background: #ffe07a; }
+      :focus-visible { outline: 3px solid #2468e0; outline-offset: 3px; }
+      dialog { border: 4px solid #1a1c2c; border-radius: 4px; background: #fbfbf5; color: inherit; padding: 22px 24px; }
+      dialog::backdrop { background: rgb(16 20 45 / .45); }
+      #box { width: min(720px, calc(100vw - 24px)); max-height: 62vh; margin: auto auto 64px; }
+      #all { width: min(860px, calc(100vw - 24px)); height: calc(100vh - 40px); max-height: none; padding: 0 28px 28px; }
+      #all > div:first-child { position: sticky; top: 0; background: inherit; padding: 16px 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+      h2, h3 { font: 28px/1.05 monogram, monospace; margin: 0 0 4px; }
+      #list > h2 { font-size: 40px; margin: 34px 0 10px; }
+      #list article { padding: 14px 0; border-top: 2px solid #cdd3e2; }
+      p { margin: 0 0 12px; max-width: 70ch; }
+      .small { color: #4c5470; font-weight: 600; }
+      .links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+      a { color: #1437a6; font-weight: 600; padding: 4px 0; }
+      #box .close { margin-top: 6px; }
+      @media (max-width: 700px) { header { padding: 12px; } header p { width: 100%; order: 3; } #all { padding: 0 18px 18px; } }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BBGYISJ3.js"></script>
+  </head>
+  <body>
+    <header><h1>Naphat Nithisopa</h1><p>Press where you want to walk, or use the arrow keys. Touch a thing to read about it.</p><button id="open-all" type="button">Show all as a list</button></header>
+    <canvas id="game" aria-label="A lab you can walk through. The button above shows the same content as a list."></canvas>
+    <dialog id="box" aria-labelledby="say"><div id="say"></div><button id="close" class="close" type="button">Close</button></dialog>
+    <dialog id="all"><div><h2>Everything in this lab</h2><button class="close" type="button">Close</button></div><div id="list"></div></dialog>
+    <noscript><p style="position:fixed;inset:auto 0 0;margin:0;padding:16px;background:#fff;color:#000;font:16px sans-serif;z-index:99999">This page needs JavaScript. <a href="/" style="color:#00c">Open the normal site</a>.</p></noscript><script src="/templates/bar.js" data-id="pixel" defer></script>
+  </body>
+</html>
