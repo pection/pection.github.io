@@ -1,0 +1,65 @@
+1:"$Sreact.fragment"
+3:"/templates/editor/_next/static/chunks/0-u5elvgrv8wq.js"
+4:"/templates/editor/_next/static/chunks/0yeijp709316u.js"
+5:"/templates/editor/_next/static/chunks/2mn2a0aa4uupr.js"
+6:"/templates/editor/_next/static/chunks/2-tput3oz-7c8.js"
+7:I[59015,["$3","$4","$5","$6"],"default"]
+8:I[39756,["$3","$4","$5","$6"],"default"]
+9:"/templates/editor/_next/static/chunks/0ipe_yms0-eao.js"
+a:I[8821,["$3","$4","$5","$6","$9"],"default"]
+b:I[37457,["$3","$4","$5","$6"],"default"]
+c:"/templates/editor/_next/static/chunks/1ckg53zzkuqo3.js"
+d:I[52322,["$3","$4","$5","$6","$c"],"default"]
+14:"/templates/editor/_next/static/chunks/0y44eyln44bvt.js"
+15:I[20147,["$3","$4","$5","$6","$14"],"default"]
+16:I[97367,["$3","$4","$5","$6"],"OutletBoundary"]
+17:"$Sreact.suspense"
+1a:"ViewportBoundary"
+1b:I[97367,["$3","$4","$5","$6"],"$1a"]
+1c:"MetadataBoundary"
+1d:I[97367,["$3","$4","$5","$6"],"$1c"]
+:HL["/templates/editor/_next/static/chunks/02jh-d6j2inad.css","style"]
+:HL["/templates/editor/_next/static/chunks/1j0hxfhef21gw.css","style"]
+:HL["/templates/editor/_next/static/chunks/4401qhf6wov1d.css","style"]
+:HL["/templates/editor/_next/static/chunks/0sp_-4f56pjl8.css","style"]
+2:T48f,(function () {
+  try {
+    var root = document.documentElement;
+    var saved = JSON.parse(localStorage.getItem('settings') || 'null') || {};
+    var theme = saved['workbench.colorTheme'] || localStorage.getItem('theme');
+    var themes = ["github-dark","dark-modern","one-dark-pro","dracula","monokai","catppuccin-mocha","ayu-dark","ayu-mirage","nord","night-owl","github-light","light-modern"];
+    if (themes.indexOf(theme) !== -1) root.dataset.theme = theme;
+    if (saved['workbench.reduceMotion']) root.dataset.reduceMotion = saved['workbench.reduceMotion'];
+    var fontSize = saved['editor.fontSize'];
+    if (typeof fontSize === 'number' && fontSize >= 10 && fontSize <= 22) {
+      root.style.setProperty('--editor-font-size', fontSize + 'px');
+      root.style.setProperty('--editor-zoom', String(fontSize / 14));
+    }
+    var layout = JSON.parse(localStorage.getItem('layout') || 'null') || {};
+    if (typeof layout.sidebarWidth === 'number') root.style.setProperty('--sidebar-width', layout.sidebarWidth + 'px');
+    if (typeof layout.panelHeight === 'number') root.style.setProperty('--panel-height', layout.panelHeight + 'px');
+  } catch (e) {}
+})();f:X
+12:X
+12:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"aMzO-G_layout","children":[["$","h1",null,{"className":"aMzO-G_pageTitle","children":"Write to me"}],["$","p",null,{"className":"aMzO-G_pageSubtitle","children":"Bangkok, Thailand. Open to Machine Learning, Computer Vision and AI Engineer roles."}],["$","div",null,{"className":"aMzO-G_container","children":["$","div",null,{"children":["$","$L15",null,{}]}]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/templates/editor/_next/static/chunks/0sp_-4f56pjl8.css","precedence":"next"}],["$","script","script-0",{"src":"/templates/editor/_next/static/chunks/0y44eyln44bvt.js","async":true}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":"$@19","v":null,"s":"$f"}}]]
+10:[["children",{"s":"contact","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/templates/editor/_next/static/chunks/02jh-d6j2inad.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/templates/editor/_next/static/chunks/1j0hxfhef21gw.css","precedence":"next"}],["$","script","script-0",{"src":"/templates/editor/_next/static/chunks/0-u5elvgrv8wq.js","async":true}],["$","script","script-1",{"src":"/templates/editor/_next/static/chunks/0yeijp709316u.js","async":true}],["$","script","script-2",{"src":"/templates/editor/_next/static/chunks/2mn2a0aa4uupr.js","async":true}],["$","script","script-3",{"src":"/templates/editor/_next/static/chunks/2-tput3oz-7c8.js","async":true}]],["$","html",null,{"lang":"en","className":"Y6qpBa_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"type":"text/javascript","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$2"}}]}],["$","body",null,{"children":[["$","a",null,{"href":"#main-editor","className":"skip-link","children":"Skip to content"}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/templates/editor/_next/static/chunks/4401qhf6wov1d.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/templates/editor/_next/static/chunks/0ipe_yms0-eao.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","$Ld",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/templates/editor/_next/static/chunks/4401qhf6wov1d.css","precedence":"next"}]]]}]}]]}]]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1f2428"}],["$","meta","3",{"name":"color-scheme","content":"dark light"}]]}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Contact, Naphat Nithisopa"}],["$","meta","1",{"name":"description","content":"Machine learning engineer in Bangkok. I build computer vision systems that go from research paper to production."}],["$","link","2",{"rel":"author","href":"https://pection.github.io"}],["$","meta","3",{"name":"author","content":"Naphat Nithisopa"}],["$","meta","4",{"name":"keywords","content":"machine learning,computer vision"}],["$","meta","5",{"name":"creator","content":"Naphat Nithisopa"}],["$","meta","6",{"name":"robots","content":"noindex"}],["$","link","7",{"rel":"canonical","href":"https://pection.github.io/"}],["$","meta","8",{"property":"og:title","content":"Naphat Nithisopa's Portfolio"}],["$","meta","9",{"property":"og:description","content":"Machine learning engineer in Bangkok. I build computer vision systems that go from research paper to production."}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$f"}},"u":"$@28","b":"k_HQ-zQHAXVi_8orz0d66"}
+29:I[27201,["$3","$4","$5","$6"],"IconMark"]
+18:null
+1e:["$","meta","10",{"property":"og:url","content":"https://pection.github.io/"}]
+1f:["$","meta","11",{"property":"og:site_name","content":"Naphat Nithisopa's Portfolio"}]
+20:["$","meta","12",{"property":"og:type","content":"website"}]
+21:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+22:["$","meta","14",{"name":"twitter:title","content":"Naphat Nithisopa's Portfolio"}]
+23:["$","meta","15",{"name":"twitter:description","content":"Machine learning engineer in Bangkok. I build computer vision systems that go from research paper to production."}]
+24:["$","link","16",{"rel":"icon","href":"/assets/favicon.svg"}]
+25:["$","$L29","17",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+f:300
+28:true
+f:C
+11:"$undefined"
+e:"$undefined"
+27:"$undefined"
+19:"$undefined"

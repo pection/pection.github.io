@@ -31,7 +31,7 @@ After a content change, make the CV PDF again so it matches the site (see below)
 
 ### Trial designs
 
-`templates/` holds ten trial designs of this site, live at https://pection.github.io/templates/. Each folder is a finished page,
+`templates/` holds twenty trial designs of this site, live at https://pection.github.io/templates/. Each folder is a finished page,
 built from an outside template with the text and papers of this site. The licence of each template is in its `LICENSE.txt`.
 They do not read `_data/`, so a content change does not reach them. Search engines are told to skip them.
 The switch at the bottom of the home page opens them too, and `templates/bar.js` puts the same list on each of them.
@@ -208,7 +208,7 @@ Open http://localhost:4000. The page reloads when you save a file.
 
 ## The four designs of the home page
 
-The home page exists in four designs with the same content. A switch at the bottom of the page opens the others, and its button "All 14" shows these four and the ten trial designs with pictures.
+The home page exists in four designs with the same content. A switch at the bottom of the page opens the others, and its button "All 24" shows the twenty trial designs and these four, with pictures.
 
 | Design | Address | Look |
 |---|---|---|

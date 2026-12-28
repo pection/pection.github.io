@@ -24,6 +24,9 @@ defaults:
   - scope: { path: templates } # trial designs, not for search engines
     values: { sitemap: false }
 
+# Jekyll drops names that start with _ . The code editor design (templates/editor) needs these.
+include: [".htaccess", "_next", "__next.*", "_*Manifest.js"]
+
 exclude:
   - README.md
   - Gemfile

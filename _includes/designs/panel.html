@@ -1,7 +1,7 @@
 {% comment %} All designs with small pictures. Used by the switch on the home page and by templates/bar.js on the trial designs. {% endcomment %}
 {%- assign all = site.data.designs.templates | concat: site.data.designs.list -%}
 <style>
-.all-designs { position: fixed; inset: auto var(--panel-right, auto) 74px var(--panel-left, 12px); width: min(780px, calc(100vw - 24px)); max-height: min(640px, calc(100dvh - 92px)); margin: 0; padding: 14px; box-sizing: border-box; overflow: auto; overscroll-behavior: contain; border: 1px solid #0003; border-radius: 22px; background: #fff; color: #111; box-shadow: 0 16px 60px #0007; font: 600 15px/1.2 system-ui, sans-serif; letter-spacing: 0; text-align: left; }
+.all-designs { position: fixed; inset: auto var(--panel-right, auto) 74px var(--panel-left, 12px); width: min(940px, calc(100vw - 24px)); max-height: min(640px, calc(100dvh - 92px)); margin: 0; padding: 14px; box-sizing: border-box; overflow: auto; overscroll-behavior: contain; border: 1px solid #0003; border-radius: 22px; background: #fff; color: #111; box-shadow: 0 16px 60px #0007; font: 600 15px/1.2 system-ui, sans-serif; letter-spacing: 0; text-align: left; }
 .all-designs:popover-open { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
 .all-designs a { display: block; min-width: 0; padding: 5px 5px 9px; border-radius: 13px; background: none; color: #111; text-decoration: none; }
 .all-designs a:hover { background: #ececef; }
