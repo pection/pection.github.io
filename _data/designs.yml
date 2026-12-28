@@ -35,7 +35,7 @@ list:
     fonts: [inter-tight-latin, newsreader-latin]
     scripts: [home]
 
-# The ten trial designs. id = the folder in templates/ and the picture in templates/img/small/. The switch shows them after the four above.
+# The ten trial designs. id = the folder in templates/ and the picture in templates/img/small/. The switch shows them first, and the four above last.
 templates:
   - { id: car, label: Driving world }
   - { id: keyboard, label: 3D keyboard }

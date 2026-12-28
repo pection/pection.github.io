@@ -15,8 +15,8 @@
 </style>
 <nav class="designs" aria-label="Design of this page">
   <span aria-hidden="true">Design</span>
-  {% for d in site.data.designs.list %}<a href="{% if d.id == site.data.designs.main %}{{ '/' | relative_url }}{% else %}{{ d.id | prepend: '/designs/' | append: '/' | relative_url }}{% endif %}"{% if d.id == design_id %} aria-current="page"{% endif %}>{{ d.label }}</a>
-  {% endfor %}
+  {% for d in site.data.designs.templates limit: 3 %}<a href="{{ d.id | prepend: '/templates/' | append: '/' | relative_url }}">{{ d.label }}</a>
+  {% endfor %}<a href="{% if design_id == site.data.designs.main %}{{ '/' | relative_url }}{% else %}{{ design_id | prepend: '/designs/' | append: '/' | relative_url }}{% endif %}" aria-current="page">{{ design.label }}</a>
   <button type="button" popovertarget="all-designs">All {{ site.data.designs.list.size | plus: site.data.designs.templates.size }}<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 8 4-4 4 4"/></svg></button>
 </nav>
 {% include designs/panel.html %}

@@ -1,5 +1,5 @@
 {% comment %} All designs with small pictures. Used by the switch on the home page and by templates/bar.js on the trial designs. {% endcomment %}
-{%- assign all = site.data.designs.list | concat: site.data.designs.templates -%}
+{%- assign all = site.data.designs.templates | concat: site.data.designs.list -%}
 <style>
 .all-designs { position: fixed; inset: auto var(--panel-right, auto) 74px var(--panel-left, 12px); width: min(780px, calc(100vw - 24px)); max-height: min(640px, calc(100dvh - 92px)); margin: 0; padding: 14px; box-sizing: border-box; overflow: auto; overscroll-behavior: contain; border: 1px solid #0003; border-radius: 22px; background: #fff; color: #111; box-shadow: 0 16px 60px #0007; font: 600 15px/1.2 system-ui, sans-serif; letter-spacing: 0; text-align: left; }
 .all-designs:popover-open { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
@@ -11,7 +11,7 @@
 .all-designs span { padding: 0 4px; }
 </style>
 <div class="all-designs" id="all-designs" popover role="navigation" aria-label="All designs">
-{%- for d in all %}{% if forloop.index > site.data.designs.list.size %}{% assign to = d.id | prepend: '/templates/' | append: '/' %}{% elsif d.id == site.data.designs.main %}{% assign to = '/' %}{% else %}{% assign to = d.id | prepend: '/designs/' | append: '/' %}{% endif %}
+{%- for d in all %}{% if forloop.index <= site.data.designs.templates.size %}{% assign to = d.id | prepend: '/templates/' | append: '/' %}{% elsif d.id == site.data.designs.main %}{% assign to = '/' %}{% else %}{% assign to = d.id | prepend: '/designs/' | append: '/' %}{% endif %}
 <a href="{{ to | relative_url }}" data-id="{{ d.id }}"{% if d.id == design_id %} aria-current="page"{% endif %}><img src="{{ d.id | prepend: '/templates/img/small/' | append: '.webp' | relative_url }}" width="320" height="200" alt="" loading="lazy"><span>{{ d.label }}</span></a>
 {%- endfor %}
 </div>
