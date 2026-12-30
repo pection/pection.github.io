@@ -114,3 +114,23 @@ console.log(JSON.stringify([suits(card, [], day), suits(card, ["dining", "japan"
 ])
 def test_worked_examples_of_other_companies(card, amount, place, expected):
     assert calc.back(ALL[card], amount, place, 0.10) == expected
+
+
+def test_a_month_shares_a_cap_and_leaves_out_what_ends_soon():
+    dining = {"where": ["dining", "online-other"], "percent": 5, "cap": 100}
+    assert calc.month([dining], {"dining": 1500, "online": 1500}) == (100, 100)  # not 75 + 75
+    assert calc.month([dining | {"until": 1}], {"dining": 1500}) == (0, 0)
+    assert calc.month([dining | {"min": 500}], {"dining": 1500}) == (0, 75)  # we do not know the size of one bill
+    assert calc.month([dining, {"where": ["any"], "percent": 1}], {"dining": 1000, "other": 5000}) == (100, 100)
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs Node to run the browser code")
+def test_the_browser_counts_a_month_the_same_way():
+    months = [{"dining": 3000, "supermarket": 3000, "fuel": 2000, "online": 2000, "other": 5000}, {"shopee": 14000, "abroad": 30000}, {"other": 123.45}, {}]
+    plain = [[{k: (str(v) if k == "until" else v) for k, v in r.items() if k not in ("cards", "quote")} for r in rs] for rs in ALL.values()]
+    script = f"""const {{month}} = require({json.dumps(str(site.DOCS / 'calc.js'))});
+const [cards, months] = JSON.parse(require("fs").readFileSync(0, "utf8"));
+console.log(JSON.stringify(cards.map((c) => months.map((m) => month(c, m, 0.1)))));"""
+    given = json.dumps([plain, [[{"kinds": calc.PLACES[p][0], "baht": b} for p, b in m.items()] for m in months]])
+    out = subprocess.run(["node", "-e", script], input=given, capture_output=True, text=True, check=True).stdout
+    assert json.loads(out) == [[list(calc.month(rs, m)) for m in months] for rs in ALL.values()]

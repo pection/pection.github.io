@@ -411,6 +411,7 @@ def build(today, docs=DOCS, root=store.ROOT):
         "lounge": {c: v for c in shop.order if (v := words.visits(shop.cards[c], today))},
         "salary": {c: words.salary(shop.cards[c]) for c in shop.order},
         "fee": {c: words.fee(shop.cards[c]) for c in shop.order},
+        "waiver": {c: words.waiver(shop.cards[c]) for c in shop.order if words.fee(shop.cards[c])},
         "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in
                       (words.spots(shop.cards[c], today) | words.treats(shop.cards[c], today)).items()}
                   for c in shop.order},

@@ -213,6 +213,18 @@ def fee(info):
     return 0 if later == "ไม่มีค่าธรรมเนียม" else float(amount[1].replace(",", "")) if amount else None
 
 
+def waiver(info):
+    """How the yearly fee goes away: (baht to spend in a year or None, times to pay in a year or None). (None, None) when we count the fee."""
+    text = re.sub(r"\s+", " ", yearly(info)[2]).split("หรือดำรงเงินฝาก")[0]
+    if re.search("ไม่มีการยกเว้น|ไม่สามารถยกเว้น|เงินฝาก|แลกคะแนน|ทั้งบริษัท|ศูนย์การค้า", text):  # never, by deposit, for points, or by spending in certain malls
+        return None, None
+    spend = re.search(r"(?:ครบ|ถึง|รวมกัน|น้อยกว่า|ตั้งแต่|ใช้จ่าย|ผ่านบัตร|Disney) ?([\d,]+) ?(ล้าน)? ?บาท", text)
+    times = re.search(r"(\d+) ?ครั้ง", text)
+    if not spend and not times and "ไม่มีการเคลื่อนไหวเป็นเวลา" in text:  # charged only when the card is not used for a year
+        return None, 1
+    return (int(spend[1].replace(",", "")) * (1_000_000 if spend[2] else 1) if spend else None, int(times[1]) if times else None)
+
+
 def salary(info):
     """(lowest monthly income in baht or None, whether a salary alone is not enough). Some cards need an invitation or a certain customer group."""
     text = fact(info, "minIncomePerMonthDisplay")

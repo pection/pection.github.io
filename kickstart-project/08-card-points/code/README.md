@@ -59,11 +59,17 @@ On the front page, choose places, benefits such as a lounge or coffee, and compa
 
 ที่หน้าแรก เลือกร้าน สิทธิ์ เช่น เลานจ์หรือกาแฟ และบริษัทได้หลายข้อ บัตรจะเหลืออยู่เมื่อข้อความทางการระบุครบทุกข้อที่เลือก และเป็นของบริษัทใดบริษัทหนึ่งที่เลือก ใต้บัตรมีข้อความของธนาคารให้อ่าน คำที่ใช้แทนแต่ละที่และแต่ละสิทธิ์อยู่ใน `SPOTS` และ `PERKS` ของ `words.py`
 
+## Find your matching card / หาบัตรที่เหมาะกับคุณ
+
+Type a salary, what you spend in a normal month at seven kinds of places, and what the card must have. The page counts the baht back in a year, takes off the yearly fee unless your spending waives it, and shows the best card first with the reasons. It leaves out rates that end on a certain day. It counts one month at one kind of place as one payment, so many small bills can give a little less. Cards whose text states no rate are counted but not ranked.
+
+ใส่เงินเดือน ยอดใช้จ่ายต่อเดือนในร้านเจ็ดแบบ และสิทธิ์ที่ต้องมี หน้าเว็บจะคิดเงินที่ได้คืนทั้งปี หักค่ารายปีถ้ายอดใช้จ่ายไม่ถึงเกณฑ์ยกเว้น แล้วแสดงใบที่ดีที่สุดพร้อมเหตุผล ไม่นับอัตราที่มีวันหมดเขต และนับยอดทั้งเดือนของร้านแต่ละแบบเป็นการจ่ายครั้งเดียว ถ้าจ่ายเป็นบิลเล็ก ๆ หลายใบอาจได้น้อยกว่านี้เล็กน้อย บัตรที่ไม่ได้บอกอัตราจะถูกนับแต่ไม่อยู่ในลำดับ
+
 ## Filter by salary / กรองตามเงินเดือน
 
-Type a monthly salary, and only the cards whose lowest income is not above it stay. 48 cards are left out as soon as a salary is typed, because they also need an invitation, a deposit or a certain customer group. Both come from the official data. The company still decides on each application.
+Type a monthly salary, and only the cards whose lowest income is not above it stay. 48 cards are left out as soon as a salary is typed, because they also need an invitation, a deposit or a certain customer group. Both come from the official data. The company still decides on each application. From a salary of 50,000 baht, the 171 cards that ask for less than 30,000 are hidden, and one click brings them back.
 
-ใส่เงินเดือน แล้วจะเหลือเฉพาะบัตรที่รายได้ขั้นต่ำไม่เกินนั้น เมื่อใส่เงินเดือน บัตร 48 ใบจะไม่ถูกนับ เพราะต้องได้รับเชิญ มีเงินฝาก หรือเป็นกลุ่มลูกค้าที่กำหนดด้วย ทั้งสองอย่างมาจากข้อมูลทางการ และบริษัทเป็นผู้พิจารณาอนุมัติเอง
+ใส่เงินเดือน แล้วจะเหลือเฉพาะบัตรที่รายได้ขั้นต่ำไม่เกินนั้น เมื่อใส่เงินเดือน บัตร 48 ใบจะไม่ถูกนับ เพราะต้องได้รับเชิญ มีเงินฝาก หรือเป็นกลุ่มลูกค้าที่กำหนดด้วย ทั้งสองอย่างมาจากข้อมูลทางการ และบริษัทเป็นผู้พิจารณาอนุมัติเอง ตั้งแต่เงินเดือน 50,000 บาท จะซ่อน 171 ใบที่ขอรายได้ไม่ถึง 30,000 บาท กดครั้งเดียวก็แสดงกลับมาได้
 
 ## Best value first / เรียงตามความคุ้ม
 

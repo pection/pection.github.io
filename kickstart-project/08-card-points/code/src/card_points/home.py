@@ -55,14 +55,34 @@ def page(shop):
     givers = [b for b in shop.banks if any(p["bank"] == b for p in offers)]
     by_bank = "".join(f'<button type="button" class="chip" data-giver="{b}" aria-pressed="false">{t(*store.BANKS[b][1:])} <small class="num">{sum(p["bank"] == b for p in offers)}</small></button>' for b in givers)
     pay = "".join(f'<button type="button" class="chip" data-salary="{n}" aria-pressed="false">{n:,}</button>' for n in (15000, 20000, 30000, 50000, 70000, 100000))
+    shop_kinds = {"online": ("Online shops", "ร้านออนไลน์"), "other": ("Everything else in Thailand", "อย่างอื่นในไทย"), "abroad": ("In another country", "ต่างประเทศ"), "fuel": ("Fuel", "เติมน้ำมัน")}
+    spends = "".join(f'<label class="spend"><span>{icon(key)}{t(*shop_kinds.get(key, calc.PLACES[key][1:]))}</span><input type="number" inputmode="numeric" min="0" max="10000000" step="any" data-spend="{key}" value="{baht}"></label>'
+                     for key, baht in (("dining", 3000), ("supermarket", 3000), ("fuel", 2000), ("online", 2000), ("shopee", 0), ("abroad", 0), ("other", 5000)))
+    wishes = "".join(f'<label class="place firm"><input type="checkbox" name="wish" value="{key}"><span>{icon(key)}{t(en, th)}</span></label>' for key, (en, th, _, _) in words.PERKS.items())
     body = f"""<section class="hero show" id="top"><div class="in">
   <div class="say">
     <h1>Card points</h1>
     <p class="lede">{t("I am about to pay. Which card gives the most back?", "กำลังจะจ่ายเงิน ใช้บัตรใบไหนได้คืนมากที่สุด")}</p>
     <p class="soft">{t(f"{len(cards)} credit cards from {len(shop.banks)} companies in Thailand in one wiki: pictures, benefits, fees and who can apply. The next pull updates it and remembers what changed.", f"รวมบัตรเครดิต {len(cards)} ใบจาก {len(shop.banks)} บริษัทในไทยไว้ในวิกิเดียว มีรูป สิทธิประโยชน์ ค่าธรรมเนียม และคุณสมบัติผู้สมัคร ดึงครั้งต่อไปจะอัปเดตให้และจำไว้ว่าอะไรเปลี่ยน")}</p>
-    <p class="acts"><a class="btn go" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Filter the cards", "กรองหาบัตร")}</a><a class="btn" href="{CODE}">{t("Code", "โค้ด")}</a></p>
+    <p class="acts"><a class="btn go" href="#match">{t("Find my matching card", "หาบัตรที่เหมาะกับฉัน")}</a><a class="btn" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Filter the cards", "กรองหาบัตร")}</a><a class="btn" href="{CODE}">{t("Code", "โค้ด")}</a></p>
   </div>
   <div class="wall" id="wall"><div class="lanes" aria-hidden="true">{wall}</div><button type="button" class="btn hush" id="hush" hidden></button></div>
+</div></section>
+
+<section class="desk" id="match"><div class="in">
+  <div class="top"><h2>{t("Find your matching card", "หาบัตรที่เหมาะกับคุณ")}</h2><p>{t("Type your salary and what you spend in a normal month. We count the baht back in a year, take away the yearly fee, and put the best card first.", "ใส่เงินเดือนและยอดที่ใช้จ่ายในเดือนปกติ เราคิดเงินที่ได้คืนทั้งปี หักค่ารายปี แล้วเรียงใบที่คุ้มที่สุดไว้ก่อน")}</p></div>
+  <form class="quiz" id="quiz">
+    <div class="asks">
+      <fieldset><legend>1. {t("Your monthly salary", "เงินเดือนของคุณ")}</legend>
+        <label class="spend wide"><span>{t("Baht a month", "บาทต่อเดือน")}</span><input type="number" inputmode="numeric" min="0" max="10000000" step="any" name="earn" value="30000"></label>
+        <p class="soft note" data-floor hidden></p></fieldset>
+      <fieldset><legend>2. {t("What you spend in a month", "ยอดใช้จ่ายต่อเดือน")}</legend>
+        <p class="soft note">{t("These numbers are only an example. Change them to yours.", "ตัวเลขนี้เป็นแค่ตัวอย่าง เปลี่ยนเป็นของคุณได้เลย")}</p>
+        <div class="spends">{spends}</div></fieldset>
+      <fieldset><legend>3. {t("What it must have, if anything", "สิทธิ์ที่ต้องมี ถ้าไม่มีข้ามได้")}</legend><div class="firms">{wishes}</div></fieldset>
+    </div>
+    <div class="found" id="found" aria-live="polite"></div>
+  </form>
 </div></section>
 
 <section class="sec" id="banks"><div class="in">
@@ -79,7 +99,7 @@ def page(shop):
         <button type="button" class="best" id="best" aria-live="polite" hidden></button></fieldset>
       <fieldset class="value"><legend>{t("What is your monthly salary?", "เงินเดือนเท่าไร")}</legend>
         <div class="sum"><label><span>{t("Baht a month. Leave it empty to see all cards.", "บาทต่อเดือน เว้นว่างไว้เพื่อดูทุกใบ")}</span><input name="salary" type="number" inputmode="numeric" min="0" max="10000000" step="any"></label></div>
-        <div class="chips">{pay}</div><p class="soft note" id="paynote" hidden></p></fieldset>
+        <div class="chips">{pay}</div><p class="soft note" data-floor hidden></p><p class="soft note" id="paynote" hidden></p></fieldset>
       <fieldset><legend>{t("Which cards come first?", "เรียงบัตรแบบไหนก่อน")}</legend><div class="firms">{sorts}</div></fieldset>
       <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
       <fieldset><legend>{t("What do you want from it?", "อยากได้สิทธิ์อะไร")}</legend><div class="firms">{perks}</div></fieldset>

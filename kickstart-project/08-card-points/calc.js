@@ -20,6 +20,25 @@ function back(rules, amount, kinds, point) {
   return [satang(total(fits.filter(([r]) => !r.up_to))), satang(total(fits))];
 }
 
+// [baht we can count on, baht at the very most] for a normal month, from [{kinds, baht}]. The same as month() in calc.py.
+function month(rules, spent, point) {
+  const lasting = rules.filter((r) => !r.until);
+  const total = (these) => {
+    const plain = these.map(({ min, ...r }) => r), fits = plain.map((r) => spent.filter((p) => r.where.some((w) => p.kinds.includes(w))));
+    const whole = plain.map((r, i) => worth(r, fits[i].reduce((sum, p) => sum + p.baht, 0), point)), pool = new Map();
+    const normal = plain.map((r, i) => i).filter((i) => !plain[i].stack);
+    for (const p of spent) {
+      const mine = normal.filter((i) => fits[i].includes(p));
+      if (!mine.length) continue;
+      const best = mine.reduce((a, b) => (worth(plain[b], p.baht, point) > worth(plain[a], p.baht, point) ? b : a));
+      pool.set(best, (pool.get(best) ?? 0) + p.baht);
+    }
+    const shared = [...pool].reduce((sum, [i, baht]) => sum + worth(plain[i], baht, point), 0);
+    return Math.max(shared, ...normal.map((i) => whole[i])) + whole.reduce((sum, w, i) => sum + (plain[i].stack ? w : 0), 0);
+  };
+  return [satang(total(lasting.filter((r) => !r.up_to && !r.min))), satang(total(lasting))];
+}
+
 // [{sure, most, cards}], best first. Cards that give the same share one line.
 function rank(cards, amount, kinds, point) {
   const groups = new Map();
@@ -35,4 +54,4 @@ function rank(cards, amount, kinds, point) {
 // Does the official text of a card name a benefit at every one of these places that has not ended?
 const suits = (spots, places, today) => places.every((p) => spots[p] && (!spots[p][0] || spots[p][0] >= today));
 
-if (typeof module !== "undefined") module.exports = { back, rank, suits, worth };
+if (typeof module !== "undefined") module.exports = { back, month, rank, suits, worth };

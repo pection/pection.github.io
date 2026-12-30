@@ -52,6 +52,14 @@ def test_every_offer_names_real_cards_and_has_an_official_link():
             assert {"en", "th", "more_en", "more_th", "seen", "read", "confirmed"} <= set(p)
 
 
+def test_the_way_out_of_a_yearly_fee_is_read():
+    found = {card: words.waiver(info) for data in ALL.values() for card, info in data["cards"].items()}
+    assert found["visa-passion"] == (200000, 12) and found["ktc-001-ktc-vsinf"] == (600000, None) and found["krungsri-signature"] == (300000, None)
+    assert found["krungsri-aia-visa-platinum"] == (None, 1) and found["bbl-17-bangkok-bank-m-legend"] == (2000000, None)
+    assert found["gsb-5-gsb-prestige-credit-card-signature"] == (360000, None) and found["cardx-my-travel"] == (300000, None)
+    assert {found[c] for c in ("uob-zenith-mc", "amex-1", "bbl-01-infinite-card", "onesiam-signature", "aeon-ropplatinum01", "ktc-010-ktc-vs-xsig")} == {(None, None)}
+
+
 def test_the_lowest_salary_is_read_and_a_salary_alone_is_not_always_enough():
     found = {card: words.salary(info) for data in ALL.values() for card, info in data["cards"].items()}
     assert found["uob-one-mc"] == (15000, False) and found["uob-zenith-mc"][0] >= 50000

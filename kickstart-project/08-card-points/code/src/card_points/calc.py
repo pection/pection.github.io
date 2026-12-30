@@ -114,6 +114,30 @@ def back(card_rules, amount, place, point):
     return satang(total([f for f in fits if not f[0].get("up_to")])), satang(total(fits))
 
 
+def month(card_rules, spent, point=0.10):
+    """(baht we can count on, baht at the very most) for a normal month, from {place: baht}.
+
+    A cap or a limit is shared by all places that use the same rule. A rule that ends on a certain day is left out,
+    and one that needs a certain size of bill counts only for "at the very most", because we know the month and not the bills.
+    """
+    lasting = [r for r in card_rules if "until" not in r]
+
+    def total(rules):
+        plain = [{k: v for k, v in r.items() if k != "min"} for r in rules]
+        fits = [[p for p in spent if set(r["where"]) & set(PLACES[p][0])] for r in plain]
+        whole = [worth(r, sum(spent[p] for p in ps), point) for r, ps in zip(plain, fits)]
+        normal = [i for i, r in enumerate(plain) if not r.get("stack")]
+        pool = {}
+        for p in spent:
+            mine = [i for i in normal if p in fits[i]]
+            if mine:
+                best = max(mine, key=lambda i: worth(plain[i], spent[p], point))
+                pool[best] = pool.get(best, 0) + spent[p]
+        shared = sum(worth(plain[i], baht, point) for i, baht in pool.items())
+        return max([shared] + [whole[i] for i in normal]) + sum(w for w, r in zip(whole, plain) if r.get("stack"))
+    return satang(total([r for r in lasting if not r.get("up_to") and "min" not in r])), satang(total(lasting))
+
+
 def rank(by_card, amount, place, point=0.10, only=None):
     """[(sure, most, [cards])], best first. Cards that give the same share one line."""
     groups = {}

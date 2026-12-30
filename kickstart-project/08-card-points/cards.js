@@ -5583,6 +5583,812 @@ const WIKI = {
   "firstchoice-kfv-platinum": 535.0,
   "firstchoice-dfv-xu": 535.0
  },
+ "waiver": {
+  "amway-classic": [
+   null,
+   12
+  ],
+  "amway-gold": [
+   null,
+   12
+  ],
+  "amway-platinum": [
+   null,
+   12
+  ],
+  "bdms-gold": [
+   null,
+   12
+  ],
+  "bdms-platinum": [
+   null,
+   12
+  ],
+  "cga-classic": [
+   null,
+   12
+  ],
+  "cga-gold": [
+   null,
+   12
+  ],
+  "cga-platinum": [
+   null,
+   12
+  ],
+  "jcb-classic": [
+   null,
+   12
+  ],
+  "jcb-gold": [
+   null,
+   12
+  ],
+  "jcb-platinum": [
+   null,
+   12
+  ],
+  "k-home-smile-club-gold": [
+   null,
+   12
+  ],
+  "k-home-smile-club-platinum": [
+   null,
+   12
+  ],
+  "visa-k-wave": [
+   null,
+   12
+  ],
+  "kbank-line-points": [
+   20000,
+   12
+  ],
+  "kbank-shopee": [
+   20000,
+   12
+  ],
+  "mc-classic": [
+   null,
+   12
+  ],
+  "mc-gold": [
+   null,
+   12
+  ],
+  "mc-platinum": [
+   null,
+   12
+  ],
+  "mc-titanium": [
+   null,
+   12
+  ],
+  "mtl-pinkgold": [
+   null,
+   12
+  ],
+  "mtl-platinum": [
+   null,
+   12
+  ],
+  "onesiam-infinite": [
+   1000000,
+   null
+  ],
+  "onesiam-platinum": [
+   null,
+   null
+  ],
+  "onesiam-signature": [
+   null,
+   null
+  ],
+  "visa-platinum": [
+   null,
+   12
+  ],
+  "blue-platinum": [
+   null,
+   12
+  ],
+  "tu-classic": [
+   null,
+   12
+  ],
+  "tu-gold": [
+   null,
+   12
+  ],
+  "tu-platinum": [
+   null,
+   12
+  ],
+  "visa-passion": [
+   200000,
+   12
+  ],
+  "up-classic": [
+   null,
+   12
+  ],
+  "up-gold": [
+   null,
+   12
+  ],
+  "up-platinum": [
+   null,
+   12
+  ],
+  "visa-classic": [
+   null,
+   12
+  ],
+  "visa-gold": [
+   null,
+   12
+  ],
+  "ktc-003-ktc-vs-rop-inf": [
+   600000,
+   null
+  ],
+  "ktc-005-ktc-wmc-rop": [
+   600000,
+   null
+  ],
+  "ktc-006-ktc-upi-apd": [
+   600000,
+   null
+  ],
+  "ktc-002-ktc-vs-fico-inf": [
+   600000,
+   null
+  ],
+  "ktc-001-ktc-vsinf": [
+   600000,
+   null
+  ],
+  "ktc-004-ktc-wmc": [
+   600000,
+   null
+  ],
+  "ktc-016-ktc-vs-bkk-xsig": [
+   null,
+   null
+  ],
+  "ktc-018-ktc-mc-bkk-xwrd": [
+   null,
+   null
+  ],
+  "ktc-068-ktc-agoda-x-wrm": [
+   null,
+   null
+  ],
+  "ktc-010-ktc-vs-xsig": [
+   null,
+   null
+  ],
+  "ktc-012-ktc-mc-xwrd": [
+   null,
+   null
+  ],
+  "uob-credit-card-tmrw-1": [
+   100000,
+   null
+  ],
+  "uob-infinite": [
+   null,
+   null
+  ],
+  "uob-infinite-pvr": [
+   null,
+   null
+  ],
+  "uob-ladys-platinum": [
+   100000,
+   null
+  ],
+  "uob-ladys-solitaire": [
+   200000,
+   null
+  ],
+  "uob-corporate-card-mc": [
+   null,
+   null
+  ],
+  "uob-one-mc": [
+   60000,
+   null
+  ],
+  "uob-one-vs": [
+   60000,
+   null
+  ],
+  "uob-preferred": [
+   150000,
+   null
+  ],
+  "uob-premier": [
+   300000,
+   null
+  ],
+  "uob-premier-vs": [
+   300000,
+   null
+  ],
+  "uob-privi-miles": [
+   300000,
+   null
+  ],
+  "uob-privi-miles-pvb": [
+   300000,
+   null
+  ],
+  "uob-privi-miles-wb": [
+   300000,
+   null
+  ],
+  "uob-corporate-card-vs": [
+   null,
+   null
+  ],
+  "uob-world-mc": [
+   100000,
+   null
+  ],
+  "uob-world-vs": [
+   100000,
+   null
+  ],
+  "uob-yolo": [
+   100000,
+   null
+  ],
+  "uob-zenith-mc": [
+   null,
+   null
+  ],
+  "uob-zenith-vs": [
+   null,
+   null
+  ],
+  "uob-krisflyer-world": [
+   300000,
+   null
+  ],
+  "uob-krisflyer-world-elite": [
+   null,
+   null
+  ],
+  "uob-rop": [
+   300000,
+   null
+  ],
+  "uob-rop-vs": [
+   300000,
+   null
+  ],
+  "uob-rop-preferred": [
+   null,
+   null
+  ],
+  "uob-rop-preferred-vs": [
+   null,
+   null
+  ],
+  "uob-reserve": [
+   null,
+   null
+  ],
+  "uob-lazada-mc": [
+   60000,
+   null
+  ],
+  "uob-mercedes-vs": [
+   300000,
+   null
+  ],
+  "uob-grab-vs": [
+   60000,
+   null
+  ],
+  "uob-makro-vs": [
+   200000,
+   null
+  ],
+  "aeon-jcb-gold": [
+   100000,
+   null
+  ],
+  "aeon-gold-mastercard": [
+   100000,
+   null
+  ],
+  "aeon-gold-visa-card": [
+   100000,
+   null
+  ],
+  "aeon-classic-jcb-card": [
+   30000,
+   null
+  ],
+  "aeon-m-gen": [
+   null,
+   null
+  ],
+  "aeon-classic-mastercard": [
+   30000,
+   null
+  ],
+  "aeon-petster-visa": [
+   30000,
+   null
+  ],
+  "aeon-rabbit-credit-card": [
+   120000,
+   null
+  ],
+  "aeon-royal-orchid-plus-jcb-platinum-card": [
+   null,
+   null
+  ],
+  "aeon-ropplatinum01": [
+   null,
+   null
+  ],
+  "aeon-royal-orchid-plus-world-mastercard": [
+   null,
+   null
+  ],
+  "aeon-classic-visa-card": [
+   30000,
+   null
+  ],
+  "aeon-visa-platinum-card": [
+   60000,
+   null
+  ],
+  "aeon-wellness-platinum-credit-card": [
+   150000,
+   null
+  ],
+  "aeon-world-mastercard": [
+   90000,
+   null
+  ],
+  "aeon-unionpay-platinum": [
+   120000,
+   null
+  ],
+  "aeon-b-quik-visa-card": [
+   null,
+   null
+  ],
+  "aeon-club-thailand-jcb-card": [
+   null,
+   null
+  ],
+  "aeon-club-thailand-mastercard": [
+   null,
+   null
+  ],
+  "aeon-club-thailand-visa-card": [
+   null,
+   null
+  ],
+  "aeon-jcb-j-premier": [
+   125000,
+   null
+  ],
+  "citi-premier-mc": [
+   300000,
+   null
+  ],
+  "citi-premier-vs": [
+   300000,
+   null
+  ],
+  "citi-rop-select-mc": [
+   300000,
+   null
+  ],
+  "citi-rop-select-vs": [
+   300000,
+   null
+  ],
+  "citi-rop-prefer-mc": [
+   null,
+   null
+  ],
+  "citi-rop-prefer-vs": [
+   null,
+   null
+  ],
+  "citi-rw-mc": [
+   100000,
+   null
+  ],
+  "citi-rw-vs": [
+   100000,
+   null
+  ],
+  "citi-rw-gold-vs": [
+   100000,
+   null
+  ],
+  "citi-lazada-mc": [
+   60000,
+   null
+  ],
+  "citi-ultima-mc": [
+   null,
+   null
+  ],
+  "citi-ultima-vs": [
+   null,
+   null
+  ],
+  "citi-prestige-mc": [
+   null,
+   null
+  ],
+  "citi-prestige-vs": [
+   null,
+   null
+  ],
+  "citi-mercedes-vs": [
+   300000,
+   null
+  ],
+  "citi-grab-vs": [
+   60000,
+   null
+  ],
+  "citi-cb-plat-mc": [
+   60000,
+   null
+  ],
+  "citi-cb-plat-vs": [
+   60000,
+   null
+  ],
+  "citi-makro-vs": [
+   200000,
+   null
+  ],
+  "bbl-18-bangkok-bank-m-luxe": [
+   400000,
+   null
+  ],
+  "bbl-17-bangkok-bank-m-legend": [
+   2000000,
+   null
+  ],
+  "bbl-19-bangkok-bank-m-live": [
+   10000,
+   null
+  ],
+  "bbl-02-platinum-leader": [
+   150000,
+   null
+  ],
+  "bbl-01-infinite-card": [
+   null,
+   null
+  ],
+  "bbl-05-unionpay": [
+   5000,
+   null
+  ],
+  "bbl-03-platinum-mass": [
+   5000,
+   null
+  ],
+  "bbl-07-siriraj": [
+   5000,
+   null
+  ],
+  "bbl-12-toyota-platinum": [
+   5000,
+   null
+  ],
+  "bbl-14-amex-gold": [
+   5000,
+   null
+  ],
+  "bbl-15-sawadee-mc-platinum": [
+   5000,
+   null
+  ],
+  "bbl-06-brr": [
+   150000,
+   null
+  ],
+  "bbl-09-tat-mc-platinum": [
+   5000,
+   null
+  ],
+  "bbl-08-tat-visa-platinum": [
+   5000,
+   null
+  ],
+  "bbl-13-airasia": [
+   5000,
+   null
+  ],
+  "bbl-04-titanium": [
+   5000,
+   null
+  ],
+  "bbl-10-rama": [
+   5000,
+   null
+  ],
+  "bbl-11-piyavate": [
+   5000,
+   null
+  ],
+  "bbl-16-private-bank-pinnacle-card": [
+   null,
+   null
+  ],
+  "krungsri-signature": [
+   300000,
+   null
+  ],
+  "krungsri-now-platinum": [
+   null,
+   1
+  ],
+  "krungsri-visa-platinum": [
+   null,
+   1
+  ],
+  "krungsri-jcb-ultimate": [
+   120000,
+   null
+  ],
+  "krungsri-jcb-platinum": [
+   null,
+   1
+  ],
+  "krungsri-lady-titanium": [
+   null,
+   1
+  ],
+  "krungsri-exclusive-signature": [
+   null,
+   1
+  ],
+  "krungsri-manchester-united-visa-platinum": [
+   null,
+   1
+  ],
+  "krungsri-private-banking": [
+   null,
+   1
+  ],
+  "krungsri-siam-takashimaya-visa": [
+   null,
+   1
+  ],
+  "krungsri-siam-takashimaya-jcb": [
+   null,
+   1
+  ],
+  "krungsri-siam-takashimaya-finesse": [
+   null,
+   1
+  ],
+  "krungsri-siam-takashimaya-finesse-invitation-only": [
+   null,
+   1
+  ],
+  "krungsri-aia-visa-platinum": [
+   null,
+   1
+  ],
+  "krungsri-homepro-visa-platinum": [
+   null,
+   1
+  ],
+  "icbc-any-mastercard": [
+   100000,
+   null
+  ],
+  "icbc-horoscope-unionpay": [
+   100000,
+   null
+  ],
+  "icbc-cup-shine-future": [
+   null,
+   10
+  ],
+  "icbc-cup-splendorplus-guangxi-platinum": [
+   null,
+   10
+  ],
+  "icbc-cup-splendorplus-platinum": [
+   null,
+   10
+  ],
+  "icbc-cup-classic": [
+   null,
+   5
+  ],
+  "icbc-cup-platinum": [
+   null,
+   10
+  ],
+  "icbc-cup-gold": [
+   null,
+   5
+  ],
+  "icbc-visa-gold": [
+   null,
+   5
+  ],
+  "icbc-visa-global-travel-gold": [
+   null,
+   5
+  ],
+  "icbc-visa-global-travel-platinum": [
+   null,
+   10
+  ],
+  "icbc-visa-classic": [
+   null,
+   5
+  ],
+  "icbc-visa-platinum": [
+   null,
+   10
+  ],
+  "cardx-beyond": [
+   100000,
+   null
+  ],
+  "cardx-family-plus": [
+   50000,
+   null
+  ],
+  "cardx-king-power-platinum-mc": [
+   50000,
+   null
+  ],
+  "cardx-king-power-platinum-visa": [
+   50000,
+   null
+  ],
+  "cardx-my-travel": [
+   300000,
+   null
+  ],
+  "cardx-toyota-platinum": [
+   50000,
+   null
+  ],
+  "cardx-ultra-platinum": [
+   100000,
+   null
+  ],
+  "ttb-disney": [
+   70000,
+   null
+  ],
+  "gsb-4-tqm-infinity-credit-card": [
+   24000,
+   12
+  ],
+  "gsb-2-gsb-precious-credit-card-platinum": [
+   24000,
+   12
+  ],
+  "gsb-3-gsb-precious-credit-card-platinum": [
+   24000,
+   12
+  ],
+  "gsb-1-gsb-premium-credit-card-gold": [
+   12000,
+   12
+  ],
+  "gsb-6-gsb-e-commerce-credit-card": [
+   24000,
+   12
+  ],
+  "gsb-5-gsb-prestige-credit-card-signature": [
+   360000,
+   null
+  ],
+  "gsb-7-gsb-world-credit-card": [
+   240000,
+   12
+  ],
+  "gsb-8-gsb-world-elite-credit-card": [
+   720000,
+   null
+  ],
+  "amex-4": [
+   null,
+   null
+  ],
+  "amex-3": [
+   null,
+   null
+  ],
+  "amex-1": [
+   null,
+   null
+  ],
+  "amex-2": [
+   null,
+   null
+  ],
+  "amex-5": [
+   null,
+   null
+  ],
+  "amex-6": [
+   null,
+   null
+  ],
+  "boc-052-mcc": [
+   null,
+   5
+  ],
+  "boc-052-mcg": [
+   null,
+   5
+  ],
+  "boc-052-mcp": [
+   null,
+   5
+  ],
+  "boc-052-cupc": [
+   null,
+   5
+  ],
+  "boc-052-cupg": [
+   null,
+   5
+  ],
+  "boc-052-cupp": [
+   null,
+   5
+  ],
+  "central-luxe": [
+   400000,
+   null
+  ],
+  "central-the-black": [
+   5000000,
+   null
+  ],
+  "central-redz": [
+   100000,
+   null
+  ],
+  "central-black": [
+   2000000,
+   null
+  ],
+  "lotuss-lmpplatinumbeyondmc": [
+   null,
+   null
+  ],
+  "lotuss-lmpplatinumrewardmc": [
+   null,
+   null
+  ],
+  "firstchoice-kfv-platinum": [
+   50000,
+   null
+  ],
+  "firstchoice-dfv-xu": [
+   50000,
+   null
+  ]
+ },
  "spots": {
   "amway-classic": {
    "travel": [
