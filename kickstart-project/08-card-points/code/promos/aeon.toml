@@ -1,0 +1,35 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "Furniture and home improvement: up to 10,800 baht back"
+th = "ร้านเฟอร์นิเจอร์และตกแต่งบ้าน รับเครดิตเงินคืนรวมสูงสุด 10,800 บาท"
+more_en = "Up to 3,600 baht in each billing cycle. The page lists the nine kinds of cards that join."
+more_th = "สูงสุด 3,600 บาทต่อรอบบัญชี ในหน้านั้นมีรายชื่อบัตร 9 แบบที่ร่วมรายการ"
+start = 2026-11-11
+until = 2027-02-10
+url = "https://www.aeon.co.th/aeon/promotions/home-furniture-and-lmprovement"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Makro: up to 3,500 baht back"
+th = "แม็คโคร รับเครดิตเงินคืนรวมสูงสุด 3,500 บาท"
+more_en = "The page lists the eight kinds of cards that join."
+more_th = "ในหน้านั้นมีรายชื่อบัตร 8 แบบที่ร่วมรายการ"
+start = 2026-10-11
+until = 2027-04-10
+url = "https://www.aeon.co.th/aeon/promotions/makro-2026"
+seen = 2026-12-30
+read = true
+confirmed = false

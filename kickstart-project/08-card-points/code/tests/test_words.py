@@ -40,10 +40,24 @@ def test_fees_and_conditions():
 
 
 def test_every_offer_names_real_cards_and_has_an_official_link():
-    for p in calc.load_promos("kbank"):
-        assert set(p.get("cards", [])) <= set(DATA) and (p["kind"] == "card") == ("cards" in p)
-        assert p["url"].startswith("https://www.kasikornbank.com/") and p["start"] <= p["until"]
-        assert {"en", "th", "more_en", "more_th", "seen", "confirmed"} <= set(p)
+    home = {"kbank": "kasikornbank.com", "ktc": "ktc.co.th", "uob": "uob.co.th", "aeon": "aeon.co.th", "bbl": "bangkokbank.com", "krungsri": "krungsricard.com",
+            "icbc": "icbcthai.com", "cardx": "cardx.co.th", "ttb": "ttbbank.com", "gsb": "gsb.or.th", "amex": "americanexpress.com",
+            "central": "centralthe1card.com", "lotuss": "lotussmoney.com", "firstchoice": "firstchoice.co.th"}
+    for bank, data in ALL.items():
+        offers = calc.load_promos(bank)
+        assert bool(offers) == (bank in home)
+        for p in offers:
+            assert set(p.get("cards", [])) <= set(data["cards"]) and (p["kind"] == "card") == ("cards" in p)
+            assert p["url"].startswith(f"https://www.{home[bank]}/") and p["start"] <= p["until"]
+            assert {"en", "th", "more_en", "more_th", "seen", "read", "confirmed"} <= set(p)
+
+
+def test_the_lowest_salary_is_read_and_a_salary_alone_is_not_always_enough():
+    found = {card: words.salary(info) for data in ALL.values() for card, info in data["cards"].items()}
+    assert found["uob-one-mc"] == (15000, False) and found["uob-zenith-mc"][0] >= 50000
+    assert found["onesiam-infinite"] == (15000, True)  # by invitation only
+    assert found["visa-the-wisdom"][1] and found["uob-corporate-card-mc"][1] and found["uob-reserve"] == (None, True)
+    assert all(low or limited for low, limited in found.values())
 
 
 def test_the_last_day_is_read_in_every_way_the_banks_write_it():

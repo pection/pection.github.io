@@ -1,0 +1,35 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "5% off online with a UnionPay card"
+th = "บัตรยูเนี่ยนเพย์ ลด 5% เมื่อซื้อออนไลน์"
+more_en = "From 1,000 baht at Agoda, Netflix, Klook, Trip.com and others. At most 3 times and 3,000 baht a month. Register first."
+more_th = "ตั้งแต่ 1,000 บาท ที่ Agoda, Netflix, Klook, Trip.com และอื่น ๆ ไม่เกิน 3 ครั้งและ 3,000 บาทต่อเดือน ต้องลงทะเบียนก่อน"
+start = 2026-08-16
+until = 2026-12-31
+url = "https://www.icbcthai.com/en/page/1260297392453103616.html"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "6% off when you scan a UnionPay QR code"
+th = "สแกน QR ยูเนี่ยนเพย์ ลด 6%"
+more_en = "With the ICBC (Thai) app. At most 60 baht on a bill and 300 baht a month. Register first."
+more_th = "ผ่านแอปไอซีบีซี (ไทย) ไม่เกิน 60 บาทต่อใบเสร็จ และ 300 บาทต่อเดือน ต้องลงทะเบียนก่อน"
+start = 2026-09-01
+until = 2027-01-31
+url = "https://www.icbcthai.com/en/page/1193254647641718784.html"
+seen = 2026-12-30
+read = true
+confirmed = false

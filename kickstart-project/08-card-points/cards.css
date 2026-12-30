@@ -297,7 +297,7 @@ details h3{margin:26px 0 6px}
 .detail .head{clear:both;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:24px;align-items:center;padding-top:14px}
 .detail .head p{margin:4px 0 0;color:var(--muted)}
 .detail h3{margin:0;font-size:1.6rem;line-height:1.3}
-.detail dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+.detail dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
 .detail dl>div{padding:14px 16px;border:1px solid var(--line2);border-radius:14px}
 .detail dt{font-size:14px;color:var(--muted)}
 .detail dd{margin:4px 0 0;font-weight:750;line-height:1.35}
@@ -315,3 +315,11 @@ details h3{margin:26px 0 6px}
 .best>span:last-child,.best>span>span:last-child{display:block;font-size:15px;font-weight:600;line-height:1.35}
 .best strong{display:block;font-size:1.35rem;line-height:1.3;color:var(--accent)}
 .best small{display:block;font-size:14px;font-weight:500;color:var(--muted)}
+.value .sum:has([name=salary]){grid-template-columns:minmax(0,1fr)}
+.value .sum label span:has(+[name=salary]){font-size:15px;font-weight:500;color:var(--muted)}
+.value .chips{margin-top:0}
+.value .note{font-size:15px;margin:10px 0 0}
+.givers{margin-bottom:22px}
+.givers .num{margin-left:4px;opacity:.8}
+.when b small{display:block;font-weight:500}
+.later{margin:4px 0;font-weight:700;color:var(--accent)}

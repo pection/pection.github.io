@@ -72,8 +72,6 @@ def short(text, size=70):
 
 def check(bank):
     data, rules = store.load(bank), calc.load_rules(bank)
-    if not rules["rule"]:
-        return
     found = calc.problems(data, rules, datetime.date.today())
     print(f"Rules of {store.BANKS[bank][1]}")
     if rules["base"] and not rules["base"]["confirmed"]:

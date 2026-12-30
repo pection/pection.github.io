@@ -195,16 +195,18 @@ def day(date):
 def ticket(p, shop=None, up=""):
     """One offer, drawn as a ticket. page.js hides it after its last day and writes how many days are left."""
     (en_from, th_from), (en_to, th_to) = day(p["start"]), day(p["until"])
-    who = {"new": ("New customers", "ลูกค้าใหม่"), "card": ("Only some cards", "เฉพาะบางบัตร"), "all": ("KBank cards", "บัตร KBank")}[p["kind"]]
-    seen = "" if p["confirmed"] else f'<p class="unread">{t("Seen in a web search of KBank&#39;s page. Open it to read the full conditions.", "เห็นจากผลค้นหาหน้าของ KBank เปิดอ่านเงื่อนไขเต็มก่อนใช้สิทธิ์")}</p>'
+    who = {"new": ("New customers", "ลูกค้าใหม่"), "card": ("Only some cards", "เฉพาะบางบัตร"), "all": ("Card holders", "ผู้ถือบัตร")}[p["kind"]]
+    en_bank, th_bank = store.BANKS[p["bank"]][1:]
+    seen = "" if p["confirmed"] or p["read"] else f'<p class="unread">{t(f"Seen in a web search of the page of {en_bank}. Open it to read the full conditions.", f"เห็นจากผลค้นหาหน้าของ{th_bank} เปิดอ่านเงื่อนไขเต็มก่อนใช้สิทธิ์")}</p>'
     fan = ""
     if shop and "cards" in p:
         fan = '<div class="fan">' + "".join(f'<a href="{up}cards/{c}.html" aria-label="{html.escape(shop.name(c))}">{shop.face(c, up)}</a>' for c in p["cards"]) + "</div>"
-    return f"""<li class="ticket {p['kind']}" data-until="{p['until']}">
-  <p class="when"><b>{t(*who)}</b><span>{icon("clock")}<span class="left">{t(f"until {en_to}", f"ถึง {th_to}")}</span></span></p>
-  <h3>{t(html.escape(p['en']), html.escape(p['th']))}</h3><p>{t(html.escape(p['more_en']), html.escape(p['more_th']))}</p>{fan}
+    later = f'<p class="later" data-start="{p["start"]}">{t(f"Starts {en_from}", f"เริ่ม {th_from}")}</p>'
+    return f"""<li class="ticket {p['kind']}" data-until="{p['until']}" data-bank="{p['bank']}">
+  <p class="when"><b>{t(html.escape(en_bank), th_bank)}<small>{t(*who)}</small></b><span>{icon("clock")}<span class="left">{t(f"until {en_to}", f"ถึง {th_to}")}</span></span></p>
+  <h3>{t(html.escape(p['en']), html.escape(p['th']))}</h3>{later}<p>{t(html.escape(p['more_en']), html.escape(p['more_th']))}</p>{fan}
   <p class="dates">{t(f"{en_from} to {en_to}", f"{th_from} – {th_to}")}</p>{seen}
-  <a class="more" href="{html.escape(p['url'])}">{t("Read it at KBank", "อ่านที่ KBank")}{icon("out")}</a></li>"""
+  <a class="more" href="{html.escape(p['url'])}">{t(f"Read it at {html.escape(en_bank)}", f"อ่านที่{th_bank}")}{icon("out")}</a></li>"""
 
 
 def official(last, kind, text):
@@ -321,7 +323,7 @@ def card_page(shop, card):
     none = f'<p class="nothing">{t("None with a last day in the official data.", "ไม่มีข้อเสนอที่ระบุวันหมดเขตในข้อมูลทางการ")}</p>'
     join = f'<p class="soft">{t("Not every card joins every offer. The bank&#39;s page has the list.", "ไม่ใช่ทุกบัตรที่ร่วมทุกโปร ดูรายชื่อบัตรที่หน้าของธนาคาร")}</p>'
     if not looked:
-        join = f'<p>{t("We have not looked for the monthly offers of this bank yet. Its own page has them.", "ยังไม่ได้หาโปรโมชันรายเดือนของธนาคารนี้ ดูได้ที่หน้าของธนาคาร")}</p>'
+        join = f'<p>{t("We found no offer with a last day for this company on 30 December 2026.", "ค้นเมื่อ 30 ธันวาคม 2569 ไม่พบโปรโมชันที่มีวันหมดเขตของบริษัทนี้")}</p>'
     if key == "citi":
         gone += f'<p class="gone">{t(html.escape(CITI[1]), CITI[2])} <a href="{CITI[0]}">Brand Inside</a></p>'
     body = f"""<div class="cardpage" style="--tint:{shop.colour(card)}">
@@ -407,6 +409,7 @@ def build(today, docs=DOCS, root=store.ROOT):
         "quotes": quotes,
         "perks": [{"key": k, "en": en, "th": th} for k, (en, th, _, _) in words.PERKS.items()],
         "lounge": {c: v for c in shop.order if (v := words.visits(shop.cards[c], today))},
+        "salary": {c: words.salary(shop.cards[c]) for c in shop.order},
         "fee": {c: words.fee(shop.cards[c]) for c in shop.order},
         "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in
                       (words.spots(shop.cards[c], today) | words.treats(shop.cards[c], today)).items()}

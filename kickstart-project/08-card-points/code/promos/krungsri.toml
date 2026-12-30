@@ -1,0 +1,48 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "Supermarkets: up to 2,250 baht back"
+th = "ซูเปอร์มาร์เก็ต รับเครดิตเงินคืนรวมสูงสุด 2,250 บาท"
+more_en = "At Big C, Go Wholesale, Tops and Gourmet Market. Register in the UCHOOSE app. Points give 10% more."
+more_th = "ที่ Big C, Go Wholesale, Tops และ Gourmet Market ลงทะเบียนในแอป UCHOOSE และแลกพอยต์รับเพิ่ม 10%"
+start = 2026-11-01
+until = 2027-01-31
+url = "https://www.krungsricard.com/th/promotion/supermarket-shopping"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Travel: up to 16,000 baht back"
+th = "ท่องเที่ยว รับเครดิตเงินคืนสูงสุด 16,000 บาท"
+more_en = "For Agoda, Booking.com, Klook and tour companies. Register before you pay."
+more_th = "สำหรับ Agoda, Booking.com, Klook และบริษัททัวร์ ลงทะเบียนก่อนใช้จ่าย"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.krungsricard.com/th/promotion/kcc-mass-travel"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "10% back at more than 120 restaurants"
+th = "รับเครดิตเงินคืน 10% ที่ร้านอาหารกว่า 120 ร้าน"
+more_en = "From 1,000 baht on one bill. Register once in UCHOOSE or by SMS."
+more_th = "ทานครบ 1,000 บาทขึ้นไปต่อเซลล์สลิป ลงทะเบียนครั้งเดียวใน UCHOOSE หรือ SMS"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.krungsricard.com/th/promotion/krungsri-pay-save"
+seen = 2026-12-30
+read = true
+confirmed = false

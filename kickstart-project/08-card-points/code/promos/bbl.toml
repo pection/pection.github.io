@@ -1,0 +1,48 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "AirAsia Joyful: up to 15,000 baht back"
+th = "แอร์เอเชีย Joyful Season รับเครดิตเงินคืนสูงสุด 15,000 บาท"
+more_en = "From 150,000 baht of spending in total over three months in a row."
+more_th = "เมื่อมียอดใช้จ่ายสะสมตั้งแต่ 150,000 บาทขึ้นไป ติดต่อกัน 3 เดือน"
+start = 2026-11-01
+until = 2027-01-31
+url = "https://www.bangkokbank.com/th/personal/cards/credit-cards/promotions/airasia-joyful-261101-270131"
+seen = 2026-12-30
+read = false
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Beauty Perfect: up to 8,000 baht back"
+th = "Beauty Perfect รับเครดิตเงินคืนสูงสุด 8,000 บาท"
+more_en = "The amount follows your spending. Points give up to 15% more."
+more_th = "ตามยอดใช้จ่าย และแลกคะแนนรับเงินคืนเพิ่มสูงสุด 15%"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.bangkokbank.com/th/personal/cards/credit-cards/promotions/beauty-perfect-261101-270228"
+seen = 2026-12-30
+read = false
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Stay and Relax: up to 40% back at hotels when you use points"
+th = "Stay & Relax แลกคะแนนรับเงินคืนสูงสุด 40% ที่โรงแรม"
+more_en = "At the hotels that join."
+more_th = "ที่โรงแรมในเครือที่ร่วมรายการ"
+start = 2026-08-01
+until = 2027-02-28
+url = "https://www.bangkokbank.com/th/personal/cards/credit-cards/promotions/stay-relax-260801-270228"
+seen = 2026-12-30
+read = false
+confirmed = false

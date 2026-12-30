@@ -28,6 +28,32 @@
       if (left <= 7) el.classList.add("soon");
     }
   }
+  for (const el of all("[data-start]")) el.hidden = el.dataset.start <= today; // an offer that has not begun says so
+
+  // The offers of the front page: a few at first, or those of one company
+  const more = one("moreoffers");
+  if (more) {
+    const offers = all("#promos .ticket").filter((el) => !el.hidden);
+    let giver = "", whole = false;
+    const lay = () => {
+      const those = offers.filter((el) => !giver || el.dataset.bank === giver), few = giver || whole ? those.length : 9;
+      for (const el of offers) el.hidden = !those.slice(0, few).includes(el);
+      more.hidden = those.length <= few;
+      more.innerHTML = both(`Show all ${those.length} offers`, `ดูโปรทั้งหมด ${those.length} รายการ`);
+    };
+    for (const b of all("[data-giver]")) {
+      const n = offers.filter((el) => el.dataset.bank === b.dataset.giver).length;
+      b.hidden = !n;
+      b.querySelector(".num").textContent = n;
+      b.addEventListener("click", () => {
+        giver = giver === b.dataset.giver ? "" : b.dataset.giver;
+        for (const c of all("[data-giver]")) c.setAttribute("aria-pressed", c.dataset.giver === giver);
+        lay();
+      });
+    }
+    more.addEventListener("click", () => { whole = true; lay(); });
+    lay();
+  }
   for (const list of all(".tickets")) {
     const none = list.parentElement.querySelector(".nothing");
     if (none) none.hidden = all(".ticket:not([hidden])", list).length > 0;
@@ -77,7 +103,7 @@
   // The picker and its answer
   const form = one("ask");
   if (form) {
-    const { amount } = form.elements, picked = (name) => all(`[name=${name}]:checked`, form).map((i) => i.value);
+    const { amount, salary } = form.elements, picked = (name) => all(`[name=${name}]:checked`, form).map((i) => i.value);
     const list = document.querySelector(".deck"), deck = all("li", list), seek = one("seek");
     const cards = WIKI.cards.map((c) => ({ ...c, rules: c.rules.filter((r) => !r.until || r.until >= today) })), known = new Map(cards.map((c) => [c.slug, c]));
     const baht = (n) => n.toLocaleString("en", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
@@ -86,6 +112,13 @@
     const spots = () => {
       const chosen = [...picked("place"), ...picked("perk").filter((p) => p === "coffee")];
       return WIKI.places.filter((p) => (chosen.length ? chosen.includes(p.key) : p.key === "other"));
+    };
+    // A salary opens a card when it reaches the lowest income, and when the card needs no invitation or certain customer group
+    const earns = () => Math.max(Number(salary.value) || 0, 0), opens = (slug) => { const [low, limited] = WIKI.salary[slug]; return !limited && low <= earns() && !slug.startsWith("citi-"); };
+    const income = (slug) => {
+      const [low, limited] = WIKI.salary[slug];
+      return (low ? both(`From ${baht(low)} baht a month`, `ตั้งแต่ ${baht(low)} บาทต่อเดือน`) : both("No amount stated", "ไม่ได้ระบุจำนวน"))
+        + (limited ? `<small>${both("Also needs an invitation or a certain customer group", "ต้องได้รับเชิญหรือเป็นกลุ่มลูกค้าที่กำหนดด้วย")}</small>` : "");
     };
     const fits = (rules, where) => rules.filter((r) => r.where.some((w) => where.kinds.includes(w)));
 
@@ -119,7 +152,7 @@
     let last = "", left = deck, manual = false;
     const filter = () => {
       const places = [...picked("place"), ...picked("perk")], banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean), sort = picked("sort")[0];
-      const named = deck.filter((li) => words.every((w) => li.dataset.find.includes(w)));
+      const named = deck.filter((li) => words.every((w) => li.dataset.find.includes(w)) && (!earns() || opens(li.dataset.card)));
       const inBank = (li) => !banks.length || banks.includes(li.dataset.bank), at = (li, where) => suits(WIKI.spots[li.dataset.card], where, today);
       const values = new Map(deck.map((li) => [li, value(li.dataset.card)])), fits = new Set(named.filter((li) => inBank(li) && at(li, places)));
       const keys = (li) => {
@@ -133,7 +166,7 @@
       for (const li of deck) {
         li.hidden = !fits.has(li);
         const slug = li.dataset.card, v = values.get(li);
-        li.querySelector(".gain").innerHTML = gain(slug, v, sort, true);
+        li.querySelector(".gain").innerHTML = gain(slug, v, sort, true) + (earns() ? `<small>${income(slug)}</small>` : "");
         // The sentence behind the number, or the bank's words about the wish
         const quotes = fits.has(li) ? [...new Set(places.map((p) => (p !== "coffee" && v.quotes.get(p)) || WIKI.spots[slug][p][1]))] : [];
         li.querySelector(".why").replaceChildren(...quotes.map((q) => { const line = document.createElement("span"); line.textContent = q; return line; }));
@@ -144,6 +177,10 @@
       best.hidden = !top;
       best.dataset.card = top?.dataset.card ?? "";
       if (top) best.innerHTML = `${top.querySelector(".face").outerHTML}<span><small>${both(`Best for ${baht(size())} baht, ${where.map((p) => p.en).join(" + ")}`, `คุ้มสุดเมื่อจ่าย ${baht(size())} บาท ${where.map((p) => p.th).join(" + ")}`)}</small><strong>${gain(top.dataset.card, values.get(top), "back")}</strong><span>${top.querySelector("b").innerHTML}</span></span>`;
+      const shut = deck.filter((li) => WIKI.salary[li.dataset.card][1] && !li.dataset.card.startsWith("citi-")).length;
+      one("paynote").hidden = !earns();
+      one("paynote").innerHTML = both(`${shut} cards are left out, because they also need an invitation, a deposit or a certain customer group. The company still decides on each application.`, `ไม่นับ ${shut} ใบที่ต้องได้รับเชิญ มีเงินฝาก หรือเป็นกลุ่มลูกค้าที่กำหนดด้วย บริษัทเป็นผู้พิจารณาอนุมัติทุกใบ`);
+      for (const b of all("[data-salary]")) b.setAttribute("aria-pressed", Number(b.dataset.salary) === earns());
       for (const b of all("[data-sum]")) b.setAttribute("aria-pressed", Number(b.dataset.sum) === size());
       // The number on a filter is how many cards would be left with it
       for (const box of all("[name=place],[name=perk],[name=bank]", form)) {
@@ -154,7 +191,7 @@
       one("fits").innerHTML = left.length === deck.length ? both(`All ${deck.length} cards`, `บัตรทั้งหมด ${deck.length} ใบ`) : both(`${left.length} of ${deck.length} cards`, `${left.length} จาก ${deck.length} ใบ`);
       one("jump").innerHTML = both(`Show ${left.length} cards`, `ดูบัตร ${left.length} ใบ`);
       one("nofit").hidden = left.length > 0;
-      one("reset").hidden = !(places.length || banks.length || words.length);
+      one("reset").hidden = !(places.length || banks.length || words.length || earns());
       list.scrollTop = 0;
     };
 
@@ -199,7 +236,7 @@
       const at = both(where.map((p) => p.en).join(", "), where.map((p) => p.th).join(", "));
       detail.innerHTML = `<button type="button" class="btn shut" data-shut>${both("Close", "ปิด")}</button>
         <div class="head">${li.querySelector(".face").outerHTML}<div><h3 id="detailname">${li.querySelector("b").innerHTML}</h3><p>${li.querySelector(".firmname").innerHTML}</p></div></div>
-        <dl>${row(`${baht(size())} baht spent`, `ใช้จ่าย ${baht(size())} บาท`, `${gain(slug, v, "back")}<small>${at}</small>`)}${row("Airport lounge", "เลานจ์สนามบิน", gain(slug, v, "lounge"))}${row("Yearly fee from year 2", "ค่ารายปี ปีถัดไป", gain(slug, v, "fee"))}</dl>
+        <dl>${row(`${baht(size())} baht spent`, `ใช้จ่าย ${baht(size())} บาท`, `${gain(slug, v, "back")}<small>${at}</small>`)}${row("Airport lounge", "เลานจ์สนามบิน", gain(slug, v, "lounge"))}${row("Yearly fee from year 2", "ค่ารายปี ปีถัดไป", gain(slug, v, "fee"))}${row("Lowest salary", "เงินเดือนขั้นต่ำ", income(slug))}</dl>
         ${said.size ? `<ul>${[...said].map(([text, at_]) => `<li><strong>${both(at_.map((p) => p.en).join(", "), at_.map((p) => p.th).join(", "))}</strong><q lang="th" class="keep"></q></li>`).join("")}</ul>` : `<p>${both("Its text names none of the places and benefits on this page.", "ข้อความของบัตรไม่ได้ระบุร้านหรือสิทธิ์ที่อยู่ในหน้านี้")}</p>`}
         <p class="acts"><button type="button" class="btn go" data-own></button><a class="btn" href="cards/${slug}.html">${both("Everything about this card", "ดูข้อมูลทั้งหมดของบัตร")}</a></p>`;
       detail.querySelectorAll("q").forEach((q, i) => { q.textContent = [...said.keys()][i]; });
@@ -275,9 +312,10 @@
     });
     form.addEventListener("submit", (e) => e.preventDefault());
     for (const b of all("[data-sum]")) b.addEventListener("click", () => { amount.value = b.dataset.sum; redo(); });
+    for (const b of all("[data-salary]")) b.addEventListener("click", () => { salary.value = Number(b.dataset.salary) === earns() ? "" : b.dataset.salary; redo(); });
     one("reset").addEventListener("click", () => {
       for (const box of all("[name=place]:checked,[name=perk]:checked,[name=bank]:checked", form)) box.checked = false;
-      seek.value = ""; manual = false; sortBy("back"); redo();
+      seek.value = salary.value = ""; manual = false; sortBy("back"); redo();
     });
     one("clear").addEventListener("click", () => { mine = new Set(); keep(); });
     filter();

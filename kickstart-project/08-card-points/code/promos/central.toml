@@ -1,0 +1,61 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "Power Buy: up to 40,000 baht back"
+th = "เพาเวอร์บาย รับเครดิตเงินคืนสูงสุด 40,000 บาท"
+more_en = "Plus 15% off with points, 3% more, and 0% instalments, at the branches that join."
+more_th = "พร้อมแลกคะแนนลด 15% ลดเพิ่ม 3% และผ่อน 0% ที่สาขาที่ร่วมรายการ"
+start = 2026-11-19
+until = 2027-01-06
+url = "https://www.centralthe1card.com/home"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Beauty clinics: 0% for up to 10 months, up to 40,000 baht back"
+th = "คลินิกความงาม แบ่งชำระ 0% สูงสุด 10 เดือน รับเครดิตเงินคืนรวมสูงสุด 40,000 บาท"
+more_en = "At the clinics and shops that join."
+more_th = "ที่คลินิกความงามและร้านค้าที่ร่วมรายการ"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.centralthe1card.com/home"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "6% back at Starbucks"
+th = "รับเครดิตเงินคืน 6% ที่ Starbucks"
+more_en = "The page has the conditions."
+more_th = "ดูเงื่อนไขที่หน้านั้น"
+start = 2027-01-01
+until = 2027-04-30
+url = "https://www.centralthe1card.com/home"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "100 baht back on fuel at Shell"
+th = "เติมน้ำมันเชลล์ รับเครดิตเงินคืน 100 บาท"
+more_en = "From 500 baht on one bill. The page has the conditions."
+more_th = "เมื่อเติมตั้งแต่ 500 บาทขึ้นไปต่อเซลล์สลิป ดูเงื่อนไขที่หน้านั้น"
+start = 2027-01-01
+until = 2027-12-31
+url = "https://www.centralthe1card.com/home"
+seen = 2026-12-30
+read = true
+confirmed = false

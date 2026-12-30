@@ -16,6 +16,7 @@ Card benefits change often and are written in long sentences. How can one person
 | Every key starts with the bank, except for KBank | Four product codes of other banks are the same as codes of KBank. KBank came first, and its old links must keep working. | One exception to remember. |
 | A card without a stated rate gets no number | A wrong rule is worse than no rule. 203 of the 288 cards have a rate, and the rest say "rate not stated". | Good cards can stand low in the list because their text is short. |
 | One value for the points of every company, and two points for a mile | KTC ROP and American Express exchange two points for a mile in their official text. Mike chooses the value of a point. | Points of different companies are not worth the same. ICBC, Bank of China and Lotus's are shown in points only. |
+| A salary filter leaves out cards by invitation | The Wisdom card lists 15,000 baht a month, but it also needs millions of baht in the bank. A salary alone would give a wrong hope. | Members of a certain group, such as Amway, do not see their card when they type a salary. |
 | Several places are added up | Each place gets the full amount. | A monthly limit that covers two of the places is counted twice. |
 | The filter looks for words in the official text | It works for all 16 companies without point rules, and the page shows the words it found. | It knows that a benefit is named, not how much it is worth. Places and benefits are joined with "and", companies with "or". |
 | "Airport lounge" leaves out lounges in malls and offices | The two are not the same thing to a traveller. | A lounge whose text names no airport and no known lounge programme is missing. |
@@ -58,7 +59,7 @@ Measured on 30 December 2026.
 - A card that a company does not report is missing here, and nobody has counted those.
 - The source still lists 21 cards of Citi, whose Thai customers moved to UOB in April 2024 ([Brand Inside](https://brandinside.asia/uob-2-months-after-transfer-citi/)).
 - The rates of the 12 other companies with a rules file were read by us from the official text on 30 December 2026. Nobody else has checked them.
-- None of the eight offers in `promos/kbank.toml` was read on KBank's own page. They were seen in web searches on 30 December 2026.
+- The 13 offers of KBank, Bangkok Bank and ttb were not read on their own pages. They were seen in web searches on 30 December 2026. The other 32 were read by us on the pages of the companies, and nobody else has checked them.
 - Mike has not read the rules in `rules/kbank.toml` against the bank's text yet.
 - "25 baht = 1 point" is printed for a few cards only. For the others, and for the cards that collect no points, the source is KBank's K Point page as shown in a search result. Open the page, then set `confirmed = true`.
 - The official text says that Mastercard Titanium joins K Point. The search result says that it does not. We count only its cashback.

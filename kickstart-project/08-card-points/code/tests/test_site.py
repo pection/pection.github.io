@@ -60,9 +60,10 @@ def test_a_benefit_with_a_passed_date_is_marked():
     assert marks == [("2023-12-31", ""), ("2026-12-31", " hidden")]
 
 
-def test_offers_of_kbank_stay_on_kbank_cards(tmp_path):
+def test_the_offers_of_a_company_stay_on_its_own_cards(tmp_path):
     shop = site.build(DAY, tmp_path)
-    assert all(shop.offers(c) == ([], []) for b, cards in shop.banks.items() if b != "kbank" for c in cards)
+    assert all(p["bank"] == b for b, cards in shop.banks.items() for c in cards for part in shop.offers(c) for p in part)
+    assert {p["bank"] for p in shop.promos} == set(shop.banks) - {"citi", "boc"}
     assert "until 31 Dec 2027" in (tmp_path / "cards/krungsri-jcb-platinum.html").read_text("utf-8")
 
 

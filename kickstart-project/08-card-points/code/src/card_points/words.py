@@ -213,6 +213,14 @@ def fee(info):
     return 0 if later == "ไม่มีค่าธรรมเนียม" else float(amount[1].replace(",", "")) if amount else None
 
 
+def salary(info):
+    """(lowest monthly income in baht or None, whether a salary alone is not enough). Some cards need an invitation or a certain customer group."""
+    text = fact(info, "minIncomePerMonthDisplay")
+    amount = re.match(r"([\d,]+) ?บาท/เดือน", text)
+    limited = info["audience"] != "ไม่มีเงื่อนไขพิเศษ" or not amount or "คู่สัญญาคือนิติบุคคล" in text
+    return (int(amount[1].replace(",", "")) if amount else None, limited)
+
+
 def english(text):
     """Short amounts only. A longer text stays in Thai, because a wrong translation of a condition is worse."""
     for th, en in (("ปีบริบูรณ์ขึ้นไป", "or older"), ("ปีขึ้นไป", "or older"), ("ไม่กำหนด", "Not set"), ("เท่า ของรายได้ต่อเดือน", "times your income"), ("สูงสุด", "Up to"), ("ไม่มีค่าธรรมเนียม", "Free"), ("บาท/เดือน", "baht a month"), ("บาท/งวด", "baht a bill"), ("บาท", "baht"), ("วัน", "days"),

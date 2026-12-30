@@ -1,0 +1,48 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "new"
+en = "20,000 KrisFlyer miles with KrisFlyer World Elite"
+th = "รับ 20,000 ไมล์คริสฟลายเออร์ กับบัตรคริสฟลายเออร์ เวิลด์ อีลีท"
+more_en = "Spend 50,000 baht within 60 days of approval. Only for people who never had this card."
+more_th = "ใช้จ่ายตั้งแต่ 50,000 บาท ภายใน 60 วันหลังบัตรอนุมัติ เฉพาะผู้ที่ไม่เคยถือบัตรนี้"
+start = 2027-01-01
+until = 2027-03-31
+url = "https://www.uob.co.th/personal/credit-cards/welcome-offers.html"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "new"
+en = "Up to 1,500 baht back with UOB Grab"
+th = "รับเครดิตเงินคืนสูงสุด 1,500 บาท กับบัตรยูโอบี แกร็บ"
+more_en = "Spend 5,000 baht within 60 days of approval."
+more_th = "ใช้จ่ายตั้งแต่ 5,000 บาท ภายใน 60 วันหลังบัตรอนุมัติ"
+start = 2027-01-01
+until = 2027-03-31
+url = "https://www.uob.co.th/personal/credit-cards/welcome-offers.html"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "new"
+en = "2,000 baht back with UOB World, ONE, Lady's or Preferred"
+th = "รับเครดิตเงินคืน 2,000 บาท กับบัตรยูโอบี เวิลด์ วัน เลดี้ หรือพรีเฟอร์"
+more_en = "After opening the card and spending the amount in its conditions."
+more_th = "เมื่อเปิดบัตรและใช้จ่ายครบตามเงื่อนไข"
+start = 2027-01-01
+until = 2027-06-30
+url = "https://www.uob.co.th/personal/credit-cards/welcome-offers.html"
+seen = 2026-12-30
+read = true
+confirmed = false

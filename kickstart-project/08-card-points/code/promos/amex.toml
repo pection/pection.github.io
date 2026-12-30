@@ -1,0 +1,35 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "10% to 25% off at restaurants in Thailand"
+th = "ลด 10% ถึง 25% ที่ร้านอาหารในไทย"
+more_en = "Some of the restaurants give a free dish or dessert instead. The page lists them all."
+more_th = "บางร้านให้อาหารหรือของหวานฟรีแทน ในหน้านั้นมีรายชื่อร้านทั้งหมด"
+start = 2026-10-01
+until = 2027-03-31
+url = "https://www.americanexpress.com/en-th/benefits/promotions/explore-th/dining.html"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "15% to 53% off hotel rooms in Thailand"
+th = "ลด 15% ถึง 53% ค่าห้องพักโรงแรมในไทย"
+more_en = "At Aleenta, Avista, Baba Beach Club, Cape Dara and others."
+more_th = "ที่ Aleenta, Avista, Baba Beach Club, Cape Dara และอื่น ๆ"
+start = 2026-10-01
+until = 2027-03-31
+url = "https://www.americanexpress.com/en-th/benefits/promotions/explore-th/travel.html"
+seen = 2026-12-30
+read = true
+confirmed = false

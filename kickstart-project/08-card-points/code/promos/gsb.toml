@@ -1,0 +1,61 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "new"
+en = "5,555 points for a new GSB card"
+th = "สมัครบัตรออมสินใหม่ รับ 5,555 คะแนน"
+more_en = "Apply by the last day, be approved by 31 January 2027, and spend 5,555 baht within 55 days. Enough points for a 20-inch suitcase."
+more_th = "สมัครภายในวันสุดท้าย อนุมัติภายใน 31 ม.ค. 2570 และใช้จ่ายครบ 5,555 บาทภายใน 55 วัน คะแนนแลกกระเป๋าเดินทาง 20 นิ้วได้"
+start = 2026-03-01
+until = 2026-12-31
+url = "https://www.gsb.or.th/promotions/welcome-no5/"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "The Mall Group: gifts worth up to 7,600 baht"
+th = "เดอะมอลล์ กรุ๊ป รับของสมนาคุณและคูปองสูงสุด 7,600 บาท"
+more_en = "Points also give up to 36% back."
+more_th = "แลกคะแนนรับเครดิตเงินคืนได้ถึง 36%"
+start = 2026-11-06
+until = 2027-01-10
+url = "https://www.gsb.or.th/promotion/shopping/"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Other currencies: up to 25,000 baht back"
+th = "ใช้จ่ายสกุลเงินต่างประเทศ รับเครดิตเงินคืนสูงสุด 25,000 บาท"
+more_en = "Register once before you pay, in the My Card by GSB app or by SMS."
+more_th = "ลงทะเบียนครั้งเดียวก่อนใช้จ่าย ผ่านแอป My Card by GSB หรือ SMS"
+start = 2026-10-01
+until = 2027-01-31
+url = "https://www.gsb.or.th/promotions/travel-exchange-2026/"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Thai Watsadu and BnB Home: up to 32,400 baht back"
+th = "ไทวัสดุและบีเอ็นบี โฮม รับเครดิตเงินคืนสูงสุด 32,400 บาท"
+more_en = "Points give up to 15% more. Register once in the My Card by GSB app."
+more_th = "แลกคะแนนรับเพิ่มสูงสุด 15% ลงทะเบียนครั้งเดียวในแอป My Card by GSB"
+start = 2026-10-15
+until = 2027-06-30
+url = "https://www.gsb.or.th/promotions/thaiwatsadu/"
+seen = 2026-12-30
+read = true
+confirmed = false

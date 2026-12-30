@@ -1,0 +1,35 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "20% off an insurance premium when you pay with points"
+th = "ใช้คะแนนเท่าค่าเบี้ยประกัน รับส่วนลด 20% เป็นเครดิตเงินคืน"
+more_en = "For home insurance and non-life insurance."
+more_th = "สำหรับประกันบ้านและประกันวินาศภัย"
+start = 2026-04-01
+until = 2026-12-31
+url = "https://www.ttbbank.com/th/reward/000041"
+seen = 2026-12-30
+read = false
+confirmed = false
+
+[[promo]]
+kind = "new"
+en = "Up to 12,500 points for a first ttb absolute card"
+th = "สมัคร ttb absolute ใบแรก รับคะแนนสูงสุด 12,500 คะแนน"
+more_en = "Spend the amount in the conditions, use the ttb touch app and choose e-Statement within 30 days of approval."
+more_th = "ใช้จ่ายสะสมตามเงื่อนไข ใช้แอป ttb touch และสมัคร e-Statement ภายใน 30 วันหลังอนุมัติ"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.ttbbank.com/th/promotion/credit-card/new-card/ttb-absolute-credit-card"
+seen = 2026-12-30
+read = false
+confirmed = false

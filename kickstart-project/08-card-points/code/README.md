@@ -40,9 +40,9 @@ The pictures come from the same page. They and the card names belong to the bank
 
 ## Offers / โปรโมชัน
 
-The official data has no monthly offers, and KBank's site refuses programs. So offers, for KBank only so far, are written by hand in [`promos/kbank.toml`](promos/kbank.toml), each with its last day and a link to KBank's page. All of them were seen in web searches only. Open the page, read it, then set `confirmed = true`. The website hides an offer after its last day.
+The official data has few monthly offers. So 45 offers of 14 companies are written by hand in `promos/<bank>.toml`, each with its last day and a link to the company's page. On 30 December 2026 we read 32 of them on those pages (`read = true`). The sites of KBank, Bangkok Bank and ttb did not answer our program, so their 13 offers were only seen in a web search. We found none for Bank of China, and Citi cards are now UOB cards. After checking an offer by hand, set `confirmed = true`. An offer leaves the site by itself after its last day.
 
-ข้อมูลทางการไม่มีโปรโมชันรายเดือน และเว็บ KBank ไม่รับโปรแกรม จึงเขียนโปรไว้เอง (ตอนนี้มีแค่ KBank) ใน [`promos/kbank.toml`](promos/kbank.toml) พร้อมวันสิ้นสุดและลิงก์ ทั้งหมดเห็นจากผลการค้นหาเท่านั้น ให้เปิดอ่านหน้าจริงก่อน แล้วเปลี่ยนเป็น `confirmed = true` เว็บจะซ่อนโปรเองเมื่อหมดเขต
+ข้อมูลทางการมีโปรโมชันรายเดือนน้อย จึงเขียนโปร 45 รายการของ 14 บริษัทไว้เองใน `promos/<bank>.toml` พร้อมวันสิ้นสุดและลิงก์ไปหน้าของบริษัท เมื่อ 30 ธันวาคม 2569 เราอ่าน 32 รายการจากหน้าเหล่านั้น (`read = true`) ส่วนเว็บของ KBank ธนาคารกรุงเทพ และ ttb ไม่ตอบโปรแกรมของเรา โปร 13 รายการของสามแห่งนี้จึงเห็นจากผลการค้นหาเท่านั้น ไม่พบโปรของธนาคารแห่งประเทศจีน และบัตรซิตี้ย้ายไปยูโอบีแล้ว เมื่อตรวจเองแล้วให้เปลี่ยนเป็น `confirmed = true` โปรที่หมดเขตจะหายจากเว็บเอง
 
 ## What an update does / การอัปเดตทำอะไร
 
@@ -58,6 +58,12 @@ The official data has no monthly offers, and KBank's site refuses programs. So o
 On the front page, choose places, benefits such as a lounge or coffee, and companies. A card stays when its official text names everything you chose, and when it belongs to one of the chosen companies. The words of the bank stand under the card. `SPOTS` and `PERKS` in `words.py` hold the words that stand for each place and each benefit.
 
 ที่หน้าแรก เลือกร้าน สิทธิ์ เช่น เลานจ์หรือกาแฟ และบริษัทได้หลายข้อ บัตรจะเหลืออยู่เมื่อข้อความทางการระบุครบทุกข้อที่เลือก และเป็นของบริษัทใดบริษัทหนึ่งที่เลือก ใต้บัตรมีข้อความของธนาคารให้อ่าน คำที่ใช้แทนแต่ละที่และแต่ละสิทธิ์อยู่ใน `SPOTS` และ `PERKS` ของ `words.py`
+
+## Filter by salary / กรองตามเงินเดือน
+
+Type a monthly salary, and only the cards whose lowest income is not above it stay. 48 cards are left out as soon as a salary is typed, because they also need an invitation, a deposit or a certain customer group. Both come from the official data. The company still decides on each application.
+
+ใส่เงินเดือน แล้วจะเหลือเฉพาะบัตรที่รายได้ขั้นต่ำไม่เกินนั้น เมื่อใส่เงินเดือน บัตร 48 ใบจะไม่ถูกนับ เพราะต้องได้รับเชิญ มีเงินฝาก หรือเป็นกลุ่มลูกค้าที่กำหนดด้วย ทั้งสองอย่างมาจากข้อมูลทางการ และบริษัทเป็นผู้พิจารณาอนุมัติเอง
 
 ## Best value first / เรียงตามความคุ้ม
 

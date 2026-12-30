@@ -51,8 +51,10 @@ def page(shop):
                      f'<span><b class="num">{v["baht"]:.2f}</b>{t(v["en"], v["th"])}</span></label>' for i, v in enumerate(shop.values))
     rooms = "".join(f'<li><a href="wiki.html?bank={b}"><span class="fan3">{"".join(shop.face(c) for c in [x for x in mine if x in shop.pictures][:3])}</span>'
                     f'<strong>{t(*store.BANKS[b][1:])}</strong><b class="num">{len(mine)}</b></a></li>' for b, mine in shop.banks.items())
-    own = [p for p in shop.promos if p["kind"] != "all"]
-    general = [p for p in shop.promos if p["kind"] == "all"]
+    offers = sorted(shop.promos, key=lambda p: (p["until"], list(shop.banks).index(p["bank"])))
+    givers = [b for b in shop.banks if any(p["bank"] == b for p in offers)]
+    by_bank = "".join(f'<button type="button" class="chip" data-giver="{b}" aria-pressed="false">{t(*store.BANKS[b][1:])} <small class="num">{sum(p["bank"] == b for p in offers)}</small></button>' for b in givers)
+    pay = "".join(f'<button type="button" class="chip" data-salary="{n}" aria-pressed="false">{n:,}</button>' for n in (15000, 20000, 30000, 50000, 70000, 100000))
     body = f"""<section class="hero show" id="top"><div class="in">
   <div class="say">
     <h1>Card points</h1>
@@ -75,6 +77,9 @@ def page(shop):
       <fieldset class="value"><legend>{t("How much will you pay?", "จะจ่ายเท่าไร")}</legend>
         <div class="sum"><label><span>{t("Amount in baht", "ยอดเงิน (บาท)")}</span><input name="amount" type="number" inputmode="decimal" min="0" max="10000000" step="any" value="1000"></label><div class="chips">{sums}</div></div>
         <button type="button" class="best" id="best" aria-live="polite" hidden></button></fieldset>
+      <fieldset class="value"><legend>{t("What is your monthly salary?", "เงินเดือนเท่าไร")}</legend>
+        <div class="sum"><label><span>{t("Baht a month. Leave it empty to see all cards.", "บาทต่อเดือน เว้นว่างไว้เพื่อดูทุกใบ")}</span><input name="salary" type="number" inputmode="numeric" min="0" max="10000000" step="any"></label></div>
+        <div class="chips">{pay}</div><p class="soft note" id="paynote" hidden></p></fieldset>
       <fieldset><legend>{t("Which cards come first?", "เรียงบัตรแบบไหนก่อน")}</legend><div class="firms">{sorts}</div></fieldset>
       <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
       <fieldset><legend>{t("What do you want from it?", "อยากได้สิทธิ์อะไร")}</legend><div class="firms">{perks}</div></fieldset>
@@ -105,8 +110,10 @@ def page(shop):
 </div></section>
 
 <section class="sec sheet" id="promos"><div class="in">
-  <div class="top"><h2>{t("KBank offers that end soon", "โปร KBank ที่มีวันหมดเขต")}</h2><p>{t("An offer leaves this page by itself after its last day.", "โปรไหนหมดเขต จะหายจากหน้านี้เอง")}</p></div>
-  <ul class="tickets">{"".join(ticket(p, shop) for p in own + general)}</ul>
+  <div class="top"><h2>{t("Offers that end soon", "โปรที่มีวันหมดเขต")}</h2><p>{t(f"From {len(givers)} companies, the first to end comes first. An offer leaves this page by itself after its last day.", f"จาก {len(givers)} บริษัท ใบที่หมดเขตก่อนอยู่ก่อน โปรไหนหมดเขตจะหายจากหน้านี้เอง")}</p></div>
+  <div class="chips givers">{by_bank}</div>
+  <ul class="tickets">{"".join(ticket(p, shop) for p in offers)}</ul>
+  <p class="acts"><button type="button" class="btn" id="moreoffers" hidden></button></p>
   <p class="nothing" hidden>{t("None that we know of today.", "วันนี้ยังไม่พบ")}</p>
 </div></section>
 

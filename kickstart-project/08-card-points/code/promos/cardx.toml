@@ -1,0 +1,61 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "7-Eleven: up to 260 baht back"
+th = "7-Eleven รับเครดิตเงินคืนสูงสุด 260 บาท"
+more_en = "30 baht from 600 baht in a month, 65 baht from 1,000 baht. Register once."
+more_th = "ใช้ครบ 600 บาทต่อเดือน คืน 30 บาท ครบ 1,000 บาท คืน 65 บาท ลงทะเบียนครั้งเดียว"
+start = 2026-10-01
+until = 2027-01-31
+url = "https://www.cardx.co.th/th-TH/promotions/7eleven-oct26-usc02"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Online shops and wallets: up to 7,200 baht back"
+th = "ช้อปออนไลน์และอีวอลเล็ต รับเครดิตเงินคืนรวมสูงสุด 7,200 บาท"
+more_en = "Shopee, Lazada, TikTok Shop, Line Pay and others. It starts with 70 baht back from 5,000 baht in a month. Places are limited, so register first."
+more_th = "Shopee, Lazada, TikTok Shop, Line Pay และอื่น ๆ เริ่มที่ใช้ครบ 5,000 บาทต่อเดือน คืน 70 บาท จำกัดสิทธิ์และต้องลงทะเบียน"
+start = 2026-10-01
+until = 2027-01-31
+url = "https://www.cardx.co.th/en/promotions/e-commerce-cb-oct26-onc05"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Desserts: 10% back, up to 28% with points"
+th = "ร้านขนม คืน 10% และสูงสุด 28% เมื่อใช้คะแนน"
+more_en = "From 300 baht on a bill at After You, PAUL, Guss Damn Good and others. The 10% is at most 60 baht a bill and 300 baht in total."
+more_th = "ตั้งแต่ 300 บาทต่อเซลล์สลิป ที่ After You, PAUL, Guss Damn Good และอื่น ๆ ส่วน 10% ไม่เกิน 60 บาทต่อเซลล์สลิป รวมไม่เกิน 300 บาท"
+start = 2026-08-01
+until = 2027-01-31
+url = "https://www.cardx.co.th/th-TH/credit-card/promotion/bakery-dessert-aug26-usc07"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Booking.com: up to 10% back with a Visa card"
+th = "Booking.com บัตรวีซ่ารับเครดิตเงินคืนสูงสุด 10%"
+more_en = "Book through booking.com/visath, once a month."
+more_th = "จองผ่าน booking.com/visath ได้เดือนละ 1 สิทธิ์"
+start = 2026-11-01
+until = 2027-09-25
+url = "https://www.cardx.co.th/en/credit-card/promotion/booking-nov26-onc05"
+seen = 2026-12-30
+read = true
+confirmed = false

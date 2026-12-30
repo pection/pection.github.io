@@ -1,0 +1,48 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "0% for up to 10 months at AIS, True and DTAC"
+th = "ผ่อน 0% สูงสุด 10 เดือน ที่ AIS, True และ DTAC"
+more_en = "At AIS and Telewiz, KTC FOREVER points also give up to 15% back, from 1,000 points."
+more_th = "ที่ AIS และเทเลวิซ ใช้คะแนน KTC FOREVER ตั้งแต่ 1,000 คะแนน รับเครดิตเงินคืนสูงสุด 15%"
+start = 2026-07-01
+until = 2027-01-31
+url = "https://www.ktc.co.th/en/promotion/electronics-mobile/mobile-computer-tech-gadgets/telco-operators"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "10% back at Misho when you use points"
+th = "รับเครดิตเงินคืน 10% ที่ร้านมิโช เมื่อใช้คะแนน"
+more_en = "Use as many KTC FOREVER points as the bill in baht. Register on the same day, each time."
+more_th = "ใช้คะแนน KTC FOREVER เท่ายอดใช้จ่ายต่อเซลส์สลิป ลงทะเบียนทุกครั้งภายในวันที่ทำรายการ"
+start = 2026-09-01
+until = 2027-02-28
+url = "https://www.ktc.co.th/promotion/dining-restaurants/restaurants/misho"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "0% for up to 10 months at Cortina Watch, up to 100,000 baht back"
+th = "ผ่อน 0% สูงสุด 10 เดือน ที่ Cortina Watch รับเครดิตเงินคืนสูงสุด 100,000 บาท"
+more_en = "It starts at 80,000 baht on one bill, which gives 1,000 baht back."
+more_th = "เริ่มที่ยอด 80,000 บาทต่อเซลส์สลิป รับเครดิตเงินคืน 1,000 บาท"
+start = 2026-08-01
+until = 2027-05-31
+url = "https://www.ktc.co.th/promotion/shopping/watch-store/cortina"
+seen = 2026-12-30
+read = true
+confirmed = false

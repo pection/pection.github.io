@@ -1,0 +1,48 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "all"
+en = "Shopping at Lotus's: up to 1,800 baht back"
+th = "ช้อปที่โลตัส รับเครดิตเงินคืนสูงสุด 1,800 บาท"
+more_en = "40 baht back for every 2,000 baht in a month, and 300 baht for every 20,000 baht. Register first."
+more_th = "สะสมครบทุก 2,000 บาทต่อเดือน คืน 40 บาท และครบทุก 20,000 บาท คืน 300 บาท ต้องลงทะเบียนก่อน"
+start = 2026-10-01
+until = 2026-12-31
+url = "https://www.lotussmoney.com/lotuss-shopping-online"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Gift baskets at Lotus's: up to 35,000 baht back"
+th = "กระเช้าของขวัญที่โลตัส รับเครดิตเงินคืนสูงสุด 35,000 บาท"
+more_en = "Lotus's gift cards come on top. Register on the day you buy."
+more_th = "มีบัตรของขวัญโลตัสเพิ่มอีก ลงทะเบียนภายในวันที่ซื้อ"
+start = 2026-10-15
+until = 2027-01-06
+url = "https://www.lotussmoney.com/promotion/credit-card/shopping/lotus-gift-basket"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Hospitals, clinics, Watsons and Boots: up to 17,000 baht back"
+th = "โรงพยาบาล คลินิก วัตสัน และบู๊ทส์ รับเครดิตเงินคืนสูงสุด 17,000 บาท"
+more_en = "At most 4,250 baht a month. Register once."
+more_th = "ไม่เกิน 4,250 บาทต่อเดือน ลงทะเบียนครั้งเดียว"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.lotussmoney.com/health-and-beauty-af292443465eee63416ca557bc26809e"
+seen = 2026-12-30
+read = true
+confirmed = false

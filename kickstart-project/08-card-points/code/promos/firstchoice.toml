@@ -1,0 +1,36 @@
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
+#
+# kind   "new"   for new customers
+#        "card"  only for the cards named in "cards"
+#        "all"   for the cards of this company in general. Its page says which ones join
+
+[[promo]]
+kind = "card"
+cards = ["firstchoice-kfv-platinum"]
+en = "Villa Market: up to 7,800 baht back"
+th = "วิลล่า มาร์เก็ต รับเครดิตเงินคืนสูงสุด 7,800 บาท"
+more_en = "In the shops and online."
+more_th = "ทั้งที่สาขาและออนไลน์"
+start = 2026-10-01
+until = 2026-12-31
+url = "https://www.firstchoice.co.th/promotion/villamarket"
+seen = 2026-12-30
+read = true
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Travel at 0% for up to 10 months, up to 10,000 baht back"
+th = "ผ่อนท่องเที่ยว 0% สูงสุด 10 เดือน รับเครดิตเงินคืนสูงสุด 10,000 บาท"
+more_en = "Flights, rooms, rental cars and activities. Register in UCHOOSE before you pay."
+more_th = "ตั๋วเครื่องบิน ที่พัก รถเช่า และกิจกรรม ลงทะเบียนใน UCHOOSE ก่อนทำรายการ"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.firstchoice.co.th/promotion/trip-for-fun"
+seen = 2026-12-30
+read = true
+confirmed = false

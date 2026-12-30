@@ -1,10 +1,12 @@
-# Offers with a last day. The Bank of Thailand's data has none of these, and KBank's site refuses programs.
-# So each one was seen in a web search that showed KBank's own page, and nobody has opened that page yet.
-# After reading the page in a browser, set confirmed = true. The website hides an offer after its last day.
+# Offers with a last day, from the company's own pages.
+# read = true       we opened the page and read the offer and its dates there
+# read = false      the site did not answer our program, so the offer was only seen in a web search of that page
+# confirmed = true  Mike has checked it by hand
+# The website hides an offer after its last day.
 #
-# kind   "new"   for people without a KBank card
+# kind   "new"   for new customers
 #        "card"  only for the cards named in "cards"
-#        "all"   for KBank cards in general. The page of the bank says which ones join
+#        "all"   for the cards of this company in general. Its page says which ones join
 
 [[promo]]
 kind = "new"
@@ -16,6 +18,7 @@ start = 2026-08-01
 until = 2027-01-31
 url = "https://www.kasikornbank.com/th/personal/creditcard/pages/supplement-card.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -29,6 +32,7 @@ start = 2026-11-01
 until = 2027-02-28
 url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/travel-interspend.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -42,6 +46,7 @@ start = 2026-07-01
 until = 2026-12-31
 url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/affluent-promotion.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -55,6 +60,7 @@ start = 2026-02-01
 until = 2027-01-31
 url = "https://www.kasikornbank.com/th/personal/creditcard/pages/kbank-onesiam.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -67,6 +73,7 @@ start = 2026-11-01
 until = 2027-01-31
 url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/electronic-powerbuy-installment.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -79,6 +86,7 @@ start = 2026-12-01
 until = 2027-02-28
 url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/shopping-supermarket.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -91,6 +99,7 @@ start = 2026-12-20
 until = 2027-01-17
 url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/index.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
 
 [[promo]]
@@ -103,4 +112,5 @@ start = 2026-10-01
 until = 2027-07-31
 url = "https://www.kasikornbank.com/th/promotion/pages/currency-exchange-booth-campaign.aspx"
 seen = 2026-12-30
+read = false
 confirmed = false
