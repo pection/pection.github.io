@@ -7,7 +7,7 @@ import tomllib
 import webbrowser
 from concurrent.futures import ThreadPoolExecutor
 
-from . import calc, pictures, site, store, wiki
+from . import calc, english, pictures, site, store, wiki
 from .fields import LABELS
 from .source import Bot, SourceError
 
@@ -76,6 +76,8 @@ def check(bank):
     print(f"Rules of {store.BANKS[bank][1]}")
     if rules["base"] and not rules["base"]["confirmed"]:
         print(f"To confirm by hand, 25 baht = 1 point: {rules['base']['proof']}")
+    for line in english.missing(data):
+        print(f"No English yet, add it to english.json: {short(line)}")
     today = datetime.date.today()
     for p in calc.load_promos(bank):
         if p["until"] < today:

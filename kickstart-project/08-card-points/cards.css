@@ -257,8 +257,8 @@ details h3{margin:26px 0 6px}
 .tools+.banks{margin:14px 0 18px}
 .room{padding-top:44px;scroll-margin-top:0}
 .room h2{margin-bottom:6px}
-.keep.tall{line-height:1.32;letter-spacing:0}
-.stage h1:has(.tall){font-size:clamp(2.1rem,4.4vw,3.7rem);line-height:1.32}
+[lang=th].tall{line-height:1.32;letter-spacing:0}
+[data-lang=th] .stage h1:has(.tall),.stage h1:has(.keep){font-size:clamp(2.1rem,4.4vw,3.7rem);line-height:1.32}
 .past{display:inline-block;margin-top:9px;padding:3px 11px;border-radius:99px;background:#ffd9c7;color:#6d1d00;font-size:14.5px;line-height:1.5;font-weight:650}
 .ticket.official .when{background:#dff3e4;color:#10391f}
 .said{margin:0}
@@ -277,7 +277,7 @@ details h3{margin:26px 0 6px}
 .firm>span{min-height:44px;padding:6px 13px;border-radius:99px}
 .pick .firmname{display:block;font-size:13px;line-height:1.4;color:var(--muted)}
 .why{display:block;font-size:13px;line-height:1.5;overflow-wrap:anywhere}
-.why span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;margin-top:6px;padding-top:6px;border-top:1px solid var(--line2)}
+.why>span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden;margin-top:6px;padding-top:6px;border-top:1px solid var(--line2)}
 .why:empty{display:none}
 .hand .note{font-size:15px;margin:6px 0 14px}
 .among{grid-column:1/-1;margin:0;font-weight:650}

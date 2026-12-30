@@ -6,6 +6,8 @@ Nothing is rewritten. tests/test_words.py checks that no word of the benefits ge
 import datetime
 import re
 
+from .english import plain
+
 # kind: (English, Thai, words that show it). The first match wins, so the exact ones stand first.
 KINDS = {
     "lounge": ("Airport lounge", "ห้องรับรองสนามบิน", r"(?i)lounge|เลานจ์|ห้องพักรับรอง|ห้องรับรองพิเศษ|ห้องรับรอง"),
@@ -131,11 +133,11 @@ def visits(info, today):
 
 
 def treats(info, today):
-    """{perk: (last day or None, the bank's own words)} for the extras in PERKS that the official text names."""
+    """{perk: (last day or None, the bank's own words, our English)} for the extras in PERKS that the official text names."""
     found = {}
     for _, items in benefits(fact(info, "productBenefitMain")):
         for kind, text in items:
-            last, text = last_day(text), LEFT_OUT.sub("", text)
+            whole, last, text = text, last_day(text), LEFT_OUT.sub("", text)
             if last and last < today:
                 continue
             for perk, (_, _, shows, elsewhere) in PERKS.items():
@@ -143,9 +145,9 @@ def treats(info, today):
                 if not hit or kind in elsewhere or (perk == "lounge" and not opens_lounge(text)):
                     continue
                 if perk not in found or (found[perk][0] and not last):
-                    found[perk] = (last, clip(text, hit.start()))
+                    found[perk] = (last, clip(text, hit.start()), line_at(whole, text, hit.start()))
     if yearly(info)[0] == yearly(info)[1] == "ไม่มีค่าธรรมเนียม":
-        found["nofee"] = (None, "ค่ารายปี: ไม่มีค่าธรรมเนียม")
+        found["nofee"] = (None, "ค่ารายปี: ไม่มีค่าธรรมเนียม", "Yearly fee: free")
     return found
 
 
@@ -158,8 +160,14 @@ def clip(text, at):
     return ("…" if start else "") + " ".join(text[start:at + 90].split()) + ("…" if len(text) > at + 90 else "")
 
 
+def line_at(whole, text, at):
+    """Our English for the line around that place, whole, because a cut Thai sentence has no translation. None while it is not translated."""
+    lines, cut = whole.split("\n"), text.split("\n")
+    return plain(lines[text.count("\n", 0, at)] if len(lines) == len(cut) else whole)
+
+
 def spots(info, today):
-    """{place: (last day or None, the bank's own words)} for the places where this card gives something special.
+    """{place: (last day or None, the bank's own words, our English)} for the places where this card gives something special.
 
     A shop that the text names only to leave it out, or only to set a limit, does not count, and neither does a benefit whose last day has passed.
     """
@@ -167,10 +175,10 @@ def spots(info, today):
 
     def add(place, last, text, at):
         if place not in found or (found[place][0] and not last):  # words without a last day are the better proof
-            found[place] = (last, clip(text, at))
+            found[place] = (last, clip(text, at), line_at(whole, text, at))
     for _, items in benefits(fact(info, "productBenefitMain")):
         for kind, text in items:
-            last, text = last_day(text), LEFT_OUT.sub("", text)
+            whole, last, text = text, last_day(text), LEFT_OUT.sub("", text)
             if kind in ("travel", "shield", "phone", "service") or (last and last < today):
                 continue
             for place, shows in SPOTS.items():
@@ -234,7 +242,7 @@ def salary(info):
 
 
 def english(text):
-    """Short amounts only. A longer text stays in Thai, because a wrong translation of a condition is worse."""
+    """Short amounts, such as '15,000 baht a month'. english.json holds the longer texts."""
     for th, en in (("ปีบริบูรณ์ขึ้นไป", "or older"), ("ปีขึ้นไป", "or older"), ("ไม่กำหนด", "Not set"), ("เท่า ของรายได้ต่อเดือน", "times your income"), ("สูงสุด", "Up to"), ("ไม่มีค่าธรรมเนียม", "Free"), ("บาท/เดือน", "baht a month"), ("บาท/งวด", "baht a bill"), ("บาท", "baht"), ("วัน", "days"),
                    ("ปี", "years"), ("ใบ", "cards"), ("เท่าของรายได้", "times your income"), ("ไม่เกิน", "Up to")):
         text = text.replace(th, en)

@@ -35,8 +35,8 @@ def page(shop):
     facts = sum(len(c["facts"]) for c in cards.values())
     wall = "".join('<div class="lane">' + "".join(f'<a href="cards/{c}.html" tabindex="-1">{shop.face(c, lazy=False)}</a>'
                                                   for c in lane if c in cards) + "</div>" for lane in WALL)
-    deck = "".join(f'<li data-card="{c}" data-bank="{shop.bank_of[c]}" data-find="{esc(" ".join([shop.name(c), cards[c]["network"], *shop.bank(c)]).lower())}"><button type="button" class="pick" data-open="{c}" aria-haspopup="dialog">'
-                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="gain"></span><span class="why keep" lang="th"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
+    deck = "".join(f'<li data-card="{c}" data-bank="{shop.bank_of[c]}" data-find="{esc(" ".join([shop.label(c), cards[c]["network"], *shop.bank(c)]).lower())}"><button type="button" class="pick" data-open="{c}" aria-haspopup="dialog">'
+                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="gain"></span><span class="why"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
     places = "".join(f'<label class="place"><input type="checkbox" name="place" value="{key}">'
                      f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key not in ("other", "coffee"))
     sorts = "".join(f'<label class="place firm"><input type="radio" name="sort" value="{key}"{" checked" if key == "back" else ""}><span>{icon(look)}{t(en, th)}</span></label>'

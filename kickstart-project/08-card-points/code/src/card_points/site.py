@@ -8,7 +8,7 @@ import html
 import json
 import re
 
-from . import calc, pictures, store, wiki, words
+from . import calc, english, pictures, store, wiki, words
 from .fields import GROUPS, LABELS
 from .icons import icon
 
@@ -143,8 +143,15 @@ class Shop:
 
     def title(self, card):
         """The name for a page. A Thai name needs more room between its lines."""
-        name = html.escape(self.names[card])
-        return f'<span lang="th" class="keep tall">{name}</span>' if re.search("[ก-๙]", name) else name
+        name, en = html.escape(self.names[card]), english.translate(self.names[card])
+        if not re.search("[ก-๙]", name):
+            return name
+        return f'<span lang="en">{html.escape(en)}</span><span lang="th" class="tall">{name}</span>' if en else f'<span lang="th" class="keep tall">{name}</span>'
+
+    def label(self, card):
+        """The name as plain text, for a browser tab or a screen reader. A Thai name stands behind the English one."""
+        name, en = self.names[card], english.translate(self.names[card])
+        return name if en in (None, name) else f"{en} ({name})"
 
     def bank(self, card):
         return store.BANKS[self.bank_of[card]][1:]
@@ -157,7 +164,7 @@ class Shop:
         p = self.pictures.get(card)
         size = " big" if big else ""
         if not p:
-            return (f'<span class="face none{size}" style="--tint:{self.colour(card)}"><b>{html.escape(self.name(card))}</b>'
+            return (f'<span class="face none{size}" style="--tint:{self.colour(card)}"><b>{self.title(card)}</b>'
                     f'<small>{t("The source has no picture", "แหล่งข้อมูลไม่มีรูป")}</small></span>')
         tall = " tall" if p["height"] > p["width"] else ""
         wait = ' loading="lazy"' if lazy else ""
@@ -181,9 +188,13 @@ class Shop:
 
 
 def both(text):
-    """An official amount, with English when it is short enough to translate safely."""
-    en = words.english(text)
-    return t(html.escape(en), html.escape(text)) if en else f'<span lang="th" class="keep">{esc(text)}</span>'
+    """Official text, with our English. A line that is new and not translated yet shows its Thai in both languages."""
+    en = words.english(text) or english.translate(text)
+    return t(esc(en), esc(text)) if en is not None else f'<span lang="th" class="keep">{esc(text)}</span>'
+
+
+NOTE = t("The source is in Thai only, and the English here is our own translation. The Thai text is the official one. Press ไทย at the top to read it.",
+         "ข้อความนี้คัดมาจากแหล่งข้อมูลทางการตามเดิม ฉบับภาษาอังกฤษเป็นคำแปลของเราเอง")
 
 
 def day(date):
@@ -200,7 +211,7 @@ def ticket(p, shop=None, up=""):
     seen = "" if p["confirmed"] or p["read"] else f'<p class="unread">{t(f"Seen in a web search of the page of {en_bank}. Open it to read the full conditions.", f"เห็นจากผลค้นหาหน้าของ{th_bank} เปิดอ่านเงื่อนไขเต็มก่อนใช้สิทธิ์")}</p>'
     fan = ""
     if shop and "cards" in p:
-        fan = '<div class="fan">' + "".join(f'<a href="{up}cards/{c}.html" aria-label="{html.escape(shop.name(c))}">{shop.face(c, up)}</a>' for c in p["cards"]) + "</div>"
+        fan = '<div class="fan">' + "".join(f'<a href="{up}cards/{c}.html" aria-label="{html.escape(shop.label(c))}">{shop.face(c, up)}</a>' for c in p["cards"]) + "</div>"
     later = f'<p class="later" data-start="{p["start"]}">{t(f"Starts {en_from}", f"เริ่ม {th_from}")}</p>'
     return f"""<li class="ticket {p['kind']}" data-until="{p['until']}" data-bank="{p['bank']}">
   <p class="when"><b>{t(html.escape(en_bank), th_bank)}<small>{t(*who)}</small></b><span>{icon("clock")}<span class="left">{t(f"until {en_to}", f"ถึง {th_to}")}</span></span></p>
@@ -214,7 +225,7 @@ def official(last, kind, text):
     en, th = day(last)
     return f"""<li class="ticket official" data-until="{last}">
   <p class="when"><b>{t(*words.KINDS[kind][:2])}</b><span>{icon("clock")}<span class="left">{t(f"until {en}", f"ถึง {th}")}</span></span></p>
-  <p class="said"><span lang="th" class="keep">{esc(text)}</span></p></li>"""
+  <p class="said">{both(text)}</p></li>"""
 
 
 def star(card):
@@ -229,7 +240,8 @@ def gives(shop, card):
     for r in shop.by_card.get(card, []):
         en, th = in_words(r)
         if "quote" in r:
-            proof = f'<q lang="th" class="keep">{esc(r["quote"])}</q>'
+            en_quote = english.around(words.fact(shop.cards[card], "productBenefitMain"), r["quote"])
+            proof = f'<q>{t(esc(en_quote), esc(r["quote"])) if en_quote else both(r["quote"])}</q>'
             if r.get("star"):
                 proof += f'<small>{t("The * points to a condition that the source does not print.", "เครื่องหมาย * หมายถึงเงื่อนไขที่แหล่งข้อมูลไม่ได้พิมพ์ไว้")}</small>'
         elif re.search(r"25\s*บาท\s*(=|รับ( K Point)?)\s*1\s*(คะแนน|Point)", words.fact(shop.cards[card], "productBenefitMain")):
@@ -254,9 +266,9 @@ def perks(info, today):
     out = []
     for head, items in words.benefits(words.fact(info, "productBenefitMain")):
         if head:
-            out.append(f'<h3 class="period"><span lang="th" class="keep">{esc(head)}</span></h3>')
+            out.append(f'<h3 class="period">{both(head)}</h3>')
         out.append('<ul class="perks">' + "".join(
-            f'<li>{icon(kind)}<div><h3>{t(*words.KINDS[kind][:2])}</h3><p lang="th" class="keep">{esc(text)}</p>{past(text, today)}</div></li>' for kind, text in items) + "</ul>")
+            f'<li>{icon(kind)}<div><h3>{t(*words.KINDS[kind][:2])}</h3><p>{both(text)}</p>{past(text, today)}</div></li>' for kind, text in items) + "</ul>")
     return "".join(out)
 
 
@@ -273,11 +285,16 @@ def full_table(info):
             if key in ("url", "feeurl"):
                 shown = "<br>".join(f'<a href="{html.escape(a)}">{html.escape(a)}</a>' for a in text.split("\n") if a)
             else:
-                shown = f'<span lang="th" class="keep">{esc(text)}</span>' if text else ""
+                shown = both(text) if text else ""
             if key in info["facts"]:
                 lines.append(f"<tr><th>{t(label, label_th)}</th><td>{shown or '–'}</td></tr>")
         out.append(f'<h3>{t(en, th)}</h3><div class="scroll"><table class="facts"><tbody>{"".join(lines)}</tbody></table></div>')
     return "".join(out)
+
+
+def together(lines):
+    """A few official lines as one sentence after the other."""
+    return " ".join(both(line) for line in lines)
 
 
 def fx(text):
@@ -289,18 +306,20 @@ def card_page(shop, card):
     info, name, (bank, bank_th) = shop.cards[card], shop.title(card), shop.bank(card)
     key = shop.bank_of[card]
     first, later, free = words.yearly(info)
+    rules_free = words.split_rules(words.fact(info, "primaryHolderAnnualFee"))[1]
     income, who = words.split_rules(words.fact(info, "minIncomePerMonthDisplay"))
     interest = words.split_rules(words.fact(info, "interestPenaltiyServiceFeeAndOtherChargeDisplay"))[0]
     special, general = shop.offers(card)
     dated = shop.dated(card)
     whole = info["name"].replace("\n", " ")
-    official_name = f'<p class="lede"><span lang="th" class="keep">{esc(whole)}</span></p>' if whole != shop.name(card) else ""
+    in_english = english.translate(info["name"])  # only a few longer names have one, such as a card with a new name
+    official_name = "" if whole == shop.name(card) else f'<p class="lede">{t(esc(in_english.replace(chr(10), " ")), esc(whole))}</p>' if in_english else f'<p class="lede" lang="th">{esc(whole)}</p>'
     bank_page = words.fact(info, "url").split("\n")[-1]
     link = f'<a class="btn" href="{html.escape(bank_page)}">{t("Card page at " + bank, "หน้าบัตรที่ " + bank)}</a>' if re.match(r"https?://[\w.-]+\.[a-z]{2,}(?:[/:?#]|$)", bank_page) else ""  # one bank typed "uob.co,th"
     gone = f'<p class="gone">{t("No longer listed since " + info["gone"], "ไม่มีในรายการแล้วตั้งแต่ " + info["gone"])}</p>' if info.get("gone") else ""
     changed = [c for c in shop.history if c["card"] == card]
     log = "".join(f"<li><b>{c['date']}</b> {t(*LABELS.get(c['field'], (c['field'], c['field'])))}"
-                  f"<del>{esc(c['old'])}</del><ins>{esc(c['new'])}</ins></li>" for c in reversed(changed))
+                  f"<del>{both(c['old'])}</del><ins>{both(c['new'])}</ins></li>" for c in reversed(changed))
     log = f'<ol class="log">{log}</ol>' if log else f"<p>{t('None since the first pull on ' + info['first_seen'] + '.', 'ยังไม่มี ตั้งแต่ดึงครั้งแรกเมื่อ ' + info['first_seen'])}</p>"
     own = wiki.own_words(store.ROOT / "wiki" / key / f"{card}.md")
     note = f'<h3>{t("Notes", "บันทึก")}</h3><p>{esc(own)}</p>' if own else ""
@@ -313,12 +332,12 @@ def card_page(shop, card):
                   (("Fee for another currency", "ค่าความเสี่ยงแปลงสกุลเงิน"), fx(words.fact(info, "CostFXRisk")))])
     people = tiles([(("Age", "อายุ"), both(words.fact(info, "primaryAgeOfHolder"))), (("Lowest income", "รายได้ขั้นต่ำ"), both(income)),
                     (("Highest credit line", "วงเงินสูงสุด"), both(words.fact(info, "crditLineMax")))])
-    waive = f'<p class="waive">{icon("check")}<span lang="th" class="keep">{esc(free)}</span></p>' if free else ""
-    rules = "".join(f'<li>{icon("check")}<span lang="th" class="keep">{esc(w)}</span></li>' for w in who)
-    extra = " ".join(w for w in who if not w.startswith("กรณี"))  # for example: only for people with 50 million baht in the bank
-    extra = extra if len(extra) < 240 else ""
-    extra = f'<p class="extra"><b>{t("Also needed", "ต้องมีเพิ่ม")}</b> <span lang="th" class="keep">{esc(extra)}</span></p>' if extra else ""
-    limited = "" if info["audience"] == "ไม่มีเงื่อนไขพิเศษ" else f'<p class="limited"><span lang="th" class="keep">{esc(info["audience"])}</span></p>'
+    waive = f'<p class="waive">{icon("check")}<span>{together(rules_free)}</span></p>' if free else ""
+    rules = "".join(f'<li>{icon("check")}<span>{both(w)}</span></li>' for w in who)
+    extra = [w for w in who if not w.startswith("กรณี")]  # for example: only for people with 50 million baht in the bank
+    extra = extra if len(" ".join(extra)) < 240 else []
+    extra = f'<p class="extra"><b>{t("Also needed", "ต้องมีเพิ่ม")}</b> {together(extra)}</p>' if extra else ""
+    limited = "" if info["audience"] == "ไม่มีเงื่อนไขพิเศษ" else f'<p class="limited">{both(info["audience"])}</p>'
     looked = bool(calc.load_promos(key))
     none = f'<p class="nothing">{t("None with a last day in the official data.", "ไม่มีข้อเสนอที่ระบุวันหมดเขตในข้อมูลทางการ")}</p>'
     join = f'<p class="soft">{t("Not every card joins every offer. The bank&#39;s page has the list.", "ไม่ใช่ทุกบัตรที่ร่วมทุกโปร ดูรายชื่อบัตรที่หน้าของธนาคาร")}</p>'
@@ -337,24 +356,24 @@ def card_page(shop, card):
   <div class="hold" data-tilt style="view-transition-name:c-{card}">{shop.face(card, "../", False, True)}</div>
   {quick}{extra}
 </div></section>
-<nav class="tabs" aria-label="{html.escape(shop.name(card))}"><div class="in">
+<nav class="tabs" aria-label="{html.escape(shop.label(card))}"><div class="in">
   <a href="#offer">{t("Special offers", "ข้อเสนอพิเศษ")}</a><a href="#benefit">{t("Benefits", "สิทธิประโยชน์")}</a><a href="#promo">{t("Promotions", "โปรโมชัน")}</a><a href="#fee">{t("Fees and who can apply", "ค่าธรรมเนียมและคุณสมบัติผู้สมัคร")}</a><a href="#change">{t("Changes", "การเปลี่ยนแปลง")}</a>
 </div></nav>
 <section class="part" id="offer"><div class="in"><h2>{t("Special offers", "ข้อเสนอพิเศษ")}</h2>
   {'<ul class="tickets">' + "".join(ticket(p) for p in special) + "".join(official(*d) for d in dated) + "</ul>" if special or dated else ""}{none.replace('class="nothing"', 'class="nothing"' + (" hidden" if special or dated else ""))}</div></section>
 <section class="part" id="benefit"><div class="in"><h2>{t("Benefits", "สิทธิประโยชน์")}</h2>
   <h3 class="period">{t("What you get back when you pay", "ได้อะไรคืนเมื่อใช้จ่าย")}</h3>{gives(shop, card)}
-  <h3 class="period">{t("Everything the bank lists, in its own words", "ทั้งหมดที่ธนาคารระบุ ตามข้อความเดิม")}</h3>{perks(info, shop.today)}</div></section>
+  <h3 class="period">{t("Everything the bank lists", "ทั้งหมดที่ธนาคารระบุ ตามข้อความเดิม")}</h3><p class="soft">{NOTE}</p>{perks(info, shop.today)}</div></section>
 <section class="part" id="promo"><div class="in"><h2>{t("Promotions", "โปรโมชัน")}</h2>{join}
   {'<ul class="tickets">' + "".join(ticket(p) for p in general) + "</ul>" if looked else ""}{none.replace('class="nothing"', 'class="nothing"' + (" hidden" if general else "")) if looked else ""}</div></section>
 <section class="part" id="fee"><div class="in"><h2>{t("Fees", "อัตราค่าธรรมเนียม")}</h2>{fees}{waive}
   <h2 class="second">{t("Who can apply", "คุณสมบัติผู้สมัคร")}</h2>{limited}{people}<ul class="who">{rules}</ul>
-  <details><summary>{t("All 41 official facts", "ข้อมูลทางการทั้ง 41 ข้อ")}</summary>{full_table(info)}</details></div></section>
+  <details><summary>{t("All 41 official facts", "ข้อมูลทางการทั้ง 41 ข้อ")}</summary><p class="soft">{NOTE}</p>{full_table(info)}</details></div></section>
 <section class="part" id="change"><div class="in"><h2>{t("Changes", "การเปลี่ยนแปลง")}</h2>{log}{note}
   <p class="soft">{t(f"Facts and picture: Bank of Thailand, reported by {bank}, data of", f"ข้อมูลและรูป: ธนาคารแห่งประเทศไทย รายงานโดย{bank_th} ข้อมูลวันที่")} {shop.dates[key]}</p></div></section>
 </div>
 <script src="../page.js"></script>"""
-    return frame(f"{shop.name(card)}, {bank}", f"Offers, points, fees and who can apply for {shop.name(card)}, from official data of {shop.dates[key]}.", body, 1)
+    return frame(f"{shop.label(card)}, {bank}", f"Offers, points, fees and who can apply for {shop.label(card)}, from official data of {shop.dates[key]}.", body, 1)
 
 
 def tile(shop, card):
@@ -363,7 +382,7 @@ def tile(shop, card):
     if not said:
         kind = words.fact(info, "productBenefitType")
         said = [(TYPES.get(kind, "Benefits"), kind)]
-    find = html.escape(f"{shop.name(card)} {info['code']} {info['name']} {info['network']} {bank[0]} {bank[1]}".lower().replace("\n", " "))
+    find = html.escape(f"{shop.label(card)} {info['code']} {info['name']} {info['network']} {bank[0]} {bank[1]}".lower().replace("\n", " "))
     special = [p for p in shop.offers(card)[0] if p["kind"] == "card"]
     flag = f'<b class="flag" data-until="{max(p["until"] for p in special)}">{t("Special offer", "มีข้อเสนอพิเศษ")}</b>' if special else ""
     return f"""<li data-card="{card}" data-find="{find}" data-net="{html.escape(info['network'])}" style="--tint:{shop.colour(card)}">
@@ -401,18 +420,21 @@ def gallery(shop):
 def build(today, docs=DOCS, root=store.ROOT):
     from . import home  # home.py uses the parts above
     shop = Shop(today, docs, root)
-    quotes = list(dict.fromkeys(r["quote"].strip() for mine in shop.by_card.values() for r in mine if "quote" in r))
-    plain = {card: [{k: (v.isoformat() if k == "until" else quotes.index(v.strip()) if k == "quote" else v) for k, v in r.items() if k != "cards"} for r in mine]
+
+    def quote(card, text):  # the same words can stand in two different sentences, so the English belongs to the pair
+        return text.strip(), english.around(words.fact(shop.cards[card], "productBenefitMain"), text) or text.strip()
+    quotes = list(dict.fromkeys(quote(card, r["quote"]) for card, mine in shop.by_card.items() for r in mine if "quote" in r))
+    plain = {card: [{k: (v.isoformat() if k == "until" else quotes.index(quote(card, v)) if k == "quote" else v) for k, v in r.items() if k != "cards"} for r in mine]
              for card, mine in shop.by_card.items()}
     shared = {
-        "cards": [{"slug": c, "name": shop.name(c), "face": shop.face(c), "rules": plain[c]} for c in shop.order if c in plain],
+        "cards": [{"slug": c, "name": shop.title(c), "face": shop.face(c), "rules": plain[c]} for c in shop.order if c in plain],
         "quotes": quotes,
         "perks": [{"key": k, "en": en, "th": th} for k, (en, th, _, _) in words.PERKS.items()],
         "lounge": {c: v for c in shop.order if (v := words.visits(shop.cards[c], today))},
         "salary": {c: words.salary(shop.cards[c]) for c in shop.order},
         "fee": {c: words.fee(shop.cards[c]) for c in shop.order},
         "waiver": {c: words.waiver(shop.cards[c]) for c in shop.order if words.fee(shop.cards[c])},
-        "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in
+        "spots": {c: {place: [last.isoformat() if last else "", text, en or text] for place, (last, text, en) in
                       (words.spots(shop.cards[c], today) | words.treats(shop.cards[c], today)).items()}
                   for c in shop.order},
         "places": [{"key": k, "en": en, "th": th, "kinds": kinds} for k, (kinds, en, th) in calc.PLACES.items()],

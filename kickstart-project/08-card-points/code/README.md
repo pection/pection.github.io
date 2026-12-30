@@ -65,6 +65,12 @@ Type a salary, what you spend in a normal month at seven kinds of places, and wh
 
 ใส่เงินเดือน ยอดใช้จ่ายต่อเดือนในร้านเจ็ดแบบ และสิทธิ์ที่ต้องมี หน้าเว็บจะคิดเงินที่ได้คืนทั้งปี หักค่ารายปีถ้ายอดใช้จ่ายไม่ถึงเกณฑ์ยกเว้น แล้วแสดงใบที่ดีที่สุดพร้อมเหตุผล ไม่นับอัตราที่มีวันหมดเขต และนับยอดทั้งเดือนของร้านแต่ละแบบเป็นการจ่ายครั้งเดียว ถ้าจ่ายเป็นบิลเล็ก ๆ หลายใบอาจได้น้อยกว่านี้เล็กน้อย บัตรที่ไม่ได้บอกอัตราจะถูกนับแต่ไม่อยู่ในลำดับ
 
+## English and Thai / ภาษาอังกฤษและไทย
+
+The source gives the 41 facts in Thai only. `src/card_points/english.json` holds our English for each different line of that text, 1,552 of them, and for the Thai names of cards. The numbers are not in that file: they are taken from the official line each time, and a Thai year becomes 543 less. The Thai text is the official one. When a pull brings a new line, the page shows it in Thai until `card-points check` has named it and somebody has added its English.
+
+แหล่งข้อมูลมีข้อมูล 41 ข้อเป็นภาษาไทยเท่านั้น ไฟล์ `src/card_points/english.json` เก็บคำแปลอังกฤษของเราสำหรับข้อความที่ไม่ซ้ำกัน 1,552 บรรทัด และชื่อบัตรที่เป็นภาษาไทย ตัวเลขไม่ได้อยู่ในไฟล์นี้ แต่ดึงจากข้อความทางการทุกครั้ง และแปลง พ.ศ. เป็น ค.ศ. ข้อความภาษาไทยคือฉบับทางการ ถ้าดึงข้อมูลแล้วมีบรรทัดใหม่ หน้าเว็บจะแสดงเป็นภาษาไทยไปก่อน จนกว่า `card-points check` จะแจ้งและมีคนเพิ่มคำแปล
+
 ## Filter by salary / กรองตามเงินเดือน
 
 Type a monthly salary, and only the cards whose lowest income is not above it stay. 48 cards are left out as soon as a salary is typed, because they also need an invitation, a deposit or a certain customer group. Both come from the official data. The company still decides on each application. From a salary of 50,000 baht, the 171 cards that ask for less than 30,000 are hidden, and one click brings them back.

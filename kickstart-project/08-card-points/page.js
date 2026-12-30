@@ -3,6 +3,8 @@
   const read = () => { try { return new Set(JSON.parse(localStorage.getItem("my-cards") || "[]")); } catch { return new Set(); } };
   const all = (query, from = document) => [...from.querySelectorAll(query)], one = (id) => document.getElementById(id);
   const both = (en, th) => `<span lang="en">${en}</span><span lang="th">${th}</span>`;
+  // Official words, [Thai, our English], put in as plain text
+  const words = (box, [th, en]) => box.replaceChildren(...[["en", en], ["th", th]].map(([lang, text]) => { const s = document.createElement("span"); s.lang = lang; s.textContent = text; return s; }));
   const calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
   const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10); // the date in Thailand
   let mine = read(), after = [];
@@ -161,8 +163,8 @@
 
     let last = "", left = deck, manual = false;
     const filter = () => {
-      const places = [...picked("place"), ...picked("perk")], banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean), sort = picked("sort")[0];
-      const named = deck.filter((li) => words.every((w) => li.dataset.find.includes(w)) && (!earns() || opens(li.dataset.card)));
+      const places = [...picked("place"), ...picked("perk")], banks = picked("bank"), typed = seek.value.toLowerCase().split(/\s+/).filter(Boolean), sort = picked("sort")[0];
+      const named = deck.filter((li) => typed.every((w) => li.dataset.find.includes(w)) && (!earns() || opens(li.dataset.card)));
       const inBank = (li) => !banks.length || banks.includes(li.dataset.bank), at = (li, where) => suits(WIKI.spots[li.dataset.card], where, today);
       const values = new Map(deck.map((li) => [li, value(li.dataset.card)])), fits = new Set(named.filter((li) => inBank(li) && at(li, places)));
       const keys = (li) => {
@@ -178,8 +180,8 @@
         const slug = li.dataset.card, v = values.get(li);
         li.querySelector(".gain").innerHTML = gain(slug, v, sort, true) + (earns() ? `<small>${income(slug)}</small>` : "");
         // The sentence behind the number, or the bank's words about the wish
-        const quotes = fits.has(li) ? [...new Set(places.map((p) => (p !== "coffee" && v.quotes.get(p)) || WIKI.spots[slug][p][1]))] : [];
-        li.querySelector(".why").replaceChildren(...quotes.map((q) => { const line = document.createElement("span"); line.textContent = q; return line; }));
+        const quotes = fits.has(li) ? [...new Map(places.map((p) => (p !== "coffee" && v.quotes.get(p)) || WIKI.spots[slug][p].slice(1)).map((q) => [q[0], q])).values()] : [];
+        li.querySelector(".why").replaceChildren(...quotes.map((q) => { const line = document.createElement("span"); words(line, q); return line; }));
       }
       // The best result for the amount, right below it
       const top = left.filter((li) => !li.dataset.card.startsWith("citi-") && values.get(li).most > 0)
@@ -202,7 +204,7 @@
       one("fits").innerHTML = left.length === deck.length ? both(`All ${deck.length} cards`, `บัตรทั้งหมด ${deck.length} ใบ`) : both(`${left.length} of ${deck.length} cards`, `${left.length} จาก ${deck.length} ใบ`);
       one("jump").innerHTML = both(`Show ${left.length} cards`, `ดูบัตร ${left.length} ใบ`);
       one("nofit").hidden = left.length > 0;
-      one("reset").hidden = !(places.length || banks.length || words.length || earns());
+      one("reset").hidden = !(places.length || banks.length || typed.length || earns());
       list.scrollTop = 0;
     };
 
@@ -242,15 +244,15 @@
     const detail = one("detail");
     const open = (li) => {
       const slug = li.dataset.card, v = value(slug), label = new Map([...WIKI.places, ...WIKI.perks].map((p) => [p.key, p])), said = new Map();
-      for (const [key, [until, text]] of Object.entries(WIKI.spots[slug])) if (!until || until >= today) said.set(text, [...(said.get(text) ?? []), label.get(key)]);
+      for (const [key, [until, text, en]] of Object.entries(WIKI.spots[slug])) if (!until || until >= today) said.set(text, { en, at: [...(said.get(text)?.at ?? []), label.get(key)] });
       const where = spots(), row = (en, th, what) => `<div><dt>${both(en, th)}</dt><dd>${what}</dd></div>`;
       const at = both(where.map((p) => p.en).join(", "), where.map((p) => p.th).join(", "));
       detail.innerHTML = `<button type="button" class="btn shut" data-shut>${both("Close", "ปิด")}</button>
         <div class="head">${li.querySelector(".face").outerHTML}<div><h3 id="detailname">${li.querySelector("b").innerHTML}</h3><p>${li.querySelector(".firmname").innerHTML}</p></div></div>
         <dl>${row(`${baht(size())} baht spent`, `ใช้จ่าย ${baht(size())} บาท`, `${gain(slug, v, "back")}<small>${at}</small>`)}${row("Airport lounge", "เลานจ์สนามบิน", gain(slug, v, "lounge"))}${row("Yearly fee from year 2", "ค่ารายปี ปีถัดไป", gain(slug, v, "fee"))}${row("Lowest salary", "เงินเดือนขั้นต่ำ", income(slug))}</dl>
-        ${said.size ? `<ul>${[...said].map(([text, at_]) => `<li><strong>${both(at_.map((p) => p.en).join(", "), at_.map((p) => p.th).join(", "))}</strong><q lang="th" class="keep"></q></li>`).join("")}</ul>` : `<p>${both("Its text names none of the places and benefits on this page.", "ข้อความของบัตรไม่ได้ระบุร้านหรือสิทธิ์ที่อยู่ในหน้านี้")}</p>`}
+        ${said.size ? `<ul>${[...said.values()].map((s) => `<li><strong>${both(s.at.map((p) => p.en).join(", "), s.at.map((p) => p.th).join(", "))}</strong><q></q></li>`).join("")}</ul>` : `<p>${both("Its text names none of the places and benefits on this page.", "ข้อความของบัตรไม่ได้ระบุร้านหรือสิทธิ์ที่อยู่ในหน้านี้")}</p>`}
         <p class="acts"><button type="button" class="btn go" data-own></button><a class="btn" href="cards/${slug}.html">${both("Everything about this card", "ดูข้อมูลทั้งหมดของบัตร")}</a></p>`;
-      detail.querySelectorAll("q").forEach((q, i) => { q.textContent = [...said.keys()][i]; });
+      detail.querySelectorAll("q").forEach((q, i) => { const [text, s] = [...said][i]; words(q, [text, s.en]); });
       const own = detail.querySelector("[data-own]"), say = () => { own.innerHTML = mine.has(slug) ? both("I do not have this card", "ฉันไม่มีบัตรนี้แล้ว") : both("I have this card", "ฉันมีบัตรนี้"); };
       own.addEventListener("click", () => { mine.has(slug) ? mine.delete(slug) : mine.add(slug); keep(); say(); });
       say();

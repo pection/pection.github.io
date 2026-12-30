@@ -10,7 +10,8 @@ Card benefits change often and are written in long sentences. How can one person
 |---|---|---|
 | Facts from the Bank of Thailand | Each company reports them itself, all cards share 41 fields, and the terms allow copying. KBank's own site refuses programs. | No monthly offers, and no list of payments that earn nothing. |
 | Offers in their own file, with a last day and a link | They come from a weaker source, so they must not mix with the official facts. | Someone has to look for new ones. |
-| Benefits are sorted by kind, never rewritten | Long official text becomes easy to scan. A test checks that no word gets lost. | The text stays in Thai on the English page. |
+| Benefits are sorted by kind, never rewritten | Long official text becomes easy to scan. A test checks that no word gets lost. | The kinds come from Thai words, so a new way of writing may land under "More privileges". |
+| Our English for every official line, with the numbers left out of the file | One translation serves many cards, and a number can never be typed wrong in it. A test compares the numbers of all lines. | 1,552 lines of our own wording that nobody else has checked. A new line stays in Thai until somebody adds it. |
 | The page takes its colour from the picture of the card | Each card feels like itself, with one style sheet. | A grey card gives a grey page. |
 | The product code is the key of a card | The number that the source gives a card may change. Nothing promises that it stays. | If a bank renames a code, it looks like one card gone and one new. |
 | Every key starts with the bank, except for KBank | Four product codes of other banks are the same as codes of KBank. KBank came first, and its old links must keep working. | One exception to remember. |
@@ -50,6 +51,10 @@ Measured on 30 December 2026.
 - The site first said that the source had no picture of six cards. That was our mistake: the program wrote the brackets in those addresses as codes, and the source then sent a web page.
 - The first way to cut white borders off the pictures stopped at a few grey dots and left the border there. Now a line goes when most of it is empty.
 - After an update a browser could run the old script on the new page, and the new filter did nothing. The address of a script now changes with its content.
+- The first version left the conditions in Thai on the English page, because a wrong translation of a condition is worse than none. That made the English page useless for somebody who cannot read Thai. Now every line has English, and the page says that the Thai text is the official one.
+- KTC typed "1 ม.ค. 6" as a date, and our first program turned the year into -537. A year that has not two or four digits now stays as it is.
+- The first check of the English only counted the numbers of each line. Two lines had all of them in the wrong places, such as "501 more points from time number 5,000". The test now also compares the unit behind each number.
+- The moving wall of cards stopped whenever the mouse lay over it, and looked broken. It now stops only with its Pause button.
 - A click on a card put it in a "wallet", and Mike expected its details. A click now opens the details, and "I have this card" is a button there.
 - While the cards were sorted by yearly fee or lounge visits, a new amount changed nothing on them. The best card for the amount now stands right below it, and every card shows its baht in every order.
 - The first update of all companies took 73 seconds. Some pictures are very large, and the program looked at every pixel. It now makes them small first.
@@ -62,6 +67,7 @@ Measured on 30 December 2026.
 - The source still lists 21 cards of Citi, whose Thai customers moved to UOB in April 2024 ([Brand Inside](https://brandinside.asia/uob-2-months-after-transfer-citi/)).
 - The rates of the 12 other companies with a rules file were read by us from the official text on 30 December 2026. Nobody else has checked them.
 - The 13 offers of KBank, Bangkok Bank and ttb were not read on their own pages. They were seen in web searches on 30 December 2026. The other 32 were read by us on the pages of the companies, and nobody else has checked them.
+- The English of the official text is our own. The numbers are compared by a test, the wording is not.
 - Mike has not read the rules in `rules/kbank.toml` against the bank's text yet.
 - "25 baht = 1 point" is printed for a few cards only. For the others, and for the cards that collect no points, the source is KBank's K Point page as shown in a search result. Open the page, then set `confirmed = true`.
 - The official text says that Mastercard Titanium joins K Point. The search result says that it does not. We count only its cashback.

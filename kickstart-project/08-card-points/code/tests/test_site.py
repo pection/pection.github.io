@@ -19,7 +19,7 @@ def test_every_page_has_both_languages(tmp_path):
     site.build(DAY, tmp_path)
     for file in tmp_path.rglob("*.html"):
         text = re.sub(r'<(\w+)[^>]*class="keep"[^>]*>', "", file.read_text("utf-8"))
-        assert text.count('<span lang="en">') == text.count('<span lang="th">') > 20
+        assert text.count('<span lang="en">') == text.count('<span lang="th">') + text.count('<span lang="th" class="tall">') > 20
 
 
 def test_text_from_the_source_cannot_become_html():

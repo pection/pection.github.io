@@ -829,7 +829,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 19
+     "quote": 25
     }
    ]
   },
@@ -1039,7 +1039,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 19
+     "quote": 25
     }
    ]
   },
@@ -1095,7 +1095,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 28
+     "quote": 29
     }
    ]
   },
@@ -1246,7 +1246,7 @@ const WIKI = {
      "percent": 1,
      "cap": 1000,
      "up_to": true,
-     "quote": 27
+     "quote": 28
     }
    ]
   },
@@ -1262,7 +1262,7 @@ const WIKI = {
      "percent": 1,
      "cap": 1000,
      "up_to": true,
-     "quote": 27
+     "quote": 28
     }
    ]
   },
@@ -1312,7 +1312,7 @@ const WIKI = {
      ],
      "percent": 1,
      "below": 3000,
-     "quote": 23
+     "quote": 30
     }
    ]
   },
@@ -1370,7 +1370,7 @@ const WIKI = {
      "points": 1,
      "per": 50,
      "unit": "mile",
-     "quote": 25
+     "quote": 26
     }
    ]
   },
@@ -1386,7 +1386,7 @@ const WIKI = {
      "points": 1,
      "per": 50,
      "unit": "mile",
-     "quote": 25
+     "quote": 26
     }
    ]
   },
@@ -1400,7 +1400,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 26
+     "quote": 27
     }
    ]
   },
@@ -1428,13 +1428,13 @@ const WIKI = {
       "any"
      ],
      "percent": 1,
-     "quote": 29
+     "quote": 31
     }
    ]
   },
   {
    "slug": "uob-ladys-solitaire",
-   "name": "UOB Lady's Solitaire",
+   "name": "UOB Lady&#x27;s Solitaire",
    "face": "<span class=\"face\" style=\"--tint:#2a2a6a\"><img src=\"img/uob-ladys-solitaire.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1443,7 +1443,7 @@ const WIKI = {
      ],
      "percent": 5,
      "up_to": true,
-     "quote": 38
+     "quote": 40
     }
    ]
   },
@@ -1458,7 +1458,7 @@ const WIKI = {
      ],
      "percent": 10,
      "cap": 500,
-     "quote": 45
+     "quote": 47
     },
     {
      "where": [
@@ -1466,7 +1466,7 @@ const WIKI = {
      ],
      "percent": 1,
      "cap": 2000,
-     "quote": 46
+     "quote": 48
     }
    ]
   },
@@ -1481,7 +1481,7 @@ const WIKI = {
      ],
      "percent": 10,
      "cap": 500,
-     "quote": 45
+     "quote": 47
     },
     {
      "where": [
@@ -1489,7 +1489,7 @@ const WIKI = {
      ],
      "percent": 1,
      "cap": 2000,
-     "quote": 46
+     "quote": 48
     }
    ]
   },
@@ -1504,7 +1504,7 @@ const WIKI = {
      ],
      "percent": 5,
      "up_to": true,
-     "quote": 47
+     "quote": 49
     }
    ]
   },
@@ -1519,7 +1519,7 @@ const WIKI = {
      ],
      "percent": 5,
      "up_to": true,
-     "quote": 47
+     "quote": 49
     }
    ]
   },
@@ -1534,7 +1534,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 15,
-     "quote": 48
+     "quote": 50
     }
    ]
   },
@@ -1549,7 +1549,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 15,
-     "quote": 48
+     "quote": 50
     }
    ]
   },
@@ -1564,7 +1564,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 15,
-     "quote": 48
+     "quote": 50
     }
    ]
   },
@@ -1582,14 +1582,14 @@ const WIKI = {
      ],
      "points": 5,
      "below": 20000,
-     "quote": 53
+     "quote": 55
     },
     {
      "where": [
       "any"
      ],
      "points": 2,
-     "quote": 54
+     "quote": 56
     }
    ]
   },
@@ -1607,14 +1607,14 @@ const WIKI = {
      ],
      "points": 5,
      "below": 20000,
-     "quote": 53
+     "quote": 55
     },
     {
      "where": [
       "any"
      ],
      "points": 2,
-     "quote": 54
+     "quote": 56
     }
    ]
   },
@@ -1629,7 +1629,7 @@ const WIKI = {
      ],
      "percent": 10,
      "cap": 500,
-     "quote": 45
+     "quote": 47
     },
     {
      "where": [
@@ -1637,7 +1637,7 @@ const WIKI = {
      ],
      "percent": 1,
      "cap": 2000,
-     "quote": 46
+     "quote": 48
     }
    ]
   },
@@ -1651,14 +1651,14 @@ const WIKI = {
       "abroad"
      ],
      "points": 3,
-     "quote": 55
+     "quote": 57
     },
     {
      "where": [
       "thailand"
      ],
      "points": 2,
-     "quote": 56
+     "quote": 58
     }
    ]
   },
@@ -1672,20 +1672,20 @@ const WIKI = {
       "abroad"
      ],
      "points": 3,
-     "quote": 55
+     "quote": 57
     },
     {
      "where": [
       "thailand"
      ],
      "points": 2,
-     "quote": 56
+     "quote": 58
     }
    ]
   },
   {
    "slug": "uob-krisflyer-world",
-   "name": "ยูโอบี คริสฟลายเออร์ เวิลด์",
+   "name": "<span lang=\"en\">UOB KrisFlyer World</span><span lang=\"th\" class=\"tall\">ยูโอบี คริสฟลายเออร์ เวิลด์</span>",
    "face": "<span class=\"face\" style=\"--tint:#533a35\"><img src=\"img/uob-krisflyer-world.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1695,7 +1695,7 @@ const WIKI = {
      "points": 1,
      "per": 40,
      "unit": "mile",
-     "quote": 32
+     "quote": 34
     },
     {
      "where": [
@@ -1703,7 +1703,7 @@ const WIKI = {
      ],
      "points": 1,
      "unit": "mile",
-     "quote": 33
+     "quote": 35
     },
     {
      "where": [
@@ -1711,13 +1711,13 @@ const WIKI = {
      ],
      "percent": 2,
      "each": 800,
-     "quote": 34
+     "quote": 36
     }
    ]
   },
   {
    "slug": "uob-krisflyer-world-elite",
-   "name": "ยูโอบี คริสฟลายเออร์ เวิลด์ อีลีท",
+   "name": "<span lang=\"en\">UOB KrisFlyer World Elite</span><span lang=\"th\" class=\"tall\">ยูโอบี คริสฟลายเออร์ เวิลด์ อีลีท</span>",
    "face": "<span class=\"face\" style=\"--tint:#534b49\"><img src=\"img/uob-krisflyer-world-elite.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1727,7 +1727,7 @@ const WIKI = {
      "points": 1,
      "per": 35,
      "unit": "mile",
-     "quote": 35
+     "quote": 37
     },
     {
      "where": [
@@ -1736,7 +1736,7 @@ const WIKI = {
      "points": 1,
      "per": 20,
      "unit": "mile",
-     "quote": 36
+     "quote": 38
     },
     {
      "where": [
@@ -1744,13 +1744,13 @@ const WIKI = {
      ],
      "percent": 3,
      "each": 800,
-     "quote": 37
+     "quote": 39
     }
    ]
   },
   {
    "slug": "uob-rop",
-   "name": "ยูโอบี รอยัล ออร์คิด พลัส (Mastercard)",
+   "name": "<span lang=\"en\">UOB Royal Orchid Plus (Mastercard)</span><span lang=\"th\" class=\"tall\">ยูโอบี รอยัล ออร์คิด พลัส (Mastercard)</span>",
    "face": "<span class=\"face\" style=\"--tint:#989fa6\"><img src=\"img/uob-rop.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1759,13 +1759,13 @@ const WIKI = {
      ],
      "points": 1,
      "per": 20,
-     "quote": 50
+     "quote": 52
     }
    ]
   },
   {
    "slug": "uob-rop-vs",
-   "name": "ยูโอบี รอยัล ออร์คิด พลัส (VISA)",
+   "name": "<span lang=\"en\">UOB Royal Orchid Plus (VISA)</span><span lang=\"th\" class=\"tall\">ยูโอบี รอยัล ออร์คิด พลัส (VISA)</span>",
    "face": "<span class=\"face\" style=\"--tint:#989fa6\"><img src=\"img/uob-rop-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1774,13 +1774,13 @@ const WIKI = {
      ],
      "points": 1,
      "per": 20,
-     "quote": 50
+     "quote": 52
     }
    ]
   },
   {
    "slug": "uob-rop-preferred",
-   "name": "ยูโอบี รอยัล ออร์คิด พลัส พรีเฟอร์ (Mastercard)",
+   "name": "<span lang=\"en\">UOB Royal Orchid Plus Preferred (Mastercard)</span><span lang=\"th\" class=\"tall\">ยูโอบี รอยัล ออร์คิด พลัส พรีเฟอร์ (Mastercard)</span>",
    "face": "<span class=\"face\" style=\"--tint:#57585e\"><img src=\"img/uob-rop-preferred.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1790,7 +1790,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 15,
-     "quote": 51
+     "quote": 53
     },
     {
      "where": [
@@ -1798,13 +1798,13 @@ const WIKI = {
      ],
      "points": 1,
      "per": 20,
-     "quote": 52
+     "quote": 54
     }
    ]
   },
   {
    "slug": "uob-rop-preferred-vs",
-   "name": "ยูโอบี รอยัล ออร์คิด พลัส พรีเฟอร์ (VISA)",
+   "name": "<span lang=\"en\">UOB Royal Orchid Plus Preferred (VISA)</span><span lang=\"th\" class=\"tall\">ยูโอบี รอยัล ออร์คิด พลัส พรีเฟอร์ (VISA)</span>",
    "face": "<span class=\"face\" style=\"--tint:#57585e\"><img src=\"img/uob-rop-preferred-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1814,7 +1814,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 15,
-     "quote": 51
+     "quote": 53
     },
     {
      "where": [
@@ -1822,13 +1822,13 @@ const WIKI = {
      ],
      "points": 1,
      "per": 20,
-     "quote": 52
+     "quote": 54
     }
    ]
   },
   {
    "slug": "uob-reserve",
-   "name": "ยูโอบี รีเสิร์ฟ",
+   "name": "<span lang=\"en\">UOB Reserve</span><span lang=\"th\" class=\"tall\">ยูโอบี รีเสิร์ฟ</span>",
    "face": "<span class=\"face\" style=\"--tint:#cbb793\"><img src=\"img/uob-reserve.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1837,13 +1837,13 @@ const WIKI = {
      ],
      "points": 1,
      "per": 8,
-     "quote": 49
+     "quote": 51
     }
    ]
   },
   {
    "slug": "uob-lazada-mc",
-   "name": "ยูโอบี ลาซาด้า มาสเตอร์การ์ด",
+   "name": "<span lang=\"en\">UOB Lazada Mastercard</span><span lang=\"th\" class=\"tall\">ยูโอบี ลาซาด้า มาสเตอร์การ์ด</span>",
    "face": "<span class=\"face tall\" style=\"--tint:#462e6d\"><img src=\"img/uob-lazada-mc.webp\" width=\"312\" height=\"496\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1851,7 +1851,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 30
+     "quote": 32
     },
     {
      "where": [
@@ -1859,13 +1859,13 @@ const WIKI = {
      ],
      "points": 3,
      "below": 10000,
-     "quote": 39
+     "quote": 41
     }
    ]
   },
   {
    "slug": "uob-mercedes-vs",
-   "name": "ยูโอบี เมอร์เซเดส วีซ่า",
+   "name": "<span lang=\"en\">UOB Mercedes Visa</span><span lang=\"th\" class=\"tall\">ยูโอบี เมอร์เซเดส วีซ่า</span>",
    "face": "<span class=\"face\" style=\"--tint:#050505\"><img src=\"img/uob-mercedes-vs.webp\" width=\"497\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1875,27 +1875,27 @@ const WIKI = {
      "percent": 3,
      "each": 1000,
      "below": 2000,
-     "quote": 42
+     "quote": 44
     },
     {
      "where": [
       "abroad"
      ],
      "points": 3,
-     "quote": 43
+     "quote": 45
     },
     {
      "where": [
       "any"
      ],
      "points": 2,
-     "quote": 44
+     "quote": 46
     }
    ]
   },
   {
    "slug": "uob-grab-vs",
-   "name": "ยูโอบี แกร็บ วีซ่า",
+   "name": "<span lang=\"en\">UOB Grab Visa</span><span lang=\"th\" class=\"tall\">ยูโอบี แกร็บ วีซ่า</span>",
    "face": "<span class=\"face\" style=\"--tint:#080904\"><img src=\"img/uob-grab-vs.webp\" width=\"497\" height=\"310\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1903,7 +1903,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 30
+     "quote": 32
     },
     {
      "where": [
@@ -1913,13 +1913,13 @@ const WIKI = {
      ],
      "points": 3,
      "below": 10000,
-     "quote": 31
+     "quote": 33
     }
    ]
   },
   {
    "slug": "uob-makro-vs",
-   "name": "ยูโอบี แม็คโคร วีซ่า",
+   "name": "<span lang=\"en\">UOB Makro Visa</span><span lang=\"th\" class=\"tall\">ยูโอบี แม็คโคร วีซ่า</span>",
    "face": "<span class=\"face\" style=\"--tint:#010103\"><img src=\"img/uob-makro-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -1929,14 +1929,14 @@ const WIKI = {
      "percent": 1,
      "each": 800,
      "below": 1600,
-     "quote": 40
+     "quote": 42
     },
     {
      "where": [
       "any"
      ],
      "points": 1,
-     "quote": 41
+     "quote": 43
     }
    ]
   },
@@ -1951,7 +1951,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 30,
-     "quote": 60
+     "quote": 62
     }
    ]
   },
@@ -1966,7 +1966,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 30,
-     "quote": 60
+     "quote": 62
     }
    ]
   },
@@ -1981,7 +1981,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 30,
-     "quote": 60
+     "quote": 62
     }
    ]
   },
@@ -1996,7 +1996,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 35,
-     "quote": 58
+     "quote": 60
     }
    ]
   },
@@ -2011,7 +2011,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 35,
-     "quote": 58
+     "quote": 60
     }
    ]
   },
@@ -2028,7 +2028,7 @@ const WIKI = {
      "percent": 5,
      "min": 500,
      "cap": 1000,
-     "quote": 63
+     "quote": 65
     }
    ]
   },
@@ -2043,7 +2043,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 35,
-     "quote": 64
+     "quote": 66
     }
    ]
   },
@@ -2058,7 +2058,7 @@ const WIKI = {
      ],
      "percent": 5,
      "cap": 1000,
-     "quote": 65
+     "quote": 67
     }
    ]
   },
@@ -2074,7 +2074,7 @@ const WIKI = {
      "points": 1,
      "per": 20,
      "unit": "mile",
-     "quote": 66
+     "quote": 68
     },
     {
      "where": [
@@ -2083,7 +2083,7 @@ const WIKI = {
      "percent": 1,
      "cap": 3000,
      "stack": true,
-     "quote": 67
+     "quote": 69
     }
    ]
   },
@@ -2099,7 +2099,7 @@ const WIKI = {
      "points": 1,
      "per": 20,
      "unit": "mile",
-     "quote": 66
+     "quote": 68
     },
     {
      "where": [
@@ -2108,7 +2108,7 @@ const WIKI = {
      "percent": 1,
      "cap": 3000,
      "stack": true,
-     "quote": 67
+     "quote": 69
     }
    ]
   },
@@ -2124,7 +2124,7 @@ const WIKI = {
      "percent": 1,
      "cap": 3000,
      "stack": true,
-     "quote": 67
+     "quote": 69
     },
     {
      "where": [
@@ -2133,7 +2133,7 @@ const WIKI = {
      "points": 1,
      "per": 15,
      "unit": "mile",
-     "quote": 68
+     "quote": 70
     },
     {
      "where": [
@@ -2142,7 +2142,7 @@ const WIKI = {
      "points": 1,
      "per": 20,
      "unit": "mile",
-     "quote": 69
+     "quote": 71
     }
    ]
   },
@@ -2157,7 +2157,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 35,
-     "quote": 58
+     "quote": 60
     }
    ]
   },
@@ -2172,7 +2172,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 35,
-     "quote": 71
+     "quote": 73
     },
     {
      "where": [
@@ -2180,7 +2180,7 @@ const WIKI = {
      ],
      "percent": 3,
      "cap": 300,
-     "quote": 72
+     "quote": 74
     }
    ]
   },
@@ -2195,7 +2195,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 30,
-     "quote": 73
+     "quote": 75
     },
     {
      "where": [
@@ -2203,7 +2203,7 @@ const WIKI = {
      ],
      "percent": 5,
      "cap": 500,
-     "quote": 74
+     "quote": 76
     }
    ]
   },
@@ -2217,7 +2217,7 @@ const WIKI = {
       "hongkong"
      ],
      "percent": 3,
-     "quote": 70
+     "quote": 72
     }
    ]
   },
@@ -2232,7 +2232,7 @@ const WIKI = {
      ],
      "percent": 2,
      "up_to": true,
-     "quote": 57
+     "quote": 59
     }
    ]
   },
@@ -2246,7 +2246,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 59
+     "quote": 61
     }
    ]
   },
@@ -2260,7 +2260,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 59
+     "quote": 61
     }
    ]
   },
@@ -2274,7 +2274,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 59
+     "quote": 61
     }
    ]
   },
@@ -2288,7 +2288,7 @@ const WIKI = {
       "japan"
      ],
      "percent": 2,
-     "quote": 61
+     "quote": 63
     },
     {
      "where": [
@@ -2296,13 +2296,13 @@ const WIKI = {
      ],
      "percent": 12,
      "up_to": true,
-     "quote": 62
+     "quote": 64
     }
    ]
   },
   {
    "slug": "bbl-04-titanium",
-   "name": "ไทเทเนียม ธนาคารกรุงเทพ",
+   "name": "<span lang=\"en\">Bangkok Bank Titanium</span><span lang=\"th\" class=\"tall\">ไทเทเนียม ธนาคารกรุงเทพ</span>",
    "face": "<span class=\"face\" style=\"--tint:#474440\"><img src=\"img/bbl-04-titanium.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2311,13 +2311,13 @@ const WIKI = {
      ],
      "percent": 2,
      "up_to": true,
-     "quote": 75
+     "quote": 77
     }
    ]
   },
   {
    "slug": "bbl-10-rama",
-   "name": "ไทเทเนียม โรงพยาบาลรามาธิบดี ธนาคารกรุงเทพ",
+   "name": "<span lang=\"en\">Bangkok Bank Titanium Ramathibodi Hospital</span><span lang=\"th\" class=\"tall\">ไทเทเนียม โรงพยาบาลรามาธิบดี ธนาคารกรุงเทพ</span>",
    "face": "<span class=\"face\" style=\"--tint:#4b4b4a\"><img src=\"img/bbl-10-rama.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2326,13 +2326,13 @@ const WIKI = {
      ],
      "percent": 2,
      "up_to": true,
-     "quote": 76
+     "quote": 78
     }
    ]
   },
   {
    "slug": "bbl-11-piyavate",
-   "name": "ไทเทเนียมโรงพยาบาลปิยะเวท ธนาคารกรุงเทพ",
+   "name": "<span lang=\"en\">Bangkok Bank Titanium Piyavate Hospital</span><span lang=\"th\" class=\"tall\">ไทเทเนียมโรงพยาบาลปิยะเวท ธนาคารกรุงเทพ</span>",
    "face": "<span class=\"face\" style=\"--tint:#040609\"><img src=\"img/bbl-11-piyavate.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2341,13 +2341,13 @@ const WIKI = {
      ],
      "percent": 2,
      "up_to": true,
-     "quote": 76
+     "quote": 79
     }
    ]
   },
   {
    "slug": "krungsri-signature",
-   "name": "กรุงศรี ซิกเนเจอร์",
+   "name": "<span lang=\"en\">Krungsri Signature</span><span lang=\"th\" class=\"tall\">กรุงศรี ซิกเนเจอร์</span>",
    "face": "<span class=\"face\" style=\"--tint:#010101\"><img src=\"img/krungsri-signature.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2358,13 +2358,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 78
+     "quote": 81
     }
    ]
   },
   {
    "slug": "krungsri-now-platinum",
-   "name": "กรุงศรี นาว แพลทินัม",
+   "name": "<span lang=\"en\">Krungsri NOW Platinum</span><span lang=\"th\" class=\"tall\">กรุงศรี นาว แพลทินัม</span>",
    "face": "<span class=\"face tall\" style=\"--tint:#050709\"><img src=\"img/krungsri-now-platinum.webp\" width=\"478\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2377,7 +2377,7 @@ const WIKI = {
      "cap": 300,
      "star": true,
      "until": "2026-12-31",
-     "quote": 84
+     "quote": 89
     },
     {
      "where": [
@@ -2387,13 +2387,13 @@ const WIKI = {
      "min": 500,
      "star": true,
      "until": "2026-12-31",
-     "quote": 85
+     "quote": 90
     }
    ]
   },
   {
    "slug": "krungsri-visa-platinum",
-   "name": "กรุงศรี วีซ่า แพลทินัม",
+   "name": "<span lang=\"en\">Krungsri Visa Platinum</span><span lang=\"th\" class=\"tall\">กรุงศรี วีซ่า แพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#b89883\"><img src=\"img/krungsri-visa-platinum.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2404,7 +2404,7 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 77
+     "quote": 80
     },
     {
      "where": [
@@ -2413,13 +2413,13 @@ const WIKI = {
      "points": 2,
      "star": true,
      "until": "2026-12-31",
-     "quote": 89
+     "quote": 94
     }
    ]
   },
   {
    "slug": "krungsri-jcb-ultimate",
-   "name": "กรุงศรี เจซีบี อัลติเมท",
+   "name": "<span lang=\"en\">Krungsri JCB Ultimate</span><span lang=\"th\" class=\"tall\">กรุงศรี เจซีบี อัลติเมท</span>",
    "face": "<span class=\"face\" style=\"--tint:#484948\"><img src=\"img/krungsri-jcb-ultimate.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2430,7 +2430,7 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 78
+     "quote": 84
     },
     {
      "where": [
@@ -2439,7 +2439,7 @@ const WIKI = {
      "points": 5,
      "star": true,
      "until": "2027-12-31",
-     "quote": 81
+     "quote": 85
     },
     {
      "where": [
@@ -2448,13 +2448,13 @@ const WIKI = {
      "points": 5,
      "star": true,
      "until": "2027-12-31",
-     "quote": 82
+     "quote": 86
     }
    ]
   },
   {
    "slug": "krungsri-jcb-platinum",
-   "name": "กรุงศรี เจซีบี แพลทินัม",
+   "name": "<span lang=\"en\">Krungsri JCB Platinum</span><span lang=\"th\" class=\"tall\">กรุงศรี เจซีบี แพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#999292\"><img src=\"img/krungsri-jcb-platinum.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2465,7 +2465,7 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 77
+     "quote": 80
     },
     {
      "where": [
@@ -2474,7 +2474,7 @@ const WIKI = {
      "points": 3,
      "star": true,
      "until": "2027-12-31",
-     "quote": 79
+     "quote": 82
     },
     {
      "where": [
@@ -2483,13 +2483,13 @@ const WIKI = {
      "points": 3,
      "star": true,
      "until": "2027-12-31",
-     "quote": 80
+     "quote": 83
     }
    ]
   },
   {
    "slug": "krungsri-lady-titanium",
-   "name": "กรุงศรี เลดี้ ไทเทเนี่ยม",
+   "name": "<span lang=\"en\">Krungsri Lady Titanium</span><span lang=\"th\" class=\"tall\">กรุงศรี เลดี้ ไทเทเนี่ยม</span>",
    "face": "<span class=\"face\" style=\"--tint:#f19c9e\"><img src=\"img/krungsri-lady-titanium.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2497,7 +2497,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 83
+     "quote": 87
     },
     {
      "where": [
@@ -2507,13 +2507,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 77
+     "quote": 88
     }
    ]
   },
   {
    "slug": "krungsri-exclusive-signature",
-   "name": "กรุงศรี เอ็กซ์คลูซีฟ ซิกเนเจอร์",
+   "name": "<span lang=\"en\">Krungsri Exclusive Signature</span><span lang=\"th\" class=\"tall\">กรุงศรี เอ็กซ์คลูซีฟ ซิกเนเจอร์</span>",
    "face": "<span class=\"face\" style=\"--tint:#594b48\"><img src=\"img/krungsri-exclusive-signature.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2524,13 +2524,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 78
+     "quote": 81
     }
    ]
   },
   {
    "slug": "krungsri-manchester-united-visa-platinum",
-   "name": "กรุงศรี แมนเชสเตอร์ ยูไนเต็ด วีซ่า แพลทินัม (ไม่รับสมัครใหม่)",
+   "name": "<span lang=\"en\">Krungsri Manchester United Visa Platinum (no new applications)</span><span lang=\"th\" class=\"tall\">กรุงศรี แมนเชสเตอร์ ยูไนเต็ด วีซ่า แพลทินัม (ไม่รับสมัครใหม่)</span>",
    "face": "<span class=\"face\" style=\"--tint:#b23131\"><img src=\"img/krungsri-manchester-united-visa-platinum.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2541,13 +2541,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 77
+     "quote": 80
     }
    ]
   },
   {
    "slug": "krungsri-private-banking",
-   "name": "กรุงศรี ไพรเวท แบงก์กิ้ง",
+   "name": "<span lang=\"en\">Krungsri Private Banking</span><span lang=\"th\" class=\"tall\">กรุงศรี ไพรเวท แบงก์กิ้ง</span>",
    "face": "<span class=\"face\" style=\"--tint:#444544\"><img src=\"img/krungsri-private-banking.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2558,13 +2558,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 78
+     "quote": 81
     }
    ]
   },
   {
    "slug": "krungsri-siam-takashimaya-visa",
-   "name": "สยามทาคาชิมายะ วีซ่า",
+   "name": "<span lang=\"en\">Siam Takashimaya Visa</span><span lang=\"th\" class=\"tall\">สยามทาคาชิมายะ วีซ่า</span>",
    "face": "<span class=\"face\" style=\"--tint:#b7363a\"><img src=\"img/krungsri-siam-takashimaya-visa.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2572,7 +2572,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 86
+     "quote": 91
     },
     {
      "where": [
@@ -2582,13 +2582,13 @@ const WIKI = {
      "each": 700,
      "star": true,
      "until": "2027-05-31",
-     "quote": 88
+     "quote": 93
     }
    ]
   },
   {
    "slug": "krungsri-siam-takashimaya-jcb",
-   "name": "สยามทาคาชิมายะ เจซีบี",
+   "name": "<span lang=\"en\">Siam Takashimaya JCB</span><span lang=\"th\" class=\"tall\">สยามทาคาชิมายะ เจซีบี</span>",
    "face": "<span class=\"face\" style=\"--tint:#b6373b\"><img src=\"img/krungsri-siam-takashimaya-jcb.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2596,7 +2596,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 86
+     "quote": 91
     },
     {
      "where": [
@@ -2606,13 +2606,13 @@ const WIKI = {
      "each": 700,
      "star": true,
      "until": "2027-05-31",
-     "quote": 88
+     "quote": 93
     }
    ]
   },
   {
    "slug": "krungsri-siam-takashimaya-finesse",
-   "name": "สยามทาคาชิมายะ ไฟน์เนส",
+   "name": "<span lang=\"en\">Siam Takashimaya Finesse</span><span lang=\"th\" class=\"tall\">สยามทาคาชิมายะ ไฟน์เนส</span>",
    "face": "<span class=\"face\" style=\"--tint:#c2c1c1\"><img src=\"img/krungsri-siam-takashimaya-finesse.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2620,7 +2620,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 86
+     "quote": 91
     },
     {
      "where": [
@@ -2630,13 +2630,13 @@ const WIKI = {
      "each": 700,
      "star": true,
      "until": "2027-05-31",
-     "quote": 87
+     "quote": 92
     }
    ]
   },
   {
    "slug": "krungsri-siam-takashimaya-finesse-invitation-only",
-   "name": "สยามทาคาชิมายะ ไฟน์เนส - อินวิเทชั่น โอนลี่",
+   "name": "<span lang=\"en\">Siam Takashimaya Finesse - Invitation Only</span><span lang=\"th\" class=\"tall\">สยามทาคาชิมายะ ไฟน์เนส - อินวิเทชั่น โอนลี่</span>",
    "face": "<span class=\"face\" style=\"--tint:#181819\"><img src=\"img/krungsri-siam-takashimaya-finesse-invitation-only.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2644,7 +2644,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 86
+     "quote": 91
     },
     {
      "where": [
@@ -2654,13 +2654,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 78
+     "quote": 81
     }
    ]
   },
   {
    "slug": "krungsri-aia-visa-platinum",
-   "name": "เอไอเอ วีซ่า แพลทินัม",
+   "name": "<span lang=\"en\">AIA Visa Platinum</span><span lang=\"th\" class=\"tall\">เอไอเอ วีซ่า แพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#b5b9ba\"><img src=\"img/krungsri-aia-visa-platinum.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2671,13 +2671,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 77
+     "quote": 80
     }
    ]
   },
   {
    "slug": "krungsri-homepro-visa-platinum",
-   "name": "โฮมโปร วีซ่า แพลทินัม",
+   "name": "<span lang=\"en\">HomePro Visa Platinum</span><span lang=\"th\" class=\"tall\">โฮมโปร วีซ่า แพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#293748\"><img src=\"img/krungsri-homepro-visa-platinum.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2688,13 +2688,13 @@ const WIKI = {
      "each": 700,
      "up_to": true,
      "until": "2027-05-31",
-     "quote": 77
+     "quote": 80
     }
    ]
   },
   {
    "slug": "icbc-any-mastercard",
-   "name": "ไอซีบีซี (ไทย) ANY มาสเตอร์การ์ด",
+   "name": "<span lang=\"en\">ICBC (Thai) ANY Mastercard</span><span lang=\"th\" class=\"tall\">ไอซีบีซี (ไทย) ANY มาสเตอร์การ์ด</span>",
    "face": "<span class=\"face\" style=\"--tint:#131313\"><img src=\"img/icbc-any-mastercard.webp\" width=\"249\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2704,7 +2704,7 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 95
     },
     {
      "where": [
@@ -2713,13 +2713,13 @@ const WIKI = {
      ],
      "percent": 6,
      "up_to": true,
-     "quote": 91
+     "quote": 96
     }
    ]
   },
   {
    "slug": "icbc-horoscope-unionpay",
-   "name": "ไอซีบีซี (ไทย) Horoscope ยูเนี่ยนเพย์",
+   "name": "<span lang=\"en\">ICBC (Thai) Horoscope UnionPay</span><span lang=\"th\" class=\"tall\">ไอซีบีซี (ไทย) Horoscope ยูเนี่ยนเพย์</span>",
    "face": "<span class=\"face\" style=\"--tint:#231916\"><img src=\"img/icbc-horoscope-unionpay.webp\" width=\"248\" height=\"159\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2729,7 +2729,7 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 95
     },
     {
      "where": [
@@ -2737,7 +2737,7 @@ const WIKI = {
      ],
      "percent": 4,
      "up_to": true,
-     "quote": 92
+     "quote": 98
     },
     {
      "where": [
@@ -2745,13 +2745,13 @@ const WIKI = {
      ],
      "percent": 5,
      "up_to": true,
-     "quote": 93
+     "quote": 99
     }
    ]
   },
   {
    "slug": "icbc-cup-shine-future",
-   "name": "ไอซีบีซี (ไทย) ไชน์ ฟิวเจอร์ ยูเนี่ยนเพย์",
+   "name": "<span lang=\"en\">ICBC (Thai) Shine Future UnionPay</span><span lang=\"th\" class=\"tall\">ไอซีบีซี (ไทย) ไชน์ ฟิวเจอร์ ยูเนี่ยนเพย์</span>",
    "face": "<span class=\"face\" style=\"--tint:#f8f8f8\"><img src=\"img/icbc-cup-shine-future.webp\" width=\"256\" height=\"161\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2761,13 +2761,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 97
     }
    ]
   },
   {
    "slug": "icbc-cup-splendorplus-guangxi-platinum",
-   "name": "ไอซีบีซี SplendorPlus ยูเนี่ยนเพย์ กว่างซีแพลทินัม",
+   "name": "<span lang=\"en\">ICBC SplendorPlus UnionPay Guangxi Platinum</span><span lang=\"th\" class=\"tall\">ไอซีบีซี SplendorPlus ยูเนี่ยนเพย์ กว่างซีแพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#bbb78a\"><img src=\"img/icbc-cup-splendorplus-guangxi-platinum.webp\" width=\"247\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2777,13 +2777,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 97
     }
    ]
   },
   {
    "slug": "icbc-cup-splendorplus-platinum",
-   "name": "ไอซีบีซี SplendorPlus ยูเนี่ยนเพย์ แพลทินัม",
+   "name": "<span lang=\"en\">ICBC SplendorPlus UnionPay Platinum</span><span lang=\"th\" class=\"tall\">ไอซีบีซี SplendorPlus ยูเนี่ยนเพย์ แพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#e1e5e7\"><img src=\"img/icbc-cup-splendorplus-platinum.webp\" width=\"247\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2793,13 +2793,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 97
     }
    ]
   },
   {
    "slug": "icbc-cup-classic",
-   "name": "ไอซีบีซี ยูเนี่ยนเพย์ คลาสสิค",
+   "name": "<span lang=\"en\">ICBC UnionPay Classic</span><span lang=\"th\" class=\"tall\">ไอซีบีซี ยูเนี่ยนเพย์ คลาสสิค</span>",
    "face": "<span class=\"face\" style=\"--tint:#b5b1b2\"><img src=\"img/icbc-cup-classic.webp\" width=\"246\" height=\"157\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2809,13 +2809,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 97
     }
    ]
   },
   {
    "slug": "icbc-cup-platinum",
-   "name": "ไอซีบีซี ยูเนี่ยนเพย์ แพลทินัม",
+   "name": "<span lang=\"en\">ICBC UnionPay Platinum</span><span lang=\"th\" class=\"tall\">ไอซีบีซี ยูเนี่ยนเพย์ แพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#131212\"><img src=\"img/icbc-cup-platinum.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2825,13 +2825,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 97
     }
    ]
   },
   {
    "slug": "icbc-cup-gold",
-   "name": "ไอซีบีซี ยูเนี่ยนเพย์ โกลด์",
+   "name": "<span lang=\"en\">ICBC UnionPay Gold</span><span lang=\"th\" class=\"tall\">ไอซีบีซี ยูเนี่ยนเพย์ โกลด์</span>",
    "face": "<span class=\"face\" style=\"--tint:#ae871b\"><img src=\"img/icbc-cup-gold.webp\" width=\"246\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2841,13 +2841,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 97
     }
    ]
   },
   {
    "slug": "icbc-visa-gold",
-   "name": "ไอซีบีซี วีซ่า โกลด์",
+   "name": "<span lang=\"en\">ICBC Visa Gold</span><span lang=\"th\" class=\"tall\">ไอซีบีซี วีซ่า โกลด์</span>",
    "face": "<span class=\"face\" style=\"--tint:#b99f5c\"><img src=\"img/icbc-visa-gold.webp\" width=\"238\" height=\"153\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2857,13 +2857,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 95
     }
    ]
   },
   {
    "slug": "icbc-visa-global-travel-gold",
-   "name": "ไอซีบีซี วีซ่า โกลบอล ทราเวล โกลด์",
+   "name": "<span lang=\"en\">ICBC Visa Global Travel Gold</span><span lang=\"th\" class=\"tall\">ไอซีบีซี วีซ่า โกลบอล ทราเวล โกลด์</span>",
    "face": "<span class=\"face\" style=\"--tint:#a0895b\"><img src=\"img/icbc-visa-global-travel-gold.webp\" width=\"278\" height=\"174\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2873,13 +2873,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 100
     }
    ]
   },
   {
    "slug": "icbc-visa-global-travel-platinum",
-   "name": "ไอซีบีซี วีซ่า โกลบอล ทราเวลแพลทินัม",
+   "name": "<span lang=\"en\">ICBC Visa Global Travel Platinum</span><span lang=\"th\" class=\"tall\">ไอซีบีซี วีซ่า โกลบอล ทราเวลแพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#3b78a4\"><img src=\"img/icbc-visa-global-travel-platinum.webp\" width=\"246\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2889,13 +2889,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 100
     }
    ]
   },
   {
    "slug": "icbc-visa-classic",
-   "name": "ไอซีบีซี วีซ่าคลาสสิค",
+   "name": "<span lang=\"en\">ICBC Visa Classic</span><span lang=\"th\" class=\"tall\">ไอซีบีซี วีซ่าคลาสสิค</span>",
    "face": "<span class=\"face\" style=\"--tint:#364548\"><img src=\"img/icbc-visa-classic.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2905,13 +2905,13 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 95
     }
    ]
   },
   {
    "slug": "icbc-visa-platinum",
-   "name": "ไอซีบีซี วีซ่าแพลทินัม",
+   "name": "<span lang=\"en\">ICBC Visa Platinum</span><span lang=\"th\" class=\"tall\">ไอซีบีซี วีซ่าแพลทินัม</span>",
    "face": "<span class=\"face\" style=\"--tint:#060606\"><img src=\"img/icbc-visa-platinum.webp\" width=\"246\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -2921,7 +2921,7 @@ const WIKI = {
      "points": 1,
      "per": 1,
      "unit": "other",
-     "quote": 90
+     "quote": 95
     }
    ]
   },
@@ -2935,7 +2935,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 94
+     "quote": 101
     }
    ]
   },
@@ -2950,7 +2950,7 @@ const WIKI = {
      ],
      "percent": 0.25,
      "below": 5000,
-     "quote": 95
+     "quote": 102
     },
     {
      "where": [
@@ -2965,7 +2965,7 @@ const WIKI = {
      "percent": 1,
      "below": 5000,
      "up_to": true,
-     "quote": 96
+     "quote": 103
     }
    ]
   },
@@ -2982,7 +2982,7 @@ const WIKI = {
      "percent": 3,
      "each": 1000,
      "cap": 1800,
-     "quote": 97
+     "quote": 104
     }
    ]
   },
@@ -2996,7 +2996,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 98
+     "quote": 105
     },
     {
      "where": [
@@ -3005,7 +3005,7 @@ const WIKI = {
      "points": 3,
      "below": 30000,
      "up_to": true,
-     "quote": 99
+     "quote": 106
     },
     {
      "where": [
@@ -3014,7 +3014,7 @@ const WIKI = {
      "points": 2,
      "below": 30000,
      "up_to": true,
-     "quote": 100
+     "quote": 107
     }
    ]
   },
@@ -3028,7 +3028,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 98
+     "quote": 105
     },
     {
      "where": [
@@ -3036,7 +3036,7 @@ const WIKI = {
      ],
      "points": 2,
      "below": 30000,
-     "quote": 101
+     "quote": 108
     }
    ]
   },
@@ -3050,7 +3050,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 102
+     "quote": 109
     }
    ]
   },
@@ -3064,14 +3064,14 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 98
+     "quote": 105
     },
     {
      "where": [
       "fuel"
      ],
      "points": 2,
-     "quote": 107
+     "quote": 114
     }
    ]
   },
@@ -3085,7 +3085,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 108
+     "quote": 115
     },
     {
      "where": [
@@ -3095,7 +3095,7 @@ const WIKI = {
      ],
      "points": 5,
      "below": 5000,
-     "quote": 109
+     "quote": 116
     }
    ]
   },
@@ -3110,7 +3110,7 @@ const WIKI = {
      ],
      "points": 3,
      "up_to": true,
-     "quote": 110
+     "quote": 117
     }
    ]
   },
@@ -3124,7 +3124,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 104
+     "quote": 111
     },
     {
      "where": [
@@ -3133,7 +3133,7 @@ const WIKI = {
      "percent": 100,
      "cap": 200,
      "up_to": true,
-     "quote": 105
+     "quote": 112
     }
    ]
   },
@@ -3149,7 +3149,7 @@ const WIKI = {
      "percent": 100,
      "cap": 1200,
      "up_to": true,
-     "quote": 106
+     "quote": 113
     }
    ]
   },
@@ -3165,7 +3165,7 @@ const WIKI = {
      "percent": 100,
      "cap": 700,
      "up_to": true,
-     "quote": 103
+     "quote": 110
     }
    ]
   },
@@ -3180,7 +3180,7 @@ const WIKI = {
      ],
      "points": 1,
      "per": 20,
-     "quote": 111
+     "quote": 118
     },
     {
      "where": [
@@ -3189,7 +3189,7 @@ const WIKI = {
      ],
      "points": 2,
      "per": 20,
-     "quote": 112
+     "quote": 119
     }
    ]
   },
@@ -3209,7 +3209,7 @@ const WIKI = {
      "min": 1000,
      "cap": 3000,
      "up_to": true,
-     "quote": 113
+     "quote": 120
     }
    ]
   },
@@ -3224,7 +3224,7 @@ const WIKI = {
      ],
      "points": 1,
      "cap": 20000,
-     "quote": 114
+     "quote": 121
     }
    ]
   },
@@ -3238,7 +3238,7 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 115
+     "quote": 122
     }
    ]
   },
@@ -3254,7 +3254,7 @@ const WIKI = {
      "points": 1,
      "per": 10,
      "cap": 20000,
-     "quote": 116
+     "quote": 123
     },
     {
      "where": [
@@ -3263,7 +3263,7 @@ const WIKI = {
      ],
      "points": 2,
      "per": 10,
-     "quote": 117
+     "quote": 124
     }
    ]
   },
@@ -3279,7 +3279,7 @@ const WIKI = {
      "points": 1,
      "per": 10,
      "cap": 20000,
-     "quote": 116
+     "quote": 123
     },
     {
      "where": [
@@ -3288,7 +3288,7 @@ const WIKI = {
      ],
      "points": 2,
      "per": 10,
-     "quote": 117
+     "quote": 125
     }
    ]
   },
@@ -3304,7 +3304,7 @@ const WIKI = {
      "points": 1,
      "per": 10,
      "cap": 20000,
-     "quote": 116
+     "quote": 126
     }
    ]
   },
@@ -3320,7 +3320,7 @@ const WIKI = {
      "points": 1,
      "per": 10,
      "cap": 20000,
-     "quote": 116
+     "quote": 126
     }
    ]
   },
@@ -3335,13 +3335,13 @@ const WIKI = {
      ],
      "percent": 1,
      "cap": 2000,
-     "quote": 118
+     "quote": 127
     }
    ]
   },
   {
    "slug": "gsb-4-tqm-infinity-credit-card",
-   "name": "ธนาคารออมสิน ทีคิวเอ็ม อินฟินิตี้",
+   "name": "<span lang=\"en\">GSB TQM Infinity</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน ทีคิวเอ็ม อินฟินิตี้</span>",
    "face": "<span class=\"face tall\" style=\"--tint:#413f40\"><img src=\"img/gsb-4-tqm-infinity-credit-card.webp\" width=\"155\" height=\"248\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3349,13 +3349,13 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     }
    ]
   },
   {
    "slug": "gsb-2-gsb-precious-credit-card-platinum",
-   "name": "ธนาคารออมสิน พรีเชียส",
+   "name": "<span lang=\"en\">GSB Precious</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน พรีเชียส</span>",
    "face": "<span class=\"face\" style=\"--tint:#959598\"><img src=\"img/gsb-2-gsb-precious-credit-card-platinum.webp\" width=\"247\" height=\"154\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3363,13 +3363,13 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     }
    ]
   },
   {
    "slug": "gsb-3-gsb-precious-credit-card-platinum",
-   "name": "ธนาคารออมสิน พรีเชียส ลายโอลิมปิก",
+   "name": "<span lang=\"en\">GSB Precious, Olympic design</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน พรีเชียส ลายโอลิมปิก</span>",
    "face": "<span class=\"face\" style=\"--tint:#c1af8c\"><img src=\"img/gsb-3-gsb-precious-credit-card-platinum.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3377,13 +3377,13 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     }
    ]
   },
   {
    "slug": "gsb-1-gsb-premium-credit-card-gold",
-   "name": "ธนาคารออมสิน พรีเมี่ยม",
+   "name": "<span lang=\"en\">GSB Premium</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน พรีเมี่ยม</span>",
    "face": "<span class=\"face\" style=\"--tint:#c98875\"><img src=\"img/gsb-1-gsb-premium-credit-card-gold.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3391,13 +3391,13 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     }
    ]
   },
   {
    "slug": "gsb-6-gsb-e-commerce-credit-card",
-   "name": "ธนาคารออมสิน อีคอมเมิร์ซ",
+   "name": "<span lang=\"en\">GSB E-Commerce</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน อีคอมเมิร์ซ</span>",
    "face": "<span class=\"face\" style=\"--tint:#e1dadb\"><img src=\"img/gsb-6-gsb-e-commerce-credit-card.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3405,13 +3405,13 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     }
    ]
   },
   {
    "slug": "gsb-5-gsb-prestige-credit-card-signature",
-   "name": "ธนาคารออมสิน เพรสทีจ",
+   "name": "<span lang=\"en\">GSB Prestige</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน เพรสทีจ</span>",
    "face": "<span class=\"face\" style=\"--tint:#932d4f\"><img src=\"img/gsb-5-gsb-prestige-credit-card-signature.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3419,13 +3419,13 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     }
    ]
   },
   {
    "slug": "gsb-7-gsb-world-credit-card",
-   "name": "ธนาคารออมสิน เวิลด์",
+   "name": "<span lang=\"en\">GSB World</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน เวิลด์</span>",
    "face": "<span class=\"face\" style=\"--tint:#363535\"><img src=\"img/gsb-7-gsb-world-credit-card.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3433,20 +3433,20 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     },
     {
      "where": [
       "abroad"
      ],
      "percent": 1,
-     "quote": 120
+     "quote": 129
     }
    ]
   },
   {
    "slug": "gsb-8-gsb-world-elite-credit-card",
-   "name": "ธนาคารออมสิน เวิลด์ อีลิท",
+   "name": "<span lang=\"en\">GSB World Elite</span><span lang=\"th\" class=\"tall\">ธนาคารออมสิน เวิลด์ อีลิท</span>",
    "face": "<span class=\"face\" style=\"--tint:#bc897d\"><img src=\"img/gsb-8-gsb-world-elite-credit-card.webp\" width=\"242\" height=\"152\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3454,20 +3454,20 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "quote": 119
+     "quote": 128
     },
     {
      "where": [
       "abroad"
      ],
      "percent": 1,
-     "quote": 120
+     "quote": 130
     }
    ]
   },
   {
    "slug": "amex-6",
-   "name": "แพลทินัม การบินไทย อเมริกัน เอ็กซ์เพรส",
+   "name": "<span lang=\"en\">Thai Airways American Express Platinum</span><span lang=\"th\" class=\"tall\">แพลทินัม การบินไทย อเมริกัน เอ็กซ์เพรส</span>",
    "face": "<span class=\"face\" style=\"--tint:#e0e0e2\"><img src=\"img/amex-6.webp\" width=\"478\" height=\"302\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3475,7 +3475,7 @@ const WIKI = {
       "any"
      ],
      "points": 2,
-     "quote": 121
+     "quote": 131
     },
     {
      "where": [
@@ -3483,7 +3483,7 @@ const WIKI = {
      ],
      "points": 4,
      "below": 100000,
-     "quote": 122
+     "quote": 132
     }
    ]
   },
@@ -3499,7 +3499,7 @@ const WIKI = {
      "points": 1,
      "per": 5,
      "unit": "other",
-     "quote": 123
+     "quote": 133
     }
    ]
   },
@@ -3515,7 +3515,7 @@ const WIKI = {
      "points": 1,
      "per": 5,
      "unit": "other",
-     "quote": 123
+     "quote": 133
     }
    ]
   },
@@ -3531,7 +3531,7 @@ const WIKI = {
      "points": 2,
      "per": 5,
      "unit": "other",
-     "quote": 124
+     "quote": 134
     }
    ]
   },
@@ -3547,7 +3547,7 @@ const WIKI = {
      "points": 1,
      "per": 5,
      "unit": "other",
-     "quote": 123
+     "quote": 133
     }
    ]
   },
@@ -3563,7 +3563,7 @@ const WIKI = {
      "points": 1,
      "per": 5,
      "unit": "other",
-     "quote": 123
+     "quote": 133
     }
    ]
   },
@@ -3579,13 +3579,13 @@ const WIKI = {
      "points": 2,
      "per": 5,
      "unit": "other",
-     "quote": 124
+     "quote": 134
     }
    ]
   },
   {
    "slug": "lotuss-lmpplatinumbeyondmc",
-   "name": "Lotus's Platinum Beyond Credit Card",
+   "name": "Lotus&#x27;s Platinum Beyond Credit Card",
    "face": "<span class=\"face tall\" style=\"--tint:#1a1a1b\"><img src=\"img/lotuss-lmpplatinumbeyondmc.webp\" width=\"473\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3595,7 +3595,7 @@ const WIKI = {
      "percent": 3,
      "up_to": true,
      "until": "2027-12-31",
-     "quote": 125
+     "quote": 135
     },
     {
      "where": [
@@ -3606,13 +3606,13 @@ const WIKI = {
      "unit": "other",
      "up_to": true,
      "until": "2027-12-31",
-     "quote": 126
+     "quote": 136
     }
    ]
   },
   {
    "slug": "lotuss-lmpplatinumrewardmc",
-   "name": "Lotus's Platinum Reward Credit Card",
+   "name": "Lotus&#x27;s Platinum Reward Credit Card",
    "face": "<span class=\"face tall\" style=\"--tint:#3c3f42\"><img src=\"img/lotuss-lmpplatinumrewardmc.webp\" width=\"474\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
    "rules": [
     {
@@ -3621,7 +3621,7 @@ const WIKI = {
      ],
      "percent": 2,
      "until": "2027-12-31",
-     "quote": 127
+     "quote": 137
     },
     {
      "where": [
@@ -3632,140 +3632,564 @@ const WIKI = {
      "unit": "other",
      "up_to": true,
      "until": "2027-12-31",
-     "quote": 126
+     "quote": 136
     }
    ]
   }
  ],
  "quotes": [
-  "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบบัญชี",
-  "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25 บาท",
-  "รับ LINE POINTS คืนสูงสุด 5% จากการใช้จ่ายที่ LINE MAN และ LINE Pay",
-  "รับ LINE POINTS คืนสูงสุด 1% จากการใช้จ่ายที่ร้านค้าออฟไลน์และออนไลน์อื่นๆ",
-  "เมื่อมียอดใช้จ่ายสะสมตั้งแต่ 1 - 5,000 บาท ภายใน 1 รอบบัญชี ทุกๆ 25 บาท จะได้รับคะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน (จำกัดการให้คะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน สูงสุด 800 คะแนน /บัตร/รอบบัญชี)",
-  "จะเริ่มคิดคำนวณจากยอดใช้จ่ายตั้งแต่ 5,001 บาท ขึ้นไป (จำกัดการให้คะแนนสะสม KRP พิเศษสูงสุด 1,800 คะแนน/บัตร/รอบบัญชี)",
-  "(นอกเหนือจากแพลตฟอร์มของ Shopee) จะได้รับคะแนน KRP สะสมเพิ่ม 1 คะแนน",
-  "สถานีบริการน้ำมัน รับเงินคืน 1%",
-  "ร้านอาหาร รับเงินคืน 1%",
-  "ซูเปอร์มาร์เก็ต รับเงินคืน 1%",
-  "อื่นๆ รับเงินคืน 0.25%",
-  "รับเครดิตเงินคืน 1% เมื่อชำระค่าเติมน้ำมันที่ PTT Station ตั้งแต่ 800 บาท ขึ้นไป/เซลล์สลิป (จำกัดเครดิตเงินคืน 160 บาท/ท่าน/เดือน)",
-  "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต",
-  "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 3 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
-  "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 1.5 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
-  "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 2 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
-  "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ",
-  "คะแนน K Point X2 เมื่อใช้จ่ายในประเทศ*",
-  "คะแนน K Point สูงสุด X3 : รับคะแนน K Point รวมสูงสุด 3 เท่า*",
-  "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตร รับ 1 คะแนน",
-  "รับคะแนน KTC FOREVER x2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
-  "น้อยกว่า 30,001 บาท อัตราการคืนเงิน 0.40%",
-  "รับเงินคืนสูงสุด 0.8%",
-  "รับส่วนลดน้ำมันใส 1%",
-  "รับคะแนน KTC FOREVERx2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
-  "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตรฯ รับ 1 คะแนน KTC ROP",
-  "ทุก25บาท ที่ใช้จ่ายรับ1คะแนน",
-  "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ",
-  "ทุก25บาทที่ใช้จ่ายผ่านบัตรรับ1คะแนน",
-  "และรับ Cashback 1% สำหรับทุกการใช้จ่ายในหมวดอื่นๆ",
-  "รีวอร์ด 1 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ",
-  "รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์",
-  "รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่ายหมวดอื่นๆ",
-  "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ",
-  "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท",
-  "รับ 1 ไมล์ ในทุกการใช้จ่าย 35 บาท สำหรับการใช้จ่ายในหมวดอื่นๆ",
-  "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ",
-  "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท",
-  "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
-  "รีวอร์ด 3 เท่าในหมวดแฟชั่น, ห้างสรรพสินค้า และร้านอาหาร",
-  "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท",
-  "1 คะแนน สำหรับทุก 25 บาท ของยอดใช้จ่ายอื่นๆ",
-  "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท",
-  "3 เท่า สำหรับสกุลเงินต่างประเทศ",
-  "2 เท่า สำหรับการใช้จ่ายอื่นๆ",
-  "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS",
-  "รับเครดิตเงินคืน 1% สำหรับการใช้จ่ายอื่นๆ",
-  "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
-  "รับ 1คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรครบทุกๆ 15 บาท",
-  "รีวอร์ด 1 คะแนน เมื่อใช้จ่ายผ่านบัตรฯครบทุก 8 บาทภายในประเทศและ",
-  "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
-  "ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร",
-  "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
-  "รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร",
-  "รีวอร์ด 2 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ",
-  "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ",
-  "รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเทศ",
-  "รับเครดิตเงินคืน 2% เครดิตเงินคืนเมื่อชำระค่าสินค้าและบริการผ่านบัตรเครดิตอิออน บี-ควิก วีซ่า",
-  "ครบทุก 35 บาท รับคะแนนสะสม 1 คะแนน",
-  "ทุกๆ 25 บาท เมื่อซื้อสินค้า / บริการผ่านบัตรเครดิตรับทันที 1 คะแนนสะสม",
-  "ครบทุก 30 บาท รับคะแนนสะสม 1 คะแนน",
-  "รับเงินคืนสูงสุด 12% ณ ร้านค้าทั่วประเทศญี่ปุ่น โดยขอเงินคืนภาษีสูงสุด 10% และเครดิตเงินคืน 2% จากอิออน",
-  "รับส่วนลดและเครดิตเงินคืนสูงสุด 12% ที่ร้านอาหารที่ร่วมรายการ",
-  "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท",
-  "ครบทุก 35 บาท จะได้รับคะแนนสะสม 1 คะแนน",
-  "รับเครดิตเงินคืน 5% เมื่อใช้บริการ/ชำระเงินผ่านช่องทางแรบบิท",
-  "ทุก 20 บาท รับ 1 ไมล์สะสม",
-  "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก",
-  "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสม",
-  "ทุกการใช้จ่าย 20 บาทแลกรับ 1 คะแนนไมล์สะสม",
-  "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน",
-  "ยอดใช้จ่ายทุกๆ 35 บาท รับ 1 คะแนนสะสม",
-  "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C",
-  "ยอดใช้จ่ายทุกๆ 30 บาท รับ 1 คะแนนสะสม",
-  "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C",
-  "รับเงินคืนเข้าบัญชีบัตรเครดิตสูงสุด 2% ต่อรอบบัญชี",
-  "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี",
-  "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก",
-  "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก",
-  "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ประเทศญี่ปุ่น",
-  "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก",
-  "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ประเทศญี่ปุ่น",
-  "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก",
-  "ใช้จ่ายผ่านบัตรทุก 25 บาทรับ 1 กรุงศรีพอยต์",
-  "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน",
-  "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก*",
-  "ผ่านบัตรนอกห้างสรรพสินค้าสยาม ทาคาชิมายะ 25 บาท = 1 พอยต์",
-  "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก",
-  "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก",
-  "รับกรุงศรี พอยต์สะสม 2 เท่า* ที่ Big C, Lotus’s, Tops และ Gourmet Market",
-  "ใช้จ่ายผ่านบัตรเครดิต 1 บาท ได้รับคะแนนสะสม 1 คะแนน",
-  "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์",
-  "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร",
-  "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน",
-  "รับคะแนน POINTX 1 คะแนน ทุกการใช้จ่าย 25 บาท",
-  "ค่าเบี้ยประกันจะได้รับเครดิตเงินคืน 0.25%",
-  "รับเครดิตเงินคืนสูงสุด 1% สำหรับยอดการซื้อสินค้าและบริการ",
-  "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง",
-  "ทุกการใช้จ่าย 25 บาท รับคะแนน POINTX 1 คะแนน",
-  "รับคะแนน POINTX สูงสุด 3 เท่า เมื่อใช้จ่ายในหมวดท่องเที่ยวและร้านอาหาร",
-  "รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศ",
-  "รับคะแนน POINTX 2 เท่า (เท่ากับ 2 คะแนน) เมื่อใช้จ่ายผ่านบัตรที่ King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศ",
-  "รับคะแนน POINTX 1 คะแนน เมื่อใช้จ่ายทุก 25 บาท",
-  "รับเครดิตเงินคืนสูงสุด 700 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ร้านค้าในเครือ Maguro Group หรือ After You หรือ Starbucks",
-  "รับ POINTX 1 คะแนน สำหรับทุกยอดการใช้จ่าย 25 บาท",
-  "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks",
-  "Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส",
-  "เมื่อใช้จ่ายผ่านบัตรในศูนย์บริการโตโยต้า หมวดรถยนต์ และสถานีบริการน้ำมัน",
-  "รับคะแนน POINTX เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป รับคะแนน POINTX 1 คะแนน",
-  "รับคะแนน POINTX X5 เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์",
-  "รับคะแนน POINTX สูงสุด X3 เมื่อใช้จ่ายในหมวดที่ลูกค้าเลือกเอง",
-  "รับ 1 คะแนนสะสม ทุกการใช้จ่าย 20 บาท",
-  "รับ 2 คะแนนสะสม ทุกการใช้จ่าย 20 บาท เมื่อ",
-  "ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์",
-  "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท สูงสุด 20,000 คะแนน",
-  "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท",
-  "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
-  "รับ 2 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
-  "รับเงินคืน 1% ทุกการใช้จ่าย",
-  "ทุก 25 บาท รับคะแนน GSB Reward Point 1 คะแนน",
-  "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
-  "ใช้จ่ายทุก 25 บาทได้ 2 คะแนน",
-  "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี",
-  "และ 1 คะแนนสำหรับบัตรทองและคลาสสิก",
-  "เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม",
-  "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย",
-  "โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาท",
-  "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย"
+  [
+   "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบบัญชี",
+   "2 times the K Points on every 25 baht paid in Japanese yen, up to 2,000 points a person a billing cycle"
+  ],
+  [
+   "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25 บาท",
+   "2 times the K Points on every 25 baht paid in Japanese yen"
+  ],
+  [
+   "รับ LINE POINTS คืนสูงสุด 5% จากการใช้จ่ายที่ LINE MAN และ LINE Pay",
+   "Up to 5% back in LINE POINTS when you pay at LINE MAN and LINE Pay"
+  ],
+  [
+   "รับ LINE POINTS คืนสูงสุด 1% จากการใช้จ่ายที่ร้านค้าออฟไลน์และออนไลน์อื่นๆ",
+   "Up to 1% back in LINE POINTS when you pay at other shops and online shops"
+  ],
+  [
+   "เมื่อมียอดใช้จ่ายสะสมตั้งแต่ 1 - 5,000 บาท ภายใน 1 รอบบัญชี ทุกๆ 25 บาท จะได้รับคะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน (จำกัดการให้คะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน สูงสุด 800 คะแนน /บัตร/รอบบัญชี)",
+   "For the first 1 - 5,000 baht in 1 billing cycle, every 25 baht gives 4 extra KRP points (the 4 extra points stop at 800 points a card a billing cycle)"
+  ],
+  [
+   "จะเริ่มคิดคำนวณจากยอดใช้จ่ายตั้งแต่ 5,001 บาท ขึ้นไป (จำกัดการให้คะแนนสะสม KRP พิเศษสูงสุด 1,800 คะแนน/บัตร/รอบบัญชี)",
+   "When you spend 10,000 baht or more in 1 billing cycle, every 25 baht gives 9 extra KRP points. These 9 extra points are counted only on the part from 5,001 baht (at most 1,800 KRP points a card a billing cycle)"
+  ],
+  [
+   "(นอกเหนือจากแพลตฟอร์มของ Shopee) จะได้รับคะแนน KRP สะสมเพิ่ม 1 คะแนน",
+   "When you pay in other online shops (not Shopee), you get 1 extra KRP point (no limit)"
+  ],
+  [
+   "สถานีบริการน้ำมัน รับเงินคืน 1%",
+   "Fuel stations: 1% back"
+  ],
+  [
+   "ร้านอาหาร รับเงินคืน 1%",
+   "Restaurants: 1% back"
+  ],
+  [
+   "ซูเปอร์มาร์เก็ต รับเงินคืน 1%",
+   "Supermarkets: 1% back"
+  ],
+  [
+   "อื่นๆ รับเงินคืน 0.25%",
+   "Everything else: 0.25% back"
+  ],
+  [
+   "รับเครดิตเงินคืน 1% เมื่อชำระค่าเติมน้ำมันที่ PTT Station ตั้งแต่ 800 บาท ขึ้นไป/เซลล์สลิป (จำกัดเครดิตเงินคืน 160 บาท/ท่าน/เดือน)",
+   "1% back on fuel at PTT Station from 800 baht on one bill (at most 160 baht back a person a month)"
+  ],
+  [
+   "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต",
+   "0.25%* back on insurance premiums of Muang Thai Life Assurance, without a limit"
+  ],
+  [
+   "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 3 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
+   "Every 25 baht gives K Point x 3 at Siam Paragon (department store and mall), Siam Center, Siam Discovery, ICONSIAM (with Siam Takashimaya), ICS, Siam Premium Outlets and the ONESIAM SuperApp"
+  ],
+  [
+   "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 1.5 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
+   "Every 25 baht gives K Point x 1.5 at Siam Paragon (department store and mall), Siam Center, Siam Discovery, ICONSIAM (with Siam Takashimaya), ICS, Siam Premium Outlets and the ONESIAM SuperApp"
+  ],
+  [
+   "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 2 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
+   "Every 25 baht gives K Point x 2 at Siam Paragon (department store and mall), Siam Center, Siam Discovery, ICONSIAM (with Siam Takashimaya), ICS, Siam Premium Outlets and the ONESIAM SuperApp"
+  ],
+  [
+   "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ",
+   "K Point X3 when you spend abroad"
+  ],
+  [
+   "คะแนน K Point X2 เมื่อใช้จ่ายในประเทศ*",
+   "K Point X2 when you spend in Thailand*"
+  ],
+  [
+   "คะแนน K Point สูงสุด X3 : รับคะแนน K Point รวมสูงสุด 3 เท่า*",
+   "K Point up to X3: up to 3 times the K Points in total*"
+  ],
+  [
+   "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตร รับ 1 คะแนน",
+   "Every 25 baht on the card gives 1 point, to exchange for goods and services at shops that join"
+  ],
+  [
+   "รับคะแนน KTC FOREVER x2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+   "KTC FOREVER points x2 without a limit when you shop, eat and relax with the card in Japan (except payments in Thai baht)"
+  ],
+  [
+   "น้อยกว่า 30,001 บาท อัตราการคืนเงิน 0.40%",
+   "Less than 30,001 baht in a billing cycle: 0.40% back. 30,001 - 80,000 baht: 0.60% back. More than 80,000 baht: 0.80% back"
+  ],
+  [
+   "รับเงินคืนสูงสุด 0.8%",
+   "Money back every time you pay, up to 0.8% (no money back for KTC CASH BACK cards at shops in 31 countries in Europe, and at kinds of shops that KTC names)"
+  ],
+  [
+   "รับส่วนลดน้ำมันใส 1%",
+   "1% off petrol on up to 3,000 baht a bill. The money comes back into the card account in the next month"
+  ],
+  [
+   "รับคะแนน KTC FOREVERx2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+   "KTC FOREVER points x2 without a limit when you shop, eat and relax with the card in Japan (except payments in Thai baht)"
+  ],
+  [
+   "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตร รับ 1 คะแนน",
+   "Every 25 baht on the card gives 1 point, to exchange for goods and services at shops that join, or for money to support the association"
+  ],
+  [
+   "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตรฯ รับ 1 คะแนน KTC ROP",
+   "Every 25 baht on the card gives 1 KTC ROP point, only to exchange for Royal Orchid Plus miles. 2 KTC ROP points = 1 Royal Orchid Plus mile, and KTC ROP points never expire"
+  ],
+  [
+   "ทุก25บาท ที่ใช้จ่ายรับ1คะแนน",
+   "Every 25 baht gives 1 point, to exchange for goods and services at shops that join"
+  ],
+  [
+   "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ",
+   "Up to 1%* back into the account when you pay on a Wednesday"
+  ],
+  [
+   "ทุก25บาทที่ใช้จ่ายผ่านบัตรรับ1คะแนน",
+   "Every 25 baht on the card gives 1 point, to exchange for goods and services at shops that join"
+  ],
+  [
+   "รับส่วนลดน้ำมันใส 1%",
+   "1% off petrol at Bangchak stations on up to 3,000 baht a bill. The money comes back into the card account in the next month"
+  ],
+  [
+   "และรับ Cashback 1% สำหรับทุกการใช้จ่ายในหมวดอื่นๆ",
+   "and 1% cashback on everything else"
+  ],
+  [
+   "รีวอร์ด 1 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ",
+   "1 time the UOB Rewards points on everything else"
+  ],
+  [
+   "รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์",
+   "3 times the UOB Rewards points at restaurants, online shops, fashion, department stores, hospitals and medical centres, for up to 10,000 baht of spending or 1,200 points a billing cycle"
+  ],
+  [
+   "รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่ายหมวดอื่นๆ",
+   "1 mile for every 25 baht at duty free shops and in another currency - 1 mile for every 40 baht on everything else"
+  ],
+  [
+   "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ",
+   "1 mile for every 25 baht at duty free shops and in another currency - 1 mile for every 40 baht on everything else"
+  ],
+  [
+   "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท",
+   "2% back at Shell and Caltex stations for every 800 baht. If you never had a UOB credit card, apply today and get 5,000 miles when you spend 20,000 baht within 60 days"
+  ],
+  [
+   "รับ 1 ไมล์ ในทุกการใช้จ่าย 35 บาท สำหรับการใช้จ่ายในหมวดอื่นๆ",
+   "1 mile for every 35 baht on everything else"
+  ],
+  [
+   "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ",
+   "1 mile for every 20 baht at duty free shops and in another currency"
+  ],
+  [
+   "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท",
+   "3% cashback at Shell or Caltex stations for every 800 baht"
+  ],
+  [
+   "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
+   "5% back at the named supermarkets when you spend the amount that the bank sets"
+  ],
+  [
+   "รีวอร์ด 3 เท่าในหมวดแฟชั่น, ห้างสรรพสินค้า และร้านอาหาร",
+   "3 times the UOB Rewards points at fashion shops, department stores and restaurants, for up to 10,000 baht of spending or 1,200 points a billing cycle"
+  ],
+  [
+   "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท",
+   "1% back at Shell and Caltex stations in the country for every 800 baht on a bill, at most 1,600 baht of each bill, and at most 4,800 baht of spending a month a person"
+  ],
+  [
+   "1 คะแนน สำหรับทุก 25 บาท ของยอดใช้จ่ายอื่นๆ",
+   "1 UOB Rewards point for every 25 baht on everything else"
+  ],
+  [
+   "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท",
+   "3% back on fuel at every station in the country for every 1,000 baht, at most 2,000 baht of a bill, and at most 4,000 baht of spending an account a month"
+  ],
+  [
+   "3 เท่า สำหรับสกุลเงินต่างประเทศ",
+   "Every 25 baht gives 20 times the points when you pay online to book a Mercedes-Benz car (at most 100,000 baht a card account a year), 4 times at official Mercedes-Benz dealers, 3 times in another currency and 2 times on everything else"
+  ],
+  [
+   "2 เท่า สำหรับการใช้จ่ายอื่นๆ",
+   "Every 25 baht gives 20 times the points when you pay online to book a Mercedes-Benz car (at most 100,000 baht a card account a year), 4 times at official Mercedes-Benz dealers, 3 times in another currency and 2 times on everything else"
+  ],
+  [
+   "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS",
+   "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
+  ],
+  [
+   "รับเครดิตเงินคืน 1% สำหรับการใช้จ่ายอื่นๆ",
+   "1% back on everything else (the 1% stops at 2,000 baht back a billing cycle)"
+  ],
+  [
+   "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
+   "5% back at the named supermarkets when you spend the amount that the bank sets"
+  ],
+  [
+   "รับ 1คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรครบทุกๆ 15 บาท",
+   "Faster points: 1 point for every full 15 baht on the card"
+  ],
+  [
+   "รีวอร์ด 1 คะแนน เมื่อใช้จ่ายผ่านบัตรฯครบทุก 8 บาทภายในประเทศและ",
+   "1 UOB Rewards point for every full 8 baht on the card, in Thailand and in another currency"
+  ],
+  [
+   "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+   "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
+  ],
+  [
+   "ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร",
+   "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
+  ],
+  [
+   "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+   "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
+  ],
+  [
+   "รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร",
+   "5 times the UOB Rewards points on online payments, e-wallets, restaurants, travel and in another currency (at most 20,000 baht of spending a billing cycle)"
+  ],
+  [
+   "รีวอร์ด 2 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ",
+   "2 times the UOB Rewards points on everything else, and on the part above 20,000 baht at the special kinds of shops above"
+  ],
+  [
+   "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ",
+   "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
+  ],
+  [
+   "รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเทศ",
+   "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
+  ],
+  [
+   "รับเครดิตเงินคืน 2% เครดิตเงินคืนเมื่อชำระค่าสินค้าและบริการผ่านบัตรเครดิตอิออน บี-ควิก วีซ่า",
+   "2% back when you pay in full with the AEON B-Quik Visa card"
+  ],
+  [
+   "ครบทุก 35 บาท รับคะแนนสะสม 1 คะแนน",
+   "Every full 35 baht on the card gives 1 point"
+  ],
+  [
+   "ทุกๆ 25 บาท เมื่อซื้อสินค้า / บริการผ่านบัตรเครดิตรับทันที 1 คะแนนสะสม",
+   "AEON HAPPY POINT: every 25 baht on goods and services with the credit card gives 1 point at once"
+  ],
+  [
+   "ครบทุก 30 บาท รับคะแนนสะสม 1 คะแนน",
+   "Every full 30 baht on the card gives 1 point"
+  ],
+  [
+   "รับเงินคืนสูงสุด 12% ณ ร้านค้าทั่วประเทศญี่ปุ่น โดยขอเงินคืนภาษีสูงสุด 10% และเครดิตเงินคืน 2% จากอิออน",
+   "Up to 12% back at shops in Japan: up to 10% tax refund and 2% back from AEON"
+  ],
+  [
+   "รับส่วนลดและเครดิตเงินคืนสูงสุด 12% ที่ร้านอาหารที่ร่วมรายการ",
+   "Up to 12% in discounts and money back at restaurants that join with JCB and at named restaurants: up to 10% off, and 2% back from AEON"
+  ],
+  [
+   "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท",
+   "5% back at online shops from 500 baht on one bill (not for flight tickets and airline costs), without Scan to Pay, adding or sending money by e-wallet, and P2P payments"
+  ],
+  [
+   "ครบทุก 35 บาท จะได้รับคะแนนสะสม 1 คะแนน",
+   "Every full 35 baht on the card gives 1 point"
+  ],
+  [
+   "รับเครดิตเงินคืน 5% เมื่อใช้บริการ/ชำระเงินผ่านช่องทางแรบบิท",
+   "5% back when you pay with Rabbit (when you add money by Auto Top-up or pay with LINE Pay, at most 1,000 baht back a main card a billing cycle)"
+  ],
+  [
+   "ทุก 20 บาท รับ 1 ไมล์สะสม",
+   "Faster miles: every 20 baht gives 1 mile"
+  ],
+  [
+   "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก",
+   "1% back on every payment abroad, only in another currency, without online payments"
+  ],
+  [
+   "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสม",
+   "Every 15 baht in another currency gives 1 mile"
+  ],
+  [
+   "ทุกการใช้จ่าย 20 บาทแลกรับ 1 คะแนนไมล์สะสม",
+   "Every 20 baht in Thai baht gives 1 mile"
+  ],
+  [
+   "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน",
+   "3% back when you spend in China, Hong Kong, Macau and Taiwan"
+  ],
+  [
+   "ยอดใช้จ่ายทุกๆ 35 บาท รับ 1 คะแนนสะสม",
+   "Every 35 baht gives 1 AEON Happy Point"
+  ],
+  [
+   "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C",
+   "3% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 300 baht back a main card a billing cycle)"
+  ],
+  [
+   "ยอดใช้จ่ายทุกๆ 30 บาท รับ 1 คะแนนสะสม",
+   "Every 30 baht gives 1 AEON Happy Point"
+  ],
+  [
+   "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C",
+   "5% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 500 baht back a main card a billing cycle)"
+  ],
+  [
+   "รับเงินคืนเข้าบัญชีบัตรเครดิตสูงสุด 2% ต่อรอบบัญชี",
+   "Up to 2% back into the card account a billing cycle, with benefits from Mastercard Worldwide and a personal assistant 24 hours a day"
+  ],
+  [
+   "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี",
+   "Up to 2% back every billing cycle, with benefits at Ramathibodi Hospital, and a gift to the Faculty of Medicine Ramathibodi Hospital"
+  ],
+  [
+   "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี",
+   "Health benefits and many privileges at Piyavate Hospital, up to 2% back every billing cycle, and a gift to the Piyavate Foundation"
+  ],
+  [
+   "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก",
+   "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
+  ],
+  [
+   "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก",
+   "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
+  ],
+  [
+   "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ประเทศญี่ปุ่น",
+   "3 times the Krungsri Points* in Japan, 1 Oct 2026 to 31 Dec 2027"
+  ],
+  [
+   "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก",
+   "3 times the Krungsri Points* at restaurants in the whole world, 1 Oct 2026 to 31 Dec 2027"
+  ],
+  [
+   "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก",
+   "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 21 Oct 2026 to 31 May 2027"
+  ],
+  [
+   "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ประเทศญี่ปุ่น",
+   "5 times the Krungsri Points* in Japan, 21 Oct 2026 to 31 Dec 2027"
+  ],
+  [
+   "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก",
+   "5 times the Krungsri Points* at restaurants in the whole world, 21 Oct 2026 to 31 Dec 2027"
+  ],
+  [
+   "ใช้จ่ายผ่านบัตรทุก 25 บาทรับ 1 กรุงศรีพอยต์",
+   "LADY'S REWARDS: every 25 baht on the card gives 1 Krungsri Point, to exchange for many benefits in the UCHOOSE app"
+  ],
+  [
+   "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก",
+   "LADY'S DRIVE: up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
+  ],
+  [
+   "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน",
+   "5%* back when you shop online on a website or in an app, for every full 500 baht on a bill, at most 300 baht back a month, 1 Jan 2026 to 31 Dec 2026"
+  ],
+  [
+   "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก*",
+   "2 times the Krungsri Points at restaurants in the whole world* (not online), for every full 500 baht on a bill, at most 300 special points a month, 1 Jan 2026 to 31 Dec 2026"
+  ],
+  [
+   "ผ่านบัตรนอกห้างสรรพสินค้าสยาม ทาคาชิมายะ 25 บาท = 1 พอยต์",
+   "Krungsri Points on all other payments outside Siam Takashimaya: 25 baht = 1 point"
+  ],
+  [
+   "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก",
+   "2%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
+  ],
+  [
+   "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก",
+   "1%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
+  ],
+  [
+   "รับกรุงศรี พอยต์สะสม 2 เท่า* ที่ Big C, Lotus’s, Tops และ Gourmet Market",
+   "2 times the Krungsri Points* at Big C, Lotus's, Tops and Gourmet Market, 1 Jul 2026 to 31 Dec 2026"
+  ],
+  [
+   "ใช้จ่ายผ่านบัตรเครดิต 1 บาท ได้รับคะแนนสะสม 1 คะแนน",
+   "1 baht on the credit card gives 1 point"
+  ],
+  [
+   "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์",
+   "6% back on online payments, under the conditions of the bank"
+  ],
+  [
+   "ใช้จ่ายผ่านบัตรเครดิต 1 บาท ได้รับคะแนนสะสม 1 คะแนน",
+   "1 baht on the credit card gives 1 point, and 1 yuan on the credit card gives 5 points"
+  ],
+  [
+   "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร",
+   "4% back at restaurants, under the conditions of the bank"
+  ],
+  [
+   "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน",
+   "5% back on fuel at fuel stations, under the conditions of the bank"
+  ],
+  [
+   "ใช้จ่ายผ่านบัตรเครดิต 1 บาท ได้รับคะแนนสะสม 1 คะแนน",
+   "1 baht on the credit card gives 1 point, 1 US dollar gives 30 points, and 1 euro gives 40 points"
+  ],
+  [
+   "รับคะแนน POINTX 1 คะแนน ทุกการใช้จ่าย 25 บาท",
+   "1 POINTX point for every 25 baht on a bill"
+  ],
+  [
+   "ค่าเบี้ยประกันจะได้รับเครดิตเงินคืน 0.25%",
+   "Up to 1% back on goods, services and Dee Jung monthly payments. Fuel stations, supermarkets and insurance premiums give 0.25% back (at most 5,000 baht of a bill counts, and at most 2,000 baht back a card a billing cycle)"
+  ],
+  [
+   "รับเครดิตเงินคืนสูงสุด 1% สำหรับยอดการซื้อสินค้าและบริการ",
+   "Up to 1% back on goods, services and Dee Jung monthly payments. Fuel stations, supermarkets and insurance premiums give 0.25% back (at most 5,000 baht of a bill counts, and at most 2,000 baht back a card a billing cycle)"
+  ],
+  [
+   "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง",
+   "3% back in Japan, South Korea, Hong Kong, Singapore and Taiwan in JPY/KRW/HKD/SGD/TWD, for every full 1,000 baht or more on a bill (at most 1,800 baht a billing cycle). These payments give no POINTX points"
+  ],
+  [
+   "ทุกการใช้จ่าย 25 บาท รับคะแนน POINTX 1 คะแนน",
+   "Every 25 baht gives 1 POINTX point"
+  ],
+  [
+   "รับคะแนน POINTX สูงสุด 3 เท่า เมื่อใช้จ่ายในหมวดท่องเที่ยวและร้านอาหาร",
+   "Up to 3 times the POINTX points on travel and at restaurants in Thai baht (at most 30,000 baht of spending a card a billing cycle)"
+  ],
+  [
+   "รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศ",
+   "Up to 2 times the POINTX points abroad in another currency (at most 30,000 baht of spending a card a billing cycle)"
+  ],
+  [
+   "รับคะแนน POINTX 2 เท่า (เท่ากับ 2 คะแนน) เมื่อใช้จ่ายผ่านบัตรที่ King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศ",
+   "2 times the POINTX points (which is 2 points) at King Power in Thai baht (no limit), and abroad in another currency (at most 30,000 baht of spending abroad a billing cycle)"
+  ],
+  [
+   "รับคะแนน POINTX 1 คะแนน เมื่อใช้จ่ายทุก 25 บาท",
+   "1 POINTX point for every 25 baht on a bill"
+  ],
+  [
+   "รับเครดิตเงินคืนสูงสุด 700 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ร้านค้าในเครือ Maguro Group หรือ After You หรือ Starbucks",
+   "Up to 700 baht back a quarter at Maguro Group restaurants, After You or Starbucks"
+  ],
+  [
+   "รับ POINTX 1 คะแนน สำหรับทุกยอดการใช้จ่าย 25 บาท",
+   "1 POINTX point for every 25 baht"
+  ],
+  [
+   "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks",
+   "200 baht back a quarter at Starbucks"
+  ],
+  [
+   "Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส",
+   "Choose Maguro Group restaurants, After You or Starbucks and get up to 1,200 baht back a quarter"
+  ],
+  [
+   "เมื่อใช้จ่ายผ่านบัตรในศูนย์บริการโตโยต้า หมวดรถยนต์ และสถานีบริการน้ำมัน",
+   "2 times the POINTX points (which is 2 points) at Toyota service centres, car shops and fuel stations (by the named MCC codes)"
+  ],
+  [
+   "รับคะแนน POINTX เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป รับคะแนน POINTX 1 คะแนน",
+   "Every 25 baht on a bill gives 1 POINTX point (under the conditions of the company)"
+  ],
+  [
+   "รับคะแนน POINTX X5 เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์",
+   "POINTX points X5 for every 25 baht on a bill at restaurants, online shops, department stores, sport, ticket platforms, streaming, games and cinemas"
+  ],
+  [
+   "รับคะแนน POINTX สูงสุด X3 เมื่อใช้จ่ายในหมวดที่ลูกค้าเลือกเอง",
+   "Up to X3 POINTX points at the kinds of shops that you choose (1 kind)"
+  ],
+  [
+   "รับ 1 คะแนนสะสม ทุกการใช้จ่าย 20 บาท",
+   "1 point for every 20 baht"
+  ],
+  [
+   "รับ 2 คะแนนสะสม ทุกการใช้จ่าย 20 บาท เมื่อ",
+   "2 points for every 20 baht when you pay"
+  ],
+  [
+   "ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์",
+   "1 ttb rewards plus points for every 25 baht at restaurants, supermarkets and online, at most 3,000 points a card account a billing cycle, when you use the ttb Disney card 3 times a card account a billing cycle, with 1,000 baht or more on the bill each time"
+  ],
+  [
+   "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท สูงสุด 20,000 คะแนน",
+   "1 ttb rewards plus point for every 25 baht, at most 20,000 points a card account a billing cycle. Points are valid for 4 years"
+  ],
+  [
+   "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท",
+   "1 ttb rewards plus point for every 25 baht"
+  ],
+  [
+   "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
+   "1 ttb rewards plus point for every 10 baht"
+  ],
+  [
+   "รับ 2 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
+   "2 ttb rewards plus points for every 10 baht at hospitals and online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
+  ],
+  [
+   "รับ 2 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
+   "2 ttb rewards plus points for every 10 baht online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
+  ],
+  [
+   "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
+   "1 ttb rewards plus point for every 10 baht, at most 20,000 points a card account a billing cycle. Points are valid for 4 years"
+  ],
+  [
+   "รับเงินคืน 1% ทุกการใช้จ่าย",
+   "1% back on every payment, into a ttb no fixed account, at most 2,000 baht a card account a billing cycle"
+  ],
+  [
+   "ทุก 25 บาท รับคะแนน GSB Reward Point 1 คะแนน",
+   "Every 25 baht gives 1 GSB Reward Point"
+  ],
+  [
+   "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+   "1% cash back when you pay in another currency"
+  ],
+  [
+   "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+   "1% cash back when you pay in another currency, at most 10,000 baht a billing cycle"
+  ],
+  [
+   "ใช้จ่ายทุก 25 บาทได้ 2 คะแนน",
+   "Every 25 baht gives 2 points, which can be exchanged for 1 ROP mile. Get 5,000 miles when you first pay with the card within the first 30 days of membership"
+  ],
+  [
+   "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี",
+   "2 times the points on payments abroad, for up to 100,000 baht a year"
+  ],
+  [
+   "และ 1 คะแนนสำหรับบัตรทองและคลาสสิก",
+   "Collect points and exchange them for gifts: every 5 baht or 1 yuan on the card gives 2 points with a Platinum card and 1 point with a Gold or Classic card"
+  ],
+  [
+   "เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม",
+   "Collect points and exchange them for gifts: every 5 baht or 1 yuan on the card gives 2 points with a Platinum card and 1 point with a Gold or Classic card"
+  ],
+  [
+   "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย",
+   "Up to 3% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
+  ],
+  [
+   "โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาท",
+   "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
+  ],
+  [
+   "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย",
+   "2% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
+  ]
  ],
  "perks": [
   {
@@ -6393,3495 +6817,4257 @@ const WIKI = {
   "amway-classic": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "part": [
     "",
-    "รับสิทธิในการแบ่งจ่ายค่าสินค้าที่ร่วมรายการ 0% ได้นานสูงสุด 10 เดือน เมื่อซื้อสินค้าที่แอมเวย์ ช็อป ทุก…"
+    "รับสิทธิในการแบ่งจ่ายค่าสินค้าที่ร่วมรายการ 0% ได้นานสูงสุด 10 เดือน เมื่อซื้อสินค้าที่แอมเวย์ ช็อป ทุก…",
+    "Pay for products that join in parts at 0% for up to 10 months, at every Amway Shop"
    ]
   },
   "amway-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "part": [
     "",
-    "รับสิทธิในการแบ่งจ่ายค่าสินค้าที่ร่วมรายการ 0% ได้นานสูงสุด 10 เดือน เมื่อซื้อสินค้าที่แอมเวย์ ช็อป ทุก…"
+    "รับสิทธิในการแบ่งจ่ายค่าสินค้าที่ร่วมรายการ 0% ได้นานสูงสุด 10 เดือน เมื่อซื้อสินค้าที่แอมเวย์ ช็อป ทุก…",
+    "Pay for products that join in parts at 0% for up to 10 months, at every Amway Shop"
    ]
   },
   "amway-platinum": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident"
    ],
    "part": [
     "",
-    "รับสิทธิในการแบ่งจ่ายค่าสินค้าที่ร่วมรายการ 0% ได้นานสูงสุด 10 เดือน เมื่อซื้อสินค้าที่แอมเวย์ ช็อป ทุก…"
+    "รับสิทธิในการแบ่งจ่ายค่าสินค้าที่ร่วมรายการ 0% ได้นานสูงสุด 10 เดือน เมื่อซื้อสินค้าที่แอมเวย์ ช็อป ทุก…",
+    "Pay for products that join in parts at 0% for up to 10 months, at every Amway Shop"
    ]
   },
   "bdms-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "health": [
     "",
-    "…*หมายเหตุ: สิทธิประโยชน์ 5 กลุ่มโรงพยาบาล อาทิ กลุ่มรพ.กรุงเทพ กลุ่มรพ.สมิติเวช รพ.บีเอ็นเอช กลุ่มรพ.พญาไท กลุ่มรพ.เปาโล ม…"
+    "…*หมายเหตุ: สิทธิประโยชน์ 5 กลุ่มโรงพยาบาล อาทิ กลุ่มรพ.กรุงเทพ กลุ่มรพ.สมิติเวช รพ.บีเอ็นเอช กลุ่มรพ.พญาไท กลุ่มรพ.เปาโล ม…",
+    "Note: benefits at 5 hospital groups, such as Bangkok Hospital, Samitivej, BNH, Phyathai and Paolo, up to 37 hospitals in the country"
    ]
   },
   "bdms-platinum": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "health": [
     "",
-    "…*หมายเหตุ: สิทธิประโยชน์ 5 กลุ่มโรงพยาบาล อาทิ กลุ่มรพ.กรุงเทพ กลุ่มรพ.สมิติเวช รพ.บีเอ็นเอช กลุ่มรพ.พญาไท กลุ่มรพ.เปาโล ม…"
+    "…*หมายเหตุ: สิทธิประโยชน์ 5 กลุ่มโรงพยาบาล อาทิ กลุ่มรพ.กรุงเทพ กลุ่มรพ.สมิติเวช รพ.บีเอ็นเอช กลุ่มรพ.พญาไท กลุ่มรพ.เปาโล ม…",
+    "Note: benefits at 5 hospital groups, such as Bangkok Hospital, Samitivej, BNH, Phyathai and Paolo, up to 37 hospitals in the country"
    ]
   },
   "cga-classic": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "part": [
     "",
-    "แบ่งชำระค่าเล่าเรียนได้ 3 งวดหรือ 6 งวด (โดยไม่มีดอกเบี้ย)*"
+    "แบ่งชำระค่าเล่าเรียนได้ 3 งวดหรือ 6 งวด (โดยไม่มีดอกเบี้ย)*",
+    "Pay tuition in 3 or 6 parts (without interest)*"
    ]
   },
   "cga-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "part": [
     "",
-    "แบ่งชำระค่าเล่าเรียนได้ 3 งวดหรือ 6 งวด (คิดค่าธรรมเนียมในการแบ่งจ่าย 50 บาท/งวด)"
+    "แบ่งชำระค่าเล่าเรียนได้ 3 งวดหรือ 6 งวด (คิดค่าธรรมเนียมในการแบ่งจ่าย 50 บาท/งวด)",
+    "Pay tuition in 3 or 6 parts (with a fee of 50 baht for each part)"
    ]
   },
   "cga-platinum": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident"
    ],
    "part": [
     "",
-    "แบ่งชำระค่าเล่าเรียนได้ 3 งวดหรือ 6 งวด (โดยไม่มีดอกเบี้ย)*"
+    "แบ่งชำระค่าเล่าเรียนได้ 3 งวดหรือ 6 งวด (โดยไม่มีดอกเบี้ย)*",
+    "Pay tuition in 3 or 6 parts (without interest)*"
    ]
   },
   "jcb-classic": {
    "japan": [
     "",
-    "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบ…"
+    "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบ…",
+    "2 times the K Points on every 25 baht paid in Japanese yen, up to 2,000 points a person a billing cycle"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "jcb-gold": {
    "japan": [
     "",
-    "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบ…"
+    "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบ…",
+    "2 times the K Points on every 25 baht paid in Japanese yen, up to 2,000 points a person a billing cycle"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "jcb-platinum": {
    "japan": [
     "",
-    "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25 บาท"
+    "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25 บาท",
+    "2 times the K Points on every 25 baht paid in Japanese yen"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad, at all 9 places in the airport. Show your KBank Platinum card and a boarding pass of Thai Airways. At most 2 times a person a year, for all credit cards together"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "k-home-smile-club-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "k-home-smile-club-platinum": {
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad, at all 9 places in the airport. Show your KBank Platinum card and a boarding pass of Thai Airways. At most 2 times a person a year, for all credit cards together. The Mastercard Titanium, LINE POINTS and KBank SHOPEE cards do not join"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "visa-k-wave": {},
   "kbank-line-points": {
    "lineman": [
     "",
-    "รับ LINE POINTS คืนสูงสุด 5% จากการใช้จ่ายที่ LINE MAN และ LINE Pay"
+    "รับ LINE POINTS คืนสูงสุด 5% จากการใช้จ่ายที่ LINE MAN และ LINE Pay",
+    "Up to 5% back in LINE POINTS when you pay at LINE MAN and LINE Pay"
    ],
    "online": [
     "",
-    "รับ LINE POINTS คืนสูงสุด 1% จากการใช้จ่ายที่ร้านค้าออฟไลน์และออนไลน์อื่นๆ"
+    "รับ LINE POINTS คืนสูงสุด 1% จากการใช้จ่ายที่ร้านค้าออฟไลน์และออนไลน์อื่นๆ",
+    "Up to 1% back in LINE POINTS when you pay at other shops and online shops"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "kbank-shopee": {
    "shopee": [
     "",
-    "รับ 1% Shopee Coin เมื่อช้อปที่ Shopee Thailand (จำกัดสูงสุด 50 Shopee Coin/บัตร/รอบเดือน)"
+    "รับ 1% Shopee Coin เมื่อช้อปที่ Shopee Thailand (จำกัดสูงสุด 50 Shopee Coin/บัตร/รอบเดือน)",
+    "1% back in Shopee Coins when you shop at Shopee Thailand (at most 50 Shopee Coins a card a month)"
    ],
    "online": [
     "",
-    "รับคะแนนสะสม KRP เพิ่มเติมเมื่อชำระค่าสินค้าและ/หรือบริการผ่านช่องทางออนไลน์อื่นๆ (นอกเหนือจากแพลตฟอร์มของ Shopee) จะได้รับคะแนน KRP สะสมเพิ่ม 1 คะแนน (ไม่จำกั…"
+    "รับคะแนนสะสม KRP เพิ่มเติมเมื่อชำระค่าสินค้าและ/หรือบริการผ่านช่องทางออนไลน์อื่นๆ (นอกเหนือจากแพลตฟอร์มของ Shopee) จะได้รับคะแนน KRP สะสมเพิ่ม 1 คะแนน (ไม่จำกั…",
+    "When you pay in other online shops (not Shopee), you get 1 extra KRP point (no limit)"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "mc-classic": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "mc-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "mc-platinum": {
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad, at all 9 places in the airport. Show your KBank Platinum card and a boarding pass of Thai Airways. At most 2 times a person a year, for all credit cards together"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "mc-titanium": {
    "abroad": [
     "",
-    "…ทุกที่ ทุกวัน ทั่วโลก*"
+    "…ทุกที่ ทุกวัน ทั่วโลก*",
+    "Money back into the card account from every payment, everywhere, every day, in the whole world*"
    ],
    "fuel": [
     "",
-    "สถานีบริการน้ำมัน รับเงินคืน 1%"
+    "สถานีบริการน้ำมัน รับเงินคืน 1%",
+    "Fuel stations: 1% back"
    ],
    "ptt": [
     "",
-    "สถานีบริการน้ำมัน รับเงินคืน 1%"
+    "สถานีบริการน้ำมัน รับเงินคืน 1%",
+    "Fuel stations: 1% back"
    ],
    "dining": [
     "",
-    "ร้านอาหาร รับเงินคืน 1%"
+    "ร้านอาหาร รับเงินคืน 1%",
+    "Restaurants: 1% back"
    ],
    "supermarket": [
     "",
-    "ซูเปอร์มาร์เก็ต รับเงินคืน 1%"
+    "ซูเปอร์มาร์เก็ต รับเงินคืน 1%",
+    "Supermarkets: 1% back"
    ],
    "japan": [
     "",
-    "…ทุกที่ ทุกวัน ทั่วโลก*"
+    "…ทุกที่ ทุกวัน ทั่วโลก*",
+    "Money back into the card account from every payment, everywhere, every day, in the whole world*"
    ],
    "hongkong": [
     "",
-    "…ทุกที่ ทุกวัน ทั่วโลก*"
+    "…ทุกที่ ทุกวัน ทั่วโลก*",
+    "Money back into the card account from every payment, everywhere, every day, in the whole world*"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "cash": [
     "",
-    "สนุกกับชีวิตได้เต็มที่ ด้วยเงินคืนเข้าบัญชีบัตรเครดิตจากทุกยอดการใช้จ่าย ทุกที่ ทุกวัน ทั่วโลก*"
+    "สนุกกับชีวิตได้เต็มที่ ด้วยเงินคืนเข้าบัญชีบัตรเครดิตจากทุกยอดการใช้จ่าย ทุกที่ ทุกวัน ทั่วโลก*",
+    "Money back into the card account from every payment, everywhere, every day, in the whole world*"
    ]
   },
   "mtl-pinkgold": {
    "mtl": [
     "",
-    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงินคืน"
+    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงินคืน",
+    "0.25%* back on insurance premiums of Muang Thai Life Assurance, without a limit"
    ],
    "ptt": [
     "",
-    "รับเครดิตเงินคืน 1% เมื่อชำระค่าเติมน้ำมันที่ PTT Station ตั้งแต่ 800 บาท ขึ้นไป/เซลล์สลิป (จำกัดเครดิตเงินคืน 160 บาท/ท่าน/เดือน)"
+    "รับเครดิตเงินคืน 1% เมื่อชำระค่าเติมน้ำมันที่ PTT Station ตั้งแต่ 800 บาท ขึ้นไป/เซลล์สลิป (จำกัดเครดิตเงินคืน 160 บาท/ท่าน/เดือน)",
+    "1% back on fuel at PTT Station from 800 baht on one bill (at most 160 baht back a person a month)"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศด้วยสายการบินไทย ที่ Mi…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศด้วยสายการบินไทย ที่ Mi…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad with Thai Airways, at most 2 times a person a year, for all credit cards together"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงิ…"
+    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงิ…",
+    "0.25%* back on insurance premiums of Muang Thai Life Assurance, without a limit"
    ]
   },
   "mtl-platinum": {
    "mtl": [
     "",
-    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงินคืน"
+    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงินคืน",
+    "0.25%* back on insurance premiums of Muang Thai Life Assurance, without a limit"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงิ…"
+    "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต โดยไม่จำกัดจำนวนเงิ…",
+    "0.25%* back on insurance premiums of Muang Thai Life Assurance, without a limit"
    ]
   },
   "onesiam-infinite": {
    "siam": [
     "",
-    "…10,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่ ไอคอนสยาม ไอซีเอส และสยามพรีเมี่ยม เอาท์เล็ต กรุงเท…"
+    "…10,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่ ไอคอนสยาม ไอซีเอส และสยามพรีเมี่ยม เอาท์เล็ต กรุงเท…",
+    "30% back when you use every 10,000 points at Siam Paragon, Siam Center, Siam Discovery, ICONSIAM, ICS and Siam Premium Outlets Bangkok"
    ],
    "dining": [
     "",
-    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์"
+    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์",
+    "Free Day\" program: exchange for a free dish every week"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศด้วยสายการบินไทย ที่ Mi…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศด้วยสายการบินไทย ที่ Mi…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad with Thai Airways, at most 2 times a person a year, for all credit cards together"
    ],
    "cash": [
     "",
-    "แลกรับเครดิตเงินคืน 30% เมื่อใช้คะแนนสะสมทุก 10,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ…"
+    "แลกรับเครดิตเงินคืน 30% เมื่อใช้คะแนนสะสมทุก 10,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ…",
+    "30% back when you use every 10,000 points at Siam Paragon, Siam Center, Siam Discovery, ICONSIAM, ICS and Siam Premium Outlets Bangkok"
    ],
    "parking": [
     "",
-    "รับสิทธิ์จอดรถฟรี 8 ชม. ที่สยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม"
+    "รับสิทธิ์จอดรถฟรี 8 ชม. ที่สยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม",
+    "8 hours of free parking at Siam Paragon, Siam Center, Siam Discovery and ICONSIAM"
    ],
    "meal": [
     "",
-    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์"
+    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์",
+    "Free Day\" program: exchange for a free dish every week"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "onesiam-platinum": {
    "siam": [
     "",
-    "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 1.5 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน (รวมห้างฯและศูนย์ฯ) สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม(รวมสยาม ทาคาชิมายะ)…"
+    "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 1.5 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน (รวมห้างฯและศูนย์ฯ) สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม(รวมสยาม ทาคาชิมายะ)…",
+    "Every 25 baht gives K Point x 1.5 at Siam Paragon (department store and mall), Siam Center, Siam Discovery, ICONSIAM (with Siam Takashimaya), ICS, Siam Premium Outlets and the ONESIAM SuperApp"
    ],
    "dining": [
     "",
-    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์"
+    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์",
+    "Free Day\" program: exchange for a free dish every week"
    ],
    "parking": [
     "",
-    "รับสิทธิ์จอดรถฟรี 4 ชม. ที่สยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม"
+    "รับสิทธิ์จอดรถฟรี 4 ชม. ที่สยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม",
+    "4 hours of free parking at Siam Paragon, Siam Center, Siam Discovery and ICONSIAM"
    ],
    "meal": [
     "",
-    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์"
+    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์",
+    "Free Day\" program: exchange for a free dish every week"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "onesiam-signature": {
    "siam": [
     "",
-    "…5,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่ ไอคอนสยาม ไอซีเอส และสยามพรีเมี่ยม เอาท์เล็ต กรุงเท…"
+    "…5,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่ ไอคอนสยาม ไอซีเอส และสยามพรีเมี่ยม เอาท์เล็ต กรุงเท…",
+    "20% back when you use every 5,000 points at Siam Paragon, Siam Center, Siam Discovery, ICONSIAM, ICS and Siam Premium Outlets Bangkok"
    ],
    "dining": [
     "",
-    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์"
+    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์",
+    "Free Day\" program: exchange for a free dish every week"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศด้วยสายการบินไทย ที่ Mi…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศด้วยสายการบินไทย ที่ Mi…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad with Thai Airways, at most 2 times a person a year, for all credit cards together"
    ],
    "cash": [
     "",
-    "แลกรับเครดิตเงินคืน 20% เมื่อใช้คะแนนสะสมทุก 5,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ็…"
+    "แลกรับเครดิตเงินคืน 20% เมื่อใช้คะแนนสะสมทุก 5,000 คะแนน เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน สยามเซ็…",
+    "20% back when you use every 5,000 points at Siam Paragon, Siam Center, Siam Discovery, ICONSIAM, ICS and Siam Premium Outlets Bangkok"
    ],
    "parking": [
     "",
-    "รับสิทธิ์จอดรถฟรี 6 ชม. ที่สยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม"
+    "รับสิทธิ์จอดรถฟรี 6 ชม. ที่สยามพารากอน สยามเซ็นเตอร์ สยามดิสคัฟเวอรี่และไอคอนสยาม",
+    "6 hours of free parking at Siam Paragon, Siam Center, Siam Discovery and ICONSIAM"
    ],
    "meal": [
     "",
-    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์"
+    "โปรแกรม “วันฟรี” แลกรับเมนูฟรี ทุกสัปดาห์",
+    "Free Day\" program: exchange for a free dish every week"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "visa-platinum": {
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad, at all 9 places in the airport. Show your KBank Platinum card and a boarding pass of Thai Airways. At most 2 times a person a year, for all credit cards together"
    ],
    "cash": [
     "",
-    "เครดิตเงินคืน (Cashback) สูงสุด 25%* ในเดือนเกิด"
+    "เครดิตเงินคืน (Cashback) สูงสุด 25%* ในเดือนเกิด",
+    "Cashback of up to 25%* in your birthday month"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "blue-platinum": {
    "ptt": [
     "",
-    "เมื่อมียอดใช้จ่ายที่สถานีบริการน้ำมัน/ธุรกิจในเครือปตท.รับ K Point 2 ทาง* รับ K Point* ทุก 25บาท=1คะแนน(คะแนนหมดอายุ3ปีนับจากวันที่ซื้อสินค้า…"
+    "เมื่อมียอดใช้จ่ายที่สถานีบริการน้ำมัน/ธุรกิจในเครือปตท.รับ K Point 2 ทาง* รับ K Point* ทุก 25บาท=1คะแนน(คะแนนหมดอายุ3ปีนับจากวันที่ซื้อสินค้า…",
+    "When you spend at PTT stations and businesses, get points in 2 ways*: K Point*, every 25 baht = 1 point (points expire 3 years after the payment, by billing cycle), and blueplus+ points when you spend as PTT's conditions ask"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "tu-classic": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "tu-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "tu-platinum": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "visa-passion": {
    "abroad": [
     "",
-    "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ"
+    "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ",
+    "K Point X3 when you spend abroad"
    ],
    "japan": [
     "",
-    "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ"
+    "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ",
+    "K Point X3 when you spend abroad"
    ],
    "hongkong": [
     "",
-    "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ"
+    "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ",
+    "K Point X3 when you spend abroad"
    ],
    "lounge": [
     "",
-    "Miracle Lounge ท่าอากาศยานสุวรรณภูมิ**"
+    "Miracle Lounge ท่าอากาศยานสุวรรณภูมิ**",
+    "Miracle Lounge at Suvarnabhumi Airport**"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 6,000,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "visa-premier": {
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad, at all 10 places in the airport. Show your KBank Platinum card and a boarding pass of Thai Airways. At most 2 times a person a year, for all credit cards together. The Mastercard Titanium, LINE POINTS and KBank SHOPEE cards do not join"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 6,000,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "visa-the-wisdom": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "visa-the-wisdom-infinite": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "visa-the-wisdom-private-banking-infinite-150": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "visa-the-wisdom-private-banking-infinite-50": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "up-classic": {
    "hongkong": [
     "",
-    "สิทธิพิเศษอัตราแลกเปลี่ยนเงินตราต่างประเทศ CNY, HKD เมื่อแลกเงินผ่านบัตรเครดิตยูเนี่ยนเพย์ดังนี้ Buying rate +0.02 จากอัตราปกติ Selling ra…"
+    "สิทธิพิเศษอัตราแลกเปลี่ยนเงินตราต่างประเทศ CNY, HKD เมื่อแลกเงินผ่านบัตรเครดิตยูเนี่ยนเพย์ดังนี้ Buying rate +0.02 จากอัตราปกติ Selling ra…",
+    "A special exchange rate for CNY and HKD when you change money with a UnionPay credit card:"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "up-gold": {
    "hongkong": [
     "",
-    "สิทธิพิเศษอัตราแลกเปลี่ยนเงินตราต่างประเทศ CNY, HKD เมื่อแลกเงินผ่านบัตรเครดิตยูเนี่ยนเพย์ดังนี้ Buying rate +0.02 จากอัตราปกติ Selling ra…"
+    "สิทธิพิเศษอัตราแลกเปลี่ยนเงินตราต่างประเทศ CNY, HKD เมื่อแลกเงินผ่านบัตรเครดิตยูเนี่ยนเพย์ดังนี้ Buying rate +0.02 จากอัตราปกติ Selling ra…",
+    "A special exchange rate for CNY and HKD when you change money with a UnionPay credit card:"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "up-platinum": {
    "hongkong": [
     "",
-    "สิทธิพิเศษอัตราแลกเปลี่ยนเงินตราต่างประเทศ CNY, HKD เมื่อแลกเงินผ่านบัตรเครดิตยูเนี่ยนเพย์ดังนี้ Buying rate +0.02 จากอัตราปกติ Selling ra…"
+    "สิทธิพิเศษอัตราแลกเปลี่ยนเงินตราต่างประเทศ CNY, HKD เมื่อแลกเงินผ่านบัตรเครดิตยูเนี่ยนเพย์ดังนี้ Buying rate +0.02 จากอัตราปกติ Selling ra…",
+    "A special exchange rate for CNY and HKD when you change money with a UnionPay credit card:"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…"
+    "บริการห้องพักรับรองพิเศษ ณ ท่าอากาศยานสุวรรณภูมิ เมื่อเดินทางไปต่างประเทศ ที่ Miracle Lounge ทั้…",
+    "Miracle Lounge at Suvarnabhumi Airport when you fly abroad, at all 9 places in the airport. Show your KBank Platinum card and a boarding pass of Thai Airways. At most 2 times a person a year, for all credit cards together. The Mastercard Titanium, LINE POINTS and KBank SHOPEE cards do not join"
    ],
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "visa-classic": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "visa-gold": {
    "travel": [
     "",
-    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…"
+    "คุ้มครองการเดินทางต่างประเทศ หากชำระบัตรโดยสารด้วยบัตรเครดิตกสิกรไทยในกรณีสูญเสียชีวิตจากอ…",
+    "Travel insurance abroad when you pay for the ticket with a KBank credit card: up to 200,000 baht for death by accident. It also covers travel delay, trip cancellation and lost or damaged luggage, up to 20,000 baht"
    ]
   },
   "ktc-028-ktc-mc-bchak": {
    "fuel": [
     "",
-    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป"
+    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป",
+    "1% off petrol on up to 3,000 baht a bill. The money comes back into the card account in the next month"
    ],
    "ptt": [
     "",
-    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป"
+    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป",
+    "1% off petrol on up to 3,000 baht a bill. The money comes back into the card account in the next month"
    ],
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-027-ktc-vs-bchak": {
    "fuel": [
     "",
-    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป"
+    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป",
+    "1% off petrol on up to 3,000 baht a bill. The money comes back into the card account in the next month"
    ],
    "ptt": [
     "",
-    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป"
+    "รับส่วนลดน้ำมันใส 1% จากยอดชำระไม่เกิน 3,000 บาท / เซลส์สลิป จะคืนเข้าบัญชีบัตรเครดิตในเดือนถัดไป",
+    "1% off petrol on up to 3,000 baht a bill. The money comes back into the card account in the next month"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-031-ktc-jcb-bkk": {
    "japan": [
     "",
-    "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น"
+    "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+    "KTC FOREVER points x2 without a limit when you shop, eat and relax with the card in Japan (except payments in Thai baht)"
    ],
    "part": [
     "",
-    "อัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ญี่ปุ่นเมื่อใช้บริการแบ่งชำระทางโทรศัพท์"
+    "อัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ญี่ปุ่นเมื่อใช้บริการแบ่งชำระทางโทรศัพท์",
+    "Special interest of 0.69% on payments made in Japan, when you ask by phone to pay in parts"
    ],
    "assistant": [
     "",
-    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…"
+    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…",
+    "Concierge Service: JCB Plaza Lounges in 9 countries, and a personal assistant through JCB Plaza in the whole world"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-030-ktc-mc-bkk": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-029-ktc-vs-bkk": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-017-ktc-vs-bkk-sig": {
    "lounge": [
     "",
-    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 2 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)"
+    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 2 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)",
+    "Blue Ribbon Club Lounge 2 times a year, under the rules of the airline (only for the main card)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-019-ktc-mc-bkk-wrd": {
    "lounge": [
     "",
-    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 4 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)"
+    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 4 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)",
+    "Blue Ribbon Club Lounge 4 times a year, under the rules of the airline (only for the main card)"
    ],
    "meal": [
     "",
-    "One Dines Free with Mastercard รับฟรีอาหารจานหลัก เงื่อนไขเป็นไปตามที่กำหนด"
+    "One Dines Free with Mastercard รับฟรีอาหารจานหลัก เงื่อนไขเป็นไปตามที่กำหนด",
+    "One Dines Free with Mastercard: a free main dish, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-033-ktc-mc-bhg": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "health": [
     "",
-    "…รักษาโรคเหงือก รักษารากฟัน และทันตกรรมเด็ก) ที่โรงพยาบาลกรุงเทพ (ซ. ศูนย์วิจัย) โรงพยาบาลหัวใจกรุงเทพ หรือโรงพยาบาลวัฒโนสถ"
+    "…รักษาโรคเหงือก รักษารากฟัน และทันตกรรมเด็ก) ที่โรงพยาบาลกรุงเทพ (ซ. ศูนย์วิจัย) โรงพยาบาลหัวใจกรุงเทพ หรือโรงพยาบาลวัฒโนสถ",
+    "10% off the room for inpatients, medicine and 5 kinds of dental care (fillings, extractions, gum treatment, root canals and dental care for children) at Bangkok Hospital (Soi Soonvijai), Bangkok Heart Hospital or Wattanosoth Hospital"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-032-ktc-vs-bhg": {
    "health": [
     "",
-    "…รักษาโรคเหงือก รักษารากฟัน และทันตกรรมเด็ก) ที่โรงพยาบาลกรุงเทพ (ซ. ศูนย์วิจัย) โรงพยาบาลหัวใจกรุงเทพ หรือโรงพยาบาลวัฒโนสถ"
+    "…รักษาโรคเหงือก รักษารากฟัน และทันตกรรมเด็ก) ที่โรงพยาบาลกรุงเทพ (ซ. ศูนย์วิจัย) โรงพยาบาลหัวใจกรุงเทพ หรือโรงพยาบาลวัฒโนสถ",
+    "10% off the room for inpatients, medicine and 5 kinds of dental care (fillings, extractions, gum treatment, root canals and dental care for children) at Bangkok Hospital (Soi Soonvijai), Bangkok Heart Hospital or Wattanosoth Hospital"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-034-ktc-mc-bwt": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "hotel": [
     "",
-    "พัก 1 คืน รับฟรีห้องพักอีก 1 คืน แก่สมาชิกที่มีวันเกิดในเดือนนั้นๆ ราคา best available rate ที่โรงแรม Best…"
+    "พัก 1 คืน รับฟรีห้องพักอีก 1 คืน แก่สมาชิกที่มีวันเกิดในเดือนนั้นๆ ราคา best available rate ที่โรงแรม Best…",
+    "Stay 1 night and get 1 more night free, for members with a birthday in that month, at the best available rate, at Best Western hotels in Asia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-036-ktc-mc-big": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-035-ktc-vs-big": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-039-ktc-mc-cuea": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-040-ktc-mc-dhip": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 2% สูงสุด 1,000 บาท/รอบบัญชี เมื่อชำระค่าเบี้ยประกันภัยทุกประเภทของทิพย์ประกันภัย…"
+    "รับเครดิตเงินคืน 2% สูงสุด 1,000 บาท/รอบบัญชี เมื่อชำระค่าเบี้ยประกันภัยทุกประเภทของทิพย์ประกันภัย…",
+    "2% back, at most 1,000 baht a billing cycle"
    ],
    "part": [
     "",
-    "ผ่อนชำระ 0% นาน 6 เดือน สำหรับค่าเบี้ยประกันภัยตั้งแต่ 3,000 บาท ขึ้นไป"
+    "ผ่อนชำระ 0% นาน 6 เดือน สำหรับค่าเบี้ยประกันภัยตั้งแต่ 3,000 บาท ขึ้นไป",
+    "Pay in parts at 0% for 6 months, for premiums of 3,000 baht or more"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-041-ktc-mc-fairy": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-042-ktc-vs-fco": {
    "dining": [
     "",
-    "ส่วนลด 10% ค่าอาหารและเครื่องดื่ม ที่ห้องอาหารในโรงแรม"
+    "ส่วนลด 10% ค่าอาหารและเครื่องดื่ม ที่ห้องอาหารในโรงแรม",
+    "10% off food and drinks in the hotel restaurants, except room service"
    ],
    "hotel": [
     "",
-    "สิทธิพิเศษที่ โรงแรม Holiday Inn Bangkok Sukhumvit, Hotel Muse"
+    "สิทธิพิเศษที่ โรงแรม Holiday Inn Bangkok Sukhumvit, Hotel Muse",
+    "Benefits at the hotels Holiday Inn Bangkok Sukhumvit and Hotel Muse"
    ],
    "coffee": [
     "",
-    "สิทธิพิเศษ VIP Status, VIP Amenities, VIP Welcome Drink ตลอดระยะเวลาเข้าพัก"
+    "สิทธิพิเศษ VIP Status, VIP Amenities, VIP Welcome Drink ตลอดระยะเวลาเข้าพัก",
+    "VIP status, VIP amenities and a VIP welcome drink during your stay"
    ],
    "meal": [
     "",
-    "สิทธิพิเศษในเดือนเกิด รับฟรีเค้กวันเกิด และ Welcome Drink เมื่อรับประทานอาหาร ณ ห้องอาหารภายในโรงแรม (รับสิทธิ์ 1 ค…"
+    "สิทธิพิเศษในเดือนเกิด รับฟรีเค้กวันเกิด และ Welcome Drink เมื่อรับประทานอาหาร ณ ห้องอาหารภายในโรงแรม (รับสิทธิ์ 1 ค…",
+    "In your birthday month: a free birthday cake and a welcome drink when you eat in the hotel restaurant (1 time a person, please tell them before)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-044-ktc-mc-klang": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-045-ktc-mc-mini": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-046-ktc-mc-ndsi": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-048-ktc-mc-rev": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-047-ktc-vs-rev": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-003-ktc-vs-rop-inf": {
    "dining": [
     "",
-    "ดื่มด่ำกับประสบการณ์สุดเอ็กซ์คลูซีฟ ที่ครอบคลุมไลฟ์สไตล์ ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาก…"
+    "ดื่มด่ำกับประสบการณ์สุดเอ็กซ์คลูซีฟ ที่ครอบคลุมไลฟ์สไตล์ ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาก…",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "miles": [
     "",
-    "ROP Mileage แลกบินเร็วเป็นไมล์สะสมรอยัล ออร์คิด พลัส 2 คะแนน KTC ROP = 1 ไมล์สะสมรอยัล ออร์คิด…"
+    "ROP Mileage แลกบินเร็วเป็นไมล์สะสมรอยัล ออร์คิด พลัส 2 คะแนน KTC ROP = 1 ไมล์สะสมรอยัล ออร์คิด…",
+    "ROP Mileage: exchange points for Royal Orchid Plus miles. 2 KTC ROP points = 1 Royal Orchid Plus mile"
    ],
    "lounge": [
     "",
-    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…"
+    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks and drinks, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "part": [
     "",
-    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมอาหารว่าง เครื่องดื่มนานาชนิด ด้วยบัตร Priority Pass สำหรับผู้…"
+    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมอาหารว่าง เครื่องดื่มนานาชนิด ด้วยบัตร Priority Pass สำหรับผู้…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks and drinks, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "meal": [
     "",
-    "…ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากร…"
+    "…ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากร…",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "movie": [
     "",
-    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด\""
+    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด\"",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด\""
+    "…ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด\"",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด\""
+    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด\"",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ]
   },
   "ktc-005-ktc-wmc-rop": {
    "dining": [
     "",
-    "…ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด ก…"
+    "…ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด ก…",
+    "Benefits for online shopping, restaurants and travel, such as 1 free main dish, and shopping online with Mastercard at partners that join, under the conditions"
    ],
    "online": [
     "",
-    "อิสระทุกการใช้จ่าย เพลิดเพลินกับสิทธิประโยชน์มากมาย ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์ค…"
+    "อิสระทุกการใช้จ่าย เพลิดเพลินกับสิทธิประโยชน์มากมาย ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์ค…",
+    "Benefits for online shopping, restaurants and travel, such as 1 free main dish, and shopping online with Mastercard at partners that join, under the conditions"
    ],
    "miles": [
     "",
-    "ROP Mileage แลกบินเร็วเป็นไมล์สะสมรอยัล ออร์คิด พลัส 2 คะแนน KTC ROP = 1 ไมล์สะสมรอยัล ออร์คิด…"
+    "ROP Mileage แลกบินเร็วเป็นไมล์สะสมรอยัล ออร์คิด พลัส 2 คะแนน KTC ROP = 1 ไมล์สะสมรอยัล ออร์คิด…",
+    "ROP Mileage: exchange points for Royal Orchid Plus miles. 2 KTC ROP points = 1 Royal Orchid Plus mile"
    ],
    "lounge": [
     "",
-    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…"
+    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "part": [
     "",
-    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…"
+    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "meal": [
     "",
-    "…ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่…"
+    "…ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่…",
+    "Benefits for online shopping, restaurants and travel, such as 1 free main dish, and shopping online with Mastercard at partners that join, under the conditions"
    ]
   },
   "ktc-057-ktc-mc-snp": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-056-ktc-vs-snp": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-058-ktc-mc-ssc": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "…3 รับส่วนลด 10% ค่าอะไหล่ และส่วนลด 5% พร้อมแบ่งชำระ 0% นาน 6 เดือน"
+    "…3 รับส่วนลด 10% ค่าอะไหล่ และส่วนลด 5% พร้อมแบ่งชำระ 0% นาน 6 เดือน",
+    "10% off parts, or 5% off together with payment in parts at 0% for 6 months (without chemicals)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-059-ktc-mc-subaru": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "รับส่วนลด 10% สำหรับค่าแรงหรือแบ่งชำระยอดใช้จ่ายต่างๆ (อะไหล่, ค่าแรง, อุปกรณ์ต่างๆ)"
+    "รับส่วนลด 10% สำหรับค่าแรงหรือแบ่งชำระยอดใช้จ่ายต่างๆ (อะไหล่, ค่าแรง, อุปกรณ์ต่างๆ)",
+    "10% off labour, or pay in parts (parts, labour, accessories)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-060-ktc-mc-taweekit": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-061-ktc-mc-burirum": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-062-ktc-vs-thaipa": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-063-ktc-mc-nbc": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-065-ktc-mc-thon": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-064-ktc-vs-thon": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-066-ktc-mc-toyata-sasa": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษแบ่งชำระ 0% นาน 3 เดือน เมื่อใช้จ่ายผ่านบัตรฯ ครบ 5,000 บาทขึ้นไป (เฉพาะค่าอะไหล่, ค่าแรง,…"
+    "สิทธิพิเศษแบ่งชำระ 0% นาน 3 เดือน เมื่อใช้จ่ายผ่านบัตรฯ ครบ 5,000 บาทขึ้นไป (เฉพาะค่าอะไหล่, ค่าแรง,…",
+    "Pay in parts at 0% for 3 months when you spend 5,000 baht or more on the card (only parts, labour and accessories)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-067-ktc-mc-vejthani": {
    "online": [
     "",
-    "ช้อปออนไลน์คุ้มสุดตลอดปีกับMastercard?เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเครดิต…"
+    "ช้อปออนไลน์คุ้มสุดตลอดปีกับMastercard?เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเครดิต…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "health": [
     "",
-    "ส่วนลด50%รถพยาบาลฉุกเฉิน เมื่อรับผู้ป่วยมาที่โรงพยาบาลเวชธานี"
+    "ส่วนลด50%รถพยาบาลฉุกเฉิน เมื่อรับผู้ป่วยมาที่โรงพยาบาลเวชธานี",
+    "50% off an emergency ambulance to Vejthani Hospital (without doctor fees and nursing in the ambulance)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-070-ktc-agoda-plat-mc": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard?ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ ตามเงื่อนไขที่กำหนด"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard?ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ ตามเงื่อนไขที่กำหนด",
+    "Shop online all year with Mastercard at online partners that join, under the conditions"
    ],
    "hotel": [
     "",
-    "…พร้อมรับส่วนลดเพิ่ม 2% เมื่อจองห้องพักบน Agoda VIP Properties ผ่านแพลตฟอร์ม Agoda และรับ AgodaCash อายุการใช้งานนาน 1 ปี"
+    "…พร้อมรับส่วนลดเพิ่ม 2% เมื่อจองห้องพักบน Agoda VIP Properties ผ่านแพลตฟอร์ม Agoda และรับ AgodaCash อายุการใช้งานนาน 1 ปี",
+    "Become an Agoda VIP Platinum member at once (up to 25% off at places that join, and other benefits). Get 2% more off at Agoda VIP Properties on Agoda, and AgodaCash that is valid for 1 year"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-069-ktc-agoda-wrm": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ\""
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ\"",
+    "Shop online all year with Mastercard at online partners that join"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year"
    ],
    "hotel": [
     "",
-    "…พร้อมรับส่วนลดเพิ่ม 2% เมื่อจองห้องพักบน Agoda VIP Properties ผ่านแพลตฟอร์ม Agoda และรับ AgodaCash อายุการใช้งานนาน 1 ปี"
+    "…พร้อมรับส่วนลดเพิ่ม 2% เมื่อจองห้องพักบน Agoda VIP Properties ผ่านแพลตฟอร์ม Agoda และรับ AgodaCash อายุการใช้งานนาน 1 ปี",
+    "Become an Agoda VIP Platinum member at once (up to 25% off at places that join, and other benefits). Get 2% more off at Agoda VIP Properties on Agoda, and AgodaCash that is valid for 1 year"
    ],
    "meal": [
     "",
-    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก"
+    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก",
+    "One Dines Free with Mastercard: a free main dish"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-026-ktc-mc-cb": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? รับส่วนลดตลอดปีเมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมร…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? รับส่วนลดตลอดปีเมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมร…",
+    "Shop online all year with Mastercard: discounts all year at online partners that join, under the conditions"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "cash": [
     "",
-    "ทุกครั้งที่จ่ายรับเงินคืนง่ายๆ รับเงินคืนสูงสุด 0.8% ยอดรวมค่าใช้จ่ายในแต่ละรอบบัญชีน้อยกว่า 30,001 บาท อัต…"
+    "ทุกครั้งที่จ่ายรับเงินคืนง่ายๆ รับเงินคืนสูงสุด 0.8% ยอดรวมค่าใช้จ่ายในแต่ละรอบบัญชีน้อยกว่า 30,001 บาท อัต…",
+    "Money back every time you pay, up to 0.8% (no money back for KTC CASH BACK cards at shops in 31 countries in Europe, and at kinds of shops that KTC names)"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-025-ktc-vs-cb": {
    "cash": [
     "",
-    "ทุกครั้งที่จ่ายรับเงินคืนง่ายๆ รับเงินคืนสูงสุด 0.8% ยอดรวมค่าใช้จ่ายในแต่ละรอบบัญชีน้อยกว่า 30,001 บาท อัต…"
+    "ทุกครั้งที่จ่ายรับเงินคืนง่ายๆ รับเงินคืนสูงสุด 0.8% ยอดรวมค่าใช้จ่ายในแต่ละรอบบัญชีน้อยกว่า 30,001 บาท อัต…",
+    "Money back every time you pay, up to 0.8% (no money back for KTC CASH BACK cards at shops in 31 countries in Europe, and at kinds of shops that KTC names)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-073-ktc-dig-mc-pla": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard?ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ ตามเงื่อนไขที่กำหนด"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard?ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ ตามเงื่อนไขที่กำหนด",
+    "Shop online all year with Mastercard at online partners that join, under the conditions"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-072-ktc-dig-vs-pla": {
    "travel": [
     "",
-    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ ด้วยวงเงินประกันคุ้มครองสูงสุด 8,000,000 บาท…"
+    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ ด้วยวงเงินประกันคุ้มครองสูงสุด 8,000,000 บาท…",
+    "Travel accident insurance in Thailand and abroad of up to 8,000,000 baht, and insurance for lost or damaged luggage of up to 40,000 baht each time, when you pay for public transport tickets with the card"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-043-ktc-mc-iam": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-023-ktc-jcb-plat": {
    "japan": [
     "",
-    "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น"
+    "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+    "KTC FOREVER points x2 without a limit when you shop, eat and relax with the card in Japan (except payments in Thai baht)"
    ],
    "part": [
     "",
-    "…สำหรับรายการใช้จ่ายที่ญีี่ปุ่น เมื่อใช้บริการ แบ่งชำระทางโทรศัพท์"
+    "…สำหรับรายการใช้จ่ายที่ญีี่ปุ่น เมื่อใช้บริการ แบ่งชำระทางโทรศัพท์",
+    "Special interest of 0.69% on payments made in Japan, when you ask by phone to pay in parts"
    ],
    "assistant": [
     "",
-    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…"
+    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…",
+    "Concierge Service: JCB Plaza Lounges in 9 countries, and a personal assistant through JCB Plaza in the whole world"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-014-ktc-jcb-ultimate": {
    "online": [
     "",
-    "…1,400 บาททุกเดือน จากพันธมิตรออนไลน์ที่ร่วมรายการ ส่วนลดสูงสุดค่าอาหาร 20% ส่วนลด 15% ที่ Agoda และ สิทธิประโยชน์พิเศษจ…"
+    "…1,400 บาททุกเดือน จากพันธมิตรออนไลน์ที่ร่วมรายการ ส่วนลดสูงสุดค่าอาหาร 20% ส่วนลด 15% ที่ Agoda และ สิทธิประโยชน์พิเศษจ…",
+    "JCB ULTIMATE SERVICE: discounts worth more than 1,400 baht every month at online partners that join, up to 20% off food, 15% off at Agoda, and benefits from Avis Thailand (under the conditions)"
    ],
    "japan": [
     "",
-    "อัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ญี่ปุ่น เมื่อใช้บริการแบ่งชำระทางโทรศัพท์"
+    "อัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ญี่ปุ่น เมื่อใช้บริการแบ่งชำระทางโทรศัพท์",
+    "Special interest of 0.69% on payments made in Japan, when you ask by phone to pay in parts"
    ],
    "part": [
     "",
-    "อัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ญี่ปุ่น เมื่อใช้บริการแบ่งชำระทางโทรศัพท์"
+    "อัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ญี่ปุ่น เมื่อใช้บริการแบ่งชำระทางโทรศัพท์",
+    "Special interest of 0.69% on payments made in Japan, when you ask by phone to pay in parts"
    ],
    "assistant": [
     "",
-    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…"
+    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…",
+    "Concierge Service: JCB Plaza Lounges in 9 countries, and a personal assistant through JCB Plaza in the whole world"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-022-ktc-mc-plat": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard?ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ ตามเงื่อนไขที่กำหนด"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard?ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ ตามเงื่อนไขที่กำหนด",
+    "Shop online all year with Mastercard at online partners that join, under the conditions"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-055-ktc-mc-senior": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "cash": [
     "",
-    "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ *จำกัดยอดเครดิตเงินคืนสูงสุด 1,…"
+    "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ *จำกัดยอดเครดิตเงินคืนสูงสุด 1,…",
+    "Up to 1%* back into the account when you pay on a Wednesday"
    ],
    "part": [
     "",
-    "การคืนเงินดังกล่าวมิได้รวมถึงการเบิกถอนเงินสดล่วงหน้า และการแบ่งชำระผ่านบัตรเครดิต"
+    "การคืนเงินดังกล่าวมิได้รวมถึงการเบิกถอนเงินสดล่วงหน้า และการแบ่งชำระผ่านบัตรเครดิต",
+    "Cash advances and payments in parts do not count for the money back"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-054-ktc-vs-senior": {
    "cash": [
     "",
-    "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ *จำกัดยอดเครดิตเงินคืนสูงสุด 1,…"
+    "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ *จำกัดยอดเครดิตเงินคืนสูงสุด 1,…",
+    "Up to 1%* back into the account when you pay on a Wednesday"
    ],
    "part": [
     "",
-    "การคืนเงินดังกล่าวมิได้รวมถึงการเบิกถอนเงินสดล่วงหน้า และการแบ่งชำระผ่านบัตรเครดิต"
+    "การคืนเงินดังกล่าวมิได้รวมถึงการเบิกถอนเงินสดล่วงหน้า และการแบ่งชำระผ่านบัตรเครดิต",
+    "Cash advances and payments in parts do not count for the money back"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-006-ktc-upi-apd": {
    "dining": [
     "",
-    "สะดวกสบายทุกการเดินทางทั่วโลก พร้อมรับประสบการณ์เหนือระดับจากร้านค้า ร้านอาหาร และโรงแรมชั้นนำ อาทิ บริการที่จอดรถพิเศษ (Exclusive Parking) ณ ศูนย์การค้าเซ็นทร…"
+    "สะดวกสบายทุกการเดินทางทั่วโลก พร้อมรับประสบการณ์เหนือระดับจากร้านค้า ร้านอาหาร และโรงแรมชั้นนำ อาทิ บริการที่จอดรถพิเศษ (Exclusive Parking) ณ ศูนย์การค้าเซ็นทร…",
+    "Easy travel in the whole world, with benefits at leading shops, restaurants and hotels, such as Exclusive Parking at centralwOrld, and U Collection & U Plan with discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ],
    "parking": [
     "",
-    "…ร้านอาหาร และโรงแรมชั้นนำ อาทิ บริการที่จอดรถพิเศษ (Exclusive Parking) ณ ศูนย์การค้าเซ็นทรัลเวิลด์ U Collection & U Plan รับส่ว…"
+    "…ร้านอาหาร และโรงแรมชั้นนำ อาทิ บริการที่จอดรถพิเศษ (Exclusive Parking) ณ ศูนย์การค้าเซ็นทรัลเวิลด์ U Collection & U Plan รับส่ว…",
+    "Easy travel in the whole world, with benefits at leading shops, restaurants and hotels, such as Exclusive Parking at centralwOrld, and U Collection & U Plan with discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ],
    "hotel": [
     "",
-    "…ร้านอาหาร และโรงแรมชั้นนำ อาทิ บริการที่จอดรถพิเศษ (Exclusive Parking) ณ ศูนย์การค้าเซ็นทรัลเวิลด์ U Co…"
+    "…ร้านอาหาร และโรงแรมชั้นนำ อาทิ บริการที่จอดรถพิเศษ (Exclusive Parking) ณ ศูนย์การค้าเซ็นทรัลเวิลด์ U Co…",
+    "Easy travel in the whole world, with benefits at leading shops, restaurants and hotels, such as Exclusive Parking at centralwOrld, and U Collection & U Plan with discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ]
   },
   "ktc-015-ktc-upi-dm": {
    "dining": [
     "",
-    "…Plan รับส่วนลด e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด"
+    "…Plan รับส่วนลด e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด",
+    "U Privilege, U Collection & U Plan: discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year"
    ],
    "hotel": [
     "",
-    "…e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด"
+    "…e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด",
+    "U Privilege, U Collection & U Plan: discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-024-ktc-upi-plat": {
    "dining": [
     "",
-    "…Plan รับส่วนลด e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด"
+    "…Plan รับส่วนลด e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด",
+    "U Privilege, U Collection & U Plan: discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ],
    "hotel": [
     "",
-    "…e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด"
+    "…e-Coupon และสิทธิพิเศษจากร้านค้า ร้านอาหาร โรงแรม ท่องเที่ยว ชั้นนำทั้งในและต่างประเทศ เงื่อนไขเป็นไปตามที่กำหนด",
+    "U Privilege, U Collection & U Plan: discounts, e-Coupons and benefits at shops, restaurants, hotels and travel in Thailand and abroad, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-002-ktc-vs-fico-inf": {
    "dining": [
     "",
-    "รับส่วนลดสูงสุด 15% จากโรงแรมและร้านอาหารในเครือ FICO Corporation ที่ร่วมรายการ"
+    "รับส่วนลดสูงสุด 15% จากโรงแรมและร้านอาหารในเครือ FICO Corporation ที่ร่วมรายการ",
+    "Up to 15% off at hotels and restaurants of FICO Corporation that join"
    ],
    "hotel": [
     "",
-    "รับส่วนลดสูงสุด 15% จากโรงแรมและร้านอาหารในเครือ FICO Corporation ที่ร่วมรายการ"
+    "รับส่วนลดสูงสุด 15% จากโรงแรมและร้านอาหารในเครือ FICO Corporation ที่ร่วมรายการ",
+    "Up to 15% off at hotels and restaurants of FICO Corporation that join"
    ],
    "lounge": [
     "",
-    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…"
+    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "part": [
     "",
-    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…"
+    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "meal": [
     "",
-    "…ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากร…"
+    "…ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากร…",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "movie": [
     "",
-    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ]
   },
   "ktc-001-ktc-vsinf": {
    "dining": [
     "",
-    "ดื่มด่ำกับประสบการณ์สุดเอ็กซ์คลูซีฟ ที่ครอบคลุมไลฟ์สไตล์ ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาก…"
+    "ดื่มด่ำกับประสบการณ์สุดเอ็กซ์คลูซีฟ ที่ครอบคลุมไลฟ์สไตล์ ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาก…",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "lounge": [
     "",
-    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…"
+    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "part": [
     "",
-    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…"
+    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "meal": [
     "",
-    "…ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากร…"
+    "…ช้อปปิ้ง ร้านอาหาร กีฬา และความบันเทิง อาทิ อภินันทนาการบุฟเฟต์มื้อกลางวัน สำหรับ 2 ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากร…",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "movie": [
     "",
-    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ท่าน อภินันทนาการชุดน้ำชายามบ่าย อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…อภินันทนาการค่ากรีนฟี สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Benefits for lifestyle, shopping, restaurants, sport and entertainment, such as a free lunch buffet for 2 people, a free afternoon tea set, a free green fee, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ]
   },
   "ktc-021-ktc-vs-plat": {
    "travel": [
     "",
-    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ ด้วยวงเงินประกันคุ้มครองสูงสุด 8,000,000 บาท…"
+    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ ด้วยวงเงินประกันคุ้มครองสูงสุด 8,000,000 บาท…",
+    "Travel accident insurance in Thailand and abroad of up to 8,000,000 baht, and insurance for lost or damaged luggage of up to 40,000 baht each time, when you pay for public transport tickets with the card"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-011-ktc-vs-sig": {
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "movie": [
     "",
-    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…"
+    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-004-ktc-wmc": {
    "dining": [
     "",
-    "…ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด ก…"
+    "…ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด ก…",
+    "Benefits for online shopping, restaurants and travel, such as 1 free main dish, and shopping online with Mastercard at partners that join, under the conditions"
    ],
    "online": [
     "",
-    "อิสระทุกการใช้จ่าย เพลิดเพลินกับสิทธิประโยชน์มากมาย ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์ค…"
+    "อิสระทุกการใช้จ่าย เพลิดเพลินกับสิทธิประโยชน์มากมาย ไม่ว่าจะช้อปปิ้งออนไลน์ ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์ค…",
+    "Benefits for online shopping, restaurants and travel, such as 1 free main dish, and shopping online with Mastercard at partners that join, under the conditions"
    ],
    "lounge": [
     "",
-    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…"
+    "รับสิทธิในการเข้า Airport Lounge บริการห้องรับรอง Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "part": [
     "",
-    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…"
+    "…Priority Pass ณ สนามบินทั่วโลกกว่า 1,000 แห่ง พักผ่อนระหว่างรอเที่ยวบิน พร้อมด้วยอาหารว่าง เครื่องดื่มนานาชนิด และบริการสื่อสารต่างๆ ด้วยบั…",
+    "Airport lounges with Priority Pass at more than 1,000 places in the world, with snacks, drinks and internet, for the Priority Pass holder and 1 guest a card each time. The card holder pays for more guests at the price of the lounge"
    ],
    "meal": [
     "",
-    "…ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่…"
+    "…ร้านอาหาร และการเดินทางท่องเที่ยว อาทิ อภินันทนาการอาหารจานหลัก 1 จาน ช้อปออนไลน์คุ้มสุด กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่…",
+    "Benefits for online shopping, restaurants and travel, such as 1 free main dish, and shopping online with Mastercard at partners that join, under the conditions"
    ]
   },
   "ktc-013-ktc-mc-wrd": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ",
+    "Shop online all year with Mastercard at online partners that join"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "meal": [
     "",
-    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก"
+    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก",
+    "One Dines Free with Mastercard: a free main dish"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-016-ktc-vs-bkk-xsig": {
    "lounge": [
     "",
-    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 4 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)"
+    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 4 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)",
+    "Blue Ribbon Club Lounge 4 times a year, under the rules of the airline (only for the main card)"
    ]
   },
   "ktc-018-ktc-mc-bkk-xwrd": {
    "lounge": [
     "",
-    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 4 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)"
+    "สิทธิการใช้บริการห้องรับรอง Blue Ribbon Club Lounge 4 ครั้ง/ปี ตามที่สายการบินกำหนด (เฉพาะบัตรหลักเท่านั้น)",
+    "Blue Ribbon Club Lounge 4 times a year, under the rules of the airline (only for the main card)"
    ],
    "meal": [
     "",
-    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก เงื่อนไขเป็นไปตามที่กำหนด"
+    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก เงื่อนไขเป็นไปตามที่กำหนด",
+    "One Dines Free with Mastercard: a free main dish, under the conditions"
    ]
   },
   "ktc-068-ktc-agoda-x-wrm": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ\""
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ\"",
+    "Shop online all year with Mastercard at online partners that join"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year"
    ],
    "hotel": [
     "",
-    "…พร้อมรับส่วนลดเพิ่ม 2% เมื่อจองห้องพักบน Agoda VIP Properties ผ่านแพลตฟอร์ม Agoda และรับ AgodaCash อายุการใช้งานนาน 1 ปี"
+    "…พร้อมรับส่วนลดเพิ่ม 2% เมื่อจองห้องพักบน Agoda VIP Properties ผ่านแพลตฟอร์ม Agoda และรับ AgodaCash อายุการใช้งานนาน 1 ปี",
+    "Become an Agoda VIP Platinum member at once (up to 25% off at places that join, and other benefits). Get 2% more off at Agoda VIP Properties on Agoda, and AgodaCash that is valid for 1 year"
    ],
    "meal": [
     "",
-    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก"
+    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก",
+    "One Dines Free with Mastercard: a free main dish"
    ]
   },
   "ktc-010-ktc-vs-xsig": {
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "movie": [
     "",
-    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…"
+    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ]
   },
   "ktc-012-ktc-mc-xwrd": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? ผ่านพันธมิตรออนไลน์ที่ร่วมรายการ",
+    "Shop online all year with Mastercard at online partners that join"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "meal": [
     "",
-    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก"
+    "One Dines Free with Mastercard รับฟรี อาหารจานหลัก",
+    "One Dines Free with Mastercard: a free main dish"
    ]
   },
   "ktc-071-ktc-bcsk-plat-vc": {
    "fuel": [
     "",
-    "รับส่วนลดน้ำมันใส 1% ที่สถานีบริการน้ำมันบางจาก จากยอดชำระไม่เกิน 3,000 บาท/เซลส์สลิป จะคืนเข้าบัญช…"
+    "รับส่วนลดน้ำมันใส 1% ที่สถานีบริการน้ำมันบางจาก จากยอดชำระไม่เกิน 3,000 บาท/เซลส์สลิป จะคืนเข้าบัญช…",
+    "1% off petrol at Bangchak stations on up to 3,000 baht a bill. The money comes back into the card account in the next month"
    ],
    "travel": [
     "",
-    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ ด้วยวงเงินประกันคุ้มครองสูงสุด 8,000,000 บาท…"
+    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ ด้วยวงเงินประกันคุ้มครองสูงสุด 8,000,000 บาท…",
+    "Travel accident insurance in Thailand and abroad of up to 8,000,000 baht, and insurance for lost or damaged luggage of up to 40,000 baht each time, when you pay for public transport tickets with the card"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-038-ktc-mc-bnh": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-037-ktc-vs-bnh": {
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-051-ktc-jcb-rop": {
    "japan": [
     "",
-    "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น"
+    "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+    "KTC FOREVER points x2 without a limit when you shop, eat and relax with the card in Japan (except payments in Thai baht)"
    ],
    "miles": [
     "",
-    "รับ 500 รอยัล ออร์คิด พลัส ไมล์ พิเศษจากการบินไทย เมื่อท่านสมาชิกบัตรฯ สะสมไมล์เอกสิทธิ์ได้ 5,000 ไมล์ ซึ่งเป็นไมล์ที…"
+    "รับ 500 รอยัล ออร์คิด พลัส ไมล์ พิเศษจากการบินไทย เมื่อท่านสมาชิกบัตรฯ สะสมไมล์เอกสิทธิ์ได้ 5,000 ไมล์ ซึ่งเป็นไมล์ที…",
+    "500 special Royal Orchid Plus miles from Thai Airways when you collect 5,000 qualifying miles by flying (Flown Miles). Ask at 02 356 1111"
    ],
    "part": [
     "",
-    "อัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ญี่ปุ่น เมื่อใช้บริการ แบ่งชำระทางโทรศัพท์"
+    "อัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ญี่ปุ่น เมื่อใช้บริการ แบ่งชำระทางโทรศัพท์",
+    "Special interest of 0.69% on payments made in Japan, when you ask by phone to pay in parts"
    ],
    "assistant": [
     "",
-    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…"
+    "Concierge Service ด้วยบริการห้องรับรองที่ JCB Plaza Lounge ใน 9 ประเทศ และบริการเลขาส่วนตั…",
+    "Concierge Service: JCB Plaza Lounges in 9 countries, and a personal assistant through JCB Plaza in the whole world"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-050-ktc-mc-rop": {
    "online": [
     "",
-    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…"
+    "ช้อปออนไลน์ คุ้มสุด ตลอดปี กับ Mastercard? เมื่อช้อปผ่านพันธมิตรออนไลน์ที่ร่วมรายการด้วยบัตรเค…",
+    "Shop online all year with Mastercard at online partners that join, with any KTC MASTERCARD"
    ],
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "miles": [
     "",
-    "รับ 500 รอยัล ออร์คิด พลัส ไมล์ พิเศษจากการบินไทย เมื่อท่านสมาชิกบัตรฯ สะสมไมล์เอกสิทธิ์ได้ 5,000 ไมล์ ซึ่งเป็นไมล์ที…"
+    "รับ 500 รอยัล ออร์คิด พลัส ไมล์ พิเศษจากการบินไทย เมื่อท่านสมาชิกบัตรฯ สะสมไมล์เอกสิทธิ์ได้ 5,000 ไมล์ ซึ่งเป็นไมล์ที…",
+    "500 special Royal Orchid Plus miles from Thai Airways when you collect 5,000 qualifying miles by flying (Flown Miles). Ask at 02 356 1111"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-049-ktc-vs-rop": {
    "miles": [
     "",
-    "รับ 500 รอยัล ออร์คิด พลัส ไมล์ พิเศษจากการบินไทย เมื่อท่านสมาชิกบัตรฯ สะสมไมล์เอกสิทธิ์ได้ 5,000 ไมล์ ซึ่งเป็นไมล์ที…"
+    "รับ 500 รอยัล ออร์คิด พลัส ไมล์ พิเศษจากการบินไทย เมื่อท่านสมาชิกบัตรฯ สะสมไมล์เอกสิทธิ์ได้ 5,000 ไมล์ ซึ่งเป็นไมล์ที…",
+    "500 special Royal Orchid Plus miles from Thai Airways when you collect 5,000 qualifying miles by flying (Flown Miles). Ask at 02 356 1111"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-053-ktc-mc-smh": {
    "hongkong": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซียและอินโดนีเซีย"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซียและอินโดนีเซีย",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "health": [
     "",
-    "รับส่วนลด50%ค่าบริการถพยาบาลฉุกเฉิน เฉพาะค่ารถขาเข้าโรงพยาบาล(กรณีเข้าพักผู้ป่วยใน)เฉพาะเขตกรุงเทพและปริมณฑลเท่านั้น"
+    "รับส่วนลด50%ค่าบริการถพยาบาลฉุกเฉิน เฉพาะค่ารถขาเข้าโรงพยาบาล(กรณีเข้าพักผู้ป่วยใน)เฉพาะเขตกรุงเทพและปริมณฑลเท่านั้น",
+    "50% off an emergency ambulance, only to the hospital (for inpatients), only in Bangkok and nearby provinces. Doctor fees, medicine and special equipment used on the way are not covered"
    ],
    "part": [
     "",
-    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซียและอินโดน…"
+    "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซียและอินโดน…",
+    "Pay in parts at a special interest of 0.69% for payments made in Hong Kong, Singapore, Malaysia and Indonesia"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-052-ktc-vs-smh": {
    "health": [
     "",
-    "…* เฉพาะค่ารถขาเข้าโรงพยาบาล (กรณีเข้าพักผู้ป่วยใน) เฉพาะเขตกรุงเทพและปริมณฑล เท่านั้น ** ***"
+    "…* เฉพาะค่ารถขาเข้าโรงพยาบาล (กรณีเข้าพักผู้ป่วยใน) เฉพาะเขตกรุงเทพและปริมณฑล เท่านั้น ** ***",
+    "Only the ambulance to the hospital (for inpatients), only in Bangkok and nearby provinces. Doctor fees, medicine and special equipment used on the way are not covered"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-009-ktc-vs-ktb-sig": {
    "dining": [
     "",
-    "…3 หมวดไลฟ์สไตล์ ในแบบที่เป็นคุณ SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL"
+    "…3 หมวดไลฟ์สไตล์ ในแบบที่เป็นคุณ SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL",
+    "Complete wealth management with services for every part of life and travel: Priority Privileges for money matters, and Superior Privileges from 3 lifestyle groups: SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "movie": [
     "",
-    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…"
+    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-008-ktc-vs-ktbpp-sig": {
    "dining": [
     "",
-    "…3 หมวดไลฟ์สไตล์ ในแบบที่เป็นคุณ SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL"
+    "…3 หมวดไลฟ์สไตล์ ในแบบที่เป็นคุณ SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL",
+    "Complete wealth management with services for every part of life and travel: Priority Privileges for money matters, and Superior Privileges from 3 lifestyle groups: SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "movie": [
     "",
-    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…"
+    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-007-ktc-vs-ktbpp-sig": {
    "dining": [
     "",
-    "…3 หมวดไลฟ์สไตล์ ในแบบที่เป็นคุณ SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL"
+    "…3 หมวดไลฟ์สไตล์ ในแบบที่เป็นคุณ SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL",
+    "Complete wealth management with services for every part of life and travel: Priority Privileges for money matters, and Superior Privileges from 3 lifestyle groups: SUPERIOR DINING / SUPERIOR HEALTH / SUPERIOR TRAVEL"
    ],
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "movie": [
     "",
-    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…"
+    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ktc-020-ktc-vs-vj-sig": {
    "lounge": [
     "",
-    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)"
+    "ฟรี บริการห้องรับรอง Royal Silk Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี (เฉพาะบัตรหลักเท่านั้น)",
+    "Free Royal Silk Lounge at Suvarnabhumi Airport 2 times a year (only for the main card)"
    ],
    "health": [
     "",
-    "รับส่วนลดสูงสุด 50% และสิทธิประโยชน์อื่นๆ อีกมากมาย จากโรงพยาบาลเวชธานี"
+    "รับส่วนลดสูงสุด 50% และสิทธิประโยชน์อื่นๆ อีกมากมาย จากโรงพยาบาลเวชธานี",
+    "Up to 50% off and many other benefits at Vejthani Hospital"
    ],
    "movie": [
     "",
-    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "golf": [
     "",
-    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…"
+    "…ที่ร้านค้าที่กำหนด ส่วนลด 50% ค่ากรีนฟี ที่สนามกอล์ฟที่ร่วมรายการ สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่…",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "spa": [
     "",
-    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด"
+    "…สิทธิพิเศษที่โรงภาพยนตร์ สปา หรือ Streaming platform เงื่อนไขเป็นไปตามที่กำหนด",
+    "Afternoon tea sets at a special price at certain shops, 50% off green fees at golf courses that join, and benefits at cinemas, spas or streaming platforms, under the conditions"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "uob-credit-card-tmrw-1": {
    "cash": [
     "",
-    "บัตรเครดิตจาก TMRW ที่ให้เลือก Cashback ได้ตามใจ"
+    "บัตรเครดิตจาก TMRW ที่ให้เลือก Cashback ได้ตามใจ",
+    "The TMRW card, where you choose your own cashback"
    ]
   },
   "uob-infinite": {
    "dining": [
     "",
-    "…รับส่วนลดและข้อเสนอเหนือระดับจากโรงแรม ร้านค้า ร้านอาหารชั้นนำ โดยสิทธิพิเศษและเงื่อนไขการใช้บริการนั้นเพื่อให้ลูกค้าได้สัมผัสประสบการณ์ท…"
+    "…รับส่วนลดและข้อเสนอเหนือระดับจากโรงแรม ร้านค้า ร้านอาหารชั้นนำ โดยสิทธิพิเศษและเงื่อนไขการใช้บริการนั้นเพื่อให้ลูกค้าได้สัมผัสประสบการณ์ท…",
+    "Benefits chosen for our most valued members, with the highest privileges of UOB credit cards: collect points faster than anybody, and get discounts and offers at leading hotels, shops and restaurants. The details and conditions are in the yearly benefits book"
    ]
   },
   "uob-infinite-pvr": {
    "dining": [
     "",
-    "…รับส่วนลดและข้อเสนอเหนือระดับจากโรงแรม ร้านค้า ร้านอาหารชั้นนำ โดยสิทธิพิเศษและเงื่อนไขการใช้บริการนั้นเพื่อให้ลูกค้าได้สัมผัสประสบการณ์ท…"
+    "…รับส่วนลดและข้อเสนอเหนือระดับจากโรงแรม ร้านค้า ร้านอาหารชั้นนำ โดยสิทธิพิเศษและเงื่อนไขการใช้บริการนั้นเพื่อให้ลูกค้าได้สัมผัสประสบการณ์ท…",
+    "Benefits chosen for our most valued members, with the highest privileges of UOB credit cards: collect points faster than anybody, and get discounts and offers at leading hotels, shops and restaurants. The details and conditions are in the yearly benefits book"
    ]
   },
   "uob-ladys-platinum": {
    "cash": [
     "",
-    "แลกคะแนนรับเครดิตเงินคืน 15% หรือ ส่วนลดทันที 15% ณ ร้านค้าที่กำหนด"
+    "แลกคะแนนรับเครดิตเงินคืน 15% หรือ ส่วนลดทันที 15% ณ ร้านค้าที่กำหนด",
+    "Exchange points for 15% back or 15% off at once at the named shops"
    ],
    "part": [
     "",
-    "LUXE PAY แบ่งชำระ 0% 6 เดือน สำหรับการซื้อกระเป๋าและรองเท้าแบรนด์เนมชั้นนำ *รายละเอียดและเงื่อนไขเพ…"
+    "LUXE PAY แบ่งชำระ 0% 6 เดือน สำหรับการซื้อกระเป๋าและรองเท้าแบรนด์เนมชั้นนำ *รายละเอียดและเงื่อนไขเพ…",
+    "LUXE PAY: pay for leading brand bags and shoes in parts at 0% for 6 months"
    ]
   },
   "uob-ladys-solitaire": {
    "cash": [
     "",
-    "แลกคะแนนรับเครดิตเงินคืน 15% หรือ ส่วนลดทันที 15% ณ ร้านค้าที่กำหนด"
+    "แลกคะแนนรับเครดิตเงินคืน 15% หรือ ส่วนลดทันที 15% ณ ร้านค้าที่กำหนด",
+    "Exchange points for 15% back or 15% off at once at the named shops"
    ],
    "part": [
     "",
-    "LUXE PAY แบ่งชำระ 0% 6 เดือน สำหรับการซื้อกระเป๋าและรองเท้าแบรนด์เนมชั้นนำ"
+    "LUXE PAY แบ่งชำระ 0% 6 เดือน สำหรับการซื้อกระเป๋าและรองเท้าแบรนด์เนมชั้นนำ",
+    "LUXE PAY: pay for leading brand bags and shoes in parts at 0% for 6 months"
    ],
    "lounge": [
     "",
-    "รับสิทธิ์บริการ ห้องรับรองสนามบิน และ บริการ limo รับ-ส่งสนามบินภายในกรุงเทพ เมื่อมียอดใช้จ่ายตามกำหนด *รา…"
+    "รับสิทธิ์บริการ ห้องรับรองสนามบิน และ บริการ limo รับ-ส่งสนามบินภายในกรุงเทพ เมื่อมียอดใช้จ่ายตามกำหนด *รา…",
+    "Airport lounge and airport limousine in Bangkok when you spend the amount that is set"
    ]
   },
   "uob-corporate-card-mc": {},
   "uob-one-mc": {
    "lineman": [
     "",
-    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbit Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ…"
+    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbit Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ…",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "coffee": [
     "",
-    "…Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ่ อเมซอน"
+    "…Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ่ อเมซอน",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbi…"
+    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbi…",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "movie": [
     "",
-    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…"
+    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…",
+    "Buy 1 cinema ticket and get 1 free at every SF cinema (except Emprivé Cineclub), at most 2 times a member (main and supplementary cards together) and 1,000 times a month at all branches together"
    ]
   },
   "uob-one-vs": {
    "lineman": [
     "",
-    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbit Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ…"
+    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbit Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ…",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "coffee": [
     "",
-    "…Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ่ อเมซอน"
+    "…Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ่ อเมซอน",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbi…"
+    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbi…",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "movie": [
     "",
-    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…"
+    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…",
+    "Buy 1 cinema ticket and get 1 free at every SF cinema (except Emprivé Cineclub), at most 2 times a member (main and supplementary cards together) and 1,000 times a month at all branches together"
    ]
   },
   "uob-preferred": {
    "cash": [
     "",
-    "รับเครดิตเงินคืน 15% ณ 15 ร้านค้าที่กำหนด *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถตรวจสอบได้ที่เว็บไซ…"
+    "รับเครดิตเงินคืน 15% ณ 15 ร้านค้าที่กำหนด *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถตรวจสอบได้ที่เว็บไซ…",
+    "15% back at 15 named shops"
    ]
   },
   "uob-premier": {
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด"
+    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
+    "5% back at the named supermarkets when you spend the amount that the bank sets"
    ],
    "coffee": [
     "",
-    "รับเครื่องดื่มฟรี ณ ร้านค้า/คาเฟ่ที่กำหนด"
+    "รับเครื่องดื่มฟรี ณ ร้านค้า/คาเฟ่ที่กำหนด",
+    "A free drink at the named shops and cafés"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายตามกำหนด"
+    "บริการห้องรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายตามกำหนด",
+    "Miracle Lounge at Suvarnabhumi Airport 2 times a year when you spend the amount that is set"
    ]
   },
   "uob-premier-vs": {
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด"
+    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
+    "5% back at the named supermarkets when you spend the amount that the bank sets"
    ],
    "coffee": [
     "",
-    "รับเครื่องดื่มฟรี ณ ร้านค้า/คาเฟ่ที่กำหนด"
+    "รับเครื่องดื่มฟรี ณ ร้านค้า/คาเฟ่ที่กำหนด",
+    "A free drink at the named shops and cafés"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายตามกำหนด"
+    "บริการห้องรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายตามกำหนด",
+    "Miracle Lounge at Suvarnabhumi Airport 2 times a year when you spend the amount that is set"
    ]
   },
   "uob-privi-miles": {},
   "uob-privi-miles-pvb": {
    "limo": [
     "",
-    "บริการรถรับ-ส่งสนามบิน สูงสุด 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายสะสมตามเงื่อนไข"
+    "บริการรถรับ-ส่งสนามบิน สูงสุด 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายสะสมตามเงื่อนไข",
+    "Airport car up to 2 times a year, when your spending meets the conditions"
    ]
   },
   "uob-privi-miles-wb": {},
   "uob-simple-mc": {
    "coffee": [
     "",
-    "…200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์บัคส์ ในเดือนเกิด"
+    "…200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์บัคส์ ในเดือนเกิด",
+    "Your first Starbucks payment in your birthday month comes back, up to 200 baht"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนตามยอดใช้จ่ายจริง หรือสูงสุด 200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์…"
+    "รับเครดิตเงินคืนตามยอดใช้จ่ายจริง หรือสูงสุด 200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์…",
+    "Your first Starbucks payment in your birthday month comes back, up to 200 baht"
    ],
    "movie": [
     "",
-    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…"
+    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…",
+    "Buy 1 cinema ticket and get 1 free at every SF cinema (except Emprivé Cineclub), at most 2 times a member (main and supplementary cards together) and 800 times a month at all branches together"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "uob-simple-vs": {
    "coffee": [
     "",
-    "…200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์บัคส์ ในเดือนเกิด"
+    "…200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์บัคส์ ในเดือนเกิด",
+    "Your first Starbucks payment in your birthday month comes back, up to 200 baht"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนตามยอดใช้จ่ายจริง หรือสูงสุด 200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์…"
+    "รับเครดิตเงินคืนตามยอดใช้จ่ายจริง หรือสูงสุด 200 บาท สำหรับรายการแรกที่ใช้จ่ายผ่านบัตรฯ ณ ร้านสตาร์…",
+    "Your first Starbucks payment in your birthday month comes back, up to 200 baht"
    ],
    "movie": [
     "",
-    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…"
+    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…",
+    "Buy 1 cinema ticket and get 1 free at every SF cinema (except Emprivé Cineclub), at most 2 times a member (main and supplementary cards together) and 800 times a month at all branches together"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "uob-corporate-card-vs": {},
   "uob-world-mc": {
    "dining": [
     "",
-    "…5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ"
+    "…5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ",
+    "5 times the UOB Rewards points on online payments, e-wallets, restaurants, travel and in another currency (at most 20,000 baht of spending a billing cycle)"
    ],
    "online": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ",
+    "5 times the UOB Rewards points on online payments, e-wallets, restaurants, travel and in another currency (at most 20,000 baht of spending a billing cycle)"
    ]
   },
   "uob-world-vs": {
    "dining": [
     "",
-    "…5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ"
+    "…5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ",
+    "5 times the UOB Rewards points on online payments, e-wallets, restaurants, travel and in another currency (at most 20,000 baht of spending a billing cycle)"
    ],
    "online": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร, หมวดท่องเที่ยว, เงินสกุลต่างประเทศ",
+    "5 times the UOB Rewards points on online payments, e-wallets, restaurants, travel and in another currency (at most 20,000 baht of spending a billing cycle)"
    ]
   },
   "uob-yolo": {
    "lineman": [
     "",
-    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbit Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ…"
+    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbit Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ…",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "coffee": [
     "",
-    "…Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ่ อเมซอน"
+    "…Rewards App), MRT สายสีน้ำเงิน และสายสีม่วง และคาเฟ่ อเมซอน",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbi…"
+    "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS (เฉพาะการชำระผ่าน LINE Pay และการซื้อแพ็กเกจผ่าน Rabbi…",
+    "10% back at BTS (only with LINE Pay, and packages in the Rabbit Rewards app), the MRT Blue and Purple lines (not the Airport Rail Link) and Café Amazon"
    ],
    "movie": [
     "",
-    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…"
+    "สิทธิ์ซื้อบัตรชมภาพยนตร์ 1 ฟรี 1 ที่โรงภาพยนตร์ในเครือ SF ทุกสาขา จำกัด 2 สิทธิ์/สมาชิกบัตร (นับบัตรหลักแ…",
+    "Buy 1 cinema ticket and get 1 free at every SF cinema (except Emprivé Cineclub), at most 2 times a member (main and supplementary cards together) and 1,000 times a month at all branches together"
    ]
   },
   "uob-zenith-mc": {
    "abroad": [
     "",
-    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…"
+    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…",
+    "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
    ],
    "japan": [
     "",
-    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…"
+    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…",
+    "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
    ],
    "hongkong": [
     "",
-    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…"
+    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…",
+    "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
    ],
    "limo": [
     "",
-    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในกรุงเทพฯ และในเอเชีย แปซิฟิก รวม 2 ครั้ง/ ปีปฏิทิน…"
+    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในกรุงเทพฯ และในเอเชีย แปซิฟิก รวม 2 ครั้ง/ ปีปฏิทิน…",
+    "Airport limousine at airports that join in Bangkok and Asia Pacific, 2 times a calendar year in total, at most 1 time a month and 3,000 baht each time"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษ ณ สนามบินที่ร่วมรายการ"
+    "บริการห้องรับรองพิเศษ ณ สนามบินที่ร่วมรายการ",
+    "Airport lounges that join, with Priority Pass (not lounges in Thailand for flights inside Thailand), 12 times a calendar year and 2 times a day, only for the main card holder, without guests"
    ],
    "hotel": [
     "",
-    "ฟรีห้องพัก สำหรับคืนที่ 4 กับโรงแรมที่ร่วมรายการทั่วโลก เมื่อจองและชำระผ่านบริการเลขาส่วนตัวย…"
+    "ฟรีห้องพัก สำหรับคืนที่ 4 กับโรงแรมที่ร่วมรายการทั่วโลก เมื่อจองและชำระผ่านบริการเลขาส่วนตัวย…",
+    "Hotel night number 4 free at hotels that join in the world, when you book and pay through the UOB personal assistant, at most 5,000 baht back each time, 2 times a calendar year"
    ],
    "assistant": [
     "",
-    "…เมื่อจองและชำระผ่านบริการเลขาส่วนตัวยูโอบี จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน"
+    "…เมื่อจองและชำระผ่านบริการเลขาส่วนตัวยูโอบี จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน",
+    "Hotel night number 4 free at hotels that join in the world, when you book and pay through the UOB personal assistant, at most 5,000 baht back each time, 2 times a calendar year"
    ],
    "cash": [
     "",
-    "…จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน"
+    "…จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน",
+    "Hotel night number 4 free at hotels that join in the world, when you book and pay through the UOB personal assistant, at most 5,000 baht back each time, 2 times a calendar year"
    ],
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ ณ ห้างสรรพสินค้า"
+    "บริการที่จอดรถสำรองพิเศษ ณ ห้างสรรพสินค้า",
+    "Reserved parking at department stores"
    ]
   },
   "uob-zenith-vs": {
    "abroad": [
     "",
-    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…"
+    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…",
+    "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
    ],
    "japan": [
     "",
-    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…"
+    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…",
+    "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
    ],
    "hongkong": [
     "",
-    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…"
+    "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ และ รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเ…",
+    "3 points for every full 25 baht in another currency, and 2 points for every full 25 baht in Thailand"
    ],
    "limo": [
     "",
-    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในกรุงเทพฯ และในเอเชีย แปซิฟิก รวม 2 ครั้ง/ ปีปฏิทิน…"
+    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในกรุงเทพฯ และในเอเชีย แปซิฟิก รวม 2 ครั้ง/ ปีปฏิทิน…",
+    "Airport limousine at airports that join in Bangkok and Asia Pacific, 2 times a calendar year in total, at most 1 time a month and 3,000 baht each time"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษ ณ สนามบินที่ร่วมรายการ"
+    "บริการห้องรับรองพิเศษ ณ สนามบินที่ร่วมรายการ",
+    "Airport lounges that join, with Priority Pass (not lounges in Thailand for flights inside Thailand), 12 times a calendar year and 2 times a day, only for the main card holder, without guests"
    ],
    "hotel": [
     "",
-    "ฟรีห้องพัก สำหรับคืนที่ 4 กับโรงแรมที่ร่วมรายการทั่วโลก เมื่อจองและชำระผ่านบริการเลขาส่วนตัวย…"
+    "ฟรีห้องพัก สำหรับคืนที่ 4 กับโรงแรมที่ร่วมรายการทั่วโลก เมื่อจองและชำระผ่านบริการเลขาส่วนตัวย…",
+    "Hotel night number 4 free at hotels that join in the world, when you book and pay through the UOB personal assistant, at most 5,000 baht back each time, 2 times a calendar year"
    ],
    "assistant": [
     "",
-    "…เมื่อจองและชำระผ่านบริการเลขาส่วนตัวยูโอบี จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน"
+    "…เมื่อจองและชำระผ่านบริการเลขาส่วนตัวยูโอบี จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน",
+    "Hotel night number 4 free at hotels that join in the world, when you book and pay through the UOB personal assistant, at most 5,000 baht back each time, 2 times a calendar year"
    ],
    "cash": [
     "",
-    "…จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน"
+    "…จำกัดเครดิตเงินคืนสูงสุด 5,000 บาทต่อครั้ง จำนวน 2 ครั้ง/ปีปฏิทิน",
+    "Hotel night number 4 free at hotels that join in the world, when you book and pay through the UOB personal assistant, at most 5,000 baht back each time, 2 times a calendar year"
    ],
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ ณ ห้างสรรพสินค้า"
+    "บริการที่จอดรถสำรองพิเศษ ณ ห้างสรรพสินค้า",
+    "Reserved parking at department stores"
    ]
   },
   "uob-krisflyer-world": {
    "abroad": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ - รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่…"
+    "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ - รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่…",
+    "1 mile for every 25 baht at duty free shops and in another currency - 1 mile for every 40 baht on everything else"
    ],
    "fuel": [
     "",
-    "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท หากลูกค้าไม่เคยมีบัตรเครดิต UOB มาก่อน ส…"
+    "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท หากลูกค้าไม่เคยมีบัตรเครดิต UOB มาก่อน ส…",
+    "2% back at Shell and Caltex stations for every 800 baht. If you never had a UOB credit card, apply today and get 5,000 miles when you spend 20,000 baht within 60 days"
    ],
    "japan": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ - รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่…"
+    "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ - รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่…",
+    "1 mile for every 25 baht at duty free shops and in another currency - 1 mile for every 40 baht on everything else"
    ],
    "hongkong": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ - รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่…"
+    "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ - รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่…",
+    "1 mile for every 25 baht at duty free shops and in another currency - 1 mile for every 40 baht on everything else"
    ],
    "miles": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้จ่าย 15 บาท สำหรับการใช้จ่าย Singapore Airlines, Scoot, KrisShop.com เว็บไ…"
+    "รับ 1 ไมล์ ในทุกการใช้จ่าย 15 บาท สำหรับการใช้จ่าย Singapore Airlines, Scoot, KrisShop.com เว็บไ…",
+    "1 mile for every 15 baht at Singapore Airlines, Scoot and KrisShop.com, on their websites or apps"
    ],
    "lounge": [
     "",
-    "บริการห้องรองพิเศษ Miracle lounge ที่สุวรรณภูมิ สำหรับขาออกต่างประเทศ 1 ครั้ง เมื่อใช้จ่ายครบ 100,000 บาทในรอบไตรมาสป…"
+    "บริการห้องรองพิเศษ Miracle lounge ที่สุวรรณภูมิ สำหรับขาออกต่างประเทศ 1 ครั้ง เมื่อใช้จ่ายครบ 100,000 บาทในรอบไตรมาสป…",
+    "Miracle Lounge at Suvarnabhumi for flights abroad, 1 time when you spend 100,000 baht in a calendar quarter (at most 2 times a calendar year)"
    ],
    "travel": [
     "",
-    "รับประกันการเดินทางคุ้มครองทั้งครอบครัวสูงสุด 25,000,000 บาท"
+    "รับประกันการเดินทางคุ้มครองทั้งครอบครัวสูงสุด 25,000,000 บาท",
+    "Travel insurance for the whole family of up to 25,000,000 baht"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท หากลูกค้าไม่เคยม…"
+    "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท หากลูกค้าไม่เคยม…",
+    "2% back at Shell and Caltex stations for every 800 baht. If you never had a UOB credit card, apply today and get 5,000 miles when you spend 20,000 baht within 60 days"
    ]
   },
   "uob-krisflyer-world-elite": {
    "abroad": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ"
+    "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ",
+    "1 mile for every 20 baht at duty free shops and in another currency"
    ],
    "fuel": [
     "",
-    "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถต…"
+    "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถต…",
+    "3% cashback at Shell or Caltex stations for every 800 baht"
    ],
    "japan": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ"
+    "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ",
+    "1 mile for every 20 baht at duty free shops and in another currency"
    ],
    "hongkong": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ"
+    "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ",
+    "1 mile for every 20 baht at duty free shops and in another currency"
    ],
    "miles": [
     "",
-    "รับ 1 ไมล์ ในทุกการใช้จ่าย 12.5 บาท สำหรับการใช้จ่ายใน เว็บไซต์ หรือ แอปพลิชันของ Singapore Airl…"
+    "รับ 1 ไมล์ ในทุกการใช้จ่าย 12.5 บาท สำหรับการใช้จ่ายใน เว็บไซต์ หรือ แอปพลิชันของ Singapore Airl…",
+    "1 mile for every 12.5 baht on the websites or apps of Singapore Airlines, Scoot and KrisShop.com"
    ],
    "lounge": [
     "",
-    "บริการห้องรองพิเศษจาก Airport lounge ที่ร่วมรายการทั่วโลก 6 ครั้ง / ปีปฏิทิน"
+    "บริการห้องรองพิเศษจาก Airport lounge ที่ร่วมรายการทั่วโลก 6 ครั้ง / ปีปฏิทิน",
+    "Airport lounges that join in the whole world, 6 times a calendar year"
    ],
    "travel": [
     "",
-    "รับประกันการเดินทางคุ้มครองทั้งครอบครัวสูงสุด 30,000,000 บาท โดยที่ไม่ต้องแจ้งก่อน"
+    "รับประกันการเดินทางคุ้มครองทั้งครอบครัวสูงสุด 30,000,000 บาท โดยที่ไม่ต้องแจ้งก่อน",
+    "Travel insurance for the whole family of up to 30,000,000 baht. You do not have to tell anybody before"
    ],
    "cash": [
     "",
-    "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท *รายละเอียดและเงื่อน…"
+    "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท *รายละเอียดและเงื่อน…",
+    "3% cashback at Shell or Caltex stations for every 800 baht"
    ]
   },
   "uob-rop": {
    "abroad": [
     "",
-    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+    "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
    ],
    "japan": [
     "",
-    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+    "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
    ],
    "hongkong": [
     "",
-    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+    "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ 2 ครั้ง/ปีปฏิทิน (บัตรหลัก 2 ครั้ง และบัตรเสริม 2…"
+    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ 2 ครั้ง/ปีปฏิทิน (บัตรหลัก 2 ครั้ง และบัตรเสริม 2…",
+    "Lounges at Suvarnabhumi and Chiang Mai airports 2 times a calendar year (main card 2 times and supplementary card 2 times)"
    ],
    "limo": [
     "",
-    "บริการรถลีมูซีน เมื่อซื้อบัตรโดยสารไป-กลับ เส้นทางระหว่างประเทศ หรือแพ็กเกจทัวร์ต่างประเทศ ผ่านบริ…"
+    "บริการรถลีมูซีน เมื่อซื้อบัตรโดยสารไป-กลับ เส้นทางระหว่างประเทศ หรือแพ็กเกจทัวร์ต่างประเทศ ผ่านบริ…",
+    "Limousine service when you buy a return ticket abroad or a tour package abroad, only from Flying Orange Co., Ltd."
    ],
    "movie": [
     "",
-    "รับสิทธิ์ในการซื้อบัตรชมภาพยนตร์ในราคา 69 บาท/ ที่นั่ง โดยจำกัดสิทธิ์ 2 ที่นั่ง/ เดือน/ บัญชีบัตร"
+    "รับสิทธิ์ในการซื้อบัตรชมภาพยนตร์ในราคา 69 บาท/ ที่นั่ง โดยจำกัดสิทธิ์ 2 ที่นั่ง/ เดือน/ บัญชีบัตร",
+    "Cinema tickets for 69 baht a seat, at most 2 seats a month a card account"
    ]
   },
   "uob-rop-vs": {
    "abroad": [
     "",
-    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+    "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
    ],
    "japan": [
     "",
-    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+    "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
    ],
    "hongkong": [
     "",
-    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+    "รับ 1 คะแนนสะสมยูโอบี รีวอร์ด ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+    "1 UOB Rewards point for every 20 baht on the card, in Thailand and abroad (at most 20,000 baht a card a billing cycle at fuel stations in the world, 100,000 baht a card a billing cycle at super and hypermarkets, and 100,000 baht a card a billing cycle for money sent with UOB PayAnything)"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ 2 ครั้ง/ปีปฏิทิน (บัตรหลัก 2 ครั้ง และบัตรเสริม 2…"
+    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ 2 ครั้ง/ปีปฏิทิน (บัตรหลัก 2 ครั้ง และบัตรเสริม 2…",
+    "Lounges at Suvarnabhumi and Chiang Mai airports 2 times a calendar year (main card 2 times and supplementary card 2 times)"
    ],
    "limo": [
     "",
-    "บริการรถลีมูซีน เมื่อซื้อบัตรโดยสารไป-กลับ เส้นทางระหว่างประเทศ หรือแพ็กเกจทัวร์ต่างประเทศ ผ่านบริ…"
+    "บริการรถลีมูซีน เมื่อซื้อบัตรโดยสารไป-กลับ เส้นทางระหว่างประเทศ หรือแพ็กเกจทัวร์ต่างประเทศ ผ่านบริ…",
+    "Limousine service when you buy a return ticket abroad or a tour package abroad, only from Flying Orange Co., Ltd."
    ],
    "movie": [
     "",
-    "รับสิทธิ์ในการซื้อบัตรชมภาพยนตร์ในราคา 69 บาท/ ที่นั่ง โดยจำกัดสิทธิ์ 2 ที่นั่ง/ เดือน/ บัญชีบัตร"
+    "รับสิทธิ์ในการซื้อบัตรชมภาพยนตร์ในราคา 69 บาท/ ที่นั่ง โดยจำกัดสิทธิ์ 2 ที่นั่ง/ เดือน/ บัญชีบัตร",
+    "Cinema tickets for 69 baht a seat, at most 2 seats a month a card account"
    ]
   },
   "uob-rop-preferred": {
    "dining": [
     "",
-    "…ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรใน…"
+    "…ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรใน…",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "abroad": [
     "",
-    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "japan": [
     "",
-    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "hongkong": [
     "",
-    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "miles": [
     "",
-    "…เมื่อมียอดใช้จ่ายผ่านบัตร 1 ล้านบาทขึ้นไป และสะสมไมล์เอกสิทธิ์ 22,000 ไมล์หรือเดินทางเส้นทางระหว่างประเทศ 15 เที่ยวบิน ภายใน 1 รอบปีสมาชิกบ…"
+    "…เมื่อมียอดใช้จ่ายผ่านบัตร 1 ล้านบาทขึ้นไป และสะสมไมล์เอกสิทธิ์ 22,000 ไมล์หรือเดินทางเส้นทางระหว่างประเทศ 15 เที่ยวบิน ภายใน 1 รอบปีสมาชิกบ…",
+    "A faster way to Royal Orchid Plus Gold (Preferred Fast Track to Royal Orchid Plus Gold Status) when you spend 1 million baht or more on the card and collect 22,000 qualifying miles or take 15 flights abroad in 1 membership year"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ และบริการ Meet & Assist ณ สนามบินสุวรรณภูมิ ไม่จำ…"
+    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ และบริการ Meet & Assist ณ สนามบินสุวรรณภูมิ ไม่จำ…",
+    "Lounges at Suvarnabhumi and Chiang Mai airports, and Meet & Assist at Suvarnabhumi, without a limit"
    ],
    "limo": [
     "",
-    "บริการรถลีมูซีนไปหรือกลับสนามบินสุวรรณภูมิ 2 ครั้ง/ปี"
+    "บริการรถลีมูซีนไปหรือกลับสนามบินสุวรรณภูมิ 2 ครั้ง/ปี",
+    "Limousine to or from Suvarnabhumi Airport 2 times a year"
    ]
   },
   "uob-rop-preferred-vs": {
    "dining": [
     "",
-    "…ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรใน…"
+    "…ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรใน…",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "abroad": [
     "",
-    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "japan": [
     "",
-    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "hongkong": [
     "",
-    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+    "…ท่องเที่ยว และสกุลเงินต่างประเทศ และทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+    "1 UOB Rewards point for every 15 baht at restaurants and on travel (at most 200,000 baht a billing cycle for both 2 kinds together) and in another currency, and for every 20 baht on everything else"
    ],
    "miles": [
     "",
-    "…เมื่อมียอดใช้จ่ายผ่านบัตร 1 ล้านบาทขึ้นไป และสะสมไมล์เอกสิทธิ์ 22,000 ไมล์หรือเดินทางเส้นทางระหว่างประเทศ 15 เที่ยวบิน ภายใน 1 รอบปีสมาชิกบ…"
+    "…เมื่อมียอดใช้จ่ายผ่านบัตร 1 ล้านบาทขึ้นไป และสะสมไมล์เอกสิทธิ์ 22,000 ไมล์หรือเดินทางเส้นทางระหว่างประเทศ 15 เที่ยวบิน ภายใน 1 รอบปีสมาชิกบ…",
+    "A faster way to Royal Orchid Plus Gold (Preferred Fast Track to Royal Orchid Plus Gold Status) when you spend 1 million baht or more on the card and collect 22,000 qualifying miles or take 15 flights abroad in 1 membership year"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ และบริการ Meet & Assist ณ สนามบินสุวรรณภูมิ ไม่จำ…"
+    "บริการห้องรับรองพิเศษที่สุวรรณภูมิและเชียงใหม่ และบริการ Meet & Assist ณ สนามบินสุวรรณภูมิ ไม่จำ…",
+    "Lounges at Suvarnabhumi and Chiang Mai airports, and Meet & Assist at Suvarnabhumi, without a limit"
    ],
    "limo": [
     "",
-    "บริการรถลีมูซีนไปหรือกลับสนามบินสุวรรณภูมิ 2 ครั้ง/ปี"
+    "บริการรถลีมูซีนไปหรือกลับสนามบินสุวรรณภูมิ 2 ครั้ง/ปี",
+    "Limousine to or from Suvarnabhumi Airport 2 times a year"
    ]
   },
   "uob-reserve": {
    "abroad": [
     "",
-    "…8 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…8 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "1 UOB Rewards point for every full 8 baht on the card, in Thailand and in another currency"
    ],
    "dining": [
     "",
-    "รับส่วนลดสูงสุด 50% ณ ร้านอาหารในโรงแรม ที่ร่วมรายการ"
+    "รับส่วนลดสูงสุด 50% ณ ร้านอาหารในโรงแรม ที่ร่วมรายการ",
+    "Up to 50% off at hotel restaurants that join"
    ],
    "japan": [
     "",
-    "…8 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…8 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "1 UOB Rewards point for every full 8 baht on the card, in Thailand and in another currency"
    ],
    "hongkong": [
     "",
-    "…8 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…8 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "1 UOB Rewards point for every full 8 baht on the card, in Thailand and in another currency"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1000 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…"
+    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1000 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…",
+    "Lounges at more than 1000 airports in the world, without a limit, with Priority Pass"
    ],
    "limo": [
     "",
-    "บริการลีมูซีน รับ-ส่ง ใน Asia Pacific, Europe and USA เมือซื้อตั๋วเครื่องบินชั้น Business Class…"
+    "บริการลีมูซีน รับ-ส่ง ใน Asia Pacific, Europe and USA เมือซื้อตั๋วเครื่องบินชั้น Business Class…",
+    "Limousine to and from the airport in Asia Pacific, Europe and the USA when you buy a Business or First Class ticket with the card"
    ]
   },
   "uob-lazada-mc": {
    "online": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 10 เท่า เมื่อใช้จ่ายบนลาซาด้า ประเทศไทย จำกัดยอดใช้จ่ายสูงสุด 4,000 บาท หรือ 1,600 คะแนน / รอบบัญชี"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 10 เท่า เมื่อใช้จ่ายบนลาซาด้า ประเทศไทย จำกัดยอดใช้จ่ายสูงสุด 4,000 บาท หรือ 1,600 คะแนน / รอบบัญชี",
+    "10 times the UOB Rewards points at Lazada Thailand, for up to 4,000 baht of spending or 1,600 points a billing cycle"
    ],
    "dining": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 3 เท่าในหมวดแฟชั่น, ห้างสรรพสินค้า และร้านอาหาร จำกัดยอดใช้จ่ายสูงสุด 10,000 บาท หรือ 1,200 คะแนน / รอบบัญชี"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 3 เท่าในหมวดแฟชั่น, ห้างสรรพสินค้า และร้านอาหาร จำกัดยอดใช้จ่ายสูงสุด 10,000 บาท หรือ 1,200 คะแนน / รอบบัญชี",
+    "3 times the UOB Rewards points at fashion shops, department stores and restaurants, for up to 10,000 baht of spending or 1,200 points a billing cycle"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนค่าส่งสูงสุด 100 บาท/เดือน เมื่อช้อปบนลาซาด้า ประเทศไทย อย่างน้อย 1,000 บาท/เซลส์สล…"
+    "รับเครดิตเงินคืนค่าส่งสูงสุด 100 บาท/เดือน เมื่อช้อปบนลาซาด้า ประเทศไทย อย่างน้อย 1,000 บาท/เซลส์สล…",
+    "Up to 100 baht of delivery costs back a month when you shop at Lazada Thailand for at least 1,000 baht on one bill"
    ]
   },
   "uob-mercedes-vs": {
    "abroad": [
     "",
-    "…3 เท่า สำหรับสกุลเงินต่างประเทศ และ 2 เท่า สำหรับการใช้จ่ายอื่นๆ"
+    "…3 เท่า สำหรับสกุลเงินต่างประเทศ และ 2 เท่า สำหรับการใช้จ่ายอื่นๆ",
+    "Every 25 baht gives 20 times the points when you pay online to book a Mercedes-Benz car (at most 100,000 baht a card account a year), 4 times at official Mercedes-Benz dealers, 3 times in another currency and 2 times on everything else"
    ],
    "fuel": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท และไม่เกิน 2,000 บาท/เซลส์สลิป และจำก…"
+    "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท และไม่เกิน 2,000 บาท/เซลส์สลิป และจำก…",
+    "3% back on fuel at every station in the country for every 1,000 baht, at most 2,000 baht of a bill, and at most 4,000 baht of spending an account a month"
    ],
    "ptt": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท และไม่เกิน 2,000 บาท/เซลส์สลิป และจำก…"
+    "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท และไม่เกิน 2,000 บาท/เซลส์สลิป และจำก…",
+    "3% back on fuel at every station in the country for every 1,000 baht, at most 2,000 baht of a bill, and at most 4,000 baht of spending an account a month"
    ],
    "siam": [
     "",
-    "บริการที่จอดรถที่ศูนย์การค้าเซ็นทรัลเวิลด์ และสยามพารากอน *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถตรวจสอบได้ที่เว็บไซต์ของผลิตภัณฑ์ตามที่แจ้งไ…"
+    "บริการที่จอดรถที่ศูนย์การค้าเซ็นทรัลเวิลด์ และสยามพารากอน *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถตรวจสอบได้ที่เว็บไซต์ของผลิตภัณฑ์ตามที่แจ้งไ…",
+    "Parking at centralwOrld and Siam Paragon"
    ],
    "japan": [
     "",
-    "…3 เท่า สำหรับสกุลเงินต่างประเทศ และ 2 เท่า สำหรับการใช้จ่ายอื่นๆ"
+    "…3 เท่า สำหรับสกุลเงินต่างประเทศ และ 2 เท่า สำหรับการใช้จ่ายอื่นๆ",
+    "Every 25 baht gives 20 times the points when you pay online to book a Mercedes-Benz car (at most 100,000 baht a card account a year), 4 times at official Mercedes-Benz dealers, 3 times in another currency and 2 times on everything else"
    ],
    "hongkong": [
     "",
-    "…3 เท่า สำหรับสกุลเงินต่างประเทศ และ 2 เท่า สำหรับการใช้จ่ายอื่นๆ"
+    "…3 เท่า สำหรับสกุลเงินต่างประเทศ และ 2 เท่า สำหรับการใช้จ่ายอื่นๆ",
+    "Every 25 baht gives 20 times the points when you pay online to book a Mercedes-Benz car (at most 100,000 baht a card account a year), 4 times at official Mercedes-Benz dealers, 3 times in another currency and 2 times on everything else"
    ],
    "part": [
     "",
-    "แบ่งชำระ 0% 10 เดือน สำหรับสินค้าและบริการทุกประเภทที่ตัวแทนจำหน่ายเมอร์เซเดส-เบนซ์อย่างเป…"
+    "แบ่งชำระ 0% 10 เดือน สำหรับสินค้าและบริการทุกประเภทที่ตัวแทนจำหน่ายเมอร์เซเดส-เบนซ์อย่างเป…",
+    "Pay in parts at 0% for 10 months for all goods and services at official Mercedes-Benz dealers in the country"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท และไม่เกิน 2,000…"
+    "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท และไม่เกิน 2,000…",
+    "3% back on fuel at every station in the country for every 1,000 baht, at most 2,000 baht of a bill, and at most 4,000 baht of spending an account a month"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี สำหรับเส้นทางระหว่างประเ…"
+    "บริการห้องพักรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิ 2 ครั้ง/ปี สำหรับเส้นทางระหว่างประเ…",
+    "Miracle Lounge at Suvarnabhumi Airport 2 times a year, for flights abroad"
    ],
    "parking": [
     "",
-    "บริการที่จอดรถที่ศูนย์การค้าเซ็นทรัลเวิลด์ และสยามพารากอน *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถ…"
+    "บริการที่จอดรถที่ศูนย์การค้าเซ็นทรัลเวิลด์ และสยามพารากอน *รายละเอียดและเงื่อนไขเพิ่มเติม สามารถ…",
+    "Parking at centralwOrld and Siam Paragon"
    ]
   },
   "uob-grab-vs": {
    "dining": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์, หมวดแฟชั่น, ห้างสรรพสินค้า, โรงพยาบาลและศูนย์การรักษา จำกัด…"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์, หมวดแฟชั่น, ห้างสรรพสินค้า, โรงพยาบาลและศูนย์การรักษา จำกัด…",
+    "3 times the UOB Rewards points at restaurants, online shops, fashion, department stores, hospitals and medical centres, for up to 10,000 baht of spending or 1,200 points a billing cycle"
    ],
    "online": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์, หมวดแฟชั่น, ห้างสรรพสินค้า, โรงพยาบาลและศูนย์การรักษา จำกัดยอดใช้จ่ายสูงสุด 10,00…"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์, หมวดแฟชั่น, ห้างสรรพสินค้า, โรงพยาบาลและศูนย์การรักษา จำกัดยอดใช้จ่ายสูงสุด 10,00…",
+    "3 times the UOB Rewards points at restaurants, online shops, fashion, department stores, hospitals and medical centres, for up to 10,000 baht of spending or 1,200 points a billing cycle"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 100% (Pay with Points) สำหรับยอดใช้จ่ายบนบริการ Grab และ ยอดใช้จ่ายอื่นที่ร่…"
+    "รับเครดิตเงินคืนสูงสุด 100% (Pay with Points) สำหรับยอดใช้จ่ายบนบริการ Grab และ ยอดใช้จ่ายอื่นที่ร่…",
+    "Up to 100% back (Pay with Points) on Grab and other payments that join"
    ]
   },
   "uob-makro-vs": {
    "supermarket": [
     "",
-    "รับคะแนนสะสมยูโอบี รีวอร์ด 1 คะแนน สำหรับทุก 100 บาท ของยอดใช้จ่ายที่แม็คโคร"
+    "รับคะแนนสะสมยูโอบี รีวอร์ด 1 คะแนน สำหรับทุก 100 บาท ของยอดใช้จ่ายที่แม็คโคร",
+    "1 UOB Rewards point for every 100 baht at Makro"
    ],
    "fuel": [
     "",
-    "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท/เซลส์สลิป สูงสุดครั้งละไม่เกิน…"
+    "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท/เซลส์สลิป สูงสุดครั้งละไม่เกิน…",
+    "1% back at Shell and Caltex stations in the country for every 800 baht on a bill, at most 1,600 baht of each bill, and at most 4,800 baht of spending a month a person"
    ],
    "movie": [
     "",
-    "รับสิทธิ์ซื้อบัตรชมภาพยนตร์ ในราคา 69 บาท/ที่นั่ง ที่โรงภาพยนตร์ในเครือ SF Cinema ทุกสาขาทั่วประเทศ (จำกัด 2…"
+    "รับสิทธิ์ซื้อบัตรชมภาพยนตร์ ในราคา 69 บาท/ที่นั่ง ที่โรงภาพยนตร์ในเครือ SF Cinema ทุกสาขาทั่วประเทศ (จำกัด 2…",
+    "Cinema tickets for 69 baht a seat at every SF Cinema in the country (at most 2 seats a month for each card account, main and supplementary cards together)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท/เซลส์ส…"
+    "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท/เซลส์ส…",
+    "1% back at Shell and Caltex stations in the country for every 800 baht on a bill, at most 1,600 baht of each bill, and at most 4,800 baht of spending a month a person"
    ]
   },
   "aeon-jcb-gold": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happly Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happly Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ]
   },
   "aeon-gold-mastercard": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happly Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happly Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ]
   },
   "aeon-gold-visa-card": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happly Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happly Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ]
   },
   "aeon-classic-jcb-card": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ]
   },
   "aeon-m-gen": {
    "movie": [
     "",
-    "ฟรี บัตรชมภาพยนตร์ 1 ที่นั่ง ทุกวัน ทุกเรื่อง ทุกรอบและส่วนลดพิเศษต่างๆที่เมเจอร์ ซินีเพล๊กซ์ ทุกสาข…"
+    "ฟรี บัตรชมภาพยนตร์ 1 ที่นั่ง ทุกวัน ทุกเรื่อง ทุกรอบและส่วนลดพิเศษต่างๆที่เมเจอร์ ซินีเพล๊กซ์ ทุกสาข…",
+    "1 free cinema seat every day, for every film and every show, and special discounts at every Major Cineplex"
    ]
   },
   "aeon-classic-mastercard": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ]
   },
   "aeon-next-gen-card-2": {
    "online": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท ขึ้นไปต่อเซลล์สลิป"
+    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท ขึ้นไปต่อเซลล์สลิป",
+    "5% back at online shops from 500 baht on one bill (not for flight tickets and airline costs), without Scan to Pay, adding or sending money by e-wallet, and P2P payments"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท ขึ้นไป…"
+    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท ขึ้นไป…",
+    "5% back at online shops from 500 baht on one bill (not for flight tickets and airline costs), without Scan to Pay, adding or sending money by e-wallet, and P2P payments"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "aeon-petster-visa": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% นานสูงสุด 3 เดือนกับร้านค้าที่ร่วมรายการ* สำหรับการซื้อประกันสัตว์เลี้ยงกับอิออน /…"
+    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% นานสูงสุด 3 เดือนกับร้านค้าที่ร่วมรายการ* สำหรับการซื้อประกันสัตว์เลี้ยงกับอิออน /…",
+    "Happy Plan: pay in parts at 0% for up to 3 months at shops that join*"
    ]
   },
   "aeon-primo-card-size-202x128px": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "aeon-rabbit-credit-card": {
    "lineman": [
     "",
-    "…Auto Top-up หรือใช้จ่ายผ่าน LINE Pay จำกัดเครดิตเงินคืนสูงสุด 1,000 บาท/บัตรหลัก/รอบบัญชี)"
+    "…Auto Top-up หรือใช้จ่ายผ่าน LINE Pay จำกัดเครดิตเงินคืนสูงสุด 1,000 บาท/บัตรหลัก/รอบบัญชี)",
+    "5% back when you pay with Rabbit (when you add money by Auto Top-up or pay with LINE Pay, at most 1,000 baht back a main card a billing cycle)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้บริการ/ชำระเงินผ่านช่องทางแรบบิท (เมื่อเติมมูลค่าแรบบิทผ่านบริการเติมเง…"
+    "รับเครดิตเงินคืน 5% เมื่อใช้บริการ/ชำระเงินผ่านช่องทางแรบบิท (เมื่อเติมมูลค่าแรบบิทผ่านบริการเติมเง…",
+    "5% back when you pay with Rabbit (when you add money by Auto Top-up or pay with LINE Pay, at most 1,000 baht back a main card a billing cycle)"
    ],
    "travel": [
     "",
-    "แผนประกันอุบัติเหตุระหว่างการเดินทางจาก บริษัท ซมโปะ ประกันภัย (ประเทศไทย) จำกัด (มหาชน) วงเง…"
+    "แผนประกันอุบัติเหตุระหว่างการเดินทางจาก บริษัท ซมโปะ ประกันภัย (ประเทศไทย) จำกัด (มหาชน) วงเง…",
+    "Travel accident insurance from Sompo Insurance (Thailand) of up to 31,000,000 baht for each event, when you pay for the ticket with the card"
    ]
   },
   "aeon-royal-orchid-plus-jcb-platinum-card": {
    "abroad": [
     "",
-    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น"
+    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น",
+    "1% back on every payment abroad, only in another currency, without online payments"
    ],
    "japan": [
     "",
-    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น"
+    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น",
+    "1% back on every payment abroad, only in another currency, without online payments"
    ],
    "hongkong": [
     "",
-    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น"
+    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น",
+    "1% back on every payment abroad, only in another currency, without online payments"
    ],
    "miles": [
     "",
-    "รับไมล์สะสม ได้เร็วกว่า ทุก 20 บาท รับ 1 ไมล์สะสม"
+    "รับไมล์สะสม ได้เร็วกว่า ทุก 20 บาท รับ 1 ไมล์สะสม",
+    "Faster miles: every 20 baht gives 1 mile"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 36,000 บาทต่อปี นอกเหนือจากคะแนนไมล์สะสม (เครดิตเงินคืนสูงสุด 3,000 บาท /หมา…"
+    "รับเครดิตเงินคืนสูงสุด 36,000 บาทต่อปี นอกเหนือจากคะแนนไมล์สะสม (เครดิตเงินคืนสูงสุด 3,000 บาท /หมา…",
+    "Up to 36,000 baht back a year, on top of the miles"
    ]
   },
   "aeon-ropplatinum01": {
    "abroad": [
     "",
-    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น"
+    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น",
+    "1% back on every payment abroad, only in another currency, without online payments"
    ],
    "japan": [
     "",
-    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น"
+    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น",
+    "1% back on every payment abroad, only in another currency, without online payments"
    ],
    "hongkong": [
     "",
-    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น"
+    "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก เฉพาะสกุลเงินต่างประเทศเท่านั้น",
+    "1% back on every payment abroad, only in another currency, without online payments"
    ],
    "miles": [
     "",
-    "รับไมล์สะสม ได้เร็วกว่า ทุก 20 บาท รับ 1 ไมล์สะสม"
+    "รับไมล์สะสม ได้เร็วกว่า ทุก 20 บาท รับ 1 ไมล์สะสม",
+    "Faster miles: every 20 baht gives 1 mile"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 36,000 บาทต่อปี นอกเหนือจากคะแนนไมล์สะสม (เครดิตเงินคืนสูงสุด 3,000 บาท /หมา…"
+    "รับเครดิตเงินคืนสูงสุด 36,000 บาทต่อปี นอกเหนือจากคะแนนไมล์สะสม (เครดิตเงินคืนสูงสุด 3,000 บาท /หมา…",
+    "Up to 36,000 baht back a year, on top of the miles"
    ]
   },
   "aeon-royal-orchid-plus-world-mastercard": {
    "abroad": [
     "",
-    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ"
+    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ",
+    "Every 15 baht in another currency gives 1 mile"
    ],
    "japan": [
     "",
-    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ"
+    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ",
+    "Every 15 baht in another currency gives 1 mile"
    ],
    "hongkong": [
     "",
-    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ"
+    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ",
+    "Every 15 baht in another currency gives 1 mile"
    ],
    "miles": [
     "",
-    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ"
+    "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสมเมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ",
+    "Every 15 baht in another currency gives 1 mile"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 36,000 บาทต่อปี นอกเหนือจากคะแนนไมล์สะสม (เครดิตเงินคืนสูงสุด 3,000 บาท /หมา…"
+    "รับเครดิตเงินคืนสูงสุด 36,000 บาทต่อปี นอกเหนือจากคะแนนไมล์สะสม (เครดิตเงินคืนสูงสุด 3,000 บาท /หมา…",
+    "Up to 36,000 baht back a year, on top of the miles"
    ],
    "assistant": [
     "",
-    "บริการเลขาส่วนตัว (AEON Personal Assistant) ตลอด 24 ชั่วโมง ทั้งภายในประเทศ และต่างประเทศ"
+    "บริการเลขาส่วนตัว (AEON Personal Assistant) ตลอด 24 ชั่วโมง ทั้งภายในประเทศ และต่างประเทศ",
+    "AEON Personal Assistant, 24 hours a day, in Thailand and abroad"
    ]
   },
   "aeon-classic-visa-card": {
    "part": [
     "",
-    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ"
+    "รับสิทธิประโยชน์ Happy Plan ผ่อน 0% กับร้านค้าที่ร่วมรายการ",
+    "Happy Plan: pay in parts at 0% at shops that join"
    ]
   },
   "aeon-visa-platinum-card": {
    "supermarket": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foo…"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foo…",
+    "3% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 300 baht back a main card a billing cycle)"
    ],
    "online": [
     "",
-    "…ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Ma…"
+    "…ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Ma…",
+    "3% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 300 baht back a main card a billing cycle)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online,…"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online,…",
+    "3% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 300 baht back a main card a billing cycle)"
    ],
    "travel": [
     "",
-    "รับสิทธิ์ประกันอุบัติเหตุระหว่างการเดินทาง เมื่อชำระค่าเดินทางผ่านบัตรเครดิตอิออน วีซ่า แพลทินัม รั…"
+    "รับสิทธิ์ประกันอุบัติเหตุระหว่างการเดินทาง เมื่อชำระค่าเดินทางผ่านบัตรเครดิตอิออน วีซ่า แพลทินัม รั…",
+    "Travel accident insurance when you pay for the trip with the AEON Visa Platinum card. It also covers your husband or wife and children up to 23 years, up to 31,000,000 baht for each event"
    ]
   },
   "aeon-wellness-platinum-credit-card": {
    "health": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายที่โรงพยาบาลทั่วประเทศภายใต้ MCC Code 8062"
+    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายที่โรงพยาบาลทั่วประเทศภายใต้ MCC Code 8062",
+    "5% back at hospitals in the country with MCC code 8062"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายที่โรงพยาบาลทั่วประเทศภายใต้ MCC Code 8062"
+    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายที่โรงพยาบาลทั่วประเทศภายใต้ MCC Code 8062",
+    "5% back at hospitals in the country with MCC code 8062"
    ]
   },
   "aeon-world-mastercard": {
    "supermarket": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foo…"
+    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foo…",
+    "5% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 500 baht back a main card a billing cycle)"
    ],
    "online": [
     "",
-    "…ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Ma…"
+    "…ได้แก่ Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Ma…",
+    "5% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 500 baht back a main card a billing cycle)"
    ],
    "dining": [
     "",
-    "…บาทขึ้นไป/ บัตร/ รอบบัญชี/ หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่…"
+    "…บาทขึ้นไป/ บัตร/ รอบบัญชี/ หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่…",
+    "2,000 more AEON Happy Points a main card a billing cycle when you pay in full at all 4 kinds of shops, from 20,000 baht a card a billing cycle at each: (1) restaurants abroad in another currency, (2) hotels abroad in another currency, (3) other payments abroad in another currency (without the restaurants and hotels of 1 and 2), (4) online payments of 80,000 baht or more in total"
    ],
    "abroad": [
     "",
-    "…หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่างประเทศ (3) รายการใช้จ่ายเป็นสก…"
+    "…หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่างประเทศ (3) รายการใช้จ่ายเป็นสก…",
+    "2,000 more AEON Happy Points a main card a billing cycle when you pay in full at all 4 kinds of shops, from 20,000 baht a card a billing cycle at each: (1) restaurants abroad in another currency, (2) hotels abroad in another currency, (3) other payments abroad in another currency (without the restaurants and hotels of 1 and 2), (4) online payments of 80,000 baht or more in total"
    ],
    "japan": [
     "",
-    "…หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่างประเทศ (3) รายการใช้จ่ายเป็นสก…"
+    "…หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่างประเทศ (3) รายการใช้จ่ายเป็นสก…",
+    "2,000 more AEON Happy Points a main card a billing cycle when you pay in full at all 4 kinds of shops, from 20,000 baht a card a billing cycle at each: (1) restaurants abroad in another currency, (2) hotels abroad in another currency, (3) other payments abroad in another currency (without the restaurants and hotels of 1 and 2), (4) online payments of 80,000 baht or more in total"
    ],
    "hongkong": [
     "",
-    "…หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่างประเทศ (3) รายการใช้จ่ายเป็นสก…"
+    "…หมวด ดังนี้ (1) ร้านอาหาร ที่ร้านต่างประเทศ ด้วยสกุลเงินต่างประเทศ (2) โรงแรม ที่ต่างประเทศ ด้วยสกุลเงินต่างประเทศ (3) รายการใช้จ่ายเป็นสก…",
+    "2,000 more AEON Happy Points a main card a billing cycle when you pay in full at all 4 kinds of shops, from 20,000 baht a card a billing cycle at each: (1) restaurants abroad in another currency, (2) hotels abroad in another currency, (3) other payments abroad in another currency (without the restaurants and hotels of 1 and 2), (4) online payments of 80,000 baht or more in total"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online,…"
+    "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C, Big C Online,…",
+    "5% back only at supermarkets that join: Big C, Big C Online, Lotus's, Lotus's shop online, Foodland, Villa Market, Tops Supermarket, Gourmet Market & Home Fresh Mart, Central Food Hall and Makro Pro (at most 500 baht back a main card a billing cycle)"
    ],
    "travel": [
     "",
-    "รับสิทธิ์ประกันอุบัติเหตุระหว่างการเดินทาง เมื่อชำระค่าเดินทางผ่านบัตรเครดิตอิออน เวิลด์ มาสเตอร์กา…"
+    "รับสิทธิ์ประกันอุบัติเหตุระหว่างการเดินทาง เมื่อชำระค่าเดินทางผ่านบัตรเครดิตอิออน เวิลด์ มาสเตอร์กา…",
+    "Travel accident insurance when you pay for the trip with the AEON World Mastercard. It also covers your husband or wife and children up to 23 years, up to 31,000,000 baht for each event"
    ]
   },
   "aeon-unionpay-platinum": {
    "hongkong": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน",
+    "3% back when you spend in China, Hong Kong, Macau and Taiwan"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน",
+    "3% back when you spend in China, Hong Kong, Macau and Taiwan"
    ],
    "lounge": [
     "",
-    "สิทธิ์ใช้บริการห้องพักรับรองมิราเคิล เลาจน์ ที่ท่าอากาศยานสุวรรณภูมิ และ/หรือ ท่าอากาศยานดอนเมือง"
+    "สิทธิ์ใช้บริการห้องพักรับรองมิราเคิล เลาจน์ ที่ท่าอากาศยานสุวรรณภูมิ และ/หรือ ท่าอากาศยานดอนเมือง",
+    "Miracle Lounge at Suvarnabhumi Airport and/or Don Mueang Airport"
    ]
   },
   "aeon-b-quik-visa-card": {
    "cash": [
     "",
-    "รับเครดิตเงินคืน 2% เครดิตเงินคืนเมื่อชำระค่าสินค้าและบริการผ่านบัตรเครดิตอิออน บี-ควิก วีซ่า แบบชำ…"
+    "รับเครดิตเงินคืน 2% เครดิตเงินคืนเมื่อชำระค่าสินค้าและบริการผ่านบัตรเครดิตอิออน บี-ควิก วีซ่า แบบชำ…",
+    "2% back when you pay in full with the AEON B-Quik Visa card"
    ],
    "part": [
     "",
-    "โปรแกรมอิออน แฮปปี้ แพลน รับสิทธิ์ผ่อนชำระอัตราดอกเบี้ย 0% นาน 6 เดือน เมื่อมียอดผ่อนชำระตั้งแต่ 3,000 บาทขึ้นไปต่อเซลล์สลิป…"
+    "โปรแกรมอิออน แฮปปี้ แพลน รับสิทธิ์ผ่อนชำระอัตราดอกเบี้ย 0% นาน 6 เดือน เมื่อมียอดผ่อนชำระตั้งแต่ 3,000 บาทขึ้นไปต่อเซลล์สลิป…",
+    "AEON Happy Plan: pay in parts at 0% for 6 months, from 3,000 baht on one bill, or at 0% for 10 months, from 5,000 baht on one bill"
    ]
   },
   "aeon-club-thailand-jcb-card": {
    "dining": [
     "",
-    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ"
+    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ",
+    "Discounts at leading restaurants, spas, fitness clubs and shops"
    ],
    "golf": [
     "",
-    "รับส่วนลดค่ากรีนฟี ที่เข้าร่วมโครงการกว่า 120 สนาม"
+    "รับส่วนลดค่ากรีนฟี ที่เข้าร่วมโครงการกว่า 120 สนาม",
+    "Lower green fees at more than 120 golf courses that join"
    ],
    "hotel": [
     "",
-    "บริการสำรองห้องพัก โรงแรมและรีสอร์ทในราคาพิเศษ"
+    "บริการสำรองห้องพัก โรงแรมและรีสอร์ทในราคาพิเศษ",
+    "Hotel and resort rooms at a special price"
    ],
    "spa": [
     "",
-    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ"
+    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ",
+    "Discounts at leading restaurants, spas, fitness clubs and shops"
    ],
    "part": [
     "",
-    "AEON HAPPY PLAN โปรแกรมแบ่งจ่ายรายเดือน"
+    "AEON HAPPY PLAN โปรแกรมแบ่งจ่ายรายเดือน",
+    "AEON HAPPY PLAN: pay in monthly parts"
    ]
   },
   "aeon-club-thailand-mastercard": {
    "dining": [
     "",
-    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ"
+    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ",
+    "Discounts at leading restaurants, spas, fitness clubs and shops"
    ],
    "golf": [
     "",
-    "รับส่วนลดค่ากรีนฟี ที่เข้าร่วมโครงการกว่า 120 สนาม"
+    "รับส่วนลดค่ากรีนฟี ที่เข้าร่วมโครงการกว่า 120 สนาม",
+    "Lower green fees at more than 120 golf courses that join"
    ],
    "hotel": [
     "",
-    "บริการสำรองห้องพัก โรงแรมและรีสอร์ทในราคาพิเศษ"
+    "บริการสำรองห้องพัก โรงแรมและรีสอร์ทในราคาพิเศษ",
+    "Hotel and resort rooms at a special price"
    ],
    "spa": [
     "",
-    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ"
+    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ",
+    "Discounts at leading restaurants, spas, fitness clubs and shops"
    ],
    "part": [
     "",
-    "AEON HAPPY PLAN โปรแกรมแบ่งจ่ายรายเดือน"
+    "AEON HAPPY PLAN โปรแกรมแบ่งจ่ายรายเดือน",
+    "AEON HAPPY PLAN: pay in monthly parts"
    ]
   },
   "aeon-club-thailand-visa-card": {
    "dining": [
     "",
-    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ"
+    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ",
+    "Discounts at leading restaurants, spas, fitness clubs and shops"
    ],
    "golf": [
     "",
-    "รับส่วนลดค่ากรีนฟี ที่เข้าร่วมโครงการกว่า 120 สนาม"
+    "รับส่วนลดค่ากรีนฟี ที่เข้าร่วมโครงการกว่า 120 สนาม",
+    "Lower green fees at more than 120 golf courses that join"
    ],
    "hotel": [
     "",
-    "บริการสำรองห้องพัก โรงแรมและรีสอร์ทในราคาพิเศษ"
+    "บริการสำรองห้องพัก โรงแรมและรีสอร์ทในราคาพิเศษ",
+    "Hotel and resort rooms at a special price"
    ],
    "spa": [
     "",
-    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ"
+    "ส่วนลดตัวแทนจากร้านอาหาร, สปา, ฟิตเนส และร้านค้าชั้นนำ",
+    "Discounts at leading restaurants, spas, fitness clubs and shops"
    ],
    "part": [
     "",
-    "AEON HAPPY PLAN โปรแกรมแบ่งจ่ายรายเดือน"
+    "AEON HAPPY PLAN โปรแกรมแบ่งจ่ายรายเดือน",
+    "AEON HAPPY PLAN: pay in monthly parts"
    ]
   },
   "aeon-jcb-j-premier": {
    "japan": [
     "",
-    "รับเงินคืนสูงสุด 15% ณ AEON ประเทศญี่ปุ่น โซนห้างสรรพสินค้า โดยขอเงินคืนภาษีสูงสุด 10% และเครดิตเงินคืน 5% จากอิออน"
+    "รับเงินคืนสูงสุด 15% ณ AEON ประเทศญี่ปุ่น โซนห้างสรรพสินค้า โดยขอเงินคืนภาษีสูงสุด 10% และเครดิตเงินคืน 5% จากอิออน",
+    "Up to 15% back at AEON in Japan, in the department store zone: up to 10% tax refund and 5% back from AEON"
    ],
    "dining": [
     "",
-    "รับส่วนลดและเครดิตเงินคืนสูงสุด 12% ที่ร้านอาหารที่ร่วมรายการจาก เจซีบี และร้านอาหารที่กำหนด โดยรับส่วนลดสูงสุด 10% และ เครดิตเงิ…"
+    "รับส่วนลดและเครดิตเงินคืนสูงสุด 12% ที่ร้านอาหารที่ร่วมรายการจาก เจซีบี และร้านอาหารที่กำหนด โดยรับส่วนลดสูงสุด 10% และ เครดิตเงิ…",
+    "Up to 12% in discounts and money back at restaurants that join with JCB and at named restaurants: up to 10% off, and 2% back from AEON"
    ],
    "cash": [
     "",
-    "รับเงินคืนสูงสุด 15% ณ AEON ประเทศญี่ปุ่น โซนห้างสรรพสินค้า โดยขอเงินคืนภาษีสูงสุด 10% และเคร…"
+    "รับเงินคืนสูงสุด 15% ณ AEON ประเทศญี่ปุ่น โซนห้างสรรพสินค้า โดยขอเงินคืนภาษีสูงสุด 10% และเคร…",
+    "Up to 15% back at AEON in Japan, in the department store zone: up to 10% tax refund and 5% back from AEON"
    ]
   },
   "citi-simpli-mc": {
    "cash": [
     "",
-    "รับเครดิตเงินคืนค่าธรรมเนียม 15 บาทเมื่อชำระยอดบัตรฯ ที่เคาน์เตอร์เซอร์วิส"
+    "รับเครดิตเงินคืนค่าธรรมเนียม 15 บาทเมื่อชำระยอดบัตรฯ ที่เคาน์เตอร์เซอร์วิส",
+    "The fee of 15 baht comes back when you pay the card bill at Counter Service"
    ],
    "movie": [
     "",
-    "รับสิทธิ์ซื้อตั๋วชมภาพยนตร์ 1 แถม 1 ที่ SF (จำกัด 2 สิทธิ์/เดือน รวมบัตรหลักและบัตรเสริม)"
+    "รับสิทธิ์ซื้อตั๋วชมภาพยนตร์ 1 แถม 1 ที่ SF (จำกัด 2 สิทธิ์/เดือน รวมบัตรหลักและบัตรเสริม)",
+    "Buy 1 cinema ticket and get 1 free at SF (at most 2 times a month, main and supplementary cards together)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "citi-simpli-vs": {
    "cash": [
     "",
-    "รับเครดิตเงินคืนค่าธรรมเนียม 15 บาทเมื่อชำระยอดบัตรฯ ที่เคาน์เตอร์เซอร์วิส"
+    "รับเครดิตเงินคืนค่าธรรมเนียม 15 บาทเมื่อชำระยอดบัตรฯ ที่เคาน์เตอร์เซอร์วิส",
+    "The fee of 15 baht comes back when you pay the card bill at Counter Service"
    ],
    "movie": [
     "",
-    "รับสิทธิ์ซื้อตั๋วชมภาพยนตร์ 1 แถม 1 ที่ SF (จำกัด 2 สิทธิ์/เดือน รวมบัตรหลักและบัตรเสริม)"
+    "รับสิทธิ์ซื้อตั๋วชมภาพยนตร์ 1 แถม 1 ที่ SF (จำกัด 2 สิทธิ์/เดือน รวมบัตรหลักและบัตรเสริม)",
+    "Buy 1 cinema ticket and get 1 free at SF (at most 2 times a month, main and supplementary cards together)"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "citi-premier-mc": {
    "abroad": [
     "",
-    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก"
+    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก",
+    "4 times the Citi Rewards points at department stores and duty free shops in the world"
    ],
    "supermarket": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/ เซลล์สลิป"
+    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/ เซลล์สลิป",
+    "5% back at supermarkets that join, from 800 baht on one bill"
    ],
    "japan": [
     "",
-    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก"
+    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก",
+    "4 times the Citi Rewards points at department stores and duty free shops in the world"
    ],
    "hongkong": [
     "",
-    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก"
+    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก",
+    "4 times the Citi Rewards points at department stores and duty free shops in the world"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/…"
+    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/…",
+    "5% back at supermarkets that join, from 800 baht on one bill"
    ]
   },
   "citi-premier-vs": {
    "abroad": [
     "",
-    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก"
+    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก",
+    "4 times the Citi Rewards points at department stores and duty free shops in the world"
    ],
    "supermarket": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/ เซลล์สลิป"
+    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/ เซลล์สลิป",
+    "5% back at supermarkets that join, from 800 baht on one bill"
    ],
    "japan": [
     "",
-    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก"
+    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก",
+    "4 times the Citi Rewards points at department stores and duty free shops in the world"
    ],
    "hongkong": [
     "",
-    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก"
+    "…เมื่อใช้จ่ายในห้างสรรพสินค้าและร้านค้าปลอดภาษีทั่วโลก",
+    "4 times the Citi Rewards points at department stores and duty free shops in the world"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/…"
+    "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายที่ซูเปอร์มาร์เก็ตที่ร่วมรายการ เมื่อใช้จ่ายตั้งแต่ 800 บาทขึ้นไป/…",
+    "5% back at supermarkets that join, from 800 baht on one bill"
    ]
   },
   "citi-rop-select-mc": {
    "miles": [
     "",
-    "ใช้จ่ายบัตรทุกๆ 20 บาท = 1 คะแนน = 1 ไมล์สะสม"
+    "ใช้จ่ายบัตรทุกๆ 20 บาท = 1 คะแนน = 1 ไมล์สะสม",
+    "Every 20 baht on the card = 1 point = 1 mile"
    ]
   },
   "citi-rop-select-vs": {
    "miles": [
     "",
-    "ใช้จ่ายบัตรทุกๆ 20 บาท = 1 คะแนน = 1 ไมล์สะสม"
+    "ใช้จ่ายบัตรทุกๆ 20 บาท = 1 คะแนน = 1 ไมล์สะสม",
+    "Every 20 baht on the card = 1 point = 1 mile"
    ]
   },
   "citi-rop-prefer-mc": {
    "dining": [
     "",
-    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสม…"
+    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสม…",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "abroad": [
     "",
-    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ"
+    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "japan": [
     "",
-    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ"
+    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "hongkong": [
     "",
-    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ"
+    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "miles": [
     "",
-    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ…"
+    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ…",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ]
   },
   "citi-rop-prefer-vs": {
    "dining": [
     "",
-    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสม…"
+    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสม…",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "abroad": [
     "",
-    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ"
+    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "japan": [
     "",
-    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ"
+    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "hongkong": [
     "",
-    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ"
+    "…หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ และทุกๆ 20 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดอื่นๆ",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ],
    "miles": [
     "",
-    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ…"
+    "ทุกๆ 15 บาท รับ 1 ไมล์สะสมสำหรับการใช้จ่ายในหมวดร้านอาหาร หมวดท่องเที่ยว และการใช้จ่ายด้วยสกุลเงินต่างประเทศ…",
+    "Every 15 baht gives 1 mile at restaurants, on travel and in another currency, and every 20 baht gives 1 mile on everything else"
    ]
   },
   "citi-rw-mc": {
    "dining": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรั…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรั…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "online": [
     "",
-    "…การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20,000 บาท"
+    "…การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20,000 บาท",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "abroad": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "japan": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "hongkong": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ]
   },
   "citi-rw-vs": {
    "dining": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรั…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรั…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "online": [
     "",
-    "…การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20,000 บาท"
+    "…การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20,000 บาท",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "abroad": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "japan": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ],
    "hongkong": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 5 เท่า ในหมวดร้านอาหาร ท่องเที่ยว การใช้จ่ายด้วยสกุลเงินต่างประเทศ ยอดใช้จ่ายออนไลน์ และ E-Wallet สำหรับยอดใช้จ่ายที่ไม่เกิน 20…",
+    "5 times the Citi Rewards points at restaurants, on travel, in another currency, online and with e-wallets, for up to 20,000 baht of spending"
    ]
   },
   "citi-rw-gold-vs": {},
   "citi-lazada-mc": {
    "online": [
     "",
-    "ทุกการใช้จ่าย 25 บาท รับคะแนนสะสมซิตี้ รีวอร์ด 10 เท่า เมื่อใช้จ่ายบนลาซาด้า ประเทศไทย สำหรับยอดใช้จ่ายที่ไม่เกิน 5,000 บาท"
+    "ทุกการใช้จ่าย 25 บาท รับคะแนนสะสมซิตี้ รีวอร์ด 10 เท่า เมื่อใช้จ่ายบนลาซาด้า ประเทศไทย สำหรับยอดใช้จ่ายที่ไม่เกิน 5,000 บาท",
+    "Every 25 baht gives 10 times the Citi Rewards points at Lazada Thailand, for up to 5,000 baht of spending"
    ],
    "dining": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 100 บาท/เดือน เมื่อใช้ในหมวดร้านอาหารอย่างน้อย 1,000 บาท/เซลส์สลิป"
+    "รับเครดิตเงินคืนสูงสุด 100 บาท/เดือน เมื่อใช้ในหมวดร้านอาหารอย่างน้อย 1,000 บาท/เซลส์สลิป",
+    "Up to 100 baht back a month at restaurants, from 1,000 baht on one bill"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนค่าส่งสูงสุด 100 บาท/เดือน เมื่อช้อปบนลาซาด้า ประเทศไทย อย่างน้อย 1,000 บาท/เซลส์สล…"
+    "รับเครดิตเงินคืนค่าส่งสูงสุด 100 บาท/เดือน เมื่อช้อปบนลาซาด้า ประเทศไทย อย่างน้อย 1,000 บาท/เซลส์สล…",
+    "Up to 100 baht of delivery costs back a month when you shop at Lazada Thailand for at least 1,000 baht on one bill"
    ]
   },
   "citi-ultima-mc": {
    "abroad": [
     "",
-    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "3 Citi Rewards points for every full 25 baht on the card, in Thailand and in another currency"
    ],
    "dining": [
     "",
-    "รับส่วนลดสูงสุด 50% ณ ร้านอาหารในโรงแรม ที่ร่วมรายการ"
+    "รับส่วนลดสูงสุด 50% ณ ร้านอาหารในโรงแรม ที่ร่วมรายการ",
+    "Up to 50% off at hotel restaurants that join"
    ],
    "japan": [
     "",
-    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "3 Citi Rewards points for every full 25 baht on the card, in Thailand and in another currency"
    ],
    "hongkong": [
     "",
-    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "3 Citi Rewards points for every full 25 baht on the card, in Thailand and in another currency"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1000 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…"
+    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1000 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…",
+    "Lounges at more than 1000 airports in the world, without a limit, with Priority Pass"
    ]
   },
   "citi-ultima-vs": {
    "abroad": [
     "",
-    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "3 Citi Rewards points for every full 25 baht on the card, in Thailand and in another currency"
    ],
    "dining": [
     "",
-    "รับส่วนลดสูงสุด 50% ณ ร้านอาหารในโรงแรม ที่ร่วมรายการ"
+    "รับส่วนลดสูงสุด 50% ณ ร้านอาหารในโรงแรม ที่ร่วมรายการ",
+    "Up to 50% off at hotel restaurants that join"
    ],
    "japan": [
     "",
-    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "3 Citi Rewards points for every full 25 baht on the card, in Thailand and in another currency"
    ],
    "hongkong": [
     "",
-    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…25 บาทภายในประเทศและ สำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "3 Citi Rewards points for every full 25 baht on the card, in Thailand and in another currency"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1000 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…"
+    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1000 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…",
+    "Lounges at more than 1000 airports in the world, without a limit, with Priority Pass"
    ],
    "limo": [
     "",
-    "บริการลีมูซีน รับ-ส่ง ใน Asia Pacific, Europe and USA เมือซื้อตั๋วเครื่องบินชั้น Business Class…"
+    "บริการลีมูซีน รับ-ส่ง ใน Asia Pacific, Europe and USA เมือซื้อตั๋วเครื่องบินชั้น Business Class…",
+    "Limousine to and from the airport in Asia Pacific, Europe and the USA when you buy a Business or First Class ticket with the Citi ULTIMA card"
    ]
   },
   "citi-prestige-mc": {
    "abroad": [
     "",
-    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "2 Citi Rewards points for every full 25 baht on the card in Thailand, and 3 Citi Rewards points in another currency"
    ],
    "japan": [
     "",
-    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "2 Citi Rewards points for every full 25 baht on the card in Thailand, and 3 Citi Rewards points in another currency"
    ],
    "hongkong": [
     "",
-    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "2 Citi Rewards points for every full 25 baht on the card in Thailand, and 3 Citi Rewards points in another currency"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1300 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…"
+    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1300 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…",
+    "Lounges at more than 1300 airports in the world, without a limit, with Priority Pass"
    ],
    "limo": [
     "",
-    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในเอเชีย แปซิฟิก (2ครั้ง/ปี)"
+    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในเอเชีย แปซิฟิก (2ครั้ง/ปี)",
+    "Airport limousine at airports that join in Asia Pacific (2 times a year)"
    ]
   },
   "citi-prestige-vs": {
    "abroad": [
     "",
-    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "2 Citi Rewards points for every full 25 baht on the card in Thailand, and 3 Citi Rewards points in another currency"
    ],
    "japan": [
     "",
-    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "2 Citi Rewards points for every full 25 baht on the card in Thailand, and 3 Citi Rewards points in another currency"
    ],
    "hongkong": [
     "",
-    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ"
+    "…รีวอร์ด 3 คะแนนสำหรับการใช้จ่ายที่เป็นสกุลเงินต่างประเทศ",
+    "2 Citi Rewards points for every full 25 baht on the card in Thailand, and 3 Citi Rewards points in another currency"
    ],
    "lounge": [
     "",
-    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1300 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…"
+    "บริการห้องพักรับรองพิเศษ ณ สนามบินกว่า 1300 แห่ง ทั่วโลก ไม่จำกัดจำนวนครั้ง ผ่านบัตร Priority Pa…",
+    "Lounges at more than 1300 airports in the world, without a limit, with Priority Pass"
    ],
    "limo": [
     "",
-    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในเอเชีย แปซิฟิก (2ครั้ง/ปี)"
+    "บริการลีมูซีน รับ-ส่ง ณ สนามบินที่ร่วมรายการในเอเชีย แปซิฟิก (2ครั้ง/ปี)",
+    "Airport limousine at airports that join in Asia Pacific (2 times a year)"
    ]
   },
   "citi-mercedes-vs": {},
   "citi-grab-vs": {
    "dining": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 3 คะแนน ทุกการใช้จ่าย 25 บาท ในหมวดร้านอาหารและบริการออนไลน์รายเดือน"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 3 คะแนน ทุกการใช้จ่าย 25 บาท ในหมวดร้านอาหารและบริการออนไลน์รายเดือน",
+    "3 Citi Rewards points for every 25 baht at restaurants and on monthly online services"
    ],
    "online": [
     "",
-    "…ทุกการใช้จ่าย 25 บาท ในหมวดร้านอาหารและบริการออนไลน์รายเดือน"
+    "…ทุกการใช้จ่าย 25 บาท ในหมวดร้านอาหารและบริการออนไลน์รายเดือน",
+    "3 Citi Rewards points for every 25 baht at restaurants and on monthly online services"
    ]
   },
   "citi-cb-plat-mc": {
    "lineman": [
     "",
-    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่านRabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม…"
+    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่านRabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม…",
+    "10% back at BTS (with Rabbit LinePay), MRT and Café Amazon, and 5% at 7-Eleven, Watsons and Grab (at most 500 baht back a month in total)"
    ],
    "coffee": [
     "",
-    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่านRabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม 500 บาท/เดือน)"
+    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่านRabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม 500 บาท/เดือน)",
+    "10% back at BTS (with Rabbit LinePay), MRT and Café Amazon, and 5% at 7-Eleven, Watsons and Grab (at most 500 baht back a month in total)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่านRabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัต…"
+    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่านRabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัต…",
+    "10% back at BTS (with Rabbit LinePay), MRT and Café Amazon, and 5% at 7-Eleven, Watsons and Grab (at most 500 baht back a month in total)"
    ]
   },
   "citi-cb-plat-vs": {
    "lineman": [
     "",
-    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่าน Rabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม…"
+    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่าน Rabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม…",
+    "10% back at BTS (with Rabbit LinePay), MRT and Café Amazon, and 5% at 7-Eleven, Watsons and Grab (at most 500 baht back a month in total)"
    ],
    "coffee": [
     "",
-    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่าน Rabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม 500 บาท/เดือน)"
+    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่าน Rabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวัตสัน และ Grab (จำกัดเครดิตเงินคืนรวม 500 บาท/เดือน)",
+    "10% back at BTS (with Rabbit LinePay), MRT and Café Amazon, and 5% at 7-Eleven, Watsons and Grab (at most 500 baht back a month in total)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่าน Rabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวั…"
+    "รับเครดิตเงินคืน 10% ที่ BTS(ชำระผ่าน Rabbit LinePay), MRT, คาเฟ่ อเมซอน และ 5% ที่ 7-Eleven ร้านวั…",
+    "10% back at BTS (with Rabbit LinePay), MRT and Café Amazon, and 5% at 7-Eleven, Watsons and Grab (at most 500 baht back a month in total)"
    ]
   },
   "citi-makro-vs": {
    "supermarket": [
     "",
-    "รับคะแนนสะสมซิตี้ รีวอร์ด 1 คะแนน สำหรับทุกๆ 100 บาท ของยอดใช้จ่ายที่แม็คโคร"
+    "รับคะแนนสะสมซิตี้ รีวอร์ด 1 คะแนน สำหรับทุกๆ 100 บาท ของยอดใช้จ่ายที่แม็คโคร",
+    "1 Citi Rewards point for every 100 baht at Makro"
    ],
    "fuel": [
     "",
-    "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท/เซลส์สลิป สูงสุดครั้งละไม่เกิน 1,600 บาท/เซ…"
+    "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท/เซลส์สลิป สูงสุดครั้งละไม่เกิน 1,600 บาท/เซ…",
+    "1% back at Shell stations in the country for every 800 baht on a bill, at most 1,600 baht of each bill, and at most 4,800 baht of spending a month a person"
    ],
    "cash": [
     "",
-    "เปลี่ยนคะแนนสะสมเป็นเครดิตเงินคืนสูงสุด 100% (Pay with Points) สำหรับยอดใช้จ่ายที่แม็คโคร"
+    "เปลี่ยนคะแนนสะสมเป็นเครดิตเงินคืนสูงสุด 100% (Pay with Points) สำหรับยอดใช้จ่ายที่แม็คโคร",
+    "Exchange points for up to 100% back (Pay with Points) at Makro"
    ],
    "movie": [
     "",
-    "รับสิทธิ์ซื้อบัตรชมภาพยนตร์ ในราคา 69 บาท/ที่นั่ง ที่โรงภาพยนตร์ในเครือ SF Cinema ทุกสาขาทั่วประเทศ (จำกัด 2…"
+    "รับสิทธิ์ซื้อบัตรชมภาพยนตร์ ในราคา 69 บาท/ที่นั่ง ที่โรงภาพยนตร์ในเครือ SF Cinema ทุกสาขาทั่วประเทศ (จำกัด 2…",
+    "Cinema tickets for 69 baht a seat at every SF Cinema in the country (at most 2 seats a month for each card account, main and supplementary cards together)"
    ]
   },
   "bbl-18-bangkok-bank-m-luxe": {
    "part": [
     "",
-    "บริการแบ่งชำระ 0% นานสูงสุด 10 เดือน เมื่อซื้อสินค้าภายในห้างฯ"
+    "บริการแบ่งชำระ 0% นานสูงสุด 10 เดือน เมื่อซื้อสินค้าภายในห้างฯ",
+    "Pay in parts at 0% for up to 10 months for goods in the department store"
    ],
    "lounge": [
     "",
-    "…สะดวกสบายกับการเดินทาง ด้วยบริการห้องรับรองพิเศษที่สนามบิน (Airport Lounge) สูงสุด 2 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (L…"
+    "…สะดวกสบายกับการเดินทาง ด้วยบริการห้องรับรองพิเศษที่สนามบิน (Airport Lounge) สูงสุด 2 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (L…",
+    "Easy travel with airport lounges up to 2 times a year and an airport limousine 2 times a year"
    ],
    "limo": [
     "",
-    "…สูงสุด 2 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (Limousine Service) 2 ครั้งต่อปี"
+    "…สูงสุด 2 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (Limousine Service) 2 ครั้งต่อปี",
+    "Easy travel with airport lounges up to 2 times a year and an airport limousine 2 times a year"
    ],
    "parking": [
     "",
-    "สิทธิพิเศษอื่น ๆ อีกมากมายที่ห้างฯ ในเครือเดอะมอลล์ กรุ๊ป อาทิ บริการที่จอดรถพิเศษ, บริการสำรองที่จอดล่วงหน้า, เพิ่มชั่วโมงจอดรถฟรี 2 ชั่วโมง, บริการพิเศษระหว่…"
+    "สิทธิพิเศษอื่น ๆ อีกมากมายที่ห้างฯ ในเครือเดอะมอลล์ กรุ๊ป อาทิ บริการที่จอดรถพิเศษ, บริการสำรองที่จอดล่วงหน้า, เพิ่มชั่วโมงจอดรถฟรี 2 ชั่วโมง, บริการพิเศษระหว่…",
+    "Many other benefits at the department stores of The Mall Group, such as special parking, booking a parking place, 2 more hours of free parking, and special services while you shop"
    ]
   },
   "bbl-17-bangkok-bank-m-legend": {
    "part": [
     "",
-    "บริการแบ่งชำระ 0% นานสูงสุด 10 เดือน เมื่อซื้อสินค้าภายในห้างฯ"
+    "บริการแบ่งชำระ 0% นานสูงสุด 10 เดือน เมื่อซื้อสินค้าภายในห้างฯ",
+    "Pay in parts at 0% for up to 10 months for goods in the department store"
    ],
    "lounge": [
     "",
-    "…สะดวกสบายกับการเดินทาง ด้วยบริการห้องรับรองพิเศษที่สนามบิน (Airport Lounge) สูงสุด 4 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (L…"
+    "…สะดวกสบายกับการเดินทาง ด้วยบริการห้องรับรองพิเศษที่สนามบิน (Airport Lounge) สูงสุด 4 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (L…",
+    "Easy travel with airport lounges up to 4 times a year and an airport limousine 2 times a year"
    ],
    "limo": [
     "",
-    "…สูงสุด 4 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (Limousine Service) 2 ครั้งต่อปี"
+    "…สูงสุด 4 ครั้งต่อปี และบริการรับ-ส่ง สนามบิน (Limousine Service) 2 ครั้งต่อปี",
+    "Easy travel with airport lounges up to 4 times a year and an airport limousine 2 times a year"
    ],
    "parking": [
     "",
-    "สิทธิพิเศษอื่น ๆ อีกมากมายที่ห้างฯ ในเครือเดอะมอลล์ กรุ๊ป อาทิ บริการที่จอดรถพิเศษ, บริการสำรองที่จอดล่วงหน้า, เพิ่มชั่วโมงจอดรถฟรี 2 ชั่วโมง, บริการพิเศษระหว่…"
+    "สิทธิพิเศษอื่น ๆ อีกมากมายที่ห้างฯ ในเครือเดอะมอลล์ กรุ๊ป อาทิ บริการที่จอดรถพิเศษ, บริการสำรองที่จอดล่วงหน้า, เพิ่มชั่วโมงจอดรถฟรี 2 ชั่วโมง, บริการพิเศษระหว่…",
+    "Many other benefits at the department stores of The Mall Group, such as special parking, booking a parking place, 2 more hours of free parking, and special services while you shop"
    ]
   },
   "bbl-19-bangkok-bank-m-live": {
    "part": [
     "",
-    "บริการแบ่งชำระ 0% นานสูงสุด 10 เดือน เมื่อซื้อสินค้าภายในห้างฯ"
+    "บริการแบ่งชำระ 0% นานสูงสุด 10 เดือน เมื่อซื้อสินค้าภายในห้างฯ",
+    "Pay in parts at 0% for up to 10 months for goods in the department store"
    ],
    "parking": [
     "",
-    "…ในเครือเดอะมอลล์ กรุ๊ป อาทิ เพิ่มชั่วโมงจอดรถฟรี 2 ชั่วโมง"
+    "…ในเครือเดอะมอลล์ กรุ๊ป อาทิ เพิ่มชั่วโมงจอดรถฟรี 2 ชั่วโมง",
+    "Many other benefits at the department stores of The Mall Group, such as 2 more hour of free parking"
    ]
   },
   "bbl-02-platinum-leader": {
    "assistant": [
     "",
-    "…และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง"
+    "…และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง",
+    "Special points to exchange for Thai Airways miles and other gifts, with a personal assistant 24 hours a day"
    ],
    "miles": [
     "",
-    "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง"
+    "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง",
+    "Special points to exchange for Thai Airways miles and other gifts, with a personal assistant 24 hours a day"
    ]
   },
   "bbl-01-infinite-card": {
    "lounge": [
     "",
-    "เอกสิทธิ์ที่คัดสรรพิเศษเพื่อตอบโจทย์ไลฟ์สไตล์ชั้นเลิศ อาทิ ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต…"
+    "เอกสิทธิ์ที่คัดสรรพิเศษเพื่อตอบโจทย์ไลฟ์สไตล์ชั้นเลิศ อาทิ ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต…",
+    "Benefits chosen for a fine lifestyle, such as airport lounges and limousines, premium spas and afternoon tea, with insurance and a personal assistant 24 hours a day"
    ],
    "meal": [
     "",
-    "…ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโม…"
+    "…ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโม…",
+    "Benefits chosen for a fine lifestyle, such as airport lounges and limousines, premium spas and afternoon tea, with insurance and a personal assistant 24 hours a day"
    ],
    "spa": [
     "",
-    "…อาทิ ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริการผู้ช่วยส่วนบ…"
+    "…อาทิ ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริการผู้ช่วยส่วนบ…",
+    "Benefits chosen for a fine lifestyle, such as airport lounges and limousines, premium spas and afternoon tea, with insurance and a personal assistant 24 hours a day"
    ],
    "limo": [
     "",
-    "…อาทิ ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริ…"
+    "…อาทิ ห้องรับรองและลิมูซีนสนามบิน สปาระดับพรีเมี่ยม บริการชุดน้ำชายามบ่าย อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริ…",
+    "Benefits chosen for a fine lifestyle, such as airport lounges and limousines, premium spas and afternoon tea, with insurance and a personal assistant 24 hours a day"
    ],
    "assistant": [
     "",
-    "…อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง"
+    "…อุ่นใจกับแผนประกันภัยต่างๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง",
+    "Benefits chosen for a fine lifestyle, such as airport lounges and limousines, premium spas and afternoon tea, with insurance and a personal assistant 24 hours a day"
    ]
   },
   "bbl-05-unionpay": {
    "hongkong": [
     "",
-    "รับส่วนลดและสิทธิพิเศษในประเทศจีน ฮ่องกง มาเก๊า และร้านค้าในประเทศไทย"
+    "รับส่วนลดและสิทธิพิเศษในประเทศจีน ฮ่องกง มาเก๊า และร้านค้าในประเทศไทย",
+    "Discounts and benefits in China, Hong Kong and Macau, and at shops in Thailand"
    ]
   },
   "bbl-03-platinum-mass": {
    "assistant": [
     "",
-    "…และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง"
+    "…และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง",
+    "Special points to exchange for Thai Airways miles and other gifts, with a personal assistant 24 hours a day"
    ],
    "miles": [
     "",
-    "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง"
+    "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย และของกำนัลอื่นๆ พร้อมบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง",
+    "Special points to exchange for Thai Airways miles and other gifts, with a personal assistant 24 hours a day"
    ]
   },
   "bbl-07-siriraj": {
    "part": [
     "",
-    "…อุ่นใจกับบริการแบ่งชำระ Be Smart พร้อมรับสิทธิประโยชน์อีกมากมาย"
+    "…อุ่นใจกับบริการแบ่งชำระ Be Smart พร้อมรับสิทธิประโยชน์อีกมากมาย",
+    "Be a giver: the bank gives 0.2% of the card spending to the Faculty of Medicine Siriraj Hospital. Pay in parts with Be Smart, and many other benefits"
    ]
   },
   "bbl-12-toyota-platinum": {},
   "bbl-14-amex-gold": {
    "assistant": [
     "",
-    "…เอ็กซ์เพรส พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง"
+    "…เอ็กซ์เพรส พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคลตลอด 24 ชั่วโมง",
+    "Discounts and special offers from American Express, with a personal assistant 24 hours a day"
    ]
   },
   "bbl-15-sawadee-mc-platinum": {
    "miles": [
     "",
-    "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย และของกำนัลอื่นๆ"
+    "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย และของกำนัลอื่นๆ",
+    "Special points to exchange for Thai Airways miles and other gifts"
    ]
   },
   "bbl-06-brr": {
    "health": [
     "",
-    "รับสิทธิประโยชน์ด้านสุขภาพระดับแพลทินัม และสิทธิพิเศษมากมายจากโรงพยาบาลบำรุงราษฎร์ พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง"
+    "รับสิทธิประโยชน์ด้านสุขภาพระดับแพลทินัม และสิทธิพิเศษมากมายจากโรงพยาบาลบำรุงราษฎร์ พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง",
+    "Platinum health benefits and many privileges at Bumrungrad Hospital, with a personal assistant 24 hours a day"
    ],
    "assistant": [
     "",
-    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง"
+    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง",
+    "Platinum health benefits and many privileges at Bumrungrad Hospital, with a personal assistant 24 hours a day"
    ]
   },
   "bbl-09-tat-mc-platinum": {
    "assistant": [
     "",
-    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง และสิทธิประโยชน์อีกมากมาย"
+    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง และสิทธิประโยชน์อีกมากมาย",
+    "Travel packages at a special price, with a personal assistant 24 hours a day and many other benefits"
    ]
   },
   "bbl-08-tat-visa-platinum": {
    "assistant": [
     "",
-    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง และสิทธิประโยชน์อีกมากมาย"
+    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง และสิทธิประโยชน์อีกมากมาย",
+    "Travel packages at a special price, with a personal assistant 24 hours a day and many other benefits"
    ]
   },
   "bbl-13-airasia": {
    "part": [
     "",
-    "สะสมคะแนนบินฟรีได้ไวกว่า ผ่อน 0% สบายทุกเที่ยวบินพร้อมรับสิทธิพิเศษจากสายการบินแอร์เอเชียและแอร์เอเชียเอ็กซ์"
+    "สะสมคะแนนบินฟรีได้ไวกว่า ผ่อน 0% สบายทุกเที่ยวบินพร้อมรับสิทธิพิเศษจากสายการบินแอร์เอเชียและแอร์เอเชียเอ็กซ์",
+    "Collect points for free flights faster, pay in parts at 0% for every flight, and get benefits from AirAsia and AirAsia X"
    ]
   },
   "bbl-04-titanium": {
    "assistant": [
     "",
-    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง"
+    "…พร้อมอุ่นใจกับบริการผู้ช่วยส่วนบุคคล 24 ชั่วโมง",
+    "Up to 2% back into the card account a billing cycle, with benefits from Mastercard Worldwide and a personal assistant 24 hours a day"
    ],
    "cash": [
     "",
-    "รับเงินคืนเข้าบัญชีบัตรเครดิตสูงสุด 2% ต่อรอบบัญชี พร้อมรับสิทธิประโยชน์จากมาสเตอร์การ์ดเวิลด…"
+    "รับเงินคืนเข้าบัญชีบัตรเครดิตสูงสุด 2% ต่อรอบบัญชี พร้อมรับสิทธิประโยชน์จากมาสเตอร์การ์ดเวิลด…",
+    "Up to 2% back into the card account a billing cycle, with benefits from Mastercard Worldwide and a personal assistant 24 hours a day"
    ]
   },
   "bbl-10-rama": {
    "health": [
     "",
-    "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี พร้อมรับเอกสิทธิ์ในการใช้บริการที่โรงพยาบาลรามาธิบดีและมีส่วนร่วมบริจาคสู่สังคมให้แก่คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี"
+    "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี พร้อมรับเอกสิทธิ์ในการใช้บริการที่โรงพยาบาลรามาธิบดีและมีส่วนร่วมบริจาคสู่สังคมให้แก่คณะแพทยศาสตร์โรงพยาบาลรามาธิบดี",
+    "Up to 2% back every billing cycle, with benefits at Ramathibodi Hospital, and a gift to the Faculty of Medicine Ramathibodi Hospital"
    ],
    "cash": [
     "",
-    "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี พร้อมรับเอกสิทธิ์ในการใช้บริการที่โรงพยาบาลรามาธิบดีและมีส่วน…"
+    "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี พร้อมรับเอกสิทธิ์ในการใช้บริการที่โรงพยาบาลรามาธิบดีและมีส่วน…",
+    "Up to 2% back every billing cycle, with benefits at Ramathibodi Hospital, and a gift to the Faculty of Medicine Ramathibodi Hospital"
    ]
   },
   "bbl-11-piyavate": {
    "health": [
     "",
-    "รับสิทธิประโยชน์ด้านสุขภาพและสิทธิพิเศษมากมายจากโรงพยาบาลปิยะเวท พร้อมรับเงินคืนสูงสุด 2% ทุกรอบบัญชี และมีส่วนร่วมบริจาคสู่สังคมให้แก่มูล…"
+    "รับสิทธิประโยชน์ด้านสุขภาพและสิทธิพิเศษมากมายจากโรงพยาบาลปิยะเวท พร้อมรับเงินคืนสูงสุด 2% ทุกรอบบัญชี และมีส่วนร่วมบริจาคสู่สังคมให้แก่มูล…",
+    "Health benefits and many privileges at Piyavate Hospital, up to 2% back every billing cycle, and a gift to the Piyavate Foundation"
    ],
    "cash": [
     "",
-    "…พร้อมรับเงินคืนสูงสุด 2% ทุกรอบบัญชี และมีส่วนร่วมบริจาคสู่สังคมให้แก่มูลนิธิปิยะเวท"
+    "…พร้อมรับเงินคืนสูงสุด 2% ทุกรอบบัญชี และมีส่วนร่วมบริจาคสู่สังคมให้แก่มูลนิธิปิยะเวท",
+    "Health benefits and many privileges at Piyavate Hospital, up to 2% back every billing cycle, and a gift to the Piyavate Foundation"
    ]
   },
   "bbl-16-private-bank-pinnacle-card": {
    "assistant": [
     "",
-    "บัตร Metal Card ที่มาพร้อมบริการผู้ช่วยส่วนบุคคลเพื่อดูแลครอบคลุมทั้งธุรกรรมทางการเงิน สิทธิประโยชน์ด้านไลฟ์สไตล์ทั้งการเด…"
+    "บัตร Metal Card ที่มาพร้อมบริการผู้ช่วยส่วนบุคคลเพื่อดูแลครอบคลุมทั้งธุรกรรมทางการเงิน สิทธิประโยชน์ด้านไลฟ์สไตล์ทั้งการเด…",
+    "A metal card with a personal assistant for money matters, travel, health services and insurance, and rewards for every payment"
    ]
   },
   "krungsri-signature": {
    "siam": [
     "2026-12-31",
-    "…ห้างสรรพสินค้าเอ็มสเฟียร์ และห้างสรรพสินค้าพารากอน รวมถึงช่องทาง M Chat & Shop ทุกช่องทาง, Call To Order, Live Personal Shopper 1 ม.ค…"
+    "…ห้างสรรพสินค้าเอ็มสเฟียร์ และห้างสรรพสินค้าพารากอน รวมถึงช่องทาง M Chat & Shop ทุกช่องทาง, Call To Order, Live Personal Shopper 1 ม.ค…",
+    "5 times the Krungsri Points* for every full 5,000 baht on a bill at every Central department store, with Chat & Shop 1425, Central App and www.central.co.th, at every The Mall Lifestore and The Mall Korat, and at the Emporium, EmQuartier, Emsphere and Paragon department stores, with every M Chat & Shop channel, Call To Order and Live Personal Shopper, 1 Jan 2026 to 31 Dec 2026"
    ],
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 20 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 –…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 20 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 –…",
+    "Travel accident insurance in Thailand and abroad of up to 20 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-now-platinum": {
    "online": [
     "2026-12-31",
-    "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน เพียงใช้จ่ายครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดเครดิตเ…"
+    "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน เพียงใช้จ่ายครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดเครดิตเ…",
+    "5%* back when you shop online on a website or in an app, for every full 500 baht on a bill, at most 300 baht back a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "dining": [
     "2026-12-31",
-    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300…"
+    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300…",
+    "2 times the Krungsri Points at restaurants in the whole world* (not online), for every full 500 baht on a bill, at most 300 special points a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "abroad": [
     "2026-12-31",
-    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300 พอยต์/เด…"
+    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300 พอยต์/เด…",
+    "2 times the Krungsri Points at restaurants in the whole world* (not online), for every full 500 baht on a bill, at most 300 special points a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "japan": [
     "2026-12-31",
-    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300 พอยต์/เด…"
+    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300 พอยต์/เด…",
+    "2 times the Krungsri Points at restaurants in the whole world* (not online), for every full 500 baht on a bill, at most 300 special points a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "hongkong": [
     "2026-12-31",
-    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300 พอยต์/เด…"
+    "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก* เพียงรับประทานอาหารครบทุก ๆ 500 บาท/เซลล์สลิป จำกัดพอยต์พิเศษสูงสุด 300 พอยต์/เด…",
+    "2 times the Krungsri Points at restaurants in the whole world* (not online), for every full 500 baht on a bill, at most 300 special points a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "cash": [
     "2026-12-31",
-    "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน เพียงใช้จ่ายครบทุก ๆ 500 บาท/เ…"
+    "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน เพียงใช้จ่ายครบทุก ๆ 500 บาท/เ…",
+    "5%* back when you shop online on a website or in an app, for every full 500 baht on a bill, at most 300 baht back a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "part": [
     "2026-12-31",
-    "ผ่อน 0%* นานสูงสุด 10 เดือน กับสินค้าและบริการที่ร่วมรายการ ตั้งแต่ 1 ม.ค. 69 - 31 ธ.ค. 69"
+    "ผ่อน 0%* นานสูงสุด 10 เดือน กับสินค้าและบริการที่ร่วมรายการ ตั้งแต่ 1 ม.ค. 69 - 31 ธ.ค. 69",
+    "Pay in parts at 0%* for up to 10 months for goods and services that join, 1 Jan 2026 to 31 Dec 2026"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…",
+    "Travel accident insurance in Thailand and abroad of up to 6 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-visa-platinum": {
    "supermarket": [
     "2026-12-31",
-    "รับกรุงศรี พอยต์สะสม 2 เท่า* ที่ Big C, Lotus’s, Tops และ Gourmet Market 1 ก.ค. 69 – 31 ธ.ค. 69"
+    "รับกรุงศรี พอยต์สะสม 2 เท่า* ที่ Big C, Lotus’s, Tops และ Gourmet Market 1 ก.ค. 69 – 31 ธ.ค. 69",
+    "2 times the Krungsri Points* at Big C, Lotus's, Tops and Gourmet Market, 1 Jul 2026 to 31 Dec 2026"
    ],
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "part": [
     "2026-12-31",
-    "ผ่อน 0%* 4 เดือน ค่าเทอม ที่สถาบันการศึกษาทั่วไทยที่ร่วมรายการ ผ่านแอป UCHOOSE 1 เม.ย. 69…"
+    "ผ่อน 0%* 4 เดือน ค่าเทอม ที่สถาบันการศึกษาทั่วไทยที่ร่วมรายการ ผ่านแอป UCHOOSE 1 เม.ย. 69…",
+    "Pay school and university fees in parts at 0%* for 4 months at places in Thailand that join, in the UCHOOSE app, 1 Apr 2026 to 31 Dec 2026"
    ],
    "health": [
     "2026-12-31",
-    "แบ่งจ่ายค่ารักษาพยาบาลนานสูงสุด 10 เดือน* ณ โรงพยาบาลชั้นนำที่ร่วมรายการ และรับเครดิตเงินคืนสูงสุด 100,000 บาท* 1 ม.ค. 69 – 31 ธ.ค. 69"
+    "แบ่งจ่ายค่ารักษาพยาบาลนานสูงสุด 10 เดือน* ณ โรงพยาบาลชั้นนำที่ร่วมรายการ และรับเครดิตเงินคืนสูงสุด 100,000 บาท* 1 ม.ค. 69 – 31 ธ.ค. 69",
+    "Pay for medical care in parts for up to 10 months* at leading hospitals that join, and get up to 100,000 baht* back, 1 Jan 2026 to 31 Dec 2026"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* 1 ม.ค. 69 – 31 ธ.ค.…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* 1 ม.ค. 69 – 31 ธ.ค.…",
+    "Travel accident insurance in Thailand and abroad of up to 6 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-jcb-ultimate": {
    "japan": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ประเทศญี่ปุ่น 21 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ประเทศญี่ปุ่น 21 ต.ค. 69 – 31 ธ.ค. 70",
+    "5 times the Krungsri Points* in Japan, 21 Oct 2026 to 31 Dec 2027"
    ],
    "dining": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก 21 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก 21 ต.ค. 69 – 31 ธ.ค. 70",
+    "5 times the Krungsri Points* at restaurants in the whole world, 21 Oct 2026 to 31 Dec 2027"
    ],
    "abroad": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก 21 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก 21 ต.ค. 69 – 31 ธ.ค. 70",
+    "5 times the Krungsri Points* at restaurants in the whole world, 21 Oct 2026 to 31 Dec 2027"
    ],
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 21 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 21 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 21 Oct 2026 to 31 May 2027"
    ],
    "hongkong": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก 21 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก 21 ต.ค. 69 – 31 ธ.ค. 70",
+    "5 times the Krungsri Points* at restaurants in the whole world, 21 Oct 2026 to 31 Dec 2027"
    ],
    "lounge": [
     "2026-12-31",
-    "บริการ Airport Lounge* ที่ร่วมรายการ 21 ต.ค. 69 – 31 ธ.ค. 69"
+    "บริการ Airport Lounge* ที่ร่วมรายการ 21 ต.ค. 69 – 31 ธ.ค. 69",
+    "Airport lounges* that join, 21 Oct 2026 to 31 Dec 2026"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 21 Oct 2026 to 31 May 2027"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 20 ล้านบาท* 21 ต.ค. 69 – 31 ธ.ค…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 20 ล้านบาท* 21 ต.ค. 69 – 31 ธ.ค…",
+    "Travel accident insurance in Thailand and abroad of up to 20 million baht*, 21 Oct 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-jcb-platinum": {
    "japan": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ประเทศญี่ปุ่น 1 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ประเทศญี่ปุ่น 1 ต.ค. 69 – 31 ธ.ค. 70",
+    "3 times the Krungsri Points* in Japan, 1 Oct 2026 to 31 Dec 2027"
    ],
    "dining": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก 1 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก 1 ต.ค. 69 – 31 ธ.ค. 70",
+    "3 times the Krungsri Points* at restaurants in the whole world, 1 Oct 2026 to 31 Dec 2027"
    ],
    "abroad": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก 1 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก 1 ต.ค. 69 – 31 ธ.ค. 70",
+    "3 times the Krungsri Points* at restaurants in the whole world, 1 Oct 2026 to 31 Dec 2027"
    ],
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "hongkong": [
     "2027-12-31",
-    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก 1 ต.ค. 69 – 31 ธ.ค. 70"
+    "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก 1 ต.ค. 69 – 31 ธ.ค. 70",
+    "3 times the Krungsri Points* at restaurants in the whole world, 1 Oct 2026 to 31 Dec 2027"
    ],
    "lounge": [
     "2026-12-31",
-    "บริการ Airport Lounge* ที่ร่วมรายการ 1 ม.ค. 69 – 31 ธ.ค. 69"
+    "บริการ Airport Lounge* ที่ร่วมรายการ 1 ม.ค. 69 – 31 ธ.ค. 69",
+    "Airport lounges* that join, 1 Jan 2026 to 31 Dec 2026"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* 1 ม.ค. 69 – 31 ธ.ค.…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* 1 ม.ค. 69 – 31 ธ.ค.…",
+    "Travel accident insurance in Thailand and abroad of up to 6 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-lady-titanium": {
    "fuel": [
     "2027-05-31",
-    "…รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "…รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "LADY'S DRIVE: up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2026-12-31",
-    "รับเครดิตเงินคืน 7%* ที่ ZARA, H&M, JASPAL, POMELO, SEPHORA, EVEANDBOY, adidas เมื่อมียอดใช้จ่ายทุก…"
+    "รับเครดิตเงินคืน 7%* ที่ ZARA, H&M, JASPAL, POMELO, SEPHORA, EVEANDBOY, adidas เมื่อมียอดใช้จ่ายทุก…",
+    "7%* back at ZARA, H&M, JASPAL, POMELO, SEPHORA, EVEANDBOY and adidas for every 2,000 baht on a bill. *At most 560 baht back a main card account a month, 1 Jan 2026 to 31 Dec 2026"
    ],
    "part": [
     "2026-12-31",
-    "LADY’S LIGHT PAY แบ่งชำระ 0% นาน 4 เดือน* ร้านค้าในหมวด แฟชั่น แบรนด์เนม เครื่องสำอาง ผลิตภัณฑ์และคลินิกเสร…"
+    "LADY’S LIGHT PAY แบ่งชำระ 0% นาน 4 เดือน* ร้านค้าในหมวด แฟชั่น แบรนด์เนม เครื่องสำอาง ผลิตภัณฑ์และคลินิกเสร…",
+    "LADY'S LIGHT PAY: pay in parts at 0% for 4 months* at shops for fashion, brand names, cosmetics, beauty products, beauty clinics and spas. Each bill must be 1,000 baht or more, and 15,000 baht or more together. Change it in the UCHOOSE app, 1 Jan 2026 to 31 Dec 2026"
    ],
    "travel": [
     "2026-12-31",
-    "LADY’S TRAVEL รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…"
+    "LADY’S TRAVEL รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…",
+    "LADY'S TRAVEL: travel accident insurance in Thailand and abroad of up to 6 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-exclusive-signature": {
    "online": [
     "",
-    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ห้างสรรพสินค้าช่องทางออฟไลน์/ออนไลน์และหมวดท่องเที่ยวที่ร่วมรายการ"
+    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ห้างสรรพสินค้าช่องทางออฟไลน์/ออนไลน์และหมวดท่องเที่ยวที่ร่วมรายการ",
+    "5 times the Krungsri Points* at department stores (in the shop and online) and on travel, at places that join"
    ],
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองที่สนามบินทั่วโลกและสนามบินภายในประเทศทั้งในกรุงเทพฯ และต่างจังหวัด สำหรับลูกค้า…"
+    "บริการห้องรับรองที่สนามบินทั่วโลกและสนามบินภายในประเทศทั้งในกรุงเทพฯ และต่างจังหวัด สำหรับลูกค้า…",
+    "Airport lounges in the whole world and in Thailand, in Bangkok and other provinces, for customers whose deposits or investments reach the amount that is set*"
    ],
    "limo": [
     "",
-    "รับบริการรถลีมูซีนส่วนตัวรับหรือส่งระหว่างสนามบินและที่พักในประเทศ สำหรับลูกค้าที่มียอดเงินฝาก/เงินลง…"
+    "รับบริการรถลีมูซีนส่วนตัวรับหรือส่งระหว่างสนามบินและที่พักในประเทศ สำหรับลูกค้าที่มียอดเงินฝาก/เงินลง…",
+    "Private limousine between the airport and where you stay in Thailand, for customers whose deposits or investments reach the amount that is set*"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "krungsri-manchester-united-visa-platinum": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…",
+    "Travel accident insurance in Thailand and abroad of up to 6 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-private-banking": {
    "online": [
     "",
-    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ห้างสรรพสินค้าช่องทางออฟไลน์/ออนไลน์และหมวดท่องเที่ยวที่ร่วมรายการ"
+    "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ห้างสรรพสินค้าช่องทางออฟไลน์/ออนไลน์และหมวดท่องเที่ยวที่ร่วมรายการ",
+    "5 times the Krungsri Points* at department stores (in the shop and online) and on travel, at places that join"
    ],
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองที่สนามบินทั่วโลกและสนามบินภายในประเทศทั้งในกรุงเทพฯ และต่างจังหวัด สำหรับลูกค้า…"
+    "บริการห้องรับรองที่สนามบินทั่วโลกและสนามบินภายในประเทศทั้งในกรุงเทพฯ และต่างจังหวัด สำหรับลูกค้า…",
+    "Airport lounges in the whole world and in Thailand, in Bangkok and other provinces, for customers whose deposits or investments reach the amount that is set*"
    ],
    "limo": [
     "",
-    "รับบริการรถลีมูซีนส่วนตัวรับหรือส่งระหว่างสนามบินและที่พักทั้งในและต่างประเทศ สำหรับลูกค้าที่มียอดเงิ…"
+    "รับบริการรถลีมูซีนส่วนตัวรับหรือส่งระหว่างสนามบินและที่พักทั้งในและต่างประเทศ สำหรับลูกค้าที่มียอดเงิ…",
+    "Private limousine between the airport and where you stay, in Thailand and abroad, for customers whose deposits or investments reach the amount that is set*"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "krungsri-siam-takashimaya-visa": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศึกษารายละเอี…"
+    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศึกษารายละเอี…",
+    "1%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 –…"
+    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 –…",
+    "1%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "krungsri-siam-takashimaya-jcb": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศึกษารายละเอี…"
+    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศึกษารายละเอี…",
+    "1%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 –…"
+    "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 –…",
+    "1%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "krungsri-siam-takashimaya-finesse": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศึกษารายละเอี…"
+    "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศึกษารายละเอี…",
+    "2%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ Special Parking Area"
+    "บริการที่จอดรถสำรองพิเศษ Special Parking Area",
+    "Reserved parking (Special Parking Area)"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 –…"
+    "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก เมื่อเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 –…",
+    "2%* back at Bangchak stations for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "krungsri-siam-takashimaya-finesse-invitation-only": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศ…"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70 *ศ…",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ Special Parking Area"
+    "บริการที่จอดรถสำรองพิเศษ Special Parking Area",
+    "Reserved parking (Special Parking Area)"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…"
+    "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/…",
+    "Up to 5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "krungsri-aia-visa-platinum": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "cash": [
     "2026-12-31",
-    "รับเครดิตเงินคืน 0.5% สูงสุด 2,000 บาท*/บัญชีบัตรหลัก/ปีปฏิทิน เมื่อชำระค่าเบี้ยประกันภัยของเอไอเอ…"
+    "รับเครดิตเงินคืน 0.5% สูงสุด 2,000 บาท*/บัญชีบัตรหลัก/ปีปฏิทิน เมื่อชำระค่าเบี้ยประกันภัยของเอไอเอ…",
+    "0.5% back, at most 2,000 baht* a main card account a calendar year, when you pay AIA insurance premiums (first year and renewal), for every 10,000 baht on a bill (not premiums paid only once, and not Unit Linked life insurance), 1 Jan 2026 to 31 Dec 2026"
    ],
    "travel": [
     "2026-12-31",
-    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…"
+    "รับความคุ้มครองประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ วงเงินสูงสุด 6 ล้านบาท* ตั้งแต่ 1 ม.ค. 69 -…",
+    "Travel accident insurance in Thailand and abroad of up to 6 million baht*, 1 Jan 2026 to 31 Dec 2026"
    ]
   },
   "krungsri-homepro-visa-platinum": {
    "fuel": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บาท/เซลล์สลิป 1 ต.ค. 69 – 31 พ.ค. 70",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ],
    "dining": [
     "2026-12-31",
-    "…เมื่อใช้ บัตรเครดิต โฮมโปร วีซ่า แพลทินัม ชำระที่ร้านอาหารตั้งแต่ 1,500 บาทขึ้นไป/เซลล์สลิป ภายใต้ MCC CODE ที่กำหนดเท่านั้น และเมื่อทำการล…"
+    "…เมื่อใช้ บัตรเครดิต โฮมโปร วีซ่า แพลทินัม ชำระที่ร้านอาหารตั้งแต่ 1,500 บาทขึ้นไป/เซลล์สลิป ภายใต้ MCC CODE ที่กำหนดเท่านั้น และเมื่อทำการล…",
+    "HomePro e-coupon of 200 baht* when you pay 1,500 baht or more on one bill at restaurants with the HomePro Visa Platinum card, only under the named MCC codes and when you register, 1 Jul 2026 to 31 Dec 2026"
    ],
    "part": [
     "",
-    "แบ่งชำระ 0%* นานสูงสุด 10 เดือน เฉพาะสินค้าที่ร่วมรายการ ที่โฮมโปรทุกสาขา"
+    "แบ่งชำระ 0%* นานสูงสุด 10 เดือน เฉพาะสินค้าที่ร่วมรายการ ที่โฮมโปรทุกสาขา",
+    "Pay in parts at 0%* for up to 10 months at every HomePro, only for goods that join"
    ],
    "cash": [
     "2027-05-31",
-    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…"
+    "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก เมื่อลงทะเบียนและเติมน้ำมันครบทุก 700 บา…",
+    "Up to 3.5%* back in total at Bangchak stations when you register, for every full 700 baht of fuel on a bill, 1 Oct 2026 to 31 May 2027"
    ]
   },
   "icbc-any-mastercard": {
    "online": [
     "",
-    "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์ ตามเงื่อนไขที่ธนาคารกำหนด"
+    "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์ ตามเงื่อนไขที่ธนาคารกำหนด",
+    "6% back on online payments, under the conditions of the bank"
    ],
    "part": [
     "",
-    "ผ่อนจ่ายด้วยดอกเบี้ย 0% นาน 3 เดือน"
+    "ผ่อนจ่ายด้วยดอกเบี้ย 0% นาน 3 เดือน",
+    "Pay in parts at 0% interest for 3 months"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์ ตามเงื่อนไขที่ธนาคารกำหนด"
+    "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์ ตามเงื่อนไขที่ธนาคารกำหนด",
+    "6% back on online payments, under the conditions of the bank"
    ]
   },
   "icbc-horoscope-unionpay": {
    "dining": [
     "",
-    "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร ตามเงื่อนไขที่ธนาคารกำหนด"
+    "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร ตามเงื่อนไขที่ธนาคารกำหนด",
+    "4% back at restaurants, under the conditions of the bank"
    ],
    "fuel": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน ตามเงื่อนไขที่ธนาคารกำหนด"
+    "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน ตามเงื่อนไขที่ธนาคารกำหนด",
+    "5% back on fuel at fuel stations, under the conditions of the bank"
    ],
    "ptt": [
     "",
-    "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน ตามเงื่อนไขที่ธนาคารกำหนด"
+    "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน ตามเงื่อนไขที่ธนาคารกำหนด",
+    "5% back on fuel at fuel stations, under the conditions of the bank"
    ],
    "part": [
     "",
-    "ผ่อนจ่ายด้วยดอกเบี้ย 0% นาน 3 เดือน"
+    "ผ่อนจ่ายด้วยดอกเบี้ย 0% นาน 3 เดือน",
+    "Pay in parts at 0% interest for 3 months"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร ตามเงื่อนไขที่ธนาคารกำหนด"
+    "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร ตามเงื่อนไขที่ธนาคารกำหนด",
+    "4% back at restaurants, under the conditions of the bank"
    ],
    "lounge": [
     "",
-    "บริการสุดพิเศษจาก Dragon Pass Lounge 6 ครั้ง/ปี ตามเงื่อนไขที่ธนาคารกำหนด"
+    "บริการสุดพิเศษจาก Dragon Pass Lounge 6 ครั้ง/ปี ตามเงื่อนไขที่ธนาคารกำหนด",
+    "Dragon Pass Lounge 6 times a year, under the conditions of the bank"
    ]
   },
   "icbc-cup-shine-future": {},
@@ -9898,819 +11084,999 @@ const WIKI = {
   "cardx-beyond": {
    "dining": [
     "2026-12-31",
-    "รับคะแนน POINTX สูงสุด X3 เมื่อใช้จ่ายในหมวดร้านอาหารในเดือนเกิด (1 ม.ค. 69 – 31 ธ.ค 69)"
+    "รับคะแนน POINTX สูงสุด X3 เมื่อใช้จ่ายในหมวดร้านอาหารในเดือนเกิด (1 ม.ค. 69 – 31 ธ.ค 69)",
+    "Up to X3 POINTX points at restaurants in your birthday month (not restaurants in hotels) (1 Jan 2026 to 31 Dec 2026)"
    ],
    "spa": [
     "2026-12-31",
-    "บริการฟิตเนส ณ โรงแรมและฟิตเนสคลับชั้นนำที่กำหนด เมื่อมียอดใช้จ่ายสะสม 1 แสนบาทขึ้นไปตั้งแต่ 1 ม…"
+    "บริการฟิตเนส ณ โรงแรมและฟิตเนสคลับชั้นนำที่กำหนด เมื่อมียอดใช้จ่ายสะสม 1 แสนบาทขึ้นไปตั้งแต่ 1 ม…",
+    "Fitness at named leading hotels and fitness clubs, when you spend 1 hundred thousand baht or more from 1 Jan 2026 to 30 Nov 2026. It can be used until 31 Dec 2026"
    ],
    "lounge": [
     "2026-12-31",
-    "บริการห้องรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิหรือดอนเมือง จำนวน 2 ครั้ง/ปีปฏิทิน เมื…"
+    "บริการห้องรับรองพิเศษ Miracle Lounge ที่สนามบินสุวรรณภูมิหรือดอนเมือง จำนวน 2 ครั้ง/ปีปฏิทิน เมื…",
+    "Miracle Lounge at Suvarnabhumi or Don Mueang Airport 2 times a calendar year, when you spend 1 million baht or more from 1 Jan 2026 to 30 Nov 2026. It can be used until 31 Dec 2026"
    ],
    "health": [
     "2026-12-31",
-    "ส่วนลดสูงสุด 10% จาก รพ.กรุงเทพ (ซอยศูนย์วิจัย) (1 ม.ค. 69 – 31 ธ.ค 69)"
+    "ส่วนลดสูงสุด 10% จาก รพ.กรุงเทพ (ซอยศูนย์วิจัย) (1 ม.ค. 69 – 31 ธ.ค 69)",
+    "Up to 10% off at Bangkok Hospital (Soi Soonvijai) (1 Jan 2026 to 31 Dec 2026)"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ]
   },
   "cardx-family-plus": {
    "dining": [
     "",
-    "…เมื่อใช้จ่ายทุก 1,000 บาทขึ้นไป/เซลล์สลิป ในหมวดร้านอาหารที่กำหนด ใน 5 วันพิเศษสำหรับครอบครัว ได้แก่ วันเด็ก (เสาร์ที่ 2 ของ ม.ค.) วันสัตว…"
+    "…เมื่อใช้จ่ายทุก 1,000 บาทขึ้นไป/เซลล์สลิป ในหมวดร้านอาหารที่กำหนด ใน 5 วันพิเศษสำหรับครอบครัว ได้แก่ วันเด็ก (เสาร์ที่ 2 ของ ม.ค.) วันสัตว…",
+    "Up to 5% back for every 1,000 baht or more on a bill at named restaurants on 5 special family days: Children's Day (Saturday number 2 of January), Pet Day (11 April), Family Day (14 April), Mother's Day (12 August) and Father's Day (5 December), at most 240 baht back a card a day"
    ],
    "cash": [
     "",
-    "ยิ่งรูดใช้ ยิ่งได้เงินคืน"
+    "ยิ่งรูดใช้ ยิ่งได้เงินคืน",
+    "The more you use it, the more money comes back"
    ],
    "part": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 1% สำหรับยอดการซื้อสินค้าและบริการ ยอดผ่อนชำระดีจังแบ่งชำระรายเดือน"
+    "รับเครดิตเงินคืนสูงสุด 1% สำหรับยอดการซื้อสินค้าและบริการ ยอดผ่อนชำระดีจังแบ่งชำระรายเดือน",
+    "Up to 1% back on goods, services and Dee Jung monthly payments. Fuel stations, supermarkets and insurance premiums give 0.25% back (at most 5,000 baht of a bill counts, and at most 2,000 baht back a card a billing cycle)"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 4,500,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ]
   },
   "cardx-jcb-platinum": {
    "japan": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง สิงคโปร์ และไต้หวัน เป็นสกุลเงิน JPY/KRW/HKD/SGD/TWD ครบทุก 1,000…"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง สิงคโปร์ และไต้หวัน เป็นสกุลเงิน JPY/KRW/HKD/SGD/TWD ครบทุก 1,000…",
+    "3% back in Japan, South Korea, Hong Kong, Singapore and Taiwan in JPY/KRW/HKD/SGD/TWD, for every full 1,000 baht or more on a bill (at most 1,800 baht a billing cycle). These payments give no POINTX points"
    ],
    "hongkong": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง สิงคโปร์ และไต้หวัน เป็นสกุลเงิน JPY/KRW/HKD/SGD/TWD ครบทุก 1,000 บาทขึ้นไป/เซลล์สล…"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง สิงคโปร์ และไต้หวัน เป็นสกุลเงิน JPY/KRW/HKD/SGD/TWD ครบทุก 1,000 บาทขึ้นไป/เซลล์สล…",
+    "3% back in Japan, South Korea, Hong Kong, Singapore and Taiwan in JPY/KRW/HKD/SGD/TWD, for every full 1,000 baht or more on a bill (at most 1,800 baht a billing cycle). These payments give no POINTX points"
    ],
    "dining": [
     "",
-    "รับฟรีอาหารจานพิเศษ Platinum Crown Dish ณ ร้านอาหารญี่ปุ่นต้นตำรับชั้นนำ"
+    "รับฟรีอาหารจานพิเศษ Platinum Crown Dish ณ ร้านอาหารญี่ปุ่นต้นตำรับชั้นนำ",
+    "A free special dish, the Platinum Crown Dish, at leading Japanese restaurants"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง สิงคโปร์ และไต้หวัน เป็นสกุลเงิน J…"
+    "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง สิงคโปร์ และไต้หวัน เป็นสกุลเงิน J…",
+    "3% back in Japan, South Korea, Hong Kong, Singapore and Taiwan in JPY/KRW/HKD/SGD/TWD, for every full 1,000 baht or more on a bill (at most 1,800 baht a billing cycle). These payments give no POINTX points"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองในสนามบิน Airport Lounge และ Lounge Key"
+    "บริการห้องรับรองในสนามบิน Airport Lounge และ Lounge Key",
+    "Airport lounges and Lounge Key"
    ],
    "meal": [
     "",
-    "รับฟรีอาหารจานพิเศษ Platinum Crown Dish ณ ร้านอาหารญี่ปุ่นต้นตำรับชั้นนำ"
+    "รับฟรีอาหารจานพิเศษ Platinum Crown Dish ณ ร้านอาหารญี่ปุ่นต้นตำรับชั้นนำ",
+    "A free special dish, the Platinum Crown Dish, at leading Japanese restaurants"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "cardx-king-power-platinum-mc": {
    "dining": [
     "",
-    "รับคะแนน POINTX สูงสุด 3 เท่า เมื่อใช้จ่ายในหมวดท่องเที่ยวและร้านอาหาร เป็นสกุลเงินบาท รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศ…"
+    "รับคะแนน POINTX สูงสุด 3 เท่า เมื่อใช้จ่ายในหมวดท่องเที่ยวและร้านอาหาร เป็นสกุลเงินบาท รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศ…",
+    "Up to 3 times the POINTX points on travel and at restaurants in Thai baht (at most 30,000 baht of spending a card a billing cycle)"
    ],
    "abroad": [
     "",
-    "…รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ"
+    "…รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ",
+    "Up to 2 times the POINTX points abroad in another currency (at most 30,000 baht of spending a card a billing cycle)"
    ],
    "japan": [
     "",
-    "…รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ"
+    "…รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ",
+    "Up to 2 times the POINTX points abroad in another currency (at most 30,000 baht of spending a card a billing cycle)"
    ],
    "hongkong": [
     "",
-    "…รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ"
+    "…รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ",
+    "Up to 2 times the POINTX points abroad in another currency (at most 30,000 baht of spending a card a billing cycle)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 25% จำนวน 2 สิทธิ์ เมื่อซื้อสินค้าที่ King Power ในเดือนเกิด เฉพาะสมาชิกสถานะ Scar…"
+    "รับเครดิตเงินคืน 25% จำนวน 2 สิทธิ์ เมื่อซื้อสินค้าที่ King Power ในเดือนเกิด เฉพาะสมาชิกสถานะ Scar…",
+    "25% back 2 times when you shop at King Power in your birthday month, only for Scarlet, Crown and Vega members, at every King Power (not online)"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ]
   },
   "cardx-king-power-platinum-visa": {
    "abroad": [
     "",
-    "…King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ"
+    "…King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ",
+    "2 times the POINTX points (which is 2 points) at King Power in Thai baht (no limit), and abroad in another currency (at most 30,000 baht of spending abroad a billing cycle)"
    ],
    "japan": [
     "",
-    "…King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ"
+    "…King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ",
+    "2 times the POINTX points (which is 2 points) at King Power in Thai baht (no limit), and abroad in another currency (at most 30,000 baht of spending abroad a billing cycle)"
    ],
    "hongkong": [
     "",
-    "…King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ"
+    "…King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศเป็นสกุลเงินต่างประเทศ",
+    "2 times the POINTX points (which is 2 points) at King Power in Thai baht (no limit), and abroad in another currency (at most 30,000 baht of spending abroad a billing cycle)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 25% จำนวน 1 สิทธิ์ เมื่อซื้อสินค้าที่ King Power ในเดือนเกิด สามารถใช้ร่วมกับสินค้…"
+    "รับเครดิตเงินคืน 25% จำนวน 1 สิทธิ์ เมื่อซื้อสินค้าที่ King Power ในเดือนเกิด สามารถใช้ร่วมกับสินค้…",
+    "25% back 1 time when you shop at King Power in your birthday month. Duty free goods count only at the Rangnam, Pattaya and Phuket branches"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ]
   },
   "cardx-my-travel": {
    "dining": [
     "2026-12-31",
-    "รับส่วนลดสูงสุด 25% ที่ร้านอาหารในโรงแรมชั้นนำที่ร่วมรายการ (1 ม.ค. 69 – 31 ธ.ค. 69)"
+    "รับส่วนลดสูงสุด 25% ที่ร้านอาหารในโรงแรมชั้นนำที่ร่วมรายการ (1 ม.ค. 69 – 31 ธ.ค. 69)",
+    "Up to 25% off at restaurants in leading hotels that join (1 Jan 2026 to 31 Dec 2026)"
    ],
    "hotel": [
     "2026-12-31",
-    "รับส่วนลดสูงสุด30% ห้องพัก และรีสอร์ตในเครือครอส (1 ม.ค. 69 – 31 ธ.ค. 69)"
+    "รับส่วนลดสูงสุด30% ห้องพัก และรีสอร์ตในเครือครอส (1 ม.ค. 69 – 31 ธ.ค. 69)",
+    "Up to 30% off rooms at Cross hotels and resorts (1 Jan 2026 to 31 Dec 2026)"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ]
   },
   "cardx-toyota-platinum": {
    "fuel": [
     "",
-    "…หมวดรถยนต์ และสถานีบริการน้ำมัน (ตาม MCC ที่กำหนด)"
+    "…หมวดรถยนต์ และสถานีบริการน้ำมัน (ตาม MCC ที่กำหนด)",
+    "2 times the POINTX points (which is 2 points) at Toyota service centres, car shops and fuel stations (by the named MCC codes)"
    ],
    "ptt": [
     "",
-    "…หมวดรถยนต์ และสถานีบริการน้ำมัน (ตาม MCC ที่กำหนด)"
+    "…หมวดรถยนต์ และสถานีบริการน้ำมัน (ตาม MCC ที่กำหนด)",
+    "2 times the POINTX points (which is 2 points) at Toyota service centres, car shops and fuel stations (by the named MCC codes)"
    ],
    "part": [
     "",
-    "โปรแกรมดีจังแบ่งชำระรายเดือน 0% นานสูงสุด 10 เดือน สำหรับสินค้า และศูนย์บริการที่ร่วมรายการ"
+    "โปรแกรมดีจังแบ่งชำระรายเดือน 0% นานสูงสุด 10 เดือน สำหรับสินค้า และศูนย์บริการที่ร่วมรายการ",
+    "Dee Jung monthly payments at 0% for up to 10 months, for goods and service centres that join"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ]
   },
   "cardx-ultra-platinum": {
    "dining": [
     "",
-    "รับคะแนน POINTX X5 เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์ ห้างสรรพสินค้า กีฬา แพลตฟอร์มจำหน่ายบัตรการแสดง บริการสตรีมมิ่ง…"
+    "รับคะแนน POINTX X5 เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์ ห้างสรรพสินค้า กีฬา แพลตฟอร์มจำหน่ายบัตรการแสดง บริการสตรีมมิ่ง…",
+    "POINTX points X5 for every 25 baht on a bill at restaurants, online shops, department stores, sport, ticket platforms, streaming, games and cinemas"
    ],
    "online": [
     "",
-    "…25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์ ห้างสรรพสินค้า กีฬา แพลตฟอร์มจำหน่ายบัตรการแสดง บริการสตรีมมิ่ง เกม และโรงภาพยนตร์"
+    "…25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์ ห้างสรรพสินค้า กีฬา แพลตฟอร์มจำหน่ายบัตรการแสดง บริการสตรีมมิ่ง เกม และโรงภาพยนตร์",
+    "POINTX points X5 for every 25 baht on a bill at restaurants, online shops, department stores, sport, ticket platforms, streaming, games and cinemas"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 8,000,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ]
   },
   "cardx-up2me": {
    "dining": [
     "",
-    "…(โรงพยาบาล คลินิก สปา ร้านเครื่องสำอาง) 3.ร้านอาหาร 4.บันเทิง และอิเล็กทรอนิกส์ (ดูหนัง คาราโอเกะ สถานบันเทิงและอุปกรณ์อิเล็กทรอนิก…"
+    "…(โรงพยาบาล คลินิก สปา ร้านเครื่องสำอาง) 3.ร้านอาหาร 4.บันเทิง และอิเล็กทรอนิกส์ (ดูหนัง คาราโอเกะ สถานบันเทิงและอุปกรณ์อิเล็กทรอนิก…",
+    "3. Restaurants (not restaurants in hotels)"
    ],
    "travel": [
     "",
-    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…"
+    "ฟรีประกันภัยคุ้มครองการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าตั๋วเครื่องบินผ่านบัตรฯ ด้วยวงเงินคุ้มคร…",
+    "Free travel insurance in Thailand and abroad of up to 4,500,000 baht when you pay for the flight ticket with the card"
    ],
    "assistant": [
     "",
-    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง"
+    "บริการผู้ช่วยส่วนตัวทุกวัน ตลอด 24 ชั่วโมง",
+    "A personal assistant every day, 24 hours"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "cardx-scb-prime": {
    "dining": [
     "",
-    "ส่วนลดสูงสุด 30% ที่ห้องอาหารของโรงแรมชั้นนำ"
+    "ส่วนลดสูงสุด 30% ที่ห้องอาหารของโรงแรมชั้นนำ",
+    "Up to 30% off at restaurants of leading hotels"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองสนามบินที่ TG Lounge หรือ the Coral Executive Lounge"
+    "บริการห้องรับรองสนามบินที่ TG Lounge หรือ the Coral Executive Lounge",
+    "Airport lounges: TG Lounge or the Coral Executive Lounge"
    ],
    "coffee": [
     "",
-    "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks"
+    "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks",
+    "200 baht back a quarter at Starbucks"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks"
+    "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks",
+    "200 baht back a quarter at Starbucks"
    ],
    "spa": [
     "",
-    "เอกสิทธิ์ในการใช้บริการฟิตเนส Jetts ในกรุงเทพฯ และฟิตเนสชั้นนำในต่างจังหวัด"
+    "เอกสิทธิ์ในการใช้บริการฟิตเนส Jetts ในกรุงเทพฯ และฟิตเนสชั้นนำในต่างจังหวัด",
+    "Jetts fitness clubs in Bangkok and leading fitness clubs in other provinces"
    ],
    "golf": [
     "",
-    "เอกสิทธิ์ส่วนลดค่ากรีนฟี 50% ที่สนามกอล์ฟชั้นนำที่ร่วมรายการ"
+    "เอกสิทธิ์ส่วนลดค่ากรีนฟี 50% ที่สนามกอล์ฟชั้นนำที่ร่วมรายการ",
+    "50% off green fees at leading golf courses that join"
    ],
    "travel": [
     "",
-    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าโดยสารทางอากาศผ่านบัตรฯ ด้วยวงเง…"
+    "ประกันอุบัติเหตุการเดินทางทั้งในและต่างประเทศ เมื่อชำระค่าโดยสารทางอากาศผ่านบัตรฯ ด้วยวงเง…",
+    "Travel accident insurance in Thailand and abroad of up to 18 million baht when you pay for the flight with the card"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "cardx-scb-private-banking": {
    "lounge": [
     "",
-    "บริการห้องรับรองสนามบินที่ TG Lounge หรือ the Coral Executive Lounge"
+    "บริการห้องรับรองสนามบินที่ TG Lounge หรือ the Coral Executive Lounge",
+    "Airport lounges: TG Lounge or the Coral Executive Lounge"
    ],
    "limo": [
     "",
-    "…บริการห้องรับรองสมาชิกที่ คิงเพาเวอร์, Airport Limousine และสิทธิประโยชน์อื่น ๆ"
+    "…บริการห้องรับรองสมาชิกที่ คิงเพาเวอร์, Airport Limousine และสิทธิประโยชน์อื่น ๆ",
+    "King Power membership with CROWN status, such as up to 20% off, King Power member lounges, airport limousine and other benefits"
    ],
    "coffee": [
     "",
-    "อิ่มอร่อยเลือกได้ ที่ร้านค้าในเครือ Maguro Group หรือ After You หรือ Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส"
+    "อิ่มอร่อยเลือกได้ ที่ร้านค้าในเครือ Maguro Group หรือ After You หรือ Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส",
+    "Choose Maguro Group restaurants, After You or Starbucks and get up to 1,200 baht back a quarter"
    ],
    "cash": [
     "",
-    "…Group หรือ After You หรือ Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส"
+    "…Group หรือ After You หรือ Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส",
+    "Choose Maguro Group restaurants, After You or Starbucks and get up to 1,200 baht back a quarter"
    ],
    "spa": [
     "",
-    "บริการนวดไทยที่สปาชั้นนำและฟิตเนส ณ โรงแรมและฟิตเนสคลับชั้นนำ"
+    "บริการนวดไทยที่สปาชั้นนำและฟิตเนส ณ โรงแรมและฟิตเนสคลับชั้นนำ",
+    "Thai massage at leading spas, and fitness at leading hotels and fitness clubs"
    ],
    "parking": [
     "",
-    "ที่จอดรถพิเศษในสาขาและห้างสรรพสินค้าชั้นนำ"
+    "ที่จอดรถพิเศษในสาขาและห้างสรรพสินค้าชั้นนำ",
+    "Special parking at bank branches and leading department stores"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "cardx-scb-first": {
    "lounge": [
     "",
-    "บริการห้องรับรองสนามบินที่ TG Lounge หรือ the Coral Executive Lounge"
+    "บริการห้องรับรองสนามบินที่ TG Lounge หรือ the Coral Executive Lounge",
+    "Airport lounges: TG Lounge or the Coral Executive Lounge"
    ],
    "coffee": [
     "",
-    "…Maguro Group หรือ After You หรือ Starbucks"
+    "…Maguro Group หรือ After You หรือ Starbucks",
+    "Up to 700 baht back a quarter at Maguro Group restaurants, After You or Starbucks"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 700 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ร้านค้าในเครือ Maguro Group หรือ After You ห…"
+    "รับเครดิตเงินคืนสูงสุด 700 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ร้านค้าในเครือ Maguro Group หรือ After You ห…",
+    "Up to 700 baht back a quarter at Maguro Group restaurants, After You or Starbucks"
    ],
    "spa": [
     "",
-    "บริการนวดไทยที่สปาชั้นนำและฟิตเนส ณ โรงแรมและฟิตเนสคลับชั้นนำ"
+    "บริการนวดไทยที่สปาชั้นนำและฟิตเนส ณ โรงแรมและฟิตเนสคลับชั้นนำ",
+    "Thai massage at leading spas, and fitness at leading hotels and fitness clubs"
    ],
    "parking": [
     "",
-    "ที่จอดรถพิเศษในสาขาและห้างสรรพสินค้าชั้นนำ"
+    "ที่จอดรถพิเศษในสาขาและห้างสรรพสินค้าชั้นนำ",
+    "Special parking at bank branches and leading department stores"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-absolute": {
    "dining": [
     "",
-    "…เช่น สายการบิน โรงแรม บริษัททัวร์ และหมวดร้านอาหาร MCC 5811, 5812, 5813, 5814, 5462, 5441 สงวนสิทธิ์สำหรับลูกค้าที่มี AUM กับธนาคาร…"
+    "…เช่น สายการบิน โรงแรม บริษัททัวร์ และหมวดร้านอาหาร MCC 5811, 5812, 5813, 5814, 5462, 5441 สงวนสิทธิ์สำหรับลูกค้าที่มี AUM กับธนาคาร…",
+    "2. for travel, such as airlines, hotels and tour companies, and at restaurants, MCC 5811, 5812, 5813, 5814, 5462, 5441. Only for customers with 1 million baht or more of assets (AUM) at the bank, or ttb privilege Superior and above, under the rules of the bank"
    ],
    "online": [
     "",
-    "รับ 2 คะแนนสะสม ทุกการใช้จ่าย 20 บาท เมื่อ 1.ทำรายการในหมวดออนไลน์ การใช้จ่ายหรือเติมเงินผ่าน e-wallet, Direct Debit, หรือ Bill Payment ข)ค่าเบี้ยประ…"
+    "รับ 2 คะแนนสะสม ทุกการใช้จ่าย 20 บาท เมื่อ 1.ทำรายการในหมวดออนไลน์ การใช้จ่ายหรือเติมเงินผ่าน e-wallet, Direct Debit, หรือ Bill Payment ข)ค่าเบี้ยประ…",
+    "1. online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments with MCC 4215, 4225,4812,4814,4816,4899,4900,5968,5983,6513,7296,7298,7349,7393,7394,7997,8351,8398,8675,8699,9402)"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองที่สนามบินทั่วโลก LoungeKey ฟรี 2 ครั้ง/ปีปฏิทิน สามารถใช้สิทธิ์ร่วมกันระหว่างบั…"
+    "บริการห้องรับรองที่สนามบินทั่วโลก LoungeKey ฟรี 2 ครั้ง/ปีปฏิทิน สามารถใช้สิทธิ์ร่วมกันระหว่างบั…",
+    "LoungeKey airport lounges in the whole world, free 2 times a calendar year. The main and supplementary cards share them, as follows"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-disney": {
    "dining": [
     "",
-    "…รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์ สูงสุด 3,000 คะแนน/บัญชีบัตร/รอบบัญชี เมื่อมีการใช้…"
+    "…รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์ สูงสุด 3,000 คะแนน/บัญชีบัตร/รอบบัญชี เมื่อมีการใช้…",
+    "1 ttb rewards plus points for every 25 baht at restaurants, supermarkets and online, at most 3,000 points a card account a billing cycle, when you use the ttb Disney card 3 times a card account a billing cycle, with 1,000 baht or more on the bill each time"
    ],
    "supermarket": [
     "",
-    "…ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์ สูงสุด 3,000 คะแนน/บัญชีบัตร/รอบบัญชี เมื่อมีการใช้จ่ายผ่านบัต…"
+    "…ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์ สูงสุด 3,000 คะแนน/บัญชีบัตร/รอบบัญชี เมื่อมีการใช้จ่ายผ่านบัต…",
+    "1 ttb rewards plus points for every 25 baht at restaurants, supermarkets and online, at most 3,000 points a card account a billing cycle, when you use the ttb Disney card 3 times a card account a billing cycle, with 1,000 baht or more on the bill each time"
    ],
    "online": [
     "",
-    "…25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์ สูงสุด 3,000 คะแนน/บัญชีบัตร/รอบบัญชี เมื่อมีการใช้จ่ายผ่านบัตรเครดิต ttb Disney ค…"
+    "…25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์ สูงสุด 3,000 คะแนน/บัญชีบัตร/รอบบัญชี เมื่อมีการใช้จ่ายผ่านบัตรเครดิต ttb Disney ค…",
+    "1 ttb rewards plus points for every 25 baht at restaurants, supermarkets and online, at most 3,000 points a card account a billing cycle, when you use the ttb Disney card 3 times a card account a billing cycle, with 1,000 baht or more on the bill each time"
    ],
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ]
   },
   "ttb-global-house": {
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-ikea": {
    "online": [
     "",
-    "…IKEA ทั้ง Offline (เฉพาะ IKEA ในประเทศไทย) และ Online Store (เฉพาะเว็บไซต์ที่จดทะเบียนในประเทศไทยและชำระเป็นสกุลเงินบาท) o ใช้จ่ายในหมวดก…"
+    "…IKEA ทั้ง Offline (เฉพาะ IKEA ในประเทศไทย) และ Online Store (เฉพาะเว็บไซต์ที่จดทะเบียนในประเทศไทยและชำระเป็นสกุลเงินบาท) o ใช้จ่ายในหมวดก…",
+    "shopping at IKEA, in the shop (only IKEA in Thailand) and online (only the website registered in Thailand, paid in Thai baht)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน เมื่อซื้อสินค้าที่ IKEA ทั้ง Offline (เฉพาะ IKEA ในประเทศไทย) และ Online Store (เฉ…"
+    "รับเครดิตเงินคืน เมื่อซื้อสินค้าที่ IKEA ทั้ง Offline (เฉพาะ IKEA ในประเทศไทย) และ Online Store (เฉ…",
+    "Money back when you shop at IKEA, in the shop (only IKEA in Thailand) and online (only the website with a Thai domain, paid in Thai baht), counted on the total spending in the billing cycle"
    ],
    "part": [
     "",
-    "…o รายการใช้บัตรชำระตามแผนการผ่อนชำระ pay plan จะไม่ได้รับเครดิตเงินคืน"
+    "…o รายการใช้บัตรชำระตามแผนการผ่อนชำระ pay plan จะไม่ได้รับเครดิตเงินคืน",
+    "Payments in parts with a pay plan give no money back, except payments in parts with ttb so goood"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-reserve-infinite": {
    "online": [
     "",
-    "…10 บาท เมื่อทำรายการในหมวดโรงพยาบาลและหมวดออนไลน์ การใช้จ่ายหรือเติมเงินผ่าน e-wallet, Direct Debit, หรือ Bill Payment ข) การชำระค่…"
+    "…10 บาท เมื่อทำรายการในหมวดโรงพยาบาลและหมวดออนไลน์ การใช้จ่ายหรือเติมเงินผ่าน e-wallet, Direct Debit, หรือ Bill Payment ข) การชำระค่…",
+    "2 ttb rewards plus points for every 10 baht at hospitals and online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "abroad": [
     "",
-    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…"
+    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…",
+    "2 ttb rewards plus points for every 10 baht at hospitals and online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "japan": [
     "",
-    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…"
+    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…",
+    "2 ttb rewards plus points for every 10 baht at hospitals and online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "hongkong": [
     "",
-    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…"
+    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…",
+    "2 ttb rewards plus points for every 10 baht at hospitals and online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองที่สนามบินทั่วโลก LoungeKey ฟรี 2 ครั้ง/ปีปฏิทิน"
+    "บริการห้องรับรองที่สนามบินทั่วโลก LoungeKey ฟรี 2 ครั้ง/ปีปฏิทิน",
+    "LoungeKey airport lounges in the whole world, free 2 times a calendar year (only the card holder, without guests)"
    ],
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-reserve-signature": {
    "online": [
     "",
-    "…ทุกการใช้จ่ายผ่านบัตร 10 บาท เมื่อทำรายการในะหมวดออนไลน์ การใช้จ่ายหรือเติมเงินผ่าน e-wallet, Direct Debit, หรือ Bill Payment ข) การชำระค่…"
+    "…ทุกการใช้จ่ายผ่านบัตร 10 บาท เมื่อทำรายการในะหมวดออนไลน์ การใช้จ่ายหรือเติมเงินผ่าน e-wallet, Direct Debit, หรือ Bill Payment ข) การชำระค่…",
+    "2 ttb rewards plus points for every 10 baht online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "abroad": [
     "",
-    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…"
+    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…",
+    "2 ttb rewards plus points for every 10 baht online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "japan": [
     "",
-    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…"
+    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…",
+    "2 ttb rewards plus points for every 10 baht online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "hongkong": [
     "",
-    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…"
+    "…หรือ Bill Payment ข) การชำระค่าเบี้ยประกัน ค) การใช้จ่ายในหมวดอื่นๆ ทั้งในและต่างประเทศ ซึ่งมีรหัสร้านค้า หรือ Merchant Category Code ดังนี…",
+    "2 ttb rewards plus points for every 10 baht online (except these, which give 1 point: a) payments or adding money by e-wallet, Direct Debit or Bill Payment b) insurance premiums c) other payments in Thailand and abroad with these Merchant Category Codes: 4215, 4225, 4812, 4814, 4816, 4899, 4900, 5960, 5968, 5983, 6300, 6513, 7296, 7298, 7349, 7393, 7394, 7997, 8351, 8398, 8675, 8699, 9402)"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองที่สนามบินทั่วโลก LoungeKey ฟรี 2 ครั้ง/ปีปฏิทิน"
+    "บริการห้องรับรองที่สนามบินทั่วโลก LoungeKey ฟรี 2 ครั้ง/ปีปฏิทิน",
+    "LoungeKey airport lounges in the whole world, free 2 times a calendar year (only the card holder, without guests)"
    ],
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-royal-top-brass": {
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-so-chill": {
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-so-fast": {
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "ttb-so-smart": {
    "cash": [
     "",
-    "รับเงินคืน 1% ทุกการใช้จ่ายโดยเข้าบัญชีเงินฝากทีทีบี โน ฟิกซ์ สูงสุด 2,000บาท/บัญชีบัตร/รอบบั…"
+    "รับเงินคืน 1% ทุกการใช้จ่ายโดยเข้าบัญชีเงินฝากทีทีบี โน ฟิกซ์ สูงสุด 2,000บาท/บัญชีบัตร/รอบบั…",
+    "1% back on every payment, into a ttb no fixed account, at most 2,000 baht a card account a billing cycle"
    ],
    "part": [
     "",
-    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน"
+    "บริการแบ่งจ่าย ttb so goood ดอกเบี้ย 0 % 3 เดือน หรือเลือกผ่อนดอกเบี้ยพิเศษได้สูงสุดถึง 10 เดือน",
+    "Pay in parts with ttb so goood at 0% interest for 3 months, or at a special interest for up to 10 months"
    ],
    "nofee": [
     "",
-    "ค่ารายปี: ไม่มีค่าธรรมเนียม"
+    "ค่ารายปี: ไม่มีค่าธรรมเนียม",
+    "Yearly fee: free"
    ]
   },
   "gsb-4-tqm-infinity-credit-card": {
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ]
   },
   "gsb-2-gsb-precious-credit-card-platinum": {
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ]
   },
   "gsb-3-gsb-precious-credit-card-platinum": {
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ]
   },
   "gsb-1-gsb-premium-credit-card-gold": {
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ]
   },
   "gsb-6-gsb-e-commerce-credit-card": {
    "online": [
     "",
-    "รับเครดิตเงินคืน 10% จากยอดดอกเบี้ยที่ชำระตรงเวลา เมื่อใช้จ่ายซื้อของออนไลน์ (E-Commerce)"
+    "รับเครดิตเงินคืน 10% จากยอดดอกเบี้ยที่ชำระตรงเวลา เมื่อใช้จ่ายซื้อของออนไลน์ (E-Commerce)",
+    "10% back on the interest that you pay on time, when you shop online (E-Commerce)"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืน 10% จากยอดดอกเบี้ยที่ชำระตรงเวลา เมื่อใช้จ่ายซื้อของออนไลน์ (E-Commerce)"
+    "รับเครดิตเงินคืน 10% จากยอดดอกเบี้ยที่ชำระตรงเวลา เมื่อใช้จ่ายซื้อของออนไลน์ (E-Commerce)",
+    "10% back on the interest that you pay on time, when you shop online (E-Commerce)"
    ]
   },
   "gsb-5-gsb-prestige-credit-card-signature": {
    "lounge": [
     "",
-    "Airport Lounge ณ สนามบินสุสรรณภูมิ 2 ครั้ง/ปี"
+    "Airport Lounge ณ สนามบินสุสรรณภูมิ 2 ครั้ง/ปี",
+    "Airport lounge at Suvarnabhumi Airport 2 times a year"
    ],
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ]
   },
   "gsb-7-gsb-world-credit-card": {
    "abroad": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+    "1% cash back when you pay in another currency"
    ],
    "japan": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+    "1% cash back when you pay in another currency"
    ],
    "hongkong": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+    "1% cash back when you pay in another currency"
    ],
    "cash": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+    "1% cash back when you pay in another currency"
    ],
    "lounge": [
     "",
-    "Airport Lounge Key ห้องพักรับรองพิเศษที่สนามบินทั่วโลก"
+    "Airport Lounge Key ห้องพักรับรองพิเศษที่สนามบินทั่วโลก",
+    "Airport Lounge Key: airport lounges in the whole world"
    ],
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ]
   },
   "gsb-8-gsb-world-elite-credit-card": {
    "abroad": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล",
+    "1% cash back when you pay in another currency, at most 10,000 baht a billing cycle"
    ],
    "japan": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล",
+    "1% cash back when you pay in another currency, at most 10,000 baht a billing cycle"
    ],
    "hongkong": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล",
+    "1% cash back when you pay in another currency, at most 10,000 baht a billing cycle"
    ],
    "lounge": [
     "",
-    "Airport Lounge Key ห้องพักรับรองพิเศษที่สนามบินทั่วโลก"
+    "Airport Lounge Key ห้องพักรับรองพิเศษที่สนามบินทั่วโลก",
+    "Airport Lounge Key: airport lounges in the whole world"
    ],
    "cash": [
     "",
-    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล"
+    "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ สูงสุด 10,000 บาทต่อรอบบิล",
+    "1% cash back when you pay in another currency, at most 10,000 baht a billing cycle"
    ],
    "miles": [
     "",
-    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"
+    "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส",
+    "ROP Mileage: collect Royal Orchid Plus miles"
    ],
    "assistant": [
     "",
-    "Concierge Service บริการเลขาส่วนตัวตลอด 24 ชั่วโมง ในการประสานงาน"
+    "Concierge Service บริการเลขาส่วนตัวตลอด 24 ชั่วโมง ในการประสานงาน",
+    "Concierge Service: a personal assistant 24 hours a day"
    ],
    "limo": [
     "",
-    "Limousine บริการรถรับ-ส่งทุกการเดินทาง"
+    "Limousine บริการรถรับ-ส่งทุกการเดินทาง",
+    "Limousine to and from every trip"
    ]
   },
   "amex-4": {
    "travel": [
     "",
-    "ประกันอุบัติเหตุระหว่างการเดินทางอัตโนมัติ วงเงินสูงถึง 2 ล้านบาท"
+    "ประกันอุบัติเหตุระหว่างการเดินทางอัตโนมัติ วงเงินสูงถึง 2 ล้านบาท",
+    "Travel accident insurance of up to 2 million baht comes with the card"
    ]
   },
   "amex-3": {
    "travel": [
     "",
-    "คะแนนสะสมไม่มีวันหมดอายุ, ประกันอุบัติเหตุระหว่างการเดินทางอัตโนมัติ วงเงินสูงถึง 1.5 ล้านบาท"
+    "คะแนนสะสมไม่มีวันหมดอายุ, ประกันอุบัติเหตุระหว่างการเดินทางอัตโนมัติ วงเงินสูงถึง 1.5 ล้านบาท",
+    "Points never expire, and travel accident insurance of up to 1.5 million baht comes with the card"
    ]
   },
   "amex-1": {
    "lounge": [
     "",
-    "สามารถเข้าใช้ห้องรับรองที่สนามบินทั้งในและต่างประเทศที่ร่วมรายการ อาทิ Priority Pass, International Ame…"
+    "สามารถเข้าใช้ห้องรับรองที่สนามบินทั้งในและต่างประเทศที่ร่วมรายการ อาทิ Priority Pass, International Ame…",
+    "Airport lounges that join in Thailand and abroad, such as Priority Pass and International American Express"
    ],
    "travel": [
     "",
-    "ประกันภัยการเดินทางที่ความคุ้มครองสูงสุด 25 ล้านบาทรับบริการจากแผนกบริการการเดินทางสำหรับส…"
+    "ประกันภัยการเดินทางที่ความคุ้มครองสูงสุด 25 ล้านบาทรับบริการจากแผนกบริการการเดินทางสำหรับส…",
+    "Travel insurance of up to 25 million baht. Travel service for Platinum members: Monday to Friday (08.00-00.00), Saturday and public holidays (08.30-19.00), closed on Sunday"
    ]
   },
   "amex-2": {
    "lounge": [
     "",
-    "สามารถเข้าใช้ห้องรับรองที่สนามบินทั้งในและต่างประเทศที่ร่วมรายการ อาทิ Priority Pass, International Ame…"
+    "สามารถเข้าใช้ห้องรับรองที่สนามบินทั้งในและต่างประเทศที่ร่วมรายการ อาทิ Priority Pass, International Ame…",
+    "Airport lounges that join in Thailand and abroad, such as Priority Pass and International American Express"
    ],
    "travel": [
     "",
-    "ประกันภัยการเดินทางที่ความคุ้มครองสูงสุด 25 ล้านบาทรับบริการจากแผนกบริการการเดินทางสำหรับส…"
+    "ประกันภัยการเดินทางที่ความคุ้มครองสูงสุด 25 ล้านบาทรับบริการจากแผนกบริการการเดินทางสำหรับส…",
+    "Travel insurance of up to 25 million baht. Travel service for Platinum members: Monday to Friday (08.00-00.00), Saturday and public holidays (08.30-19.00), closed on Sunday"
    ]
   },
   "amex-5": {},
   "amex-6": {
    "abroad": [
     "",
-    "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี"
+    "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี",
+    "2 times the points on payments abroad, for up to 100,000 baht a year"
    ],
    "japan": [
     "",
-    "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี"
+    "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี",
+    "2 times the points on payments abroad, for up to 100,000 baht a year"
    ],
    "hongkong": [
     "",
-    "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี"
+    "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี",
+    "2 times the points on payments abroad, for up to 100,000 baht a year"
    ],
    "miles": [
     "",
-    "ใช้จ่ายทุก 25 บาทได้ 2 คะแนน ซึ่งสามารถแลกได้ 1 ไมล์ ROP, รับ 5,000 ไมล์ เมื่อใช้จ่ายผ่านบัตรครั้งแรกภายใน 30 วันแรกของการเป็นสมาชิกบัตร"
+    "ใช้จ่ายทุก 25 บาทได้ 2 คะแนน ซึ่งสามารถแลกได้ 1 ไมล์ ROP, รับ 5,000 ไมล์ เมื่อใช้จ่ายผ่านบัตรครั้งแรกภายใน 30 วันแรกของการเป็นสมาชิกบัตร",
+    "Every 25 baht gives 2 points, which can be exchanged for 1 ROP mile. Get 5,000 miles when you first pay with the card within the first 30 days of membership"
    ],
    "cash": [
     "",
-    "รับเครดิตเงินคืนสูงสุด 1,000 บาทต่อปี สำหรับยอดใช้จ่ายที่การบินไทย"
+    "รับเครดิตเงินคืนสูงสุด 1,000 บาทต่อปี สำหรับยอดใช้จ่ายที่การบินไทย",
+    "Up to 1,000 baht back a year on payments at Thai Airways"
    ],
    "lounge": [
     "",
-    "สิทธิ์เข้าใช้ห้องรับรอง Miracle lounge ณ สนามบินสุวรรณภูมิ 2 ครั้งต่อปี เมื่อมีเที่ยวบินระหว่างประเทศกั…"
+    "สิทธิ์เข้าใช้ห้องรับรอง Miracle lounge ณ สนามบินสุวรรณภูมิ 2 ครั้งต่อปี เมื่อมีเที่ยวบินระหว่างประเทศกั…",
+    "Miracle Lounge at Suvarnabhumi Airport 2 times a year when you fly abroad with Thai Airways"
    ]
   },
   "boc-052-mcc": {
    "travel": [
     "",
-    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…"
+    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…",
+    "Travel insurance of up to 8 million baht for every trip"
    ],
    "part": [
     "",
+    "Installment Plan",
     "Installment Plan"
    ]
   },
   "boc-052-mcg": {
    "travel": [
     "",
-    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…"
+    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…",
+    "Travel insurance of up to 8 million baht for every trip"
    ],
    "part": [
     "",
+    "Installment Plan",
     "Installment Plan"
    ]
   },
   "boc-052-mcp": {
    "travel": [
     "",
-    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…"
+    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…",
+    "Travel insurance of up to 8 million baht for every trip"
    ],
    "part": [
     "",
+    "Installment Plan",
     "Installment Plan"
    ]
   },
   "boc-052-cupc": {
    "travel": [
     "",
-    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…"
+    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…",
+    "Travel insurance of up to 8 million baht for every trip"
    ],
    "part": [
     "",
+    "Installment Plan",
     "Installment Plan"
    ]
   },
   "boc-052-cupg": {
    "travel": [
     "",
-    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…"
+    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…",
+    "Travel insurance of up to 8 million baht for every trip"
    ],
    "part": [
     "",
+    "Installment Plan",
     "Installment Plan"
    ]
   },
   "boc-052-cupp": {
    "travel": [
     "",
-    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…"
+    "Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินท…",
+    "Travel insurance of up to 8 million baht for every trip"
    ],
    "part": [
     "",
+    "Installment Plan",
     "Installment Plan"
    ]
   },
   "central-luxe": {
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ และบริการห้องรับรองพิเศษที่เซ็นทรัล โรบินสัน ดีพาร์ทเมนท์ สโตร์ และ โรบ…"
+    "บริการที่จอดรถสำรองพิเศษ และบริการห้องรับรองพิเศษที่เซ็นทรัล โรบินสัน ดีพาร์ทเมนท์ สโตร์ และ โรบ…",
+    "Reserved parking and lounges at Central, Robinson Department Store and Robinson Lifestyle"
    ]
   },
   "central-the-black": {
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ และบริการห้องรับรองพิเศษที่เซ็นทรัล ศูนย์การค้าเซ็นทรัล เอ็มบาสซี โรบิน…"
+    "บริการที่จอดรถสำรองพิเศษ และบริการห้องรับรองพิเศษที่เซ็นทรัล ศูนย์การค้าเซ็นทรัล เอ็มบาสซี โรบิน…",
+    "Reserved parking and lounges at Central, Central Embassy, Robinson Department Store and Robinson Lifestyle"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษที่สนามบินทั่วโลก ไม่จำกัดจำนวนครั้ง พร้อมพาผู้ติดตามเข้าใช้บริการได้สูงสุด…"
+    "บริการห้องรับรองพิเศษที่สนามบินทั่วโลก ไม่จำกัดจำนวนครั้ง พร้อมพาผู้ติดตามเข้าใช้บริการได้สูงสุด…",
+    "Airport lounges in the whole world, without a limit, with up to 2 guests each time"
    ],
    "travel": [
     "",
-    "ความคุ้มครองการเดินทางทั้งในหรือต่างประเทศ"
+    "ความคุ้มครองการเดินทางทั้งในหรือต่างประเทศ",
+    "Travel insurance in Thailand and abroad"
    ],
    "assistant": [
     "",
-    "บริการเลขาส่วนตัว 24 HRS. Assistance Service"
+    "บริการเลขาส่วนตัว 24 HRS. Assistance Service",
+    "Personal assistant, 24 HRS. Assistance Service"
    ]
   },
   "central-redz": {},
   "central-black": {
    "parking": [
     "",
-    "บริการที่จอดรถสำรองพิเศษ และบริการห้องรับรองพิเศษที่เซ็นทรัล ศูนย์การค้าเซ็นทรัล เอ็มบาสซี โรบิน…"
+    "บริการที่จอดรถสำรองพิเศษ และบริการห้องรับรองพิเศษที่เซ็นทรัล ศูนย์การค้าเซ็นทรัล เอ็มบาสซี โรบิน…",
+    "Reserved parking and lounges at Central, Central Embassy, Robinson Department Store and Robinson Lifestyle"
    ],
    "lounge": [
     "",
-    "บริการห้องรับรองพิเศษที่สนามบินทั่วโลก"
+    "บริการห้องรับรองพิเศษที่สนามบินทั่วโลก",
+    "Airport lounges in the whole world"
    ],
    "travel": [
     "",
-    "ความคุ้มครองการเดินทางทั้งในหรือต่างประเทศ"
+    "ความคุ้มครองการเดินทางทั้งในหรือต่างประเทศ",
+    "Travel insurance in Thailand and abroad"
    ],
    "assistant": [
     "",
-    "บริการเลขาส่วนตัว 24 HRS. Assistance Service"
+    "บริการเลขาส่วนตัว 24 HRS. Assistance Service",
+    "Personal assistant, 24 HRS. Assistance Service"
    ]
   },
   "lotuss-lmpplatinumbeyondmc": {
    "supermarket": [
     "2027-12-31",
-    "รับโลตัสมันนี่คอยน์ สูงสุด 6 เท่า (X6) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.…"
+    "รับโลตัสมันนี่คอยน์ สูงสุด 6 เท่า (X6) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.…",
+    "Up to 6 times (X6) the Lotus's Money Coins at every Lotus's and Lotus's online, for every full 50 baht on a bill: 1.50 coins on the part of the spending up to 15,000 baht a month, and 0.50 coins on the part above 15,000 baht a month, 8 Jul 2025 to 31 Dec 2027"
    ],
    "online": [
     "2027-12-31",
-    "รับโลตัสมันนี่คอยน์ สูงสุด 6 เท่า (X6) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.50 คอยน์ สำหรับยอดใช้จ่ายสะสมส…"
+    "รับโลตัสมันนี่คอยน์ สูงสุด 6 เท่า (X6) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.50 คอยน์ สำหรับยอดใช้จ่ายสะสมส…",
+    "Up to 6 times (X6) the Lotus's Money Coins at every Lotus's and Lotus's online, for every full 50 baht on a bill: 1.50 coins on the part of the spending up to 15,000 baht a month, and 0.50 coins on the part above 15,000 baht a month, 8 Jul 2025 to 31 Dec 2027"
    ],
    "abroad": [
     "2027-12-31",
-    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…"
+    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…",
+    "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
    ],
    "ptt": [
     "2027-12-31",
-    "…สถานีบริการน้ำมัน พีที และพีทีที สเตชั่น ที่ร่วมรายการทั่วประเทศไทย โดยไม่กำหนดยอดใช้จ่ายขั้นต่ำ ไม่ต้องลงทะเบียน ไม…"
+    "…สถานีบริการน้ำมัน พีที และพีทีที สเตชั่น ที่ร่วมรายการทั่วประเทศไทย โดยไม่กำหนดยอดใช้จ่ายขั้นต่ำ ไม่ต้องลงทะเบียน ไม…",
+    "Up to 3% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
    ],
    "fuel": [
     "2027-12-31",
-    "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริการน้ำมันบางจาก สถานีบริการน้ำมัน พ…"
+    "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริการน้ำมันบางจาก สถานีบริการน้ำมัน พ…",
+    "Up to 3% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
    ],
    "japan": [
     "2027-12-31",
-    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…"
+    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…",
+    "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
    ],
    "hongkong": [
     "2027-12-31",
-    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…"
+    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…",
+    "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
    ],
    "cash": [
     "2027-12-31",
-    "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริกา…"
+    "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริกา…",
+    "Up to 3% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
    ]
   },
   "lotuss-lmpplatinumrewardmc": {
    "supermarket": [
     "2027-12-31",
-    "รับโลตัสมันนี่คอยน์ สูงสุด 4 เท่า (X4) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.…"
+    "รับโลตัสมันนี่คอยน์ สูงสุด 4 เท่า (X4) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.…",
+    "Up to 4 times (X4) the Lotus's Money Coins at every Lotus's and Lotus's online, for every full 50 baht on a bill: 1.00 coins on the part of the spending up to 15,000 baht a month, and 0.50 coins on the part above 15,000 baht a month, 8 Jul 2025 to 31 Dec 2027"
    ],
    "online": [
     "2027-12-31",
-    "รับโลตัสมันนี่คอยน์ สูงสุด 4 เท่า (X4) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.00 คอยน์ สำหรับยอดใช้จ่ายสะสมส…"
+    "รับโลตัสมันนี่คอยน์ สูงสุด 4 เท่า (X4) ที่โลตัส ทุกสาขา และโลตัส ช้อปออนไลน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป โดยรับ 1.00 คอยน์ สำหรับยอดใช้จ่ายสะสมส…",
+    "Up to 4 times (X4) the Lotus's Money Coins at every Lotus's and Lotus's online, for every full 50 baht on a bill: 1.00 coins on the part of the spending up to 15,000 baht a month, and 0.50 coins on the part above 15,000 baht a month, 8 Jul 2025 to 31 Dec 2027"
    ],
    "abroad": [
     "2027-12-31",
-    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…"
+    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…",
+    "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
    ],
    "ptt": [
     "2027-12-31",
-    "…สถานีบริการน้ำมัน พีที และพีทีที สเตชั่น ที่ร่วมรายการทั่วประเทศไทย โดยไม่กำหนดยอดใช้จ่ายขั้นต่ำ ไม่ต้องลงทะเบียน ไม…"
+    "…สถานีบริการน้ำมัน พีที และพีทีที สเตชั่น ที่ร่วมรายการทั่วประเทศไทย โดยไม่กำหนดยอดใช้จ่ายขั้นต่ำ ไม่ต้องลงทะเบียน ไม…",
+    "2% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
    ],
    "fuel": [
     "2027-12-31",
-    "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริการน้ำมันบางจาก สถานีบริการน้ำมัน พ…"
+    "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริการน้ำมันบางจาก สถานีบริการน้ำมัน พ…",
+    "2% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
    ],
    "japan": [
     "2027-12-31",
-    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…"
+    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…",
+    "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
    ],
    "hongkong": [
     "2027-12-31",
-    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…"
+    "…1 เท่า (X1) เมื่อมียอดใช้จ่ายที่ร้านค้าอื่นๆ ทั่วโลก โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาทต่อเซลล์สลิป 8 ก.ค. 68 – 31…",
+    "Up to 1 time (X1) the Lotus's Money Coins at other shops in the whole world: up to 0.25 coins for every full 50 baht on a bill, 8 Jul 2025 to 31 Dec 2027"
    ],
    "cash": [
     "2027-12-31",
-    "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริการน้ำมั…"
+    "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย (Tap & Go) ที่สถานีบริการน้ำมั…",
+    "2% back on fuel when you tap the card to pay (Tap & Go) at Bangchak, PT and PTT stations that join in Thailand, without a minimum amount, registration or points. The money comes back into the card account, 1 Dec 2026 to 31 Dec 2027"
    ]
   },
   "firstchoice-kfv-platinum": {
    "part": [
     "",
-    "แผนผ่อนชำระสั่งได้\" หรือ “O% สั่งได้ทุกอย่าง” อภิสิทธิ์โทรสั่งเปลี่ยนยอดใช้จ่ายบัตรเครดิตเป็น…"
+    "แผนผ่อนชำระสั่งได้\" หรือ “O% สั่งได้ทุกอย่าง” อภิสิทธิ์โทรสั่งเปลี่ยนยอดใช้จ่ายบัตรเครดิตเป็น…",
+    "Payment in parts on demand\" or \"O% on demand for everything\": call to change card payments into monthly parts at 0% for 3 months, for free, for payments of 1,000 baht or more on one bill (from the card limit), and 3,000 baht or more together. These payments give no Krungsri First Choice reward points"
    ]
   },
   "firstchoice-dfv-xu": {
    "online": [
     "",
-    "0% 6 เดือน สั่งได้หมวดออนไลน์"
+    "0% 6 เดือน สั่งได้หมวดออนไลน์",
+    "0% for 6 months on demand, for online payments"
    ],
    "part": [
     "",
-    "แผนผ่อนชำระสั่งได้\" หรือ “O% สั่งได้ทุกอย่าง”"
+    "แผนผ่อนชำระสั่งได้\" หรือ “O% สั่งได้ทุกอย่าง”",
+    "Payment in parts on demand\" or \"O% on demand for everything\""
    ]
   }
  },
