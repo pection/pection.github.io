@@ -1,0 +1,200 @@
+{
+ "uob-corporate-card-mc": {
+  "colour": "#0d2f47",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/CORPORATE%20CARD%20MC.png",
+  "height": 187,
+  "width": 298
+ },
+ "uob-corporate-card-vs": {
+  "colour": "#0c2f47",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/CORPORATE%20CARD%20VS.png",
+  "height": 187,
+  "width": 298
+ },
+ "uob-credit-card-tmrw-1": {
+  "colour": "#e74f97",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Credit%20Card%20TMRW%201.png",
+  "height": 760,
+  "width": 479
+ },
+ "uob-grab-vs": {
+  "colour": "#080904",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20Grab%20VS.png",
+  "height": 310,
+  "width": 497
+ },
+ "uob-infinite": {
+  "colour": "#151515",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Infinite.png",
+  "height": 156,
+  "width": 248
+ },
+ "uob-infinite-pvr": {
+  "colour": "#151515",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Infinite%20PVR.png",
+  "height": 156,
+  "width": 248
+ },
+ "uob-krisflyer-world": {
+  "colour": "#533a35",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20KrisFlyer%20World.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-krisflyer-world-elite": {
+  "colour": "#534b49",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20KrisFlyer%20World%20Elite.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-ladys-platinum": {
+  "colour": "#973087",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Ladys%20Platinum.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-ladys-solitaire": {
+  "colour": "#2a2a6a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Ladys%20Solitaire.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-lazada-mc": {
+  "colour": "#462e6d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20LAZADA%20MC.png",
+  "height": 496,
+  "width": 312
+ },
+ "uob-makro-vs": {
+  "colour": "#010103",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20MAKRO%20VS.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-mercedes-vs": {
+  "colour": "#050505",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20MERCEDES%20VS.png",
+  "height": 313,
+  "width": 497
+ },
+ "uob-one-mc": {
+  "colour": "#cacbcd",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20ONE%20MC.png",
+  "height": 760,
+  "width": 479
+ },
+ "uob-one-vs": {
+  "colour": "#cacbcd",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20ONE%20VS.png",
+  "height": 760,
+  "width": 479
+ },
+ "uob-preferred": {
+  "colour": "#ccbdad",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Preferred.png",
+  "height": 760,
+  "width": 479
+ },
+ "uob-premier": {
+  "colour": "#8d8e95",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20Premier.png",
+  "height": 479,
+  "width": 760
+ },
+ "uob-premier-vs": {
+  "colour": "#8d8e95",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20Premier%20VS.png",
+  "height": 478,
+  "width": 760
+ },
+ "uob-privi-miles": {
+  "colour": "#3d3e3c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Privi-Miles.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-privi-miles-pvb": {
+  "colour": "#96644c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Privi-Miles-PVB.png",
+  "height": 160,
+  "width": 254
+ },
+ "uob-privi-miles-wb": {
+  "colour": "#473933",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/Privi-Miles-WB.png",
+  "height": 159,
+  "width": 254
+ },
+ "uob-reserve": {
+  "colour": "#cbb793",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20Reserve.png",
+  "height": 156,
+  "width": 248
+ },
+ "uob-rop": {
+  "colour": "#989fa6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20ROP.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-rop-preferred": {
+  "colour": "#57585e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20ROP%20Preferred.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-rop-preferred-vs": {
+  "colour": "#57585e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20ROP%20Preferred%20VS.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-rop-vs": {
+  "colour": "#989fa6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20ROP%20VS.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-simple-mc": {
+  "colour": "#003d7c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20SIMPLE%20MC.png",
+  "height": 498,
+  "width": 313
+ },
+ "uob-simple-vs": {
+  "colour": "#003d7c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20SIMPLE%20VS.png",
+  "height": 760,
+  "width": 479
+ },
+ "uob-world-mc": {
+  "colour": "#126da7",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20WORLD%20MC.png",
+  "height": 479,
+  "width": 760
+ },
+ "uob-world-vs": {
+  "colour": "#126da7",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20WORLD%20VS.png",
+  "height": 313,
+  "width": 498
+ },
+ "uob-yolo": {
+  "colour": "#133058",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/YOLO.png",
+  "height": 479,
+  "width": 760
+ },
+ "uob-zenith-mc": {
+  "colour": "#202a2f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20Zenith%20MC.png",
+  "height": 156,
+  "width": 248
+ },
+ "uob-zenith-vs": {
+  "colour": "#202a2f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/16_5348663/UOB%20Zenith%20VS.png",
+  "height": 156,
+  "width": 248
+ }
+}

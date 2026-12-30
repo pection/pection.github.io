@@ -1,16 +1,18 @@
+import datetime
 import re
 
 from card_points import calc, store, words
 
-DATA = store.load("kbank")["cards"]
+ALL = {bank: store.load(bank) for bank in store.BANKS}
+DATA = ALL["kbank"]["cards"]
 
 
 def letters(text):
-    return re.sub(r"[\s'‘’\-–]", "", text)
+    return re.sub(r"[\s'‘’\"\-–?\x9f]", "", text)
 
 
 def test_no_word_of_the_benefits_is_lost():
-    for card, info in DATA.items():
+    for card, info in [i for data in ALL.values() for i in data["cards"].items()]:
         text = words.fact(info, "productBenefitMain")
         again = "".join(head + "".join(t for _, t in items) for head, items in words.benefits(text))
         assert letters(again) == letters(text), card
@@ -42,3 +44,24 @@ def test_every_offer_names_real_cards_and_has_an_official_link():
         assert set(p.get("cards", [])) <= set(DATA) and (p["kind"] == "card") == ("cards" in p)
         assert p["url"].startswith("https://www.kasikornbank.com/") and p["start"] <= p["until"]
         assert {"en", "th", "more_en", "more_th", "seen", "confirmed"} <= set(p)
+
+
+def test_the_last_day_is_read_in_every_way_the_banks_write_it():
+    day = datetime.date
+    for text, last in {"1 ม.ค. 69 – 31 ธ.ค 69": day(2026, 12, 31), "(1ม.ค.65-31ธ.ค.65)": day(2022, 12, 31), "ใช้ได้ถึง 31 ธ.ค.69": day(2026, 12, 31),
+                       "1 มกราคม 2565 - 31 ธันวาคม 2565": day(2022, 12, 31), "1 ต.ค. 69 – 31 พ.ค. 70": day(2027, 5, 31),
+                       "1 ม.ค. 68 – 30 มิ.ย. 69": day(2026, 6, 30), "15 - 20 บาท": None, "1 ม.ค. 69 - 31 มิ.ย. 69": None, "เริ่ม 7 ต.ค. 2568": None}.items():
+        assert words.last_day(text) == last, text
+
+
+def test_every_card_has_its_own_key_and_name():
+    keys = [card for data in ALL.values() for card in data["cards"]]
+    assert len(keys) == len(set(keys)) == 288 and all(re.fullmatch(r"[a-z0-9-]+", k) for k in keys)
+    for data in ALL.values():
+        names = list(store.titles(data).values())
+        assert len(names) == len(set(names)) and all(names)
+
+
+def test_a_new_thai_code_still_gets_a_key():
+    a, b = store.key("central", "บัตรเครดิต เซ็นทรัล เดอะวัน ใหม่"), store.key("central", "บัตรเครดิต เซ็นทรัล เดอะวัน เก่า")
+    assert a != b and re.fullmatch(r"central-[a-z0-9-]+", a)

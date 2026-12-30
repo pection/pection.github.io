@@ -34,29 +34,39 @@
     if (none) none.hidden = all(".ticket:not([hidden])", list).length > 0;
   }
 
+  for (const b of all("[data-past]")) b.hidden = b.dataset.past >= today; // a benefit whose own last day has passed
+
   // The gallery
   const find = one("find");
   if (find) {
     const onlyMine = one("mine"), wallet = one("wallet");
-    let net = "";
+    let net = "", bank = new URLSearchParams(location.search).get("bank") || "";
+    if (!one(bank)) bank = "";
     const filter = () => {
       const words = find.value.toLowerCase().split(/\s+/).filter(Boolean), own = onlyMine.getAttribute("aria-pressed") === "true";
       let shown = 0;
       for (const li of all(".gallery>li")) {
-        li.hidden = !(words.every((w) => li.dataset.find.includes(w)) && (!net || li.dataset.net === net) && (!own || mine.has(li.dataset.card)));
+        li.hidden = !(words.every((w) => li.dataset.find.includes(w)) && (!net || li.dataset.net === net) && (!bank || li.closest(".room").id === bank) && (!own || mine.has(li.dataset.card)));
         shown += !li.hidden;
       }
+      for (const room of all(".room")) room.hidden = !room.querySelector("li:not([hidden])");
+      for (const c of all(".chip[data-bank]")) c.setAttribute("aria-pressed", c.dataset.bank === bank);
       one("count").innerHTML = own && !mine.size ? both("Your wallet is empty. Put a card in it first.", "กระเป๋ายังว่าง เก็บบัตรเข้ากระเป๋าก่อน")
         : shown ? both(`${shown} shown`, `แสดง ${shown} ใบ`) : both("No card fits. Try a shorter word.", "ไม่พบบัตร ลองใช้คำที่สั้นลง");
-      const cards = held();
+      const cards = all(".gallery>li").filter((li) => mine.has(li.dataset.card));
       wallet.hidden = !cards.length;
-      wallet.querySelector(".pile").innerHTML = cards.slice(-6).map((c) => c.face).join("");
+      wallet.querySelector(".pile").innerHTML = cards.slice(-6).map((li) => li.querySelector(".face").outerHTML).join("");
       wallet.querySelector("p").innerHTML = both(`${cards.length} in your wallet`, `ในกระเป๋า ${cards.length} ใบ`);
     };
     find.addEventListener("input", filter);
     for (const b of all(".chip[data-net]")) b.addEventListener("click", () => {
       net = net === b.dataset.net ? "" : b.dataset.net;
       for (const c of all(".chip[data-net]")) c.setAttribute("aria-pressed", c.dataset.net === net);
+      filter();
+    });
+    for (const b of all(".chip[data-bank]")) b.addEventListener("click", () => {
+      bank = bank === b.dataset.bank ? "" : b.dataset.bank;
+      history.replaceState(null, "", bank ? `?bank=${bank}` : location.pathname);
       filter();
     });
     onlyMine.addEventListener("click", () => { onlyMine.setAttribute("aria-pressed", onlyMine.getAttribute("aria-pressed") !== "true"); filter(); });
@@ -81,8 +91,10 @@
       const groups = rank(from, size, where.kinds, Number(picked("point"))).filter((g) => g.most > 0).slice(0, 4);
       const [win, ...rest] = groups;
       one("pile").innerHTML = wallet.map((c) => c.face).join("");
-      one("held").innerHTML = wallet.length ? both(`${wallet.length} in your wallet`, `ในกระเป๋า ${wallet.length} ใบ`) : both("Your wallet is empty, so every card competes.", "กระเป๋ายังว่าง จึงเทียบให้ทุกใบ");
-      one("clear").hidden = !wallet.length;
+      one("held").innerHTML = wallet.length ? both(`${wallet.length} KBank in your wallet`, `บัตร KBank ในกระเป๋า ${wallet.length} ใบ`) : both("No KBank card in your wallet, so all of them compete.", "ยังไม่มีบัตร KBank ในกระเป๋า จึงเทียบให้ทุกใบ");
+      const other = mine.size - wallet.length;
+      if (other > 0) one("held").innerHTML += `<small>${both(`${other} from other companies cannot be compared yet`, `อีก ${other} ใบจากบริษัทอื่นยังเทียบไม่ได้`)}</small>`;
+      one("clear").hidden = !mine.size;
       const cost = where.kinds.includes("abroad") ? `<p class="cost">${both(`Paying in another currency can cost up to 2.5%. Here that is ${baht(satang(size * 0.025))} baht.`, `การจ่ายเป็นสกุลเงินอื่นมีค่าความเสี่ยงไม่เกิน 2.5% ยอดนี้คือ ${baht(satang(size * 0.025))} บาท`)}</p>` : "";
       const box = one("answer");
       if (!win) { box.innerHTML = `<p class="lede">${both("Nothing back for this payment.", "ไม่ได้อะไรคืนจากยอดนี้")}</p>`; last = ""; return; }

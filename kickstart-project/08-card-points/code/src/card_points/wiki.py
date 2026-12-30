@@ -54,14 +54,14 @@ def page(card, info, title, history, data):
 
 def build(bank, data, history, names, root=store.ROOT):
     folder = root / "wiki" / bank
-    title = store.BANKS[bank][1]
+    title, shown = store.BANKS[bank][1], store.titles(data, names)
     index = [f"# {title} credit cards / บัตรเครดิต{store.BANKS[bank][2]}", "",
              f"{len(data['cards'])} cards. Data of {data['data_date']}, pulled on {data['pulled']}. "
              "This page is written by `card-points update`.", "",
              "| Card | ชื่อไทย | Network | Yearly fee, from year 2 |", "|---|---|---|---|"]
     for card, info in data["cards"].items():
         file = folder / f"{card}.md"
-        name = names.get(card, info["code"])
+        name = shown[card]
         store.write(file, page(card, info, name, history, data) + notes(file))
         index.append(f"| [{name}]({card}.md) | {cell(info['name'].replace(chr(10), ' '))} | {info['network']} | {yearly(info)} |")
     store.write(folder / "README.md", "\n".join(index) + "\n")

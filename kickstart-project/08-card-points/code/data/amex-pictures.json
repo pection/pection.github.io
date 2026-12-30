@@ -1,0 +1,38 @@
+{
+ "amex-1": {
+  "colour": "#b4b6b8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/345_5092968/AMEX_1.png",
+  "height": 163,
+  "width": 258
+ },
+ "amex-2": {
+  "colour": "#b4b6b8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/345_5092968/AMEX_2.png",
+  "height": 163,
+  "width": 258
+ },
+ "amex-3": {
+  "colour": "#a5b4a4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/345_5092968/AMEX_3.png",
+  "height": 158,
+  "width": 253
+ },
+ "amex-4": {
+  "colour": "#b09f57",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/345_5092968/AMEX_4.png",
+  "height": 151,
+  "width": 240
+ },
+ "amex-5": {
+  "colour": "#c7b17e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/345_5092968/AMEX_5.png",
+  "height": 156,
+  "width": 248
+ },
+ "amex-6": {
+  "colour": "#e0e0e2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/345_5092968/AMEX_6.png",
+  "height": 302,
+  "width": 478
+ }
+}

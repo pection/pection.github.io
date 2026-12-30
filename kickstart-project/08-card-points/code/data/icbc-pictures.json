@@ -1,0 +1,80 @@
+{
+ "icbc-any-mastercard": {
+  "colour": "#131313",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/ANY%20Mastercard.png",
+  "height": 158,
+  "width": 249
+ },
+ "icbc-cup-classic": {
+  "colour": "#b5b1b2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/CUP_Classic.png",
+  "height": 157,
+  "width": 246
+ },
+ "icbc-cup-gold": {
+  "colour": "#ae871b",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/CUP_Gold.png",
+  "height": 158,
+  "width": 246
+ },
+ "icbc-cup-platinum": {
+  "colour": "#131212",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/CUP_Platinum.png",
+  "height": 156,
+  "width": 248
+ },
+ "icbc-cup-shine-future": {
+  "colour": "#f8f8f8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/CUP_Shine%20Future.png",
+  "height": 161,
+  "width": 256
+ },
+ "icbc-cup-splendorplus-guangxi-platinum": {
+  "colour": "#bbb78a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/CUP_SplendorPlus%20Guangxi%20Platinum.png",
+  "height": 155,
+  "width": 247
+ },
+ "icbc-cup-splendorplus-platinum": {
+  "colour": "#e1e5e7",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/CUP_SplendorPlus%20Platinum.png",
+  "height": 155,
+  "width": 247
+ },
+ "icbc-horoscope-unionpay": {
+  "colour": "#231916",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/Horoscope%20UnionPay.png",
+  "height": 159,
+  "width": 248
+ },
+ "icbc-visa-classic": {
+  "colour": "#364548",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/VISA_Classic.png",
+  "height": 155,
+  "width": 248
+ },
+ "icbc-visa-global-travel-gold": {
+  "colour": "#a0895b",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/VISA%20Global%20Travel_Gold.png",
+  "height": 174,
+  "width": 278
+ },
+ "icbc-visa-global-travel-platinum": {
+  "colour": "#3b78a4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/VISA%20Global%20Travel_Platinum.png",
+  "height": 155,
+  "width": 246
+ },
+ "icbc-visa-gold": {
+  "colour": "#b99f5c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/VISA_Gold.png",
+  "height": 153,
+  "width": 238
+ },
+ "icbc-visa-platinum": {
+  "colour": "#060606",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/163222_5092337/VISA_Platinum.png",
+  "height": 155,
+  "width": 246
+ }
+}

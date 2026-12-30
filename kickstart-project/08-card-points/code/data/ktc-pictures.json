@@ -1,0 +1,440 @@
+{
+ "ktc-001-ktc-vsinf": {
+  "colour": "#080808",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/001_KTC-VSINF.png",
+  "height": 311,
+  "width": 496
+ },
+ "ktc-002-ktc-vs-fico-inf": {
+  "colour": "#000003",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/002_KTC-VS-FICO-INF.png",
+  "height": 217,
+  "width": 346
+ },
+ "ktc-003-ktc-vs-rop-inf": {
+  "colour": "#0c030e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/003_KTC-VS-ROP-INF.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-004-ktc-wmc": {
+  "colour": "#050505",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/004_KTC-WMC.png",
+  "height": 296,
+  "width": 477
+ },
+ "ktc-005-ktc-wmc-rop": {
+  "colour": "#040404",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/005_KTC-WMC-ROP.png",
+  "height": 319,
+  "width": 508
+ },
+ "ktc-006-ktc-upi-apd": {
+  "colour": "#140705",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/006_KTC-UPI-APD.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-007-ktc-vs-ktbpp-sig": {
+  "colour": "#1e3559",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/007_KTC-VS-KTBPP-SIG.png",
+  "height": 149,
+  "width": 240
+ },
+ "ktc-008-ktc-vs-ktbpp-sig": {
+  "colour": "#6a8b9c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/008_KTC-VS-KTBPP-SIG.png",
+  "height": 149,
+  "width": 239
+ },
+ "ktc-009-ktc-vs-ktb-sig": {
+  "colour": "#a5907c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/009_KTC-VS-KTB-SIG.png",
+  "height": 150,
+  "width": 240
+ },
+ "ktc-010-ktc-vs-xsig": {
+  "colour": "#020208",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/010_KTC-VS-XSIG.png",
+  "height": 217,
+  "width": 346
+ },
+ "ktc-011-ktc-vs-sig": {
+  "colour": "#140b09",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/011_KTC-VS-SIG.png",
+  "height": 167,
+  "width": 266
+ },
+ "ktc-012-ktc-mc-xwrd": {
+  "colour": "#020208",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/012_KTC-MC-XWRD.png",
+  "height": 199,
+  "width": 316
+ },
+ "ktc-013-ktc-mc-wrd": {
+  "colour": "#000004",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/013_KTC-MC-WRD.png",
+  "height": 155,
+  "width": 247
+ },
+ "ktc-014-ktc-jcb-ultimate": {
+  "colour": "#060d0e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/014_KTC-JCB-ULTIMATE.png",
+  "height": 304,
+  "width": 483
+ },
+ "ktc-015-ktc-upi-dm": {
+  "colour": "#575658",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/015_KTC-UPI-DM.png",
+  "height": 173,
+  "width": 276
+ },
+ "ktc-016-ktc-vs-bkk-xsig": {
+  "colour": "#22354e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/016_KTC-VS-BKK-XSIG.png",
+  "height": 186,
+  "width": 297
+ },
+ "ktc-017-ktc-vs-bkk-sig": {
+  "colour": "#060e17",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/017_KTC-VS-BKK-SIG.png",
+  "height": 161,
+  "width": 256
+ },
+ "ktc-018-ktc-mc-bkk-xwrd": {
+  "colour": "#19354c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/018_KTC-MC-BKK-XWRD.png",
+  "height": 186,
+  "width": 297
+ },
+ "ktc-019-ktc-mc-bkk-wrd": {
+  "colour": "#070b13",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/019_KTC-MC-BKK-WRD.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-020-ktc-vs-vj-sig": {
+  "colour": "#541913",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/020_KTC-VS-VJ-SIG.png",
+  "height": 154,
+  "width": 246
+ },
+ "ktc-021-ktc-vs-plat": {
+  "colour": "#e4dfdc",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/021_KTC-VS-PLAT.png",
+  "height": 154,
+  "width": 246
+ },
+ "ktc-022-ktc-mc-plat": {
+  "colour": "#404548",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/022_KTC-MC-PLAT.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-023-ktc-jcb-plat": {
+  "colour": "#1f2d45",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/023_KTC-JCB-PLAT.png",
+  "height": 167,
+  "width": 266
+ },
+ "ktc-024-ktc-upi-plat": {
+  "colour": "#b9bbbc",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/024_KTC-UPI-PLAT.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-025-ktc-vs-cb": {
+  "colour": "#2e5251",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/025_KTC-VS-CB.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-026-ktc-mc-cb": {
+  "colour": "#9ea4a3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/026_KTC-MC-CB.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-027-ktc-vs-bchak": {
+  "colour": "#6dac87",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/027_KTC-VS-BCHAK.png",
+  "height": 167,
+  "width": 266
+ },
+ "ktc-028-ktc-mc-bchak": {
+  "colour": "#6bac86",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/028_KTC-MC-BCHAK.png",
+  "height": 173,
+  "width": 277
+ },
+ "ktc-029-ktc-vs-bkk": {
+  "colour": "#207ba6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/029_KTC-VS-BKK.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-030-ktc-mc-bkk": {
+  "colour": "#9fa1a2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/030_KTC-MC-BKK.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-031-ktc-jcb-bkk": {
+  "colour": "#1c375b",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/031_KTC-JCB-BKK.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-032-ktc-vs-bhg": {
+  "colour": "#eef3f6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/032_KTC-VS-BHG.png",
+  "height": 253,
+  "width": 350
+ },
+ "ktc-033-ktc-mc-bhg": {
+  "colour": "#a5a7a5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/033_KTC-MC-BHG.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-034-ktc-mc-bwt": {
+  "colour": "#a6a6a7",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/034_KTC-MC-BWT.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-035-ktc-vs-big": {
+  "colour": "#334956",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/035_KTC-VS-BIG.png",
+  "height": 173,
+  "width": 277
+ },
+ "ktc-036-ktc-mc-big": {
+  "colour": "#9f9fa1",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/036_KTC-MC-BIG.png",
+  "height": 173,
+  "width": 277
+ },
+ "ktc-037-ktc-vs-bnh": {
+  "colour": "#3c5458",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/037_KTC-VS-BNH.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-038-ktc-mc-bnh": {
+  "colour": "#a5a7a5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/038_KTC-MC-BNH.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-039-ktc-mc-cuea": {
+  "colour": "#a4a1a3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/039_KTC-MC-CUEA.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-040-ktc-mc-dhip": {
+  "colour": "#367fa0",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/040_KTC-MC-DHIP.png",
+  "height": 186,
+  "width": 297
+ },
+ "ktc-041-ktc-mc-fairy": {
+  "colour": "#a9a9aa",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/041_KTC-MC-FAIRY.png",
+  "height": 186,
+  "width": 296
+ },
+ "ktc-042-ktc-vs-fco": {
+  "colour": "#284653",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/042_KTC-VS-FCO.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-043-ktc-mc-iam": {
+  "colour": "#0c625d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/043_KTC-MC-IAM.png",
+  "height": 173,
+  "width": 277
+ },
+ "ktc-044-ktc-mc-klang": {
+  "colour": "#a7a6a5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/044_KTC-MC-KLANG.png",
+  "height": 186,
+  "width": 297
+ },
+ "ktc-045-ktc-mc-mini": {
+  "colour": "#1c3643",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/045_KTC-MC-MINI.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-046-ktc-mc-ndsi": {
+  "colour": "#a3a0a3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/046_KTC-MC-NDSI.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-047-ktc-vs-rev": {
+  "colour": "#56181c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/047_KTC-VS-REV.png",
+  "height": 157,
+  "width": 251
+ },
+ "ktc-048-ktc-mc-rev": {
+  "colour": "#581d1e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/048_KTC-MC-REV.png",
+  "height": 173,
+  "width": 277
+ },
+ "ktc-049-ktc-vs-rop": {
+  "colour": "#789aad",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/049_KTC-VS-ROP.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-050-ktc-mc-rop": {
+  "colour": "#a7a8ac",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/050_KTC-MC-ROP.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-051-ktc-jcb-rop": {
+  "colour": "#474748",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/051_KTC-JCB-ROP.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-052-ktc-vs-smh": {
+  "colour": "#3c5459",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/052_KTC-VS-SMH.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-053-ktc-mc-smh": {
+  "colour": "#a5a7a5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/053_KTC-MC-SMH.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-054-ktc-vs-senior": {
+  "colour": "#3e535d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/054_KTC-VS-SENIOR.png",
+  "height": 181,
+  "width": 287
+ },
+ "ktc-055-ktc-mc-senior": {
+  "colour": "#615f63",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/055_KTC-MC-SENIOR.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-056-ktc-vs-snp": {
+  "colour": "#3d585f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/056_KTC-VS-SNP.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-057-ktc-mc-snp": {
+  "colour": "#a8a1a2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/057_KTC-MC-SNP.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-058-ktc-mc-ssc": {
+  "colour": "#4b4d4c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/058_KTC-MC-SSC.png",
+  "height": 180,
+  "width": 287
+ },
+ "ktc-059-ktc-mc-subaru": {
+  "colour": "#55595c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/059_KTC-MC-SUBARU.png",
+  "height": 173,
+  "width": 276
+ },
+ "ktc-060-ktc-mc-taweekit": {
+  "colour": "#a8a7a8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/060_KTC-MC-TAWEEKIT.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-061-ktc-mc-burirum": {
+  "colour": "#926135",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/061_KTC-MC-BURIRUM.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-062-ktc-vs-thaipa": {
+  "colour": "#7c97a5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/062_KTC-VS-THAIPA.png",
+  "height": 173,
+  "width": 277
+ },
+ "ktc-063-ktc-mc-nbc": {
+  "colour": "#b1adad",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/063_KTC-MC-NBC.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-064-ktc-vs-thon": {
+  "colour": "#2d4854",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/064_KTC-VS-THON.png",
+  "height": 181,
+  "width": 287
+ },
+ "ktc-065-ktc-mc-thon": {
+  "colour": "#2f3a41",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/065_KTC-MC-THON.png",
+  "height": 181,
+  "width": 287
+ },
+ "ktc-066-ktc-mc-toyata-sasa": {
+  "colour": "#403727",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/066_KTC-MC-Toyata-SASA.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-067-ktc-mc-vejthani": {
+  "colour": "#a2a4a4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/067_KTC-MC-Vejthani.png",
+  "height": 180,
+  "width": 286
+ },
+ "ktc-068-ktc-agoda-x-wrm": {
+  "colour": "#100e10",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/068_KTC_AGODA_X_WRM.png",
+  "height": 193,
+  "width": 306
+ },
+ "ktc-069-ktc-agoda-wrm": {
+  "colour": "#0c1013",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/069_KTC_AGODA_WRM.png",
+  "height": 193,
+  "width": 306
+ },
+ "ktc-070-ktc-agoda-plat-mc": {
+  "colour": "#eaeef0",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/070_KTC_AGODA_PLAT_MC.png",
+  "height": 193,
+  "width": 306
+ },
+ "ktc-071-ktc-bcsk-plat-vc": {
+  "colour": "#585757",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/071_KTC_BCSK_PLAT_VC.png",
+  "height": 158,
+  "width": 251
+ },
+ "ktc-072-ktc-dig-vs-pla": {
+  "colour": "#afaead",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/072_KTC-DIG-VS-PLA.png",
+  "height": 311,
+  "width": 498
+ },
+ "ktc-073-ktc-dig-mc-pla": {
+  "colour": "#a9a7a6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/341_3750232/073_%20KTC-DIG-MC-PLA.png",
+  "height": 311,
+  "width": 498
+ }
+}

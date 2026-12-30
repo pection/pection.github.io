@@ -1,0 +1,140 @@
+{
+ "aeon-b-quik-visa-card": {
+  "colour": "#57585a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/B-Quik-Visa-Card.png",
+  "height": 153,
+  "width": 244
+ },
+ "aeon-classic-jcb-card": {
+  "colour": "#766aae",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Classic_JCB_Card.png",
+  "height": 229,
+  "width": 144
+ },
+ "aeon-classic-mastercard": {
+  "colour": "#7569ae",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Classic_Mastercard.png",
+  "height": 229,
+  "width": 144
+ },
+ "aeon-classic-visa-card": {
+  "colour": "#766aae",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Classic_Visa_Card.png",
+  "height": 229,
+  "width": 144
+ },
+ "aeon-club-thailand-jcb-card": {
+  "colour": "#1164a8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Club_Thailand_JCB_Card.png",
+  "height": 149,
+  "width": 238
+ },
+ "aeon-club-thailand-mastercard": {
+  "colour": "#116cb0",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Club-Thailand-Mastercard.png",
+  "height": 153,
+  "width": 244
+ },
+ "aeon-club-thailand-visa-card": {
+  "colour": "#106cb1",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Club_Thailand_VISA_Card.png",
+  "height": 153,
+  "width": 244
+ },
+ "aeon-gold-mastercard": {
+  "colour": "#101721",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Gold_Mastercard.png",
+  "height": 229,
+  "width": 144
+ },
+ "aeon-gold-visa-card": {
+  "colour": "#0e1821",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Gold_Visa_Card.png",
+  "height": 229,
+  "width": 144
+ },
+ "aeon-jcb-gold": {
+  "colour": "#0e1821",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/JCB_GOLD.png",
+  "height": 229,
+  "width": 144
+ },
+ "aeon-jcb-j-premier": {
+  "colour": "#a7a6ae",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/AEON_JCB_J-PREMIER.png",
+  "height": 250,
+  "width": 398
+ },
+ "aeon-m-gen": {
+  "colour": "#1b3750",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/m-gen.png",
+  "height": 296,
+  "width": 185
+ },
+ "aeon-next-gen-card-2": {
+  "colour": "#d8dded",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Next%20Gen_card-2.png",
+  "height": 490,
+  "width": 760
+ },
+ "aeon-petster-visa": {
+  "colour": "#a8aaad",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/PETSTER_VISA.png",
+  "height": 126,
+  "width": 200
+ },
+ "aeon-primo-card-size-202x128px": {
+  "colour": "#8988fb",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/AEON%20Primo%20Card_Size%20202x128px.png",
+  "height": 126,
+  "width": 200
+ },
+ "aeon-rabbit-credit-card": {
+  "colour": "#040404",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/AEON%20Rabbit%20Credit%20Card.png",
+  "height": 478,
+  "width": 760
+ },
+ "aeon-ropplatinum01": {
+  "colour": "#9c9c9d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/ropplatinum01.png",
+  "height": 116,
+  "width": 185
+ },
+ "aeon-royal-orchid-plus-jcb-platinum-card": {
+  "colour": "#a3a2a4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Royal%20Orchid%20Plus%20JCB%20Platinum%20Card.png",
+  "height": 478,
+  "width": 760
+ },
+ "aeon-royal-orchid-plus-world-mastercard": {
+  "colour": "#535055",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Royal%20Orchid%20Plus%20World%20Mastercard.png",
+  "height": 153,
+  "width": 244
+ },
+ "aeon-unionpay-platinum": {
+  "colour": "#0b0b0b",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/UnionPay%20Platinum.png",
+  "height": 156,
+  "width": 248
+ },
+ "aeon-visa-platinum-card": {
+  "colour": "#9a99a2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Aeon%20Visa%20Platinum%20card.png",
+  "height": 200,
+  "width": 126
+ },
+ "aeon-wellness-platinum-credit-card": {
+  "colour": "#ac7763",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Wellness%20Platinum%20Credit%20Card.png",
+  "height": 159,
+  "width": 253
+ },
+ "aeon-world-mastercard": {
+  "colour": "#9a9aa3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/198126_5275696/Aeon%20World%20Mastercard.png",
+  "height": 200,
+  "width": 126
+ }
+}

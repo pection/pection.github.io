@@ -1,0 +1,14 @@
+{
+ "firstchoice-dfv-xu": {
+  "colour": "#134aa4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/350_5217755/DFV_XU.png",
+  "height": 483,
+  "width": 760
+ },
+ "firstchoice-kfv-platinum": {
+  "colour": "#0b2446",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/350_5217755/KFV_Platinum.png",
+  "height": 760,
+  "width": 481
+ }
+}

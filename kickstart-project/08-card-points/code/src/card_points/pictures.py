@@ -13,6 +13,7 @@ from . import store
 def clean(blob):
     """Cut the empty border off. Returns the picture and its colour as #rrggbb."""
     picture = Image.open(io.BytesIO(blob)).convert("RGBA")
+    picture.thumbnail((900, 900))  # some are 4,000 pixels wide, and looking at every pixel of those is slow
     wide, high = picture.size
     empty = [a <= 60 or min(r, g, b) >= 238 for r, g, b, a in picture.getdata()]
 

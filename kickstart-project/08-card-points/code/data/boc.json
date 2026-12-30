@@ -1,0 +1,1050 @@
+{
+ "data_date": "2026-12-30",
+ "pulled": "2026-12-30",
+ "cards": {
+  "boc-052-cupc": {
+   "code": "052-CUPC",
+   "name": "Great Wall International UnionPay Classic",
+   "network": "Unionpay",
+   "audience": "ไม่มีเงื่อนไขพิเศษ",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-CUPC.png",
+   "first_seen": "2026-12-30",
+   "facts": {
+    "productBenefitType": {
+     "text": "คะแนนสะสม",
+     "since": "2026-12-30"
+    },
+    "productBenefitMain": {
+     "text": "?Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินทาง วงเงินคุ้มครองสูงสุดถึง 8 ล้านบาท\n?Installment Plan\nแบ่งจ่ายง่ายๆ ทุกการใช้จ่าย ช่วยแบ่งเบาภาระยอดบัญชีของคุณด้วยโปรแกรมผ่อนชำระ Installment Plan เมื่อมียอดใช้จ่ายผ่านบัตรชำระค่าสินค้า/บริการ มากกว่า 3,000 บาทขึ้นไป สามารถเลือกแบ่งจ่ายได้เป็น 3, 6, และสูงสุดถึง 9 งวด และมีอัตราค่าธรรมเนียมการผ่อนชำระเพียง 2%, 4%, และ 6% ตามลำดับ\n?Reward Points\nรับคะแนนสะสมแลกของรางวัลง่ายๆ ให้คุณสะสมคะแนนง่ายๆ เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม และ 1 คะแนนสำหรับบัตรทองและคลาสสิก\nพิเศษ เมื่อแบ่งจ่ายชำระค่าสินค้า/บริการกับโปรแกรมผ่อนชำระ Installment Plan ทุกๆ 5 บาทหรือ 1 หยวน รับเพิ่มอีก 1 คะแนนสำหรับบัตรทุกประเภท\n?52-Day Interest-Free Period\nฟรี ค่าธรรมเนียมแรกเข้า และค่าธรรมเนียมรายปีปีแรก ทั้งบัตรหลักและบัตรเสริมสำหรับสมาชิกบัตรใหม่ และฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "primaryAgeOfHolder": {
+     "text": "20-60 ปี",
+     "since": "2026-12-30"
+    },
+    "minIncomePerMonthDisplay": {
+     "text": "18,000 บาท/เดือน\nเงื่อนไข:\n- ฐานเงินเดือนขั้นต่ำ 18,000 บาทและมีรายได้อื่นๆ รวมตั้งแต่ 30,000 บาทขึ้นไปต่อเดือน ทั้งชาวไทยและชาวต่างประเทศที่ทำงานอยู่ในประเทศไทย",
+     "since": "2026-12-30"
+    },
+    "interestFreePeriodDisplay": {
+     "text": "52 วัน",
+     "since": "2026-12-30"
+    },
+    "crditLineMax": {
+     "text": "2-5 เท่าของรายได้",
+     "since": "2026-12-30"
+    },
+    "primaryHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "primaryHolderAnnualFee": {
+     "text": "ปีแรก: 800 บาท\nปีถัดไป: 800 บาท\nเงื่อนไข:\nฟรีค่าธรรมเนียมรายปีปีแรกและฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "replacementCardFee": {
+     "text": "200 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "CostFXRisk": {
+     "text": "ไม่เกิน 2.5% ของอัตราแลกเปลี่ยนอ้างอิง",
+     "since": "2026-12-30"
+    },
+    "replacementCardFPinFee": {
+     "text": "100 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "copyStatementFee": {
+     "text": "200 บาท/ครั้ง\nเงื่อนไข:\n-200 บาท/บัตร/เดือน กรณีขอย้อนหลังเกิน 3 เดือน",
+     "since": "2026-12-30"
+    },
+    "TransactionVerifyFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "copySaleSlipFee": {
+     "text": "100-300 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "fineChequeReturn": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "GovernmentAgencyRelatedPaymentFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "otherFee": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "freePaymentChannel": {
+     "text": "- ชำระที่สำนักงานทุกแห่ง ของธนาคารแห่งประเทศจีน (ไทย) จำกัด (มหาชน)\n-ชำระโดยวิธีการตัดผ่านบัญชีของธนาคารแห่งประเทศจีน\n-ชำระผ่าน Counter service\n-ชำระผ่าน Tesco Lotus\n-ชำระผ่าน Mobile banking",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFeeOther": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFeeOther": {
+     "text": "ธนาคารซีไอเอ็มบีไทย\n10 บาท/รายการ (สำหรับกรุงเทพฯและปริมณฑล), 15บาท/รายการ (สำหรับพื้นที่ต่างจังหวัด)",
+     "since": "2026-12-30"
+    },
+    "CounterServiceFeeOther": {
+     "text": "ชำระที่เคาน์เตอร์เซอร์วิส ไม่มีค่าธรรมเนียม\nชำระที่เทสโก้ โลตัส ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOnlineFee": {
+     "text": "ชำระผ่าน Internet หรือ Mobile Banking ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentCDMATMFee": {
+     "text": "ชำระผ่านเครื่อง CDM/ATM ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentPhoneFee": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "paymentChequeOrMoneyOrderFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOtherChannelFee": {
+     "text": "ชำระที่ตู้รับชำระเงินของบริษัท ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "minAmountRequiredPaymentDisplay": {
+     "text": "5% ของยอดเงินตามใบแจ้งยอด หรือไม่น้อยกว่า 0 บาท แล้วแต่จำนวนใดจะสูงกว่า",
+     "since": "2026-12-30"
+    },
+    "interestPenaltiyServiceFeeAndOtherChargeDisplay": {
+     "text": "16% ต่อปี จากวันจ่ายเงินให้ร้านค้า",
+     "since": "2026-12-30"
+    },
+    "debtCollectionFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "InterestPenaltyServiceFeeAndOtherChargeCashAdvance": {
+     "text": "16 %ต่อปี จากวันที่ทำรายการ",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceFee": {
+     "text": "3% ของเงินที่เบิกถอน",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceCondition": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceAmountMin": {
+     "text": "ขั้นต่ำ 100 บาท บาท\nและ\nไม่เกิน 40% ของวงเงิน",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardMax": {
+     "text": "3 ใบ",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAge": {
+     "text": "15 ปี",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAnnualFeeFirstYear": {
+     "text": "ปีแรก: 800 บาท\nปีถัดไป: 800 บาท\nเงื่อนไข:\n-ฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "url": {
+     "text": "https://www.bankofchina.co.th/th/pbservice/pb4/201210/t20121010_2004349.html",
+     "since": "2026-12-30"
+    },
+    "feeurl": {
+     "text": "https://www.bankofchina.co.th/th/bocinfo/bi4/201306/t20130620_2323125.html",
+     "since": "2026-12-30"
+    }
+   }
+  },
+  "boc-052-cupg": {
+   "code": "052-CUPG",
+   "name": "Great Wall International UnionPay Gold",
+   "network": "Unionpay",
+   "audience": "ไม่มีเงื่อนไขพิเศษ",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-CUPG.png",
+   "first_seen": "2026-12-30",
+   "facts": {
+    "productBenefitType": {
+     "text": "คะแนนสะสม",
+     "since": "2026-12-30"
+    },
+    "productBenefitMain": {
+     "text": "?Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินทาง วงเงินคุ้มครองสูงสุดถึง 8 ล้านบาท\n?Installment Plan\nแบ่งจ่ายง่ายๆ ทุกการใช้จ่าย ช่วยแบ่งเบาภาระยอดบัญชีของคุณด้วยโปรแกรมผ่อนชำระ Installment Plan เมื่อมียอดใช้จ่ายผ่านบัตรชำระค่าสินค้า/บริการ มากกว่า 3,000 บาทขึ้นไป สามารถเลือกแบ่งจ่ายได้เป็น 3, 6, และสูงสุดถึง 9 งวด และมีอัตราค่าธรรมเนียมการผ่อนชำระเพียง 2%, 4%, และ 6% ตามลำดับ\n?Reward Points\nรับคะแนนสะสมแลกของรางวัลง่ายๆ ให้คุณสะสมคะแนนง่ายๆ เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม และ 1 คะแนนสำหรับบัตรทองและคลาสสิก\nพิเศษ เมื่อแบ่งจ่ายชำระค่าสินค้า/บริการกับโปรแกรมผ่อนชำระ Installment Plan ทุกๆ 5 บาทหรือ 1 หยวน รับเพิ่มอีก 1 คะแนนสำหรับบัตรทุกประเภท\n?52-Day Interest-Free Period\nฟรี ค่าธรรมเนียมแรกเข้า และค่าธรรมเนียมรายปีปีแรก ทั้งบัตรหลักและบัตรเสริมสำหรับสมาชิกบัตรใหม่ และฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "primaryAgeOfHolder": {
+     "text": "20-60 ปี",
+     "since": "2026-12-30"
+    },
+    "minIncomePerMonthDisplay": {
+     "text": "18,000 บาท/เดือน\nเงื่อนไข:\n- ฐานเงินเดือนขั้นต่ำ 18,000 บาทและมีรายได้อื่นๆ รวมตั้งแต่ 30,000 บาทขึ้นไปต่อเดือน ทั้งชาวไทยและชาวต่างประเทศที่ทำงานอยู่ในประเทศไทย",
+     "since": "2026-12-30"
+    },
+    "interestFreePeriodDisplay": {
+     "text": "52 วัน",
+     "since": "2026-12-30"
+    },
+    "crditLineMax": {
+     "text": "2-5 เท่าของรายได้",
+     "since": "2026-12-30"
+    },
+    "primaryHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "primaryHolderAnnualFee": {
+     "text": "ปีแรก: 1,300 บาท\nปีถัดไป: 1,300 บาท\nเงื่อนไข:\nฟรีค่าธรรมเนียมรายปีปีแรกและฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "replacementCardFee": {
+     "text": "200 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "CostFXRisk": {
+     "text": "ไม่เกิน 2.5% ของอัตราแลกเปลี่ยนอ้างอิง",
+     "since": "2026-12-30"
+    },
+    "replacementCardFPinFee": {
+     "text": "100 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "copyStatementFee": {
+     "text": "200 บาท/ครั้ง\nเงื่อนไข:\n-200 บาท/บัตร/เดือน กรณีขอย้อนหลังเกิน 3 เดือน",
+     "since": "2026-12-30"
+    },
+    "TransactionVerifyFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "copySaleSlipFee": {
+     "text": "100-300 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "fineChequeReturn": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "GovernmentAgencyRelatedPaymentFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "otherFee": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "freePaymentChannel": {
+     "text": "- ชำระที่สำนักงานทุกแห่ง ของธนาคารแห่งประเทศจีน (ไทย) จำกัด (มหาชน)\n-ชำระโดยวิธีการตัดผ่านบัญชีของธนาคารแห่งประเทศจีน\n-ชำระผ่าน Counter service\n-ชำระผ่าน Tesco Lotus\n-ชำระผ่าน Mobile banking",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFeeOther": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFeeOther": {
+     "text": "ธนาคารซีไอเอ็มบีไทย\n10 บาท/รายการ (สำหรับกรุงเทพฯและปริมณฑล), 15บาท/รายการ (สำหรับพื้นที่ต่างจังหวัด)",
+     "since": "2026-12-30"
+    },
+    "CounterServiceFeeOther": {
+     "text": "ชำระที่เคาน์เตอร์เซอร์วิส ไม่มีค่าธรรมเนียม\nชำระที่เทสโก้ โลตัส ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOnlineFee": {
+     "text": "ชำระผ่าน Internet หรือ Mobile Banking ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentCDMATMFee": {
+     "text": "ชำระผ่านเครื่อง CDM/ATM ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentPhoneFee": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "paymentChequeOrMoneyOrderFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOtherChannelFee": {
+     "text": "ชำระที่ตู้รับชำระเงินของบริษัท ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "minAmountRequiredPaymentDisplay": {
+     "text": "5% ของยอดเงินตามใบแจ้งยอด หรือไม่น้อยกว่า 0 บาท แล้วแต่จำนวนใดจะสูงกว่า",
+     "since": "2026-12-30"
+    },
+    "interestPenaltiyServiceFeeAndOtherChargeDisplay": {
+     "text": "16% ต่อปี จากวันจ่ายเงินให้ร้านค้า",
+     "since": "2026-12-30"
+    },
+    "debtCollectionFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "InterestPenaltyServiceFeeAndOtherChargeCashAdvance": {
+     "text": "16 %ต่อปี จากวันที่ทำรายการ",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceFee": {
+     "text": "3% ของเงินที่เบิกถอน",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceCondition": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceAmountMin": {
+     "text": "ขั้นต่ำ 100 บาท บาท\nและ\nไม่เกิน 40% ของวงเงิน",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardMax": {
+     "text": "3 ใบ",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAge": {
+     "text": "15 ปี",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAnnualFeeFirstYear": {
+     "text": "ปีแรก: 1,300 บาท\nปีถัดไป: 1,300 บาท\nเงื่อนไข:\n-ฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "url": {
+     "text": "https://www.bankofchina.co.th/th/pbservice/pb4/201210/t20121010_2004349.html",
+     "since": "2026-12-30"
+    },
+    "feeurl": {
+     "text": "https://www.bankofchina.co.th/th/bocinfo/bi4/201306/t20130620_2323125.html",
+     "since": "2026-12-30"
+    }
+   }
+  },
+  "boc-052-cupp": {
+   "code": "052-CUPP",
+   "name": "Great Wall International UnionPay Platinum",
+   "network": "Unionpay",
+   "audience": "ไม่มีเงื่อนไขพิเศษ",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-CUPP.png",
+   "first_seen": "2026-12-30",
+   "facts": {
+    "productBenefitType": {
+     "text": "คะแนนสะสม",
+     "since": "2026-12-30"
+    },
+    "productBenefitMain": {
+     "text": "?Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินทาง วงเงินคุ้มครองสูงสุดถึง 8 ล้านบาท\n?Installment Plan\nแบ่งจ่ายง่ายๆ ทุกการใช้จ่าย ช่วยแบ่งเบาภาระยอดบัญชีของคุณด้วยโปรแกรมผ่อนชำระ Installment Plan เมื่อมียอดใช้จ่ายผ่านบัตรชำระค่าสินค้า/บริการ มากกว่า 3,000 บาทขึ้นไป สามารถเลือกแบ่งจ่ายได้เป็น 3, 6, และสูงสุดถึง 9 งวด และมีอัตราค่าธรรมเนียมการผ่อนชำระเพียง 2%, 4%, และ 6% ตามลำดับ\n?Reward Points\nรับคะแนนสะสมแลกของรางวัลง่ายๆ ให้คุณสะสมคะแนนง่ายๆ เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม และ 1 คะแนนสำหรับบัตรทองและคลาสสิก\nพิเศษ เมื่อแบ่งจ่ายชำระค่าสินค้า/บริการกับโปรแกรมผ่อนชำระ Installment Plan ทุกๆ 5 บาทหรือ 1 หยวน รับเพิ่มอีก 1 คะแนนสำหรับบัตรทุกประเภท\n?52-Day Interest-Free Period\nฟรี ค่าธรรมเนียมแรกเข้า และค่าธรรมเนียมรายปีปีแรก ทั้งบัตรหลักและบัตรเสริมสำหรับสมาชิกบัตรใหม่ และฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "primaryAgeOfHolder": {
+     "text": "20-60 ปี",
+     "since": "2026-12-30"
+    },
+    "minIncomePerMonthDisplay": {
+     "text": "18,000 บาท/เดือน\nเงื่อนไข:\n- ฐานเงินเดือนขั้นต่ำ 18,000 บาทและมีรายได้อื่นๆ รวมตั้งแต่ 30,000 บาทขึ้นไปต่อเดือน ทั้งชาวไทยและชาวต่างประเทศที่ทำงานอยู่ในประเทศไทย",
+     "since": "2026-12-30"
+    },
+    "interestFreePeriodDisplay": {
+     "text": "52 วัน",
+     "since": "2026-12-30"
+    },
+    "crditLineMax": {
+     "text": "2-5 เท่าของรายได้",
+     "since": "2026-12-30"
+    },
+    "primaryHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "primaryHolderAnnualFee": {
+     "text": "ปีแรก: 3,500 บาท\nปีถัดไป: 3,500 บาท\nเงื่อนไข:\nฟรีค่าธรรมเนียมรายปีปีแรกและฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "replacementCardFee": {
+     "text": "200 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "CostFXRisk": {
+     "text": "ไม่เกิน 2.5% ของอัตราแลกเปลี่ยนอ้างอิง",
+     "since": "2026-12-30"
+    },
+    "replacementCardFPinFee": {
+     "text": "100 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "copyStatementFee": {
+     "text": "200 บาท/ครั้ง\nเงื่อนไข:\n-200 บาท/บัตร/เดือน กรณีขอย้อนหลังเกิน 3 เดือน",
+     "since": "2026-12-30"
+    },
+    "TransactionVerifyFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "copySaleSlipFee": {
+     "text": "100-300 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "fineChequeReturn": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "GovernmentAgencyRelatedPaymentFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "otherFee": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "freePaymentChannel": {
+     "text": "- ชำระที่สำนักงานทุกแห่ง ของธนาคารแห่งประเทศจีน (ไทย) จำกัด (มหาชน)\n-ชำระโดยวิธีการตัดผ่านบัญชีของธนาคารแห่งประเทศจีน\n-ชำระผ่าน Counter service\n-ชำระผ่าน Tesco Lotus\n-ชำระผ่าน Mobile banking",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFeeOther": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFeeOther": {
+     "text": "ธนาคารซีไอเอ็มบีไทย\n10 บาท/รายการ (สำหรับกรุงเทพฯและปริมณฑล), 15บาท/รายการ (สำหรับพื้นที่ต่างจังหวัด)",
+     "since": "2026-12-30"
+    },
+    "CounterServiceFeeOther": {
+     "text": "ชำระที่เคาน์เตอร์เซอร์วิส ไม่มีค่าธรรมเนียม\nชำระที่เทสโก้ โลตัส ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOnlineFee": {
+     "text": "ชำระผ่าน Internet หรือ Mobile Banking ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentCDMATMFee": {
+     "text": "ชำระผ่านเครื่อง CDM/ATM ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentPhoneFee": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "paymentChequeOrMoneyOrderFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOtherChannelFee": {
+     "text": "ชำระที่ตู้รับชำระเงินของบริษัท ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "minAmountRequiredPaymentDisplay": {
+     "text": "5% ของยอดเงินตามใบแจ้งยอด หรือไม่น้อยกว่า 0 บาท แล้วแต่จำนวนใดจะสูงกว่า",
+     "since": "2026-12-30"
+    },
+    "interestPenaltiyServiceFeeAndOtherChargeDisplay": {
+     "text": "16% ต่อปี จากวันจ่ายเงินให้ร้านค้า",
+     "since": "2026-12-30"
+    },
+    "debtCollectionFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "InterestPenaltyServiceFeeAndOtherChargeCashAdvance": {
+     "text": "16 %ต่อปี จากวันที่ทำรายการ",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceFee": {
+     "text": "3% ของเงินที่เบิกถอน",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceCondition": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceAmountMin": {
+     "text": "ขั้นต่ำ 100 บาท บาท\nและ\nไม่เกิน 40% ของวงเงิน",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardMax": {
+     "text": "3 ใบ",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAge": {
+     "text": "15 ปี",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAnnualFeeFirstYear": {
+     "text": "ปีแรก: 3,500 บาท\nปีถัดไป: 3,500 บาท\nเงื่อนไข:\n-ฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "url": {
+     "text": "https://www.bankofchina.co.th/th/pbservice/pb4/201210/t20121010_2004349.html",
+     "since": "2026-12-30"
+    },
+    "feeurl": {
+     "text": "https://www.bankofchina.co.th/th/bocinfo/bi4/201306/t20130620_2323125.html",
+     "since": "2026-12-30"
+    }
+   }
+  },
+  "boc-052-mcc": {
+   "code": "052-MCC",
+   "name": "Great Wall International MasterCard Classic",
+   "network": "Mastercard",
+   "audience": "ไม่มีเงื่อนไขพิเศษ",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-MCC.png",
+   "first_seen": "2026-12-30",
+   "facts": {
+    "productBenefitType": {
+     "text": "คะแนนสะสม",
+     "since": "2026-12-30"
+    },
+    "productBenefitMain": {
+     "text": "?Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินทาง วงเงินคุ้มครองสูงสุดถึง 8 ล้านบาท\n?Installment Plan\nแบ่งจ่ายง่ายๆ ทุกการใช้จ่าย ช่วยแบ่งเบาภาระยอดบัญชีของคุณด้วยโปรแกรมผ่อนชำระ Installment Plan เมื่อมียอดใช้จ่ายผ่านบัตรชำระค่าสินค้า/บริการ มากกว่า 3,000 บาทขึ้นไป สามารถเลือกแบ่งจ่ายได้เป็น 3, 6, และสูงสุดถึง 9 งวด และมีอัตราค่าธรรมเนียมการผ่อนชำระเพียง 2%, 4%, และ 6% ตามลำดับ\n?Reward Points\nรับคะแนนสะสมแลกของรางวัลง่ายๆ ให้คุณสะสมคะแนนง่ายๆ เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม และ 1 คะแนนสำหรับบัตรทองและคลาสสิก\nพิเศษ เมื่อแบ่งจ่ายชำระค่าสินค้า/บริการกับโปรแกรมผ่อนชำระ Installment Plan ทุกๆ 5 บาทหรือ 1 หยวน รับเพิ่มอีก 1 คะแนนสำหรับบัตรทุกประเภท\n?52-Day Interest-Free Period\nฟรี ค่าธรรมเนียมแรกเข้า และค่าธรรมเนียมรายปีปีแรก ทั้งบัตรหลักและบัตรเสริมสำหรับสมาชิกบัตรใหม่ และฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "primaryAgeOfHolder": {
+     "text": "20-60 ปี",
+     "since": "2026-12-30"
+    },
+    "minIncomePerMonthDisplay": {
+     "text": "18,000 บาท/เดือน\nเงื่อนไข:\n- ฐานเงินเดือนขั้นต่ำ 18,000 บาทและมีรายได้อื่นๆ รวมตั้งแต่ 30,000 บาทขึ้นไปต่อเดือน ทั้งชาวไทยและชาวต่างประเทศที่ทำงานอยู่ในประเทศไทย",
+     "since": "2026-12-30"
+    },
+    "interestFreePeriodDisplay": {
+     "text": "52 วัน",
+     "since": "2026-12-30"
+    },
+    "crditLineMax": {
+     "text": "2-5 เท่าของรายได้",
+     "since": "2026-12-30"
+    },
+    "primaryHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "primaryHolderAnnualFee": {
+     "text": "ปีแรก: 800 บาท\nปีถัดไป: 800 บาท\nเงื่อนไข:\nฟรีค่าธรรมเนียมรายปีปีแรกและฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "replacementCardFee": {
+     "text": "200 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "CostFXRisk": {
+     "text": "ไม่เกิน 2.5% ของอัตราแลกเปลี่ยนอ้างอิง",
+     "since": "2026-12-30"
+    },
+    "replacementCardFPinFee": {
+     "text": "100 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "copyStatementFee": {
+     "text": "200 บาท/ครั้ง\nเงื่อนไข:\n-200 บาท/บัตร/เดือน กรณีขอย้อนหลังเกิน 3 เดือน",
+     "since": "2026-12-30"
+    },
+    "TransactionVerifyFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "copySaleSlipFee": {
+     "text": "100-300 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "fineChequeReturn": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "GovernmentAgencyRelatedPaymentFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "otherFee": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "freePaymentChannel": {
+     "text": "- ชำระที่สำนักงานทุกแห่ง ของธนาคารแห่งประเทศจีน (ไทย) จำกัด (มหาชน)\n-ชำระโดยวิธีการตัดผ่านบัญชีของธนาคารแห่งประเทศจีน\n-ชำระผ่าน Counter service\n-ชำระผ่าน Tesco Lotus\n-ชำระผ่าน Mobile banking",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFeeOther": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFeeOther": {
+     "text": "ธนาคารซีไอเอ็มบีไทย\n10 บาท/รายการ (สำหรับกรุงเทพฯและปริมณฑล), 15บาท/รายการ (สำหรับพื้นที่ต่างจังหวัด)",
+     "since": "2026-12-30"
+    },
+    "CounterServiceFeeOther": {
+     "text": "ชำระที่เคาน์เตอร์เซอร์วิส ไม่มีค่าธรรมเนียม\nชำระที่เทสโก้ โลตัส ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOnlineFee": {
+     "text": "ชำระผ่าน Internet หรือ Mobile Banking ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentCDMATMFee": {
+     "text": "ชำระผ่านเครื่อง CDM/ATM ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentPhoneFee": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "paymentChequeOrMoneyOrderFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOtherChannelFee": {
+     "text": "ชำระที่ตู้รับชำระเงินของบริษัท ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "minAmountRequiredPaymentDisplay": {
+     "text": "5% ของยอดเงินตามใบแจ้งยอด หรือไม่น้อยกว่า 0 บาท แล้วแต่จำนวนใดจะสูงกว่า",
+     "since": "2026-12-30"
+    },
+    "interestPenaltiyServiceFeeAndOtherChargeDisplay": {
+     "text": "16% ต่อปี จากวันจ่ายเงินให้ร้านค้า",
+     "since": "2026-12-30"
+    },
+    "debtCollectionFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "InterestPenaltyServiceFeeAndOtherChargeCashAdvance": {
+     "text": "16 %ต่อปี จากวันที่ทำรายการ",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceFee": {
+     "text": "3% ของเงินที่เบิกถอน",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceCondition": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceAmountMin": {
+     "text": "ขั้นต่ำ 100 บาท บาท\nและ\nไม่เกิน 40% ของวงเงิน",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardMax": {
+     "text": "3 ใบ",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAge": {
+     "text": "15 ปี",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAnnualFeeFirstYear": {
+     "text": "ปีแรก: 800 บาท\nปีถัดไป: 800 บาท\nเงื่อนไข:\n-ฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "url": {
+     "text": "https://www.bankofchina.co.th/th/pbservice/pb4/201210/t20121010_2004349.html",
+     "since": "2026-12-30"
+    },
+    "feeurl": {
+     "text": "https://www.bankofchina.co.th/th/bocinfo/bi4/201306/t20130620_2323125.html",
+     "since": "2026-12-30"
+    }
+   }
+  },
+  "boc-052-mcg": {
+   "code": "052-MCG",
+   "name": "Great Wall International MasterCard Gold",
+   "network": "Mastercard",
+   "audience": "ไม่มีเงื่อนไขพิเศษ",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-MCG.png",
+   "first_seen": "2026-12-30",
+   "facts": {
+    "productBenefitType": {
+     "text": "คะแนนสะสม",
+     "since": "2026-12-30"
+    },
+    "productBenefitMain": {
+     "text": "?Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินทาง วงเงินคุ้มครองสูงสุดถึง 8 ล้านบาท\n?Installment Plan\nแบ่งจ่ายง่ายๆ ทุกการใช้จ่าย ช่วยแบ่งเบาภาระยอดบัญชีของคุณด้วยโปรแกรมผ่อนชำระ Installment Plan เมื่อมียอดใช้จ่ายผ่านบัตรชำระค่าสินค้า/บริการ มากกว่า 3,000 บาทขึ้นไป สามารถเลือกแบ่งจ่ายได้เป็น 3, 6, และสูงสุดถึง 9 งวด และมีอัตราค่าธรรมเนียมการผ่อนชำระเพียง 2%, 4%, และ 6% ตามลำดับ\n?Reward Points\nรับคะแนนสะสมแลกของรางวัลง่ายๆ ให้คุณสะสมคะแนนง่ายๆ เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม และ 1 คะแนนสำหรับบัตรทองและคลาสสิก\nพิเศษ เมื่อแบ่งจ่ายชำระค่าสินค้า/บริการกับโปรแกรมผ่อนชำระ Installment Plan ทุกๆ 5 บาทหรือ 1 หยวน รับเพิ่มอีก 1 คะแนนสำหรับบัตรทุกประเภท\n?52-Day Interest-Free Period\nฟรี ค่าธรรมเนียมแรกเข้า และค่าธรรมเนียมรายปีปีแรก ทั้งบัตรหลักและบัตรเสริมสำหรับสมาชิกบัตรใหม่ และฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "primaryAgeOfHolder": {
+     "text": "20-60 ปี",
+     "since": "2026-12-30"
+    },
+    "minIncomePerMonthDisplay": {
+     "text": "18,000 บาท/เดือน\nเงื่อนไข:\n- ฐานเงินเดือนขั้นต่ำ 18,000 บาทและมีรายได้อื่นๆ รวมตั้งแต่ 30,000 บาทขึ้นไปต่อเดือน ทั้งชาวไทยและชาวต่างประเทศที่ทำงานอยู่ในประเทศไทย",
+     "since": "2026-12-30"
+    },
+    "interestFreePeriodDisplay": {
+     "text": "52 วัน",
+     "since": "2026-12-30"
+    },
+    "crditLineMax": {
+     "text": "2-5 เท่าของรายได้",
+     "since": "2026-12-30"
+    },
+    "primaryHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "primaryHolderAnnualFee": {
+     "text": "ปีแรก: 1,300 บาท\nปีถัดไป: 1,300 บาท\nเงื่อนไข:\nฟรีค่าธรรมเนียมรายปีปีแรกและฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "replacementCardFee": {
+     "text": "200 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "CostFXRisk": {
+     "text": "ไม่เกิน 2.5% ของอัตราแลกเปลี่ยนอ้างอิง",
+     "since": "2026-12-30"
+    },
+    "replacementCardFPinFee": {
+     "text": "100 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "copyStatementFee": {
+     "text": "200 บาท/ครั้ง\nเงื่อนไข:\n-200 บาท/บัตร/เดือน กรณีขอย้อนหลังเกิน 3 เดือน",
+     "since": "2026-12-30"
+    },
+    "TransactionVerifyFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "copySaleSlipFee": {
+     "text": "100-300 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "fineChequeReturn": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "GovernmentAgencyRelatedPaymentFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "otherFee": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "freePaymentChannel": {
+     "text": "- ชำระที่สำนักงานทุกแห่ง ของธนาคารแห่งประเทศจีน (ไทย) จำกัด (มหาชน)\n-ชำระโดยวิธีการตัดผ่านบัญชีของธนาคารแห่งประเทศจีน\n-ชำระผ่าน Counter service\n-ชำระผ่าน Tesco Lotus\n-ชำระผ่าน Mobile banking",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFeeOther": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFeeOther": {
+     "text": "ธนาคารซีไอเอ็มบีไทย\n10 บาท/รายการ (สำหรับกรุงเทพฯและปริมณฑล), 15บาท/รายการ (สำหรับพื้นที่ต่างจังหวัด)",
+     "since": "2026-12-30"
+    },
+    "CounterServiceFeeOther": {
+     "text": "ชำระที่เคาน์เตอร์เซอร์วิส ไม่มีค่าธรรมเนียม\nชำระที่เทสโก้ โลตัส ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOnlineFee": {
+     "text": "ชำระผ่าน Internet หรือ Mobile Banking ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentCDMATMFee": {
+     "text": "ชำระผ่านเครื่อง CDM/ATM ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentPhoneFee": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "paymentChequeOrMoneyOrderFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOtherChannelFee": {
+     "text": "ชำระที่ตู้รับชำระเงินของบริษัท ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "minAmountRequiredPaymentDisplay": {
+     "text": "5% ของยอดเงินตามใบแจ้งยอด หรือไม่น้อยกว่า 0 บาท แล้วแต่จำนวนใดจะสูงกว่า",
+     "since": "2026-12-30"
+    },
+    "interestPenaltiyServiceFeeAndOtherChargeDisplay": {
+     "text": "16% ต่อปี จากวันจ่ายเงินให้ร้านค้า",
+     "since": "2026-12-30"
+    },
+    "debtCollectionFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "InterestPenaltyServiceFeeAndOtherChargeCashAdvance": {
+     "text": "16 %ต่อปี จากวันที่ทำรายการ",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceFee": {
+     "text": "3% ของเงินที่เบิกถอน",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceCondition": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceAmountMin": {
+     "text": "ขั้นต่ำ 100 บาท บาท\nและ\nไม่เกิน 40% ของวงเงิน",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardMax": {
+     "text": "3 ใบ",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAge": {
+     "text": "15 ปี",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAnnualFeeFirstYear": {
+     "text": "ปีแรก: 1,300 บาท\nปีถัดไป: 1,300 บาท\nเงื่อนไข:\n-ฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "url": {
+     "text": "https://www.bankofchina.co.th/th/pbservice/pb4/201210/t20121010_2004349.html",
+     "since": "2026-12-30"
+    },
+    "feeurl": {
+     "text": "https://www.bankofchina.co.th/th/bocinfo/bi4/201306/t20130620_2323125.html",
+     "since": "2026-12-30"
+    }
+   }
+  },
+  "boc-052-mcp": {
+   "code": "052-MCP",
+   "name": "Great Wall International MasterCard Platinum",
+   "network": "Mastercard",
+   "audience": "ไม่มีเงื่อนไขพิเศษ",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-MCP.png",
+   "first_seen": "2026-12-30",
+   "facts": {
+    "productBenefitType": {
+     "text": "คะแนนสะสม",
+     "since": "2026-12-30"
+    },
+    "productBenefitMain": {
+     "text": "?Travel Insurance แผนประกันภัยการเดินทาง ให้ทุกการเดินทางของคุณอุ่นใจ ด้วยประกันภัยการเดินทาง วงเงินคุ้มครองสูงสุดถึง 8 ล้านบาท\n?Installment Plan\nแบ่งจ่ายง่ายๆ ทุกการใช้จ่าย ช่วยแบ่งเบาภาระยอดบัญชีของคุณด้วยโปรแกรมผ่อนชำระ Installment Plan เมื่อมียอดใช้จ่ายผ่านบัตรชำระค่าสินค้า/บริการ มากกว่า 3,000 บาทขึ้นไป สามารถเลือกแบ่งจ่ายได้เป็น 3, 6, และสูงสุดถึง 9 งวด และมีอัตราค่าธรรมเนียมการผ่อนชำระเพียง 2%, 4%, และ 6% ตามลำดับ\n?Reward Points\nรับคะแนนสะสมแลกของรางวัลง่ายๆ ให้คุณสะสมคะแนนง่ายๆ เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม และ 1 คะแนนสำหรับบัตรทองและคลาสสิก\nพิเศษ เมื่อแบ่งจ่ายชำระค่าสินค้า/บริการกับโปรแกรมผ่อนชำระ Installment Plan ทุกๆ 5 บาทหรือ 1 หยวน รับเพิ่มอีก 1 คะแนนสำหรับบัตรทุกประเภท\n?52-Day Interest-Free Period\nฟรี ค่าธรรมเนียมแรกเข้า และค่าธรรมเนียมรายปีปีแรก ทั้งบัตรหลักและบัตรเสริมสำหรับสมาชิกบัตรใหม่ และฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "primaryAgeOfHolder": {
+     "text": "20-60 ปี",
+     "since": "2026-12-30"
+    },
+    "minIncomePerMonthDisplay": {
+     "text": "18,000 บาท/เดือน\nเงื่อนไข:\n- ฐานเงินเดือนขั้นต่ำ 18,000 บาทและมีรายได้อื่นๆ รวมตั้งแต่ 30,000 บาทขึ้นไปต่อเดือน ทั้งชาวไทยและชาวต่างประเทศที่ทำงานอยู่ในประเทศไทย",
+     "since": "2026-12-30"
+    },
+    "interestFreePeriodDisplay": {
+     "text": "52 วัน",
+     "since": "2026-12-30"
+    },
+    "crditLineMax": {
+     "text": "2-5 เท่าของรายได้",
+     "since": "2026-12-30"
+    },
+    "primaryHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "primaryHolderAnnualFee": {
+     "text": "ปีแรก: 3,500 บาท\nปีถัดไป: 3,500 บาท\nเงื่อนไข:\nฟรีค่าธรรมเนียมรายปีปีแรกและฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "replacementCardFee": {
+     "text": "200 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "CostFXRisk": {
+     "text": "ไม่เกิน 2.5% ของอัตราแลกเปลี่ยนอ้างอิง",
+     "since": "2026-12-30"
+    },
+    "replacementCardFPinFee": {
+     "text": "100 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "copyStatementFee": {
+     "text": "200 บาท/ครั้ง\nเงื่อนไข:\n-200 บาท/บัตร/เดือน กรณีขอย้อนหลังเกิน 3 เดือน",
+     "since": "2026-12-30"
+    },
+    "TransactionVerifyFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "copySaleSlipFee": {
+     "text": "100-300 บาท/ครั้ง",
+     "since": "2026-12-30"
+    },
+    "fineChequeReturn": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "GovernmentAgencyRelatedPaymentFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "otherFee": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "freePaymentChannel": {
+     "text": "- ชำระที่สำนักงานทุกแห่ง ของธนาคารแห่งประเทศจีน (ไทย) จำกัด (มหาชน)\n-ชำระโดยวิธีการตัดผ่านบัญชีของธนาคารแห่งประเทศจีน\n-ชำระผ่าน Counter service\n-ชำระผ่าน Tesco Lotus\n-ชำระผ่าน Mobile banking",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "directDebitFromAccountFeeOther": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "BankCounterServiceFeeOther": {
+     "text": "ธนาคารซีไอเอ็มบีไทย\n10 บาท/รายการ (สำหรับกรุงเทพฯและปริมณฑล), 15บาท/รายการ (สำหรับพื้นที่ต่างจังหวัด)",
+     "since": "2026-12-30"
+    },
+    "CounterServiceFeeOther": {
+     "text": "ชำระที่เคาน์เตอร์เซอร์วิส ไม่มีค่าธรรมเนียม\nชำระที่เทสโก้ โลตัส ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOnlineFee": {
+     "text": "ชำระผ่าน Internet หรือ Mobile Banking ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentCDMATMFee": {
+     "text": "ชำระผ่านเครื่อง CDM/ATM ของธนาคาร ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentPhoneFee": {
+     "text": "ไม่มีบริการ",
+     "since": "2026-12-30"
+    },
+    "paymentChequeOrMoneyOrderFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "paymentOtherChannelFee": {
+     "text": "ชำระที่ตู้รับชำระเงินของบริษัท ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "minAmountRequiredPaymentDisplay": {
+     "text": "5% ของยอดเงินตามใบแจ้งยอด หรือไม่น้อยกว่า 0 บาท แล้วแต่จำนวนใดจะสูงกว่า",
+     "since": "2026-12-30"
+    },
+    "interestPenaltiyServiceFeeAndOtherChargeDisplay": {
+     "text": "16% ต่อปี จากวันจ่ายเงินให้ร้านค้า",
+     "since": "2026-12-30"
+    },
+    "debtCollectionFee": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "InterestPenaltyServiceFeeAndOtherChargeCashAdvance": {
+     "text": "16 %ต่อปี จากวันที่ทำรายการ",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceFee": {
+     "text": "3% ของเงินที่เบิกถอน",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceCondition": {
+     "text": "",
+     "since": "2026-12-30"
+    },
+    "cashAdvanceAmountMin": {
+     "text": "ขั้นต่ำ 100 บาท บาท\nและ\nไม่เกิน 40% ของวงเงิน",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardMax": {
+     "text": "3 ใบ",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAge": {
+     "text": "15 ปี",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderEntranceFeeDisplay": {
+     "text": "ไม่มีค่าธรรมเนียม",
+     "since": "2026-12-30"
+    },
+    "supplementaryCardHolderAnnualFeeFirstYear": {
+     "text": "ปีแรก: 3,500 บาท\nปีถัดไป: 3,500 บาท\nเงื่อนไข:\n-ฟรีค่าธรรมเนียมรายปีในปีถัดไปหากมีการใช้จ่ายผ่านบัตรตั้งแต่ 5 ครั้งต่อปี",
+     "since": "2026-12-30"
+    },
+    "url": {
+     "text": "https://www.bankofchina.co.th/th/pbservice/pb4/201210/t20121010_2004349.html",
+     "since": "2026-12-30"
+    },
+    "feeurl": {
+     "text": "https://www.bankofchina.co.th/th/bocinfo/bi4/201306/t20130620_2323125.html",
+     "since": "2026-12-30"
+    }
+   }
+  }
+ }
+}

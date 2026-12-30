@@ -28,11 +28,14 @@ PLACES = {
 
 
 def load_rules(bank, root=ROOT):
-    return tomllib.loads((root / "rules" / f"{bank}.toml").read_text("utf-8"))
+    """The rules of one bank. Only a bank with a file has rules, and the calculator leaves out the others."""
+    file = root / "rules" / f"{bank}.toml"
+    return tomllib.loads(file.read_text("utf-8")) if file.exists() else {"rule": [], "value": [], "names": {}, "base": None}
 
 
 def load_promos(bank, root=ROOT):
-    return tomllib.loads((root / "promos" / f"{bank}.toml").read_text("utf-8"))["promo"]
+    file = root / "promos" / f"{bank}.toml"
+    return tomllib.loads(file.read_text("utf-8"))["promo"] if file.exists() else []
 
 
 def text_of(data, card):
@@ -42,6 +45,8 @@ def text_of(data, card):
 def rules_for(data, rules, today):
     """{card: its rules that hold today}. A rule whose quote is gone from the official text is left out."""
     found = {}
+    if not rules["base"]:
+        return found
     for card, info in data["cards"].items():
         if info.get("gone"):
             continue

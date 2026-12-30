@@ -1,0 +1,74 @@
+{
+ "cardx-beyond": {
+  "colour": "#1c2344",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20BEYOND.png",
+  "height": 313,
+  "width": 498
+ },
+ "cardx-family-plus": {
+  "colour": "#52a6ca",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20FAMILY%20PLUS.png",
+  "height": 313,
+  "width": 498
+ },
+ "cardx-jcb-platinum": {
+  "colour": "#1ecaca",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20JCB%20PLATINUM.png",
+  "height": 497,
+  "width": 313
+ },
+ "cardx-king-power-platinum-mc": {
+  "colour": "#112d52",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20KING%20POWER%20PLATINUM%20MC.png",
+  "height": 151,
+  "width": 242
+ },
+ "cardx-king-power-platinum-visa": {
+  "colour": "#234ba5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20KING%20POWER%20PLATINUM%20VISA.png",
+  "height": 313,
+  "width": 498
+ },
+ "cardx-my-travel": {
+  "colour": "#acd7f6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20MY%20TRAVEL.png",
+  "height": 312,
+  "width": 498
+ },
+ "cardx-scb-first": {
+  "colour": "#150951",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/SCB%20FIRST.png",
+  "height": 206,
+  "width": 329
+ },
+ "cardx-scb-prime": {
+  "colour": "#9f4f25",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/SCB%20PRIME.png",
+  "height": 285,
+  "width": 454
+ },
+ "cardx-scb-private-banking": {
+  "colour": "#efcab3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/SCB%20PRIVATE%20BANKING.png",
+  "height": 266,
+  "width": 423
+ },
+ "cardx-toyota-platinum": {
+  "colour": "#191a1a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20TOYOTA%20PLATINUM.png",
+  "height": 155,
+  "width": 248
+ },
+ "cardx-ultra-platinum": {
+  "colour": "#000029",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20ULTRA%20PLATINUM.png",
+  "height": 187,
+  "width": 298
+ },
+ "cardx-up2me": {
+  "colour": "#fcc816",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/1046418_5348736/CardX%20UP2ME.png",
+  "height": 498,
+  "width": 313
+ }
+}

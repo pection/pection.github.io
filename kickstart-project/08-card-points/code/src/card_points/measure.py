@@ -13,7 +13,7 @@ import zipfile
 
 from .fields import LABELS
 from .source import BATCH, Bot, tidy
-from .store import BANKS, ROOT, slug
+from .store import BANKS, ROOT, key
 
 NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 
@@ -39,15 +39,17 @@ def plain(text):
 
 
 def shorter(excel, table):
-    """True if Excel says the same and only leaves out the conditions at the end, or a note between two links."""
+    """True if Excel says the same and only leaves out conditions or part of a link, or adds the word "yearly"."""
+    if excel.strip() and "http://" + excel.strip() == table:  # Excel leaves out the start of some links
+        return True
+    if plain(excel) == plain(table) + "รายปี":  # "no fee" and "no yearly fee", both in the field of the yearly fee
+        return True
     if "http" in excel:
         return re.findall(r"https?://\S+", excel) == table.split("\n")
     return bool(plain(excel)) and plain(table).replace("บาทบาท", "บาท").startswith(plain(excel))
 
 
-def main():
-    bank = "kbank"
-    visit = Bot()
+def compare(visit, bank):
     cards = visit.cards(BANKS[bank][0])
     same, cut, different = 0, [], []
     for start in range(0, len(cards), BATCH):
@@ -61,10 +63,21 @@ def main():
                 if plain(excel) == plain(card["facts"][field]):
                     same += 1
                 elif shorter(excel, card["facts"][field]):
-                    cut.append({"card": slug(card["code"]), "field": field})
+                    cut.append({"card": key(bank, card["code"]), "field": field})
                 else:
-                    different.append({"card": slug(card["code"]), "field": field, "table": card["facts"][field], "excel": excel})
-    result = {"date": datetime.date.today().isoformat(), "data_date": visit.data_date, "cards": len(cards),
+                    different.append({"card": key(bank, card["code"]), "field": field, "table": card["facts"][field], "excel": excel})
+    return len(cards), same, cut, different
+
+
+def main():
+    visit, total, cards = Bot(), [0, [], []], 0
+    for bank in BANKS:
+        count, same, cut, different = compare(visit, bank)
+        cards += count
+        total = [total[0] + same, total[1] + cut, total[2] + different]
+        print(f"{BANKS[bank][1]}: {count} cards, {same} the same, {len(cut)} shorter in Excel, {len(different)} different")
+    same, cut, different = total
+    result = {"date": datetime.date.today().isoformat(), "data_date": visit.data_date, "cards": cards,
               "facts": same + len(cut) + len(different), "same": same,
               "same_but_excel_leaves_out_conditions": cut, "different": different}
     file = ROOT / "results" / f"{result['date']}-excel-check.json"

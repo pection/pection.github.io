@@ -174,7 +174,7 @@ legend,.sum label span{padding:0;margin-bottom:10px;font-weight:700;font-size:17
 .tabs a{flex:none;padding:17px 0 14px;border-bottom:4px solid transparent;color:var(--muted);font-size:16.5px;font-weight:650;text-decoration:none}
 .tabs a:hover{color:var(--paperink)}
 .tabs a[aria-current]{color:var(--paperink);border-color:var(--accent)}
-.part{padding-block:clamp(44px,5vw,72px) 0;background:var(--paper);color:var(--paperink);scroll-margin-top:48px}
+.part{display:flow-root;padding-block:clamp(44px,5vw,72px) 0;background:var(--paper);color:var(--paperink);scroll-margin-top:48px}
 .part:last-child{padding-bottom:clamp(56px,7vw,96px)}
 .part h2{margin-bottom:24px;font-size:clamp(2rem,3.6vw,2.9rem)}
 .part h2.second{margin-top:52px}
@@ -233,3 +233,28 @@ details h3{margin:26px 0 6px}
   .facts th{border:0;padding-bottom:0}
   .facts td{padding-top:4px}
 }
+
+/* The companies */
+.banktiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:18px}
+.banktiles a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:14px;height:100%;padding:24px 22px 18px;border:1px solid var(--line);border-radius:22px;background:var(--raise);color:var(--text);text-decoration:none;overflow:clip;transition:border-color .15s}
+.banktiles a:hover{border-color:var(--accent)}
+.fan3{grid-column:1/-1;display:grid;height:118px;justify-items:center;align-items:center}
+.fan3 .face{grid-area:1/1;width:142px;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.fan3 .face:nth-child(1){transform:translateX(-30px) rotate(-11deg)}
+.fan3 .face:nth-child(2){transform:rotate(-1deg)}
+.fan3 .face:nth-child(3){transform:translateX(30px) rotate(9deg)}
+.banktiles a:hover .face:nth-child(1){transform:translate(-44px,-4px) rotate(-16deg)}
+.banktiles a:hover .face:nth-child(3){transform:translate(44px,-4px) rotate(14deg)}
+.banktiles strong{font-size:1.35rem;line-height:1.3;font-weight:750;font-stretch:80%}
+.banktiles .num{font-size:2.1rem;line-height:1.1;color:var(--accent)}
+.banks small,.room h2 small{font-weight:500;opacity:.75}
+.tools+.banks{margin:14px 0 18px}
+.room{padding-top:44px;scroll-margin-top:0}
+.room h2{margin-bottom:6px}
+.keep.tall{line-height:1.32;letter-spacing:0}
+.stage h1:has(.tall){font-size:clamp(2.1rem,4.4vw,3.7rem);line-height:1.32}
+.past{display:inline-block;margin-top:9px;padding:3px 11px;border-radius:99px;background:#ffd9c7;color:#6d1d00;font-size:14.5px;line-height:1.5;font-weight:650}
+.ticket.official .when{background:#dff3e4;color:#10391f}
+.said{margin:0}
+#held small{display:block;font-size:15px;font-weight:500;color:var(--muted)}
+@media(max-width:640px){.galleryhead .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.galleryhead .chip{flex:none}}

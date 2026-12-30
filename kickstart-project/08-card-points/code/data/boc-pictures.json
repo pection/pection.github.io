@@ -1,0 +1,38 @@
+{
+ "boc-052-cupc": {
+  "colour": "#e6eaef",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-CUPC.png",
+  "height": 148,
+  "width": 248
+ },
+ "boc-052-cupg": {
+  "colour": "#c1a951",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-CUPG.png",
+  "height": 158,
+  "width": 248
+ },
+ "boc-052-cupp": {
+  "colour": "#b6b5b5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-CUPP.png",
+  "height": 158,
+  "width": 248
+ },
+ "boc-052-mcc": {
+  "colour": "#e8ecf0",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-MCC.png",
+  "height": 158,
+  "width": 248
+ },
+ "boc-052-mcg": {
+  "colour": "#c1a952",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-MCG.png",
+  "height": 158,
+  "width": 248
+ },
+ "boc-052-mcp": {
+  "colour": "#b4b4b4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/451475_2387957/052-MCP.png",
+  "height": 158,
+  "width": 248
+ }
+}

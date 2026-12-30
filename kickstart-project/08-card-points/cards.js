@@ -1,7 +1,5 @@
 // Written by `card-points build`.
 const WIKI = {
- "data_date": "2026-12-30",
- "pulled": "2026-12-30",
  "cards": [
   {
    "slug": "amway-classic",

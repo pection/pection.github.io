@@ -1,9 +1,9 @@
 {
  "date": "2026-12-30",
  "data_date": "2026-12-30",
- "cards": 41,
- "facts": 1681,
- "same": 1598,
+ "cards": 288,
+ "facts": 11808,
+ "same": 11243,
  "same_but_excel_leaves_out_conditions": [
   {
    "card": "visa-platinum",
@@ -336,7 +336,1940 @@
   {
    "card": "onesiam-infinite",
    "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-071-ktc-bcsk-plat-vc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-071-ktc-bcsk-plat-vc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-028-ktc-mc-bchak",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-028-ktc-mc-bchak",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-027-ktc-vs-bchak",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-027-ktc-vs-bchak",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-031-ktc-jcb-bkk",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-031-ktc-jcb-bkk",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-030-ktc-mc-bkk",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-030-ktc-mc-bkk",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-029-ktc-vs-bkk",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-029-ktc-vs-bkk",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-017-ktc-vs-bkk-sig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-017-ktc-vs-bkk-sig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-019-ktc-mc-bkk-wrd",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-019-ktc-mc-bkk-wrd",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-033-ktc-mc-bhg",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-033-ktc-mc-bhg",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-032-ktc-vs-bhg",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-032-ktc-vs-bhg",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-034-ktc-mc-bwt",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-034-ktc-mc-bwt",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-036-ktc-mc-big",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-036-ktc-mc-big",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-035-ktc-vs-big",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-035-ktc-vs-big",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-038-ktc-mc-bnh",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-038-ktc-mc-bnh",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-037-ktc-vs-bnh",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-037-ktc-vs-bnh",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-039-ktc-mc-cuea",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-039-ktc-mc-cuea",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-040-ktc-mc-dhip",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-040-ktc-mc-dhip",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-041-ktc-mc-fairy",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-041-ktc-mc-fairy",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-042-ktc-vs-fco",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-042-ktc-vs-fco",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-044-ktc-mc-klang",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-044-ktc-mc-klang",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-045-ktc-mc-mini",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-045-ktc-mc-mini",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-046-ktc-mc-ndsi",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-046-ktc-mc-ndsi",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-048-ktc-mc-rev",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-048-ktc-mc-rev",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-047-ktc-vs-rev",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-047-ktc-vs-rev",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-051-ktc-jcb-rop",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-051-ktc-jcb-rop",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-050-ktc-mc-rop",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-050-ktc-mc-rop",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-003-ktc-vs-rop-inf",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-003-ktc-vs-rop-inf",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-049-ktc-vs-rop",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-049-ktc-vs-rop",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-005-ktc-wmc-rop",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-005-ktc-wmc-rop",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-053-ktc-mc-smh",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-053-ktc-mc-smh",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-052-ktc-vs-smh",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-052-ktc-vs-smh",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-057-ktc-mc-snp",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-057-ktc-mc-snp",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-056-ktc-vs-snp",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-056-ktc-vs-snp",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-058-ktc-mc-ssc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-058-ktc-mc-ssc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-059-ktc-mc-subaru",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-059-ktc-mc-subaru",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-060-ktc-mc-taweekit",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-060-ktc-mc-taweekit",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-061-ktc-mc-burirum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-061-ktc-mc-burirum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-062-ktc-vs-thaipa",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-062-ktc-vs-thaipa",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-063-ktc-mc-nbc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-063-ktc-mc-nbc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-065-ktc-mc-thon",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-065-ktc-mc-thon",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-064-ktc-vs-thon",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-064-ktc-vs-thon",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-066-ktc-mc-toyata-sasa",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-066-ktc-mc-toyata-sasa",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-067-ktc-mc-vejthani",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-067-ktc-mc-vejthani",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-070-ktc-agoda-plat-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-070-ktc-agoda-plat-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-069-ktc-agoda-wrm",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-069-ktc-agoda-wrm",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-026-ktc-mc-cb",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-026-ktc-mc-cb",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-025-ktc-vs-cb",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-025-ktc-vs-cb",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-073-ktc-dig-mc-pla",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-073-ktc-dig-mc-pla",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-072-ktc-dig-vs-pla",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-072-ktc-dig-vs-pla",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-043-ktc-mc-iam",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-043-ktc-mc-iam",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-023-ktc-jcb-plat",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-023-ktc-jcb-plat",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-014-ktc-jcb-ultimate",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-014-ktc-jcb-ultimate",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-022-ktc-mc-plat",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-022-ktc-mc-plat",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-055-ktc-mc-senior",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-055-ktc-mc-senior",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-054-ktc-vs-senior",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-054-ktc-vs-senior",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-006-ktc-upi-apd",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-006-ktc-upi-apd",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-015-ktc-upi-dm",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-015-ktc-upi-dm",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-024-ktc-upi-plat",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-024-ktc-upi-plat",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-002-ktc-vs-fico-inf",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-002-ktc-vs-fico-inf",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-001-ktc-vsinf",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-001-ktc-vsinf",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-021-ktc-vs-plat",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-021-ktc-vs-plat",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-011-ktc-vs-sig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-011-ktc-vs-sig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-004-ktc-wmc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-004-ktc-wmc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-013-ktc-mc-wrd",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-013-ktc-mc-wrd",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-016-ktc-vs-bkk-xsig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-016-ktc-vs-bkk-xsig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-018-ktc-mc-bkk-xwrd",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-018-ktc-mc-bkk-xwrd",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-068-ktc-agoda-x-wrm",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-068-ktc-agoda-x-wrm",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-010-ktc-vs-xsig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-010-ktc-vs-xsig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-012-ktc-mc-xwrd",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-012-ktc-mc-xwrd",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-009-ktc-vs-ktb-sig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-009-ktc-vs-ktb-sig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-008-ktc-vs-ktbpp-sig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-008-ktc-vs-ktbpp-sig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-007-ktc-vs-ktbpp-sig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-007-ktc-vs-ktbpp-sig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ktc-020-ktc-vs-vj-sig",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ktc-020-ktc-vs-vj-sig",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-infinite-pvr",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-infinite-pvr",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-infinite-pvr",
+   "field": "url"
+  },
+  {
+   "card": "uob-infinite",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-infinite",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-infinite",
+   "field": "url"
+  },
+  {
+   "card": "uob-ladys-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-ladys-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-ladys-solitaire",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-ladys-solitaire",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-corporate-card-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-corporate-card-mc",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
+  },
+  {
+   "card": "uob-one-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-one-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-one-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-one-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-preferred",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-preferred",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-preferred",
+   "field": "url"
+  },
+  {
+   "card": "uob-premier-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-premier-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-premier-vs",
+   "field": "url"
+  },
+  {
+   "card": "uob-premier",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-premier",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-premier",
+   "field": "url"
+  },
+  {
+   "card": "uob-privi-miles-pvb",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-privi-miles-pvb",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-privi-miles-wb",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-privi-miles-wb",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-privi-miles",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-privi-miles",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-simple-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-simple-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-simple-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-simple-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-corporate-card-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-corporate-card-vs",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
+  },
+  {
+   "card": "uob-world-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-world-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-world-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-world-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-yolo",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-yolo",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-zenith-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-zenith-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-zenith-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-zenith-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-credit-card-tmrw-1",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-credit-card-tmrw-1",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-credit-card-tmrw-1",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
+  },
+  {
+   "card": "uob-credit-card-tmrw-1",
+   "field": "url"
+  },
+  {
+   "card": "uob-grab-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-grab-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-krisflyer-world",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-krisflyer-world",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-krisflyer-world-elite",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-krisflyer-world-elite",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-mercedes-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-mercedes-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-makro-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-makro-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-rop",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-rop",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-rop-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-rop-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-rop-preferred",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-rop-preferred",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-rop-preferred-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-rop-preferred-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-reserve",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-reserve",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "uob-lazada-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "uob-lazada-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-gold-mastercard",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-gold-mastercard",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-jcb-gold",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-jcb-gold",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-gold-visa-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-gold-visa-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-classic-jcb-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-classic-jcb-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-m-gen",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-m-gen",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-classic-mastercard",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-classic-mastercard",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-next-gen-card-2",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-next-gen-card-2",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-next-gen-card-2",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
+  },
+  {
+   "card": "aeon-petster-visa",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-petster-visa",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-primo-card-size-202x128px",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-primo-card-size-202x128px",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-primo-card-size-202x128px",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
+  },
+  {
+   "card": "aeon-rabbit-credit-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-rabbit-credit-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-royal-orchid-plus-jcb-platinum-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-royal-orchid-plus-jcb-platinum-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-ropplatinum01",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-ropplatinum01",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-royal-orchid-plus-world-mastercard",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-royal-orchid-plus-world-mastercard",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-classic-visa-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-classic-visa-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-visa-platinum-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-visa-platinum-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-wellness-platinum-credit-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-wellness-platinum-credit-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-world-mastercard",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-world-mastercard",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-unionpay-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-unionpay-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-b-quik-visa-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-b-quik-visa-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-club-thailand-jcb-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-club-thailand-jcb-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-club-thailand-visa-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-club-thailand-visa-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-club-thailand-mastercard",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-club-thailand-mastercard",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "aeon-jcb-j-premier",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "aeon-jcb-j-premier",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-grab-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-grab-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-cb-plat-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-cb-plat-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-cb-plat-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-cb-plat-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-simpli-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-simpli-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-simpli-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-simpli-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-premier-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-premier-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-premier-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-premier-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-prestige-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-prestige-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-prestige-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-prestige-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-mercedes-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-makro-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-makro-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rop-select-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rop-select-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rop-select-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rop-select-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rop-prefer-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rop-prefer-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rop-prefer-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rop-prefer-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rw-gold-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rw-gold-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rw-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rw-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-rw-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-rw-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-lazada-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-lazada-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-ultima-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-ultima-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "citi-ultima-vs",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "citi-ultima-vs",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-04-titanium",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-04-titanium",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-10-rama",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-10-rama",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-11-piyavate",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-11-piyavate",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-18-bangkok-bank-m-luxe",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-18-bangkok-bank-m-luxe",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-18-bangkok-bank-m-luxe",
+   "field": "url"
+  },
+  {
+   "card": "bbl-17-bangkok-bank-m-legend",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-17-bangkok-bank-m-legend",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-17-bangkok-bank-m-legend",
+   "field": "url"
+  },
+  {
+   "card": "bbl-19-bangkok-bank-m-live",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-19-bangkok-bank-m-live",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-19-bangkok-bank-m-live",
+   "field": "url"
+  },
+  {
+   "card": "bbl-06-brr",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-06-brr",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-15-sawadee-mc-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-15-sawadee-mc-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-08-tat-visa-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-08-tat-visa-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-09-tat-mc-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-09-tat-mc-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-16-private-bank-pinnacle-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-16-private-bank-pinnacle-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-05-unionpay",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-05-unionpay",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-12-toyota-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-12-toyota-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-03-platinum-mass",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-03-platinum-mass",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-07-siriraj",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-07-siriraj",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-14-amex-gold",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-14-amex-gold",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-13-airasia",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-13-airasia",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-02-platinum-leader",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-02-platinum-leader",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "bbl-01-infinite-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "bbl-01-infinite-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-jcb-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-jcb-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-jcb-ultimate",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-jcb-ultimate",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-signature",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-signature",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-now-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-now-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-now-platinum",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
+  },
+  {
+   "card": "krungsri-private-banking",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-private-banking",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-manchester-united-visa-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-manchester-united-visa-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-lady-titanium",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-lady-titanium",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-visa-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-visa-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-exclusive-signature",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-exclusive-signature",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-jcb",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-jcb",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-finesse",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-finesse",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-finesse-invitation-only",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-finesse-invitation-only",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-visa",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-siam-takashimaya-visa",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-aia-visa-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-aia-visa-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "krungsri-homepro-visa-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "krungsri-homepro-visa-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-any-mastercard",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-horoscope-unionpay",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-cup-shine-future",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-cup-splendorplus-guangxi-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-cup-splendorplus-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-cup-gold",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-cup-classic",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-cup-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-visa-gold",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-visa-global-travel-gold",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-visa-global-travel-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-visa-classic",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "icbc-visa-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-beyond",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-beyond",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-family-plus",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-family-plus",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-jcb-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-jcb-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-king-power-platinum-mc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-king-power-platinum-mc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-king-power-platinum-visa",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-king-power-platinum-visa",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-my-travel",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-my-travel",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-toyota-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-toyota-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-ultra-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-ultra-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-up2me",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-up2me",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-scb-prime",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-scb-prime",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-scb-private-banking",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-scb-private-banking",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "cardx-scb-first",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "cardx-scb-first",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-absolute",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-absolute",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-disney",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-disney",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-global-house",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-global-house",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-ikea",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-ikea",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-reserve-infinite",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-reserve-infinite",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-reserve-signature",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-reserve-signature",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-royal-top-brass",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-royal-top-brass",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-so-chill",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-so-chill",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-so-fast",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-so-fast",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "ttb-so-smart",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "ttb-so-smart",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-7-gsb-world-credit-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-7-gsb-world-credit-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-6-gsb-e-commerce-credit-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-6-gsb-e-commerce-credit-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-4-tqm-infinity-credit-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-4-tqm-infinity-credit-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-2-gsb-precious-credit-card-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-2-gsb-precious-credit-card-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-3-gsb-precious-credit-card-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-3-gsb-precious-credit-card-platinum",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-1-gsb-premium-credit-card-gold",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-1-gsb-premium-credit-card-gold",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-5-gsb-prestige-credit-card-signature",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-5-gsb-prestige-credit-card-signature",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "gsb-8-gsb-world-elite-credit-card",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "gsb-8-gsb-world-elite-credit-card",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "amex-5",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "amex-6",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "amex-4",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "amex-1",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "amex-2",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "amex-3",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "boc-052-mcc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "boc-052-mcg",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "boc-052-mcp",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "boc-052-cupc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "boc-052-cupg",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "boc-052-cupp",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "central-the-black",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "central-the-black",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "central-black",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "central-black",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "central-redz",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "central-redz",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "central-luxe",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "central-luxe",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "lotuss-lmpplatinumbeyondmc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "lotuss-lmpplatinumbeyondmc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "lotuss-lmpplatinumrewardmc",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "lotuss-lmpplatinumrewardmc",
+   "field": "cashAdvanceAmountMin"
+  },
+  {
+   "card": "firstchoice-kfv-platinum",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "firstchoice-dfv-xu",
+   "field": "debtCollectionFee"
+  },
+  {
+   "card": "firstchoice-dfv-xu",
+   "field": "supplementaryCardHolderAnnualFeeFirstYear"
   }
  ],
- "different": []
+ "different": [
+  {
+   "card": "firstchoice-kfv-platinum",
+   "field": "cashAdvanceAmountMin",
+   "table": "ขั้นต่ำ บาท\nและ",
+   "excel": "ไม่มีบริการ"
+  },
+  {
+   "card": "firstchoice-dfv-xu",
+   "field": "cashAdvanceAmountMin",
+   "table": "ขั้นต่ำ บาท\nและ",
+   "excel": "ไม่มีบริการ"
+  }
+ ]
 }

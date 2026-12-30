@@ -1,0 +1,116 @@
+{
+ "bbl-01-infinite-card": {
+  "colour": "#af8c86",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/01_Infinite%20Card.png",
+  "height": 313,
+  "width": 498
+ },
+ "bbl-02-platinum-leader": {
+  "colour": "#a7a8ab",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/02_Platinum%20Leader.png",
+  "height": 313,
+  "width": 498
+ },
+ "bbl-03-platinum-mass": {
+  "colour": "#0c1a1d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/03_Platinum%20Mass.png",
+  "height": 313,
+  "width": 498
+ },
+ "bbl-04-titanium": {
+  "colour": "#474440",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/04_Titanium.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-05-unionpay": {
+  "colour": "#c82026",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/05_Unionpay.png",
+  "height": 313,
+  "width": 498
+ },
+ "bbl-06-brr": {
+  "colour": "#b1b9be",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/06_BRR.png",
+  "height": 155,
+  "width": 248
+ },
+ "bbl-07-siriraj": {
+  "colour": "#53605f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/07_Siriraj.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-08-tat-visa-platinum": {
+  "colour": "#c6c6c7",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/08_TAT%20Visa%20Platinum.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-09-tat-mc-platinum": {
+  "colour": "#c6c6c7",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/09_TAT_MC%20Platinum.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-10-rama": {
+  "colour": "#4b4b4a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/10_RAMA.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-11-piyavate": {
+  "colour": "#040609",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/11_Piyavate.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-12-toyota-platinum": {
+  "colour": "#4e4e4d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/12_Toyota%20Platinum.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-13-airasia": {
+  "colour": "#b5b2b3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/13_AirAsia.png",
+  "height": 248,
+  "width": 158
+ },
+ "bbl-14-amex-gold": {
+  "colour": "#0e2658",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/14_AMEX_GOLD.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-15-sawadee-mc-platinum": {
+  "colour": "#535355",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/15_Sawadee_MC%20Platinum.png",
+  "height": 313,
+  "width": 497
+ },
+ "bbl-16-private-bank-pinnacle-card": {
+  "colour": "#0f212f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/16_Private%20Bank%20Pinnacle%20Card.png",
+  "height": 313,
+  "width": 498
+ },
+ "bbl-17-bangkok-bank-m-legend": {
+  "colour": "#052e60",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/17_Bangkok%20Bank%20M%20Legend.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-18-bangkok-bank-m-luxe": {
+  "colour": "#e72a30",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/18_Bangkok%20Bank%20M%20Luxe.png",
+  "height": 156,
+  "width": 248
+ },
+ "bbl-19-bangkok-bank-m-live": {
+  "colour": "#145eab",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/2_5292329/19_Bangkok%20Bank%20M%20Live.png",
+  "height": 156,
+  "width": 248
+ }
+}
