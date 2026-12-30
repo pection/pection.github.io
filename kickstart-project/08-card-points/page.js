@@ -101,7 +101,7 @@
       }
       return sum;
     };
-    const gain = (slug, v, sort) => {
+    const gain = (slug, v, sort, money = sort === "back") => {
       const lines = [];
       if (sort === "lounge" && WIKI.lounge[slug]) {
         const [many, needs] = WIKI.lounge[slug];
@@ -109,11 +109,11 @@
           + (needs ? `<small>${both("needs a certain spend or deposit", "ต้องมียอดใช้จ่ายหรือเงินฝากตามกำหนด")}</small>` : ""));
       } else if (sort === "lounge") lines.push(both("No airport lounge in its text", "ไม่ได้ระบุเลานจ์สนามบิน"));
       if (sort === "fee") lines.push(WIKI.fee[slug] === 0 ? both("No yearly fee", "ไม่มีค่ารายปี") : WIKI.fee[slug] ? both(`${baht(WIKI.fee[slug])} baht a year`, `${baht(WIKI.fee[slug])} บาทต่อปี`) : both("See the fee on its page", "ดูค่ารายปีในหน้าบัตร"));
-      if (sort === "back") lines.push(v.sure ? both(`${baht(v.sure)} baht back`, `ได้คืน ${baht(v.sure)} บาท`) + (v.most > v.sure ? `<small>${both(`at most ${baht(v.most)}`, `ไม่เกิน ${baht(v.most)}`)}</small>` : "")
+      if (money) lines.push(v.sure ? both(`${baht(v.sure)} baht back`, `ได้คืน ${baht(v.sure)} บาท`) + (v.most > v.sure ? `<small>${both(`at most ${baht(v.most)}`, `ไม่เกิน ${baht(v.most)}`)}</small>` : "")
         : v.most ? both(`At most ${baht(v.most)} baht back`, `ได้คืนไม่เกิน ${baht(v.most)} บาท`)
         : v.loose ? both(`${baht(v.loose)} points, value not known`, `${baht(v.loose)} คะแนน ไม่ทราบมูลค่า`)
         : v.rated ? both("Nothing back for this payment", "ยอดนี้ไม่ได้อะไรคืน") : slug.startsWith("citi-") ? both("Now a UOB card", "ย้ายไปยูโอบีแล้ว") : both("Rate not stated", "ไม่ได้บอกอัตรา"));
-      return lines.join("");
+      return lines.length > 1 ? `${lines[0]}<small>${lines[1]}</small>` : lines[0]; // the amount counts in every order
     };
 
     let last = "", left = deck, manual = false;
@@ -133,11 +133,18 @@
       for (const li of deck) {
         li.hidden = !fits.has(li);
         const slug = li.dataset.card, v = values.get(li);
-        li.querySelector(".gain").innerHTML = gain(slug, v, sort);
+        li.querySelector(".gain").innerHTML = gain(slug, v, sort, true);
         // The sentence behind the number, or the bank's words about the wish
         const quotes = fits.has(li) ? [...new Set(places.map((p) => (p !== "coffee" && v.quotes.get(p)) || WIKI.spots[slug][p][1]))] : [];
         li.querySelector(".why").replaceChildren(...quotes.map((q) => { const line = document.createElement("span"); line.textContent = q; return line; }));
       }
+      // The best result for the amount, right below it
+      const top = left.filter((li) => !li.dataset.card.startsWith("citi-") && values.get(li).most > 0)
+        .sort((a, b) => values.get(b).sure - values.get(a).sure || values.get(b).most - values.get(a).most)[0], best = one("best"), where = spots();
+      best.hidden = !top;
+      best.dataset.card = top?.dataset.card ?? "";
+      if (top) best.innerHTML = `${top.querySelector(".face").outerHTML}<span><small>${both(`Best for ${baht(size())} baht, ${where.map((p) => p.en).join(" + ")}`, `คุ้มสุดเมื่อจ่าย ${baht(size())} บาท ${where.map((p) => p.th).join(" + ")}`)}</small><strong>${gain(top.dataset.card, values.get(top), "back")}</strong><span>${top.querySelector("b").innerHTML}</span></span>`;
+      for (const b of all("[data-sum]")) b.setAttribute("aria-pressed", Number(b.dataset.sum) === size());
       // The number on a filter is how many cards would be left with it
       for (const box of all("[name=place],[name=perk],[name=bank]", form)) {
         const n = named.filter((li) => (box.name === "bank" ? li.dataset.bank === box.value && at(li, places) : inBank(li) && at(li, [...places, box.value]))).length;
@@ -204,6 +211,60 @@
     };
     for (const li of deck) li.firstElementChild.addEventListener("click", () => open(li));
     detail.addEventListener("click", (e) => { if (e.target === detail || e.target.closest("[data-shut]")) detail.close(); });
+
+    one("best").addEventListener("click", () => open(deck.find((li) => li.dataset.card === one("best").dataset.card)));
+
+    // The wall on the first screen: every card comes past, and a click opens its details
+    const wall = one("wall"), hush = one("hush"), lanes = all(".lane", wall).map((el, i) => ({ el, way: i % 2 ? 1 : -1, base: [0, -70, -18][i], off: 0, step: 0 }));
+    const shown = new Set(all("a", wall).map((a) => a.pathname.split("/").pop().slice(0, -5))), queue = [...deck].sort(() => Math.random() - 0.5);
+    queue.sort((a, b) => shown.has(a.dataset.card) - shown.has(b.dataset.card)); // the ones on the wall already come last
+    const fill = (a) => {
+      const li = queue.shift();
+      queue.push(li);
+      a.href = `cards/${li.dataset.card}.html`;
+      a.dataset.card = li.dataset.card;
+      a.innerHTML = li.querySelector(".face").outerHTML.replace(' loading="lazy"', "") + `<b>${li.querySelector("b").innerHTML}</b>`;
+      return a;
+    };
+    for (const { el } of lanes) {
+      for (const a of all("a", el)) {
+        a.dataset.card = a.pathname.split("/").pop().slice(0, -5);
+        a.insertAdjacentHTML("beforeend", `<b>${deck.find((li) => li.dataset.card === a.dataset.card).querySelector("b").innerHTML}</b>`);
+      }
+      while (el.children.length < 8) { const a = document.createElement("a"); a.tabIndex = -1; el[el.children.length % 2 ? "prepend" : "append"](fill(a)); }
+    }
+    const measure = () => { for (const l of lanes) l.step = l.el.children[1].offsetTop - l.el.children[0].offsetTop; };
+    let still = calm, over = false, seen = true, then = 0;
+    const move = (now) => {
+      const time = Math.min(now - then, 60) / 1000;
+      then = now;
+      if (!still && !over && seen && !detail.open) for (const l of lanes) {
+        l.off += l.way * 38 * time;
+        if (l.step && Math.abs(l.off) >= l.step) { // the card that has left the screen comes back as the next one
+          l.off -= l.way * l.step;
+          l.way < 0 ? l.el.append(fill(l.el.firstElementChild)) : l.el.prepend(fill(l.el.lastElementChild));
+        }
+        l.el.style.translate = `0 ${l.base + l.off}px`;
+      }
+      requestAnimationFrame(move);
+    };
+    const say = () => { hush.innerHTML = still ? both("Play", "เล่นต่อ") : both("Pause", "หยุด"); };
+    hush.hidden = false;
+    say();
+    hush.addEventListener("click", () => { still = !still; say(); });
+    const cloth = wall.querySelector(".lanes");
+    cloth.addEventListener("pointerover", () => { over = true; }); // a card holds still under the pointer
+    cloth.addEventListener("pointerleave", () => { over = false; });
+    cloth.addEventListener("pointercancel", () => { over = false; });
+    cloth.addEventListener("click", (e) => {
+      const a = e.target.closest("a");
+      if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+      e.preventDefault();
+      open(deck.find((li) => li.dataset.card === a.dataset.card));
+    });
+    new IntersectionObserver(([it]) => { seen = it.isIntersecting; }).observe(wall);
+    new ResizeObserver(measure).observe(cloth);
+    requestAnimationFrame(move);
 
     const sortBy = (key) => { form.querySelector(`[name=sort][value=${key}]`).checked = true; };
     const redo = () => { filter(); show(); };

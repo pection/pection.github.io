@@ -60,7 +60,7 @@ def page(shop):
     <p class="soft">{t(f"{len(cards)} credit cards from {len(shop.banks)} companies in Thailand in one wiki: pictures, benefits, fees and who can apply. The next pull updates it and remembers what changed.", f"รวมบัตรเครดิต {len(cards)} ใบจาก {len(shop.banks)} บริษัทในไทยไว้ในวิกิเดียว มีรูป สิทธิประโยชน์ ค่าธรรมเนียม และคุณสมบัติผู้สมัคร ดึงครั้งต่อไปจะอัปเดตให้และจำไว้ว่าอะไรเปลี่ยน")}</p>
     <p class="acts"><a class="btn go" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Filter the cards", "กรองหาบัตร")}</a><a class="btn" href="{CODE}">{t("Code", "โค้ด")}</a></p>
   </div>
-  <div class="wall" aria-hidden="true"><div class="lanes">{wall}</div></div>
+  <div class="wall" id="wall"><div class="lanes" aria-hidden="true">{wall}</div><button type="button" class="btn hush" id="hush" hidden></button></div>
 </div></section>
 
 <section class="sec" id="banks"><div class="in">
@@ -72,9 +72,10 @@ def page(shop):
   <div class="top"><h2>{t("Which card should I use?", "จ่ายด้วยบัตรใบไหนดี")}</h2><p>{t("Choose where you pay and what you want, such as a lounge or coffee. The cards change with it, and only those with everything you chose stay. Tap a card to see its details.", "เลือกว่าจ่ายที่ไหนและอยากได้อะไร เช่น เลานจ์หรือกาแฟ บัตรจะเปลี่ยนตาม และเหลือเฉพาะใบที่มีครบทุกข้อ แตะบัตรเพื่อดูรายละเอียด")}</p></div>
   <form class="bench" id="ask">
     <div class="filters">
-      <fieldset class="value"><legend>{t("Best value first", "เรียงตามความคุ้ม")}</legend>
+      <fieldset class="value"><legend>{t("How much will you pay?", "จะจ่ายเท่าไร")}</legend>
         <div class="sum"><label><span>{t("Amount in baht", "ยอดเงิน (บาท)")}</span><input name="amount" type="number" inputmode="decimal" min="0" max="10000000" step="any" value="1000"></label><div class="chips">{sums}</div></div>
-        <div class="firms">{sorts}</div></fieldset>
+        <button type="button" class="best" id="best" aria-live="polite" hidden></button></fieldset>
+      <fieldset><legend>{t("Which cards come first?", "เรียงบัตรแบบไหนก่อน")}</legend><div class="firms">{sorts}</div></fieldset>
       <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
       <fieldset><legend>{t("What do you want from it?", "อยากได้สิทธิ์อะไร")}</legend><div class="firms">{perks}</div></fieldset>
       <fieldset><legend>{t("Which company?", "บัตรของบริษัทไหน")}</legend><div class="firms">{firms}</div></fieldset>

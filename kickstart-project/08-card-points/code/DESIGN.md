@@ -48,6 +48,7 @@ Measured on 30 December 2026.
 - The first way to cut white borders off the pictures stopped at a few grey dots and left the border there. Now a line goes when most of it is empty.
 - After an update a browser could run the old script on the new page, and the new filter did nothing. The address of a script now changes with its content.
 - A click on a card put it in a "wallet", and Mike expected its details. A click now opens the details, and "I have this card" is a button there.
+- While the cards were sorted by yearly fee or lounge visits, a new amount changed nothing on them. The best card for the amount now stands right below it, and every card shows its baht in every order.
 - The first update of all companies took 73 seconds. Some pictures are very large, and the program looked at every pixel. It now makes them small first.
 - The first comparison with Excel showed 83 differences for KBank and 18 more for the others. All but two were text that Excel leaves out or adds.
 - One company typed `uob.co,th` as its address. The site shows no button for an address that cannot work.

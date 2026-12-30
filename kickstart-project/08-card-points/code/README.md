@@ -61,9 +61,9 @@ On the front page, choose places, benefits such as a lounge or coffee, and compa
 
 ## Best value first / เรียงตามความคุ้ม
 
-Type an amount, and the cards are sorted by the baht they give back at the places you chose. The list can also be sorted by lounge visits a year or by yearly fee. The rates are in `rules/<bank>.toml`, each with the sentence it was read from. 203 of the 288 cards have one. "At most" means that the text says "up to", or does not name the shops. When the source does not say what a point is worth, the page shows the number of points only.
+Type an amount, and the best card for it appears right below. The cards are sorted by the baht they give back at the places you chose. The list can also be sorted by lounge visits a year or by yearly fee. The rates are in `rules/<bank>.toml`, each with the sentence it was read from. 203 of the 288 cards have one. "At most" means that the text says "up to", or does not name the shops. When the source does not say what a point is worth, the page shows the number of points only.
 
-ใส่ยอดเงิน แล้วบัตรจะเรียงตามเงินที่ได้คืนจากที่ที่เลือก หรือเรียงตามจำนวนครั้งที่เข้าเลานจ์ต่อปีหรือค่ารายปีก็ได้ อัตราอยู่ใน `rules/<bank>.toml` พร้อมประโยคที่อ่านมา มีครบ 203 จาก 288 ใบ คำว่า "ไม่เกิน" หมายถึงข้อความเขียนว่า "สูงสุด" หรือไม่ได้บอกชื่อร้าน ถ้าแหล่งข้อมูลไม่ได้บอกมูลค่าคะแนน หน้าเว็บจะแสดงแค่จำนวนคะแนน
+ใส่ยอดเงิน แล้วบัตรที่คุ้มที่สุดจะขึ้นใต้ช่องนั้นทันที บัตรเรียงตามเงินที่ได้คืนจากที่ที่เลือก หรือเรียงตามจำนวนครั้งที่เข้าเลานจ์ต่อปีหรือค่ารายปีก็ได้ อัตราอยู่ใน `rules/<bank>.toml` พร้อมประโยคที่อ่านมา มีครบ 203 จาก 288 ใบ คำว่า "ไม่เกิน" หมายถึงข้อความเขียนว่า "สูงสุด" หรือไม่ได้บอกชื่อร้าน ถ้าแหล่งข้อมูลไม่ได้บอกมูลค่าคะแนน หน้าเว็บจะแสดงแค่จำนวนคะแนน
 
 ## Details of a card / รายละเอียดบัตร
 
