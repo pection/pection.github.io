@@ -4,7 +4,7 @@ from pathlib import Path
 
 from . import calc, store
 from .icons import icon
-from .site import DOCS, frame, t, ticket
+from .site import DOCS, esc, frame, t, ticket
 
 CODE = "https://github.com/pection/pection.github.io/tree/main/kickstart-project/08-card-points/code"
 WALL = [["visa-platinum", "ttb-absolute", "krungsri-jcb-ultimate", "onesiam-infinite", "tu-gold"],
@@ -31,14 +31,16 @@ def others():
 
 
 def page(shop):
-    cards, kbank = shop.cards, shop.banks["kbank"]
+    cards = shop.cards
     facts = sum(len(c["facts"]) for c in cards.values())
     wall = "".join('<div class="lane">' + "".join(f'<a href="cards/{c}.html" tabindex="-1">{shop.face(c, lazy=False)}</a>'
                                                   for c in lane if c in cards) + "</div>" for lane in WALL)
-    deck = "".join(f'<li data-find="{shop.name(c).lower()}"><button type="button" class="pick" data-star="{c}" aria-pressed="false">'
-                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.name(c)}</b></button></li>' for c in kbank if not cards[c].get("gone"))
-    places = "".join(f'<label class="place"><input type="radio" name="place" value="{key}"{" checked" if key == "dining" else ""}>'
-                     f'<span>{icon(key)}{t(en, th)}</span></label>' for key, (_, en, th) in calc.PLACES.items())
+    deck = "".join(f'<li data-card="{c}" data-bank="{shop.bank_of[c]}" data-find="{esc(" ".join([shop.name(c), cards[c]["network"], *shop.bank(c)]).lower())}"><button type="button" class="pick" data-star="{c}" aria-pressed="false">'
+                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="why keep" lang="th"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
+    places = "".join(f'<label class="place"><input type="checkbox" name="place" value="{key}">'
+                     f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key != "other")
+    firms = "".join(f'<label class="place firm"><input type="checkbox" name="bank" value="{b}"><span>{t(*store.BANKS[b][1:])}<small class="num"></small></span></label>'
+                    for b in shop.banks)
     sums = "".join(f'<button type="button" class="chip" data-sum="{n}">{n:,}</button>' for n in (300, 1000, 5000, 30000))
     points = "".join(f'<label class="worth"><input type="radio" name="point" value="{v["baht"]}"{"" if i else " checked"}>'
                      f'<span><b class="num">{v["baht"]:.2f}</b>{t(v["en"], v["th"])}</span></label>' for i, v in enumerate(shop.values))
@@ -51,7 +53,7 @@ def page(shop):
     <h1>Card points</h1>
     <p class="lede">{t("I am about to pay. Which card gives the most back?", "กำลังจะจ่ายเงิน ใช้บัตรใบไหนได้คืนมากที่สุด")}</p>
     <p class="soft">{t(f"{len(cards)} credit cards from {len(shop.banks)} companies in Thailand in one wiki: pictures, benefits, fees and who can apply. The next pull updates it and remembers what changed.", f"รวมบัตรเครดิต {len(cards)} ใบจาก {len(shop.banks)} บริษัทในไทยไว้ในวิกิเดียว มีรูป สิทธิประโยชน์ ค่าธรรมเนียม และคุณสมบัติผู้สมัคร ดึงครั้งต่อไปจะอัปเดตให้และจำไว้ว่าอะไรเปลี่ยน")}</p>
-    <p class="acts"><a class="btn go" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Pick my KBank cards", "เลือกบัตร KBank ของฉัน")}</a><a class="btn" href="{CODE}">{t("Code", "โค้ด")}</a></p>
+    <p class="acts"><a class="btn go" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Filter the cards", "กรองหาบัตร")}</a><a class="btn" href="{CODE}">{t("Code", "โค้ด")}</a></p>
   </div>
   <div class="wall" aria-hidden="true"><div class="lanes">{wall}</div></div>
 </div></section>
@@ -62,15 +64,20 @@ def page(shop):
 </div></section>
 
 <section class="desk" id="try"><div class="in">
-  <div class="top"><h2>{t("Which KBank card should I use?", "จ่ายด้วยบัตร KBank ใบไหนดี")}</h2><p>{t("Tap the cards you hold. With none chosen, all of them compete. The other companies come later, because each one counts points in its own way.", "แตะบัตรที่คุณมี ถ้ายังไม่เลือกเลยจะเทียบให้ทุกใบ บริษัทอื่นจะตามมาทีหลัง เพราะแต่ละแห่งนับคะแนนไม่เหมือนกัน")}</p></div>
+  <div class="top"><h2>{t("Which card should I use?", "จ่ายด้วยบัตรใบไหนดี")}</h2><p>{t("Choose where you pay, and the cards change with it. Choose several places to keep only the cards with a benefit at all of them. Tap a card to put it in your wallet.", "เลือกว่าจ่ายที่ไหน แล้วบัตรจะเปลี่ยนตาม เลือกหลายที่จะเหลือเฉพาะบัตรที่มีสิทธิ์ครบทุกที่ แตะบัตรเพื่อเก็บเข้ากระเป๋า")}</p></div>
   <form class="bench" id="ask">
+    <div class="filters">
+      <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
+      <fieldset><legend>{t("Which company?", "บัตรของบริษัทไหน")}</legend><div class="firms">{firms}</div></fieldset>
+    </div>
     <div class="hand">
-      <header><h3>{t("Your cards", "บัตรของคุณ")}</h3><label class="seek"><input type="search" id="seek" autocomplete="off" aria-label="Search by name / ค้นหาชื่อบัตร" placeholder="PASSION, JCB, Shopee"></label></header>
+      <header><h3 id="fits" role="status"></h3><button type="button" class="btn" id="reset" hidden>{t("Clear filters", "ล้างตัวกรอง")}</button><label class="seek"><input type="search" id="seek" autocomplete="off" aria-label="Search by name / ค้นหาชื่อบัตร" placeholder="PASSION, JCB, Shopee"></label></header>
       <ul class="deck">{deck}</ul>
+      <p class="soft" id="nofit" hidden>{t("No card names all of these in its official text. Take one filter away.", "ไม่มีบัตรที่ข้อความทางการระบุครบทุกข้อ ลองเอาตัวกรองออกหนึ่งข้อ")}</p>
+      <p class="soft note">{t("The filter reads the official text of each card. A card that does not name a place can still earn its normal points there.", "ตัวกรองอ่านจากข้อความทางการของแต่ละบัตร บัตรที่ไม่ได้ระบุร้านนั้นไว้อาจยังได้คะแนนตามปกติ")}</p>
       <div class="chosen"><div class="pile" id="pile"></div><p id="held" role="status"></p><button type="button" class="btn" id="clear" hidden>{t("Empty the wallet", "ล้างกระเป๋า")}</button></div>
     </div>
     <div class="pay">
-      <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
       <div class="sum"><label><span>{t("Amount in baht", "ยอดเงิน (บาท)")}</span><input name="amount" type="number" inputmode="decimal" min="0" max="10000000" step="any" value="1000"></label><div class="chips">{sums}</div></div>
       <fieldset><legend>{t("What is one point worth to you?", "หนึ่งคะแนนมีค่ากี่บาทสำหรับคุณ")}</legend><div class="worths">{points}</div></fieldset>
     </div>

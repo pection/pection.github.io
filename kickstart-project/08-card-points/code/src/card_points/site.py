@@ -145,7 +145,7 @@ class Shop:
         return self.pictures.get(card, {}).get("colour", "#8d86a8")
 
     def face(self, card, up="", lazy=True, big=False):
-        """The picture of a card. Two cards have none at the source, so they get a plain drawn one that says so."""
+        """The picture of a card. A card without one at the source gets a plain drawn one that says so."""
         p = self.pictures.get(card)
         size = " big" if big else ""
         if not p:
@@ -395,7 +395,9 @@ def build(today, docs=DOCS, root=store.ROOT):
              for card, mine in shop.by_card.items()}
     shared = {
         "cards": [{"slug": c, "name": shop.name(c), "face": shop.face(c), "rules": plain[c]} for c in shop.order if c in plain],
-        "places": [{"key": k, "kinds": kinds} for k, (kinds, _, _) in calc.PLACES.items()],
+        "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in words.spots(shop.cards[c], today).items()}
+                  for c in shop.order},
+        "places": [{"key": k, "en": en, "th": th, "kinds": kinds} for k, (kinds, en, th) in calc.PLACES.items()],
     }
     store.write(docs / "cards.js", "// Written by `card-points build`.\nconst WIKI = " + json.dumps(shared, ensure_ascii=False, indent=1) + ";\n")
     store.write(docs / "index.html", home.page(shop))

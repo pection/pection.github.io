@@ -64,6 +64,59 @@ def last_day(text):
     return max(days, default=None)
 
 
+# place on the front page: words of the official text that show a benefit there. The keys are those of calc.PLACES.
+SPOTS = {
+    "dining": r"ร้านอาหาร|ห้องอาหาร|รับประทานอาหาร|เมนูฟรี|บุฟเฟ|dining|restaurant",
+    "supermarket": r"ซูเปอร์มาร์เก็ต|ซุปเปอร์มาร์เก็ต|ไฮเปอร์มาร์เก็ต|supermarket|\btops\b|gourmet market|บิ๊กซี|big ?c\b|แม็คโคร|makro|ที่โลตัส",
+    "ptt": r"ปตท|ptt|พีทีที",
+    "shopee": r"shopee|ช้อปปี้",
+    "lineman": r"line ?man|line ?pay|ไลน์แมน",
+    "online": r"ออนไลน์|online|e-commerce|lazada|ลาซาด้า",
+    "siam": r"พารากอน|paragon|iconsiam|ไอคอนสยาม|สยามดิสคัฟเวอ|สยามเซ็นเตอร์",
+    "mtl": r"เมืองไทยประกันชีวิต",
+    "japan": r"(?<!อาหาร)(?<!แบรนด์)ญี่ปุ่น|jpy|japan",
+    "hongkong": r"ฮ่องกง|มาเก๊า|hkd|hong ?kong",
+    "abroad": r"สกุลเงิน(?:ตรา)?ต่างประเทศ|ใช้จ่าย[^\n]{0,30}ต่างประเทศ|สกุลเงินท้องถิ่น|overseas|ทั่วโลก",
+}
+FUEL = r"น้ำมัน(?!ฉุกเฉิน)|บางจาก|shell|caltex"
+OTHER_FUEL = r"บางจาก|เชลล์|shell|คาลเท|caltex|เอสโซ่|esso|ซัสโก้|พีที(?!ที)"
+LEFT_OUT = re.compile(r"\((?:จำกัดยอดใช้จ่าย|[^()]*(?:ยกเว้น(?!ค่าธรรมเนียม)|ไม่รวม))[^()]*\)|(?:ยกเว้น(?!ค่าธรรมเนียม)|ไม่รวม)[^\n]*")
+
+
+def spots(info, today):
+    """{place: (last day or None, the bank's own words)} for the places where this card gives something special.
+
+    A shop that the text names only to leave it out, or only to set a limit, does not count, and neither does a benefit whose last day has passed.
+    """
+    found = {}
+
+    def add(place, last, text, at):
+        if place not in found or (found[place][0] and not last):  # words without a last day are the better proof
+            start = max(0, at - 50)
+            if start:  # begin after a space, so that no Thai word is cut in the middle
+                gap = re.search(r"\s", text[start:at])
+                start = start + gap.end() if gap else at
+            found[place] = (last, ("…" if start else "") + " ".join(text[start:at + 90].split()) + ("…" if len(text) > at + 90 else ""))
+    for _, items in benefits(fact(info, "productBenefitMain")):
+        for kind, text in items:
+            last, text = last_day(text), LEFT_OUT.sub("", text)
+            if kind in ("travel", "shield", "phone", "service") or (last and last < today):
+                continue
+            for place, shows in SPOTS.items():
+                hit = re.search(shows, text, re.I)
+                if hit and not (place == "abroad" and kind not in ("cash", "points", "part")):
+                    add(place, last, text, hit.start())
+            fuel, brand, ptt = (re.search(r, text, re.I) for r in (FUEL, OTHER_FUEL, SPOTS["ptt"]))
+            if fuel and (brand or not ptt):
+                add("fuel", last, text, fuel.start())
+            if fuel and not brand and not ptt:
+                add("ptt", last, text, fuel.start())
+    for place in ("japan", "hongkong"):  # a benefit in every country holds there too
+        if "abroad" in found and place not in found:
+            found[place] = found["abroad"]
+    return found
+
+
 def fact(info, field):
     return info["facts"].get(field, {"text": ""})["text"]
 

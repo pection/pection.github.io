@@ -29,4 +29,7 @@ function rank(cards, amount, kinds, point) {
   return [...groups.values()].sort((a, b) => b.sure - a.sure || b.most - a.most);
 }
 
-if (typeof module !== "undefined") module.exports = { back, rank };
+// Does the official text of a card name a benefit at every one of these places that has not ended?
+const suits = (spots, places, today) => places.every((p) => spots[p] && (!spots[p][0] || spots[p][0] >= today));
+
+if (typeof module !== "undefined") module.exports = { back, rank, suits };

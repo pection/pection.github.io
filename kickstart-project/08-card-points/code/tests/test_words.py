@@ -65,3 +65,21 @@ def test_every_card_has_its_own_key_and_name():
 def test_a_new_thai_code_still_gets_a_key():
     a, b = store.key("central", "บัตรเครดิต เซ็นทรัล เดอะวัน ใหม่"), store.key("central", "บัตรเครดิต เซ็นทรัล เดอะวัน เก่า")
     assert a != b and re.fullmatch(r"central-[a-z0-9-]+", a)
+
+
+def places(text):
+    return words.spots({"facts": {"productBenefitMain": {"text": text}}}, datetime.date(2026, 12, 30))
+
+
+def test_places_come_from_the_official_text():
+    assert set(places("- รับเครดิตเงินคืน 2% ที่ร้านอาหาร และช้อปออนไลน์")) == {"dining", "online"}
+    assert set(places("- รับเครดิตเงินคืน 1% ที่สถานีบริการน้ำมันบางจาก")) == {"fuel"}
+    assert set(places("- รับเครดิตเงินคืน 1% ที่สถานีบริการน้ำมัน")) == {"fuel", "ptt"}
+    assert set(places("- รับคะแนน 2 เท่า สำหรับสกุลเงินต่างประเทศ")) == {"abroad", "japan", "hongkong"}
+
+
+def test_a_place_that_is_left_out_limited_or_over_does_not_count():
+    assert not places("- รับเครดิตเงินคืน 1% (ยกเว้นร้านอาหาร)")
+    assert not places("- รับคะแนนสะสม 2 เท่า (จำกัดยอดใช้จ่าย ณ สถานีบริการน้ำมัน 20,000 บาท)")
+    assert not places("- รับเครดิตเงินคืน 5% ที่ร้านอาหาร 1 ม.ค. 66 - 31 ธ.ค. 66")
+    assert places("- รับเครดิตเงินคืน 5% ที่ร้านอาหาร 1 ม.ค. 69 - 31 ธ.ค. 69")["dining"][0] == datetime.date(2026, 12, 31)

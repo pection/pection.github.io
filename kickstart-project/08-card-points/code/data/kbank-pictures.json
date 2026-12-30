@@ -232,5 +232,17 @@
   "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20THE%20WISDOM%20INFINITE.png",
   "height": 474,
   "width": 754
+ },
+ "visa-the-wisdom-private-banking-infinite-150": {
+  "colour": "#9c6243",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20THE%20WISDOM%20PRIVATE%20BANKING%20INFINITE%20(150).png",
+  "height": 474,
+  "width": 754
+ },
+ "visa-the-wisdom-private-banking-infinite-50": {
+  "colour": "#9c6243",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20THE%20WISDOM%20PRIVATE%20BANKING%20INFINITE%20(50).png",
+  "height": 474,
+  "width": 754
  }
 }

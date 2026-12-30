@@ -78,7 +78,28 @@
   // The picker and its answer
   const form = one("ask");
   if (form) {
-    const { amount } = form.elements, picked = (name) => form.querySelector(`[name=${name}]:checked`).value;
+    const { amount } = form.elements, picked = (name) => all(`[name=${name}]:checked`, form).map((i) => i.value);
+    const deck = all(".deck li"), seek = one("seek");
+    const filter = () => {
+      const places = picked("place"), banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const named = deck.filter((li) => words.every((w) => li.dataset.find.includes(w)));
+      const inBank = (li) => !banks.length || banks.includes(li.dataset.bank), at = (li, where) => suits(WIKI.spots[li.dataset.card], where, today);
+      const left = new Set(named.filter((li) => inBank(li) && at(li, places)));
+      for (const li of deck) {
+        li.hidden = !left.has(li);
+        li.querySelector(".why").textContent = left.has(li) ? [...new Set(places.map((p) => WIKI.spots[li.dataset.card][p][1]))].join("\n") : "";
+      }
+      // The number on a filter is how many cards would be left with it
+      for (const box of all("[name=place],[name=bank]", form)) {
+        const n = named.filter((li) => (box.name === "bank" ? li.dataset.bank === box.value && at(li, places) : inBank(li) && at(li, [...places, box.value]))).length;
+        box.parentElement.querySelector(".num").textContent = n;
+        box.disabled = !n && !box.checked;
+      }
+      one("fits").innerHTML = left.size === deck.length ? both(`All ${deck.length} cards`, `บัตรทั้งหมด ${deck.length} ใบ`) : both(`${left.size} of ${deck.length} cards`, `${left.size} จาก ${deck.length} ใบ`);
+      one("nofit").hidden = left.size > 0;
+      one("reset").hidden = !(places.length || banks.length || words.length);
+      document.querySelector(".deck").scrollTop = 0;
+    };
     const cards = WIKI.cards.map((c) => ({ ...c, rules: c.rules.filter((r) => !r.until || r.until >= today) }));
     const baht = (n) => n.toLocaleString("en", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
     const names = (g) => `<a href="cards/${g.cards[0].slug}.html">${g.cards[0].name}</a>`
@@ -86,30 +107,38 @@
     const upTo = (g) => (g.most > g.sure ? `<small>${both(`The bank says “up to”, so at most ${baht(g.most)} baht.`, `ธนาคารใช้คำว่า “สูงสุด” จึงได้ไม่เกิน ${baht(g.most)} บาท`)}</small>` : "");
     let last = "";
     const show = () => {
-      const size = Math.min(Math.max(Number(amount.value) || 0, 0), 1e7), where = WIKI.places.find((p) => p.key === picked("place"));
+      const size = Math.min(Math.max(Number(amount.value) || 0, 0), 1e7), chosen = picked("place"), spots = WIKI.places.filter((p) => (chosen.length ? chosen.includes(p.key) : p.key === "other"));
       const wallet = held(), from = wallet.length ? cards.filter((c) => mine.has(c.slug)) : cards;
-      const groups = rank(from, size, where.kinds, Number(picked("point"))).filter((g) => g.most > 0).slice(0, 4);
-      const [win, ...rest] = groups;
-      one("pile").innerHTML = wallet.map((c) => c.face).join("");
-      one("held").innerHTML = wallet.length ? both(`${wallet.length} KBank in your wallet`, `บัตร KBank ในกระเป๋า ${wallet.length} ใบ`) : both("No KBank card in your wallet, so all of them compete.", "ยังไม่มีบัตร KBank ในกระเป๋า จึงเทียบให้ทุกใบ");
-      const other = mine.size - wallet.length;
-      if (other > 0) one("held").innerHTML += `<small>${both(`${other} from other companies cannot be compared yet`, `อีก ${other} ใบจากบริษัทอื่นยังเทียบไม่ได้`)}</small>`;
+      const best = (where) => rank(from, size, where.kinds, Number(picked("point")[0])).filter((g) => g.most > 0).slice(0, 4);
+      const groups = best(spots[0]), [win, ...rest] = groups, pile = deck.filter((li) => mine.has(li.dataset.card));
+      one("pile").innerHTML = pile.slice(-6).map((li) => li.querySelector(".face").outerHTML).join("");
+      one("held").innerHTML = pile.length ? both(`${pile.length} in your wallet`, `ในกระเป๋า ${pile.length} ใบ`) : both("Your wallet is empty.", "กระเป๋ายังว่าง");
+      const other = pile.length - wallet.length;
+      if (other > 0) one("held").innerHTML += `<small>${both(`${other} not from KBank, so not in the sum below`, `${other} ใบไม่ใช่ KBank จึงไม่อยู่ในการคำนวณด้านล่าง`)}</small>`;
       one("clear").hidden = !mine.size;
-      const cost = where.kinds.includes("abroad") ? `<p class="cost">${both(`Paying in another currency can cost up to 2.5%. Here that is ${baht(satang(size * 0.025))} baht.`, `การจ่ายเป็นสกุลเงินอื่นมีค่าความเสี่ยงไม่เกิน 2.5% ยอดนี้คือ ${baht(satang(size * 0.025))} บาท`)}</p>` : "";
+      const head = `<p class="among">${wallet.length ? both("Most money back, among the KBank cards in your wallet", "ได้คืนมากที่สุด ในบัตร KBank ที่อยู่ในกระเป๋า") : both("Most money back, among all KBank cards. The points of other companies are not worked out yet.", "ได้คืนมากที่สุด ในบัตร KBank ทุกใบ ยังไม่ได้คิดคะแนนของบริษัทอื่น")}</p>`;
+      const cost = spots.some((p) => p.kinds.includes("abroad")) ? `<p class="cost">${both(`Paying in another currency can cost up to 2.5%. Here that is ${baht(satang(size * 0.025))} baht.`, `การจ่ายเป็นสกุลเงินอื่นมีค่าความเสี่ยงไม่เกิน 2.5% ยอดนี้คือ ${baht(satang(size * 0.025))} บาท`)}</p>` : "";
       const box = one("answer");
-      if (!win) { box.innerHTML = `<p class="lede">${both("Nothing back for this payment.", "ไม่ได้อะไรคืนจากยอดนี้")}</p>`; last = ""; return; }
+      box.classList.toggle("many", spots.length > 1);
+      if (spots.length > 1) { // one line for each place, with the best card there
+        box.innerHTML = head + `<ol class="next">${spots.map((p) => { const g = best(p)[0]; return `<li>${g ? g.cards[0].face : "<span></span>"}<div><small>${both(p.en, p.th)}</small><p>${g ? names(g) : both("Nothing back here", "ไม่ได้อะไรคืน")}</p>${g ? upTo(g) : ""}</div><b class="num">${g ? baht(g.sure) : 0}</b></li>`; }).join("")}</ol>` + cost;
+        box.style.removeProperty("--tint"); last = "";
+        return;
+      }
+      if (!win) { box.innerHTML = head + `<p class="lede">${both("Nothing back for this payment.", "ไม่ได้อะไรคืนจากยอดนี้")}</p>`; last = ""; return; }
       const slug = win.cards[0].slug, top = Math.max(...groups.map((g) => g.most));
-      box.innerHTML = `<div class="winner${slug === last ? "" : " new"}"><div class="hold">${win.cards[0].face}</div>
+      box.innerHTML = head + `<div class="winner${slug === last ? "" : " new"}"><div class="hold">${win.cards[0].face}</div>
         <div><p class="back"><b class="num">${baht(win.sure)}</b> ${both("baht back", "บาท ที่ได้คืน")}</p><h3>${names(win)}</h3>${upTo(win)}</div></div>`
         + (rest.length ? `<ol class="next">${rest.map((g) => `<li>${g.cards[0].face}<div><p>${names(g)}</p><span class="bar"><i style="width:${(g.sure / top) * 100}%"></i></span>${upTo(g)}</div><b class="num">${baht(g.sure)}</b></li>`).join("")}</ol>` : "") + cost;
       box.style.setProperty("--tint", box.querySelector(".hold .face").style.getPropertyValue("--tint"));
       last = slug;
     };
-    form.addEventListener("input", (e) => { if (e.target.id !== "seek") show(); });
+    form.addEventListener("input", (e) => { if (["seek", "place", "bank"].includes(e.target.id || e.target.name)) filter(); if (e.target.id !== "seek" && e.target.name !== "bank") show(); });
+    one("reset").addEventListener("click", () => { for (const box of all("[name=place]:checked,[name=bank]:checked", form)) box.checked = false; seek.value = ""; filter(); show(); });
     form.addEventListener("submit", (e) => e.preventDefault());
     for (const b of all("[data-sum]")) b.addEventListener("click", () => { amount.value = b.dataset.sum; show(); });
     one("clear").addEventListener("click", () => { mine = new Set(); keep(); });
-    one("seek").addEventListener("input", (e) => { for (const li of all(".deck li")) li.hidden = !li.dataset.find.includes(e.target.value.trim().toLowerCase()); });
+    filter();
     after.push(show);
   }
 

@@ -1,9 +1,33 @@
 {
+ "gsb-1-gsb-premium-credit-card-gold": {
+  "colour": "#c98875",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/1.%20GSB%20Premium%20Credit%20Card%20(Gold).png",
+  "height": 155,
+  "width": 248
+ },
+ "gsb-2-gsb-precious-credit-card-platinum": {
+  "colour": "#959598",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/2.%20GSB%20Precious%20Credit%20Card%20(Platinum).png",
+  "height": 154,
+  "width": 247
+ },
+ "gsb-3-gsb-precious-credit-card-platinum": {
+  "colour": "#c1af8c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/3.%20GSB%20Precious%20Credit%20Card%20(Platinum).png",
+  "height": 155,
+  "width": 248
+ },
  "gsb-4-tqm-infinity-credit-card": {
   "colour": "#413f40",
   "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/4.%20TQM%20Infinity%20Credit%20Card.png",
   "height": 248,
   "width": 155
+ },
+ "gsb-5-gsb-prestige-credit-card-signature": {
+  "colour": "#932d4f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/5.%20GSB%20Prestige%20Credit%20Card%20(Signature).png",
+  "height": 156,
+  "width": 248
  },
  "gsb-6-gsb-e-commerce-credit-card": {
   "colour": "#e1dadb",

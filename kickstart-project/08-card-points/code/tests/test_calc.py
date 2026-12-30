@@ -79,3 +79,12 @@ console.log(JSON.stringify(asked.map(([c, a, p, v]) => back(cards[c], a, places[
     out = subprocess.run(["node", "-e", script], input=given, capture_output=True, text=True, check=True).stdout
     assert json.loads(out) == [list(calc.back(CARDS[c], a, p, v)) for c, a, p, v in asked]
     assert len(asked) == len(CARDS) * 13 * 30
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs Node to run the browser code")
+def test_a_card_must_fit_every_chosen_place_and_its_benefit_must_not_have_ended():
+    script = f"""const {{suits}} = require({json.dumps(str(site.DOCS / 'calc.js'))});
+const card = {{dining: ["", "a"], japan: ["2026-12-30", "b"]}}, day = "2026-12-30";
+console.log(JSON.stringify([suits(card, [], day), suits(card, ["dining", "japan"], day), suits(card, ["dining", "shopee"], day), suits(card, ["japan"], "2026-12-31")]));"""
+    out = subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True).stdout
+    assert json.loads(out) == [True, True, False, False]

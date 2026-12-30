@@ -112,9 +112,11 @@ def parse_table(page):
 
 
 def parse_pictures(page):
-    """{card id: address of its picture}. The page writes these addresses with a backslash and with spaces."""
+    """{card id: address of its picture}. The page writes these addresses with a backslash and with spaces.
+
+    Brackets stay as they are: for %28 the site sends a web page in place of the picture."""
     found = re.findall(r'(?s)<img class="prod-img" src="([^"]+)"(?:(?!<img class="prod-img").)*?data-id="(\d+)"', page)
-    return {card: urllib.parse.quote(html.unescape(address).replace("\\", "/"), safe=":/") for address, card in found}
+    return {card: urllib.parse.quote(html.unescape(address).replace("\\", "/"), safe=":/()") for address, card in found}
 
 
 def tidy(text):

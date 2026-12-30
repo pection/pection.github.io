@@ -34,9 +34,9 @@ The [Bank of Thailand's comparison page](https://app.bot.or.th/1213/MCPD/Product
 
 [หน้าเปรียบเทียบของธนาคารแห่งประเทศไทย](https://app.bot.or.th/1213/MCPD/ProductApp/Credit) ซึ่งแต่ละบริษัทเป็นผู้รายงานข้อมูลเอง [เงื่อนไขของเว็บ](https://www.bot.or.th/th/terms-and-condition.html)ข้อ 1 อนุญาตให้ใช้ ดาวน์โหลด และทำสำเนาข้อมูลได้ แต่ ธปท. ไม่รับรองความถูกต้อง
 
-The pictures come from the same page. They and the card names belong to the banks and their partners. Six cards have none at the source.
+The pictures come from the same page. They and the card names belong to the banks and their partners. All 288 cards have one.
 
-รูปบัตรมาจากหน้าเดียวกัน รูปและชื่อบัตรเป็นของธนาคารและพันธมิตร มีหกใบที่แหล่งข้อมูลไม่มีรูป
+รูปบัตรมาจากหน้าเดียวกัน รูปและชื่อบัตรเป็นของธนาคารและพันธมิตร มีรูปครบทั้ง 288 ใบ
 
 ## Offers / โปรโมชัน
 
@@ -52,6 +52,12 @@ The official data has no monthly offers, and KBank's site refuses programs. So o
 - Each company stands alone: when one gives no data, the others are still saved. / ถ้าบริษัทหนึ่งไม่มีข้อมูลมา ที่เหลือยังบันทึกตามปกติ
 - A pull with too few cards or missing fields is refused, and the old wiki stays. / ถ้าข้อมูลมาไม่ครบ จะไม่บันทึก และวิกิเดิมยังอยู่
 - A rule whose sentence is gone from the official text is switched off and listed. / กฎที่ประโยคอ้างอิงหายไปจะถูกปิดและแจ้งให้ตรวจ
+
+## Filter the cards / กรองบัตร
+
+On the front page, choose one or more places and companies. A card stays when its official text names a benefit at every chosen place, and when it belongs to one of the chosen companies. The words of the bank stand under the card. `SPOTS` in `words.py` holds the words that stand for each place.
+
+ที่หน้าแรก เลือกร้านและบริษัทได้หลายข้อ บัตรจะเหลืออยู่เมื่อข้อความทางการระบุสิทธิ์ครบทุกที่ที่เลือก และเป็นของบริษัทใดบริษัทหนึ่งที่เลือก ใต้บัตรมีข้อความของธนาคารให้อ่าน คำที่ใช้แทนแต่ละที่อยู่ใน `SPOTS` ของ `words.py`
 
 ## Rules for one more bank / เพิ่มกฎของอีกธนาคาร
 

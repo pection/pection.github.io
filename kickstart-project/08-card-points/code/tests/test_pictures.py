@@ -27,9 +27,9 @@ def test_a_white_card_is_not_eaten():
 
 
 def test_picture_addresses_are_read_and_made_safe():
-    page = ('<img class="prod-img" src="https://x.th/a\\4_5\\Visa Gold.png"><b data-id="7"></b>'
+    page = ('<img class="prod-img" src="https://x.th/a\\4_5\\Visa Gold (50).png"><b data-id="7"></b>'
             '<img class="prod-img" src="https://x.th/b.png"><b data-id="8"></b>')
-    assert source.parse_pictures(page) == {"7": "https://x.th/a/4_5/Visa%20Gold.png", "8": "https://x.th/b.png"}
+    assert source.parse_pictures(page) == {"7": "https://x.th/a/4_5/Visa%20Gold%20(50).png", "8": "https://x.th/b.png"}
 
 
 def test_a_picture_that_did_not_change_is_not_asked_for_again(tmp_path):

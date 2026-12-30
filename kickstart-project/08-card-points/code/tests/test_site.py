@@ -2,7 +2,7 @@ import datetime
 import json
 import re
 
-from card_points import home, site
+from card_points import calc, home, site
 
 DAY = datetime.date(2026, 12, 30)
 
@@ -32,11 +32,11 @@ def test_every_card_shows_its_picture_before_and_after_it_is_chosen(tmp_path):
     shared = json.loads((tmp_path / "cards.js").read_text("utf-8").split("const WIKI = ")[1].rstrip(";\n"))
     after = {c["slug"]: c["face"] for c in shared["cards"]}
     kbank = shop.banks["kbank"]
-    assert len(shop.pictures) == 282 and set(after) == set(kbank)
+    assert len(shop.pictures) == len(shop.cards) == 288 and set(after) == set(kbank)
     for card in shop.cards:
-        shown = [gallery.split(f'<a href="cards/{card}.html">')[1][:700], (tmp_path / "cards" / f"{card}.html").read_text("utf-8")]
+        shown = [home.split(f'data-star="{card}"')[1][:900], gallery.split(f'<a href="cards/{card}.html">')[1][:700], (tmp_path / "cards" / f"{card}.html").read_text("utf-8")]
         if card in kbank:
-            shown += [home.split(f'data-star="{card}"')[1][:900], after[card]]
+            shown.append(after[card])
         assert all((f"img/{card}.webp" if card in shop.pictures else "The source has no picture") in text for text in shown), card
         assert card not in shop.pictures or (site.DOCS / "img" / f"{card}.webp").exists()
 
@@ -71,3 +71,13 @@ def test_every_card_on_the_wall_exists_and_lies_flat(tmp_path):
     shop = site.build(DAY, tmp_path)
     for card in (c for lane in home.WALL for c in lane):
         assert shop.pictures[card]["width"] > shop.pictures[card]["height"], card
+
+
+def test_every_filter_leaves_a_card_and_every_card_has_an_entry(tmp_path):
+    shop = site.build(DAY, tmp_path)
+    shared = json.loads((tmp_path / "cards.js").read_text("utf-8").split("const WIKI = ")[1].rstrip(";\n"))
+    assert set(shared["spots"]) == set(shop.cards)
+    page = (tmp_path / "index.html").read_text("utf-8")
+    offered = re.findall(r'name="place" value="(\w+)"', page)
+    assert set(offered) == set(calc.PLACES) - {"other"} == {p for places in shared["spots"].values() for p in places}
+    assert re.findall(r'name="bank" value="(\w+)"', page) == list(shop.banks)

@@ -7,7 +7,7 @@
    "name": "บัตรเครดิตธนาคารออมสิน พรีเมี่ยม",
    "network": "VISA",
    "audience": "ไม่มีเงื่อนไขพิเศษ",
-   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/1.%20GSB%20Premium%20Credit%20Card%20%28Gold%29.png",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/1.%20GSB%20Premium%20Credit%20Card%20(Gold).png",
    "first_seen": "2026-12-30",
    "facts": {
     "productBenefitType": {
@@ -181,7 +181,7 @@
    "name": "บัตรเครดิตธนาคารออมสิน พรีเชียส",
    "network": "VISA",
    "audience": "ไม่มีเงื่อนไขพิเศษ",
-   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/2.%20GSB%20Precious%20Credit%20Card%20%28Platinum%29.png",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/2.%20GSB%20Precious%20Credit%20Card%20(Platinum).png",
    "first_seen": "2026-12-30",
    "facts": {
     "productBenefitType": {
@@ -355,7 +355,7 @@
    "name": "บัตรเครดิตธนาคารออมสิน พรีเชียส ลายโอลิมปิก",
    "network": "VISA",
    "audience": "ไม่มีเงื่อนไขพิเศษ",
-   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/3.%20GSB%20Precious%20Credit%20Card%20%28Platinum%29.png",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/3.%20GSB%20Precious%20Credit%20Card%20(Platinum).png",
    "first_seen": "2026-12-30",
    "facts": {
     "productBenefitType": {
@@ -703,7 +703,7 @@
    "name": "บัตรเครดิตธนาคารออมสิน เพรสทีจ",
    "network": "VISA",
    "audience": "เฉพาะผู้ได้รับเชิญ",
-   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/5.%20GSB%20Prestige%20Credit%20Card%20%28Signature%29.png",
+   "picture": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/237_2718642/5.%20GSB%20Prestige%20Credit%20Card%20(Signature).png",
    "first_seen": "2026-12-30",
    "facts": {
     "productBenefitType": {
