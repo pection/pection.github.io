@@ -7,6 +7,7 @@
 [data-p=monitor]{--ground:#2c1410;--raise:#3c1e18;--text:#fff4ec;--muted:#d0aea2;--accent:#ffb638;--on:#2a1400;--second:#86d9a0;--deep:#96480a;--paper:#fbf5f0;--paperink:#38190f}
 [data-p=stock]{--ground:#f6d9c6;--raise:#fdeee3;--text:#2a1830;--muted:#674f5c;--accent:#0b5e4c;--on:#fff;--second:#2b44b0;--deep:#0b5e4c;--paper:#fffaf6;--paperink:#2a1830}
 [data-p=video]{--ground:#ffd51f;--raise:#fff1ae;--text:#1f1600;--muted:#5c4a08;--accent:#b5122f;--on:#fff;--second:#123a9c;--deep:#b5122f;--paper:#fffdf3;--paperink:#1f1600}
+[data-p=cards]{--ground:#dcd3fb;--raise:#f1ecff;--text:#1d1238;--muted:#54476f;--accent:#5a1fb8;--on:#fff;--second:#9c2a00;--deep:#5a1fb8;--paper:#fbf9ff;--paperink:#1d1238}
 [data-p=diary]{--ground:#f4f7fc;--raise:#fff;--text:#17255a;--muted:#55618f;--accent:#c81e3a;--on:#fff;--second:#2f55c8;--deep:#c81e3a;--paper:#fff;--paperink:#17255a}
 [data-p]{--line:color-mix(in srgb,var(--text) 16%,transparent);--line2:color-mix(in srgb,var(--text) 32%,transparent)}
 

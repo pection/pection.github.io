@@ -34,3 +34,4 @@ exclude:
   - scripts
   - vendor
   - .jekyll-cache
+  - kickstart-project/08-card-points/code # read it on GitHub, not on the site

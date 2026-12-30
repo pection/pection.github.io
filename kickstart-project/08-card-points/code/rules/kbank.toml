@@ -1,0 +1,215 @@
+# What a payment gives back, taken from the official text one sentence at a time.
+#
+# "quote" must stand word for word in the benefits of every card in the rule. When KBank changes the sentence,
+# the rule is switched off until someone reads the new one. `card-points check` lists those.
+#
+# where    the kinds of place, see PLACES in calc.py
+# points   K Points for every 25 baht         percent  money back, in percent of the payment
+# stack    comes on top of the other rules    up_to    the text says "up to", so it is never promised
+# star     the text has a * and the source does not print the footnote
+# min      smallest payment    above  only the part above this    cap  most points, or most baht, in one month
+# until    the last day
+
+# 25 baht = 1 K Point. The source prints this for some cards only. For the rest it comes from KBank's own K Point
+# page, which refuses programs, so it was read in a search result and not on the page itself.
+[base]
+points = 1
+proof = "https://www.kasikornbank.com/en/personal/Digital-banking/kplus-kpoint/"
+confirmed = false   # set to true after opening the page in a browser and reading it
+without = ["mc-titanium", "kbank-line-points"]   # the same page says that these two collect no K Points
+
+# What one K Point is worth depends on how you spend it.
+[[value]]
+baht = 0.10
+en = "1,000 points = 100 baht, at Amway shops"
+th = "1,000 คะแนน = 100 บาท ที่แอมเวย์ ช็อป"
+card = "amway-platinum"
+quote = "1,000 คะแนน แทนเงิน 100 บาท"
+
+[[value]]
+baht = 0.15
+en = "1,000 points = 150 baht, Shopee voucher (Shopee card)"
+th = "1,000 คะแนน = 150 บาท โค้ด Shopee (บัตร Shopee)"
+card = "kbank-shopee"
+quote = "คะแนนสะสม KRP 1,000 คะแนน สามารถใช้แลกเป็นโค้ดส่วนลด Shopee Voucher มูลค่า 150 บาท"
+
+[[value]]
+baht = 0.20
+en = "500 points = 100 baht, PTT fuel (Blue card)"
+th = "500 คะแนน = 100 บาท น้ำมัน ปตท. (บัตร Blue)"
+card = "blue-platinum"
+quote = "ทุก500คะแนน แลกส่วนลดน้ำมันปตท.100 บาท"
+
+[[rule]]
+cards = ["visa-passion"]
+where = ["abroad"]
+points = 3
+quote = "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ"
+
+[[rule]]
+cards = ["visa-passion"]
+where = ["thailand"]
+points = 2
+star = true
+quote = "คะแนน K Point X2 เมื่อใช้จ่ายในประเทศ*"
+
+[[rule]]
+cards = ["visa-platinum"]
+where = ["any"]
+points = 3
+up_to = true
+star = true
+until = 2026-12-31
+quote = "คะแนน K Point สูงสุด X3 : รับคะแนน K Point รวมสูงสุด 3 เท่า*"
+
+[[rule]]
+cards = ["jcb-classic", "jcb-gold"]
+where = ["japan"]
+points = 2
+cap = 2000
+quote = "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบบัญชี"
+
+[[rule]]
+cards = ["jcb-platinum"]
+where = ["japan"]
+points = 2
+quote = "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25 บาท"
+
+[[rule]]
+cards = ["up-classic", "up-gold", "up-platinum"]
+where = ["hongkong"]
+points = 2
+cap = 5000
+until = 2025-12-31
+quote = "รับคะแนนสะสม 2 เท่า ทุกยอดการใช้จ่ายที่ประเทศ ฮ่องกง และมาเก๊า (ยอดใช้จ่าย 25 บาท รับคะแนนสะสม 2 คะแนน) วันนี้ – 31 ธันวาคม 2568"
+
+[[rule]]
+cards = ["onesiam-platinum"]
+where = ["siam"]
+points = 1.5
+quote = "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 1.5 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน"
+
+[[rule]]
+cards = ["onesiam-signature"]
+where = ["siam"]
+points = 2
+quote = "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 2 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน"
+
+[[rule]]
+cards = ["onesiam-infinite"]
+where = ["siam"]
+points = 3
+quote = "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 3 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน"
+
+# The Shopee text says "KRP" for these points. We read it as K Point.
+[[rule]]
+cards = ["kbank-shopee"]
+where = ["shopee"]
+points = 4
+stack = true
+cap = 800
+quote = "เมื่อมียอดใช้จ่ายสะสมตั้งแต่ 1 - 5,000 บาท ภายใน 1 รอบบัญชี ทุกๆ 25 บาท จะได้รับคะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน (จำกัดการให้คะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน สูงสุด 800 คะแนน /บัตร/รอบบัญชี)"
+
+[[rule]]
+cards = ["kbank-shopee"]
+where = ["shopee"]
+points = 9
+stack = true
+min = 10000
+above = 5000
+cap = 1800
+quote = "จะเริ่มคิดคำนวณจากยอดใช้จ่ายตั้งแต่ 5,001 บาท ขึ้นไป (จำกัดการให้คะแนนสะสม KRP พิเศษสูงสุด 1,800 คะแนน/บัตร/รอบบัญชี)"
+
+[[rule]]
+cards = ["kbank-shopee"]
+where = ["online-other"]
+points = 1
+stack = true
+quote = "(นอกเหนือจากแพลตฟอร์มของ Shopee) จะได้รับคะแนน KRP สะสมเพิ่ม 1 คะแนน"
+
+[[rule]]
+cards = ["mc-titanium"]
+where = ["fuel"]
+percent = 1
+quote = "สถานีบริการน้ำมัน รับเงินคืน 1%"
+
+[[rule]]
+cards = ["mc-titanium"]
+where = ["dining"]
+percent = 1
+quote = "ร้านอาหาร รับเงินคืน 1%"
+
+[[rule]]
+cards = ["mc-titanium"]
+where = ["supermarket"]
+percent = 1
+quote = "ซูเปอร์มาร์เก็ต รับเงินคืน 1%"
+
+[[rule]]
+cards = ["mc-titanium"]
+where = ["any"]
+percent = 0.25
+quote = "อื่นๆ รับเงินคืน 0.25%"
+
+# LINE POINTS: the text says that 1 point is worth 1 baht, so percent works here too.
+[[rule]]
+cards = ["kbank-line-points"]
+where = ["lineman"]
+percent = 5
+up_to = true
+quote = "รับ LINE POINTS คืนสูงสุด 5% จากการใช้จ่ายที่ LINE MAN และ LINE Pay"
+
+[[rule]]
+cards = ["kbank-line-points"]
+where = ["any"]
+percent = 1
+up_to = true
+quote = "รับ LINE POINTS คืนสูงสุด 1% จากการใช้จ่ายที่ร้านค้าออฟไลน์และออนไลน์อื่นๆ"
+
+[[rule]]
+cards = ["mtl-pinkgold"]
+where = ["ptt"]
+percent = 1
+stack = true
+min = 800
+cap = 160
+quote = "รับเครดิตเงินคืน 1% เมื่อชำระค่าเติมน้ำมันที่ PTT Station ตั้งแต่ 800 บาท ขึ้นไป/เซลล์สลิป (จำกัดเครดิตเงินคืน 160 บาท/ท่าน/เดือน)"
+
+[[rule]]
+cards = ["mtl-platinum", "mtl-pinkgold"]
+where = ["mtl"]
+percent = 0.25
+stack = true
+star = true
+quote = "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต"
+
+# Short names for the pages. A card that is not here uses its product code.
+[names]
+visa-platinum = "PLUSTINUM (was Visa Platinum)"
+visa-premier = "THE PREMIER"
+visa-the-wisdom = "THE WISDOM"
+visa-the-wisdom-infinite = "THE WISDOM Infinite"
+visa-the-wisdom-private-banking-infinite-50 = "THE WISDOM Private Banking Infinite (50)"
+visa-the-wisdom-private-banking-infinite-150 = "THE WISDOM Private Banking Infinite (150)"
+visa-passion = "THE PASSION"
+visa-k-wave = "K-WAVE Visa Classic"
+kbank-shopee = "KBank Shopee"
+kbank-line-points = "KBank LINE POINTS"
+mc-classic = "Mastercard Classic"
+mc-gold = "Mastercard Gold"
+mc-platinum = "Mastercard Platinum"
+mc-titanium = "Mastercard Titanium"
+up-classic = "UnionPay Classic"
+up-gold = "UnionPay Gold"
+up-platinum = "UnionPay Platinum"
+blue-platinum = "PTT Blue Platinum"
+mtl-platinum = "Muang Thai Smile Pink Platinum"
+mtl-pinkgold = "Muang Thai Smile Pink Gold Signature"
+tu-classic = "Thammasat Classic"
+tu-gold = "Thammasat Gold"
+tu-platinum = "Thammasat Platinum"
+bdms-gold = "Bangkok Hospital Gold"
+bdms-platinum = "Bangkok Hospital Platinum"
+cga-classic = "CGA/SFT Classic"
+cga-gold = "CGA/SFT Gold"
+cga-platinum = "CGA/SFT Platinum"

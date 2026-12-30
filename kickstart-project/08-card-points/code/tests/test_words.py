@@ -1,0 +1,44 @@
+import re
+
+from card_points import calc, store, words
+
+DATA = store.load("kbank")["cards"]
+
+
+def letters(text):
+    return re.sub(r"[\s'‘’\-–]", "", text)
+
+
+def test_no_word_of_the_benefits_is_lost():
+    for card, info in DATA.items():
+        text = words.fact(info, "productBenefitMain")
+        again = "".join(head + "".join(t for _, t in items) for head, items in words.benefits(text))
+        assert letters(again) == letters(text), card
+
+
+def test_benefits_get_the_right_kind():
+    kinds = {t: k for i in DATA.values() for _, items in words.benefits(words.fact(i, "productBenefitMain")) for k, t in items}
+    assert next(k for t, k in kinds.items() if "Miracle Lounge" in t) == "lounge"
+    assert next(k for t, k in kinds.items() if "จอดรถฟรี" in t) == "parking"
+    assert next(k for t, k in kinds.items() if "ร้านอาหาร รับเงินคืน 1%" in t) == "cash"
+
+
+def test_two_benefits_typed_as_one_are_split():
+    items = [t for _, items in words.benefits(words.fact(DATA["mc-classic"], "productBenefitMain")) for _, t in items]
+    assert any(t.endswith("Smart Bill Pay") for t in items) and any(t.startswith("บริการพิเศษต่างๆ") for t in items)
+
+
+def test_fees_and_conditions():
+    assert words.yearly(DATA["visa-passion"])[:2] == ("ไม่มีค่าธรรมเนียม", "4,000 บาท")
+    assert "12 ครั้ง/ปี" in words.yearly(DATA["visa-gold"])[2]
+    income, rules = words.split_rules(words.fact(DATA["visa-gold"], "minIncomePerMonthDisplay"))
+    assert income == "15,000 บาท/เดือน" and len(rules) == 4 and rules[0].startswith("กรณีเป็นผู้มีรายได้ประจำ")
+    assert words.english("15,000 บาท/เดือน") == "15,000 baht a month"
+    assert words.english("2.5% ของเงินที่เบิกถอน") is None
+
+
+def test_every_offer_names_real_cards_and_has_an_official_link():
+    for p in calc.load_promos("kbank"):
+        assert set(p.get("cards", [])) <= set(DATA) and (p["kind"] == "card") == ("cards" in p)
+        assert p["url"].startswith("https://www.kasikornbank.com/") and p["start"] <= p["until"]
+        assert {"en", "th", "more_en", "more_th", "seen", "confirmed"} <= set(p)

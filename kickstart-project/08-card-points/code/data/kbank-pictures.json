@@ -1,0 +1,236 @@
+{
+ "amway-classic": {
+  "colour": "#9fa09a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Amway%20Classic.png",
+  "height": 151,
+  "width": 239
+ },
+ "amway-gold": {
+  "colour": "#eac37f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Amway%20Gold.png",
+  "height": 150,
+  "width": 235
+ },
+ "amway-platinum": {
+  "colour": "#afb1b0",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Amway%20Platinum.png",
+  "height": 177,
+  "width": 282
+ },
+ "bdms-gold": {
+  "colour": "#94bee4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/BDMS%20Gold.png",
+  "height": 145,
+  "width": 242
+ },
+ "bdms-platinum": {
+  "colour": "#aeaead",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/BDMS%20Platinum.png",
+  "height": 159,
+  "width": 252
+ },
+ "blue-platinum": {
+  "colour": "#20374e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Blue%20Platinum.png",
+  "height": 363,
+  "width": 228
+ },
+ "cga-classic": {
+  "colour": "#bcbdbe",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/CGA%20Classic.png",
+  "height": 155,
+  "width": 247
+ },
+ "cga-gold": {
+  "colour": "#c78b34",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/CGA%20Gold.png",
+  "height": 151,
+  "width": 241
+ },
+ "cga-platinum": {
+  "colour": "#1c1c1c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/CGA%20Platinum.png",
+  "height": 157,
+  "width": 251
+ },
+ "jcb-classic": {
+  "colour": "#ae3944",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/JCB%20Classic.png",
+  "height": 214,
+  "width": 339
+ },
+ "jcb-gold": {
+  "colour": "#ebe8d2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/JCB%20Gold.png",
+  "height": 228,
+  "width": 362
+ },
+ "jcb-platinum": {
+  "colour": "#9c9d9f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/JCB%20Platinum.png",
+  "height": 267,
+  "width": 426
+ },
+ "k-home-smile-club-gold": {
+  "colour": "#b6935f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/K%20Home%20Smile%20Club%20Gold.png",
+  "height": 312,
+  "width": 495
+ },
+ "k-home-smile-club-platinum": {
+  "colour": "#a2a3a1",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/K%20Home%20Smile%20Club%20Platinum.png",
+  "height": 312,
+  "width": 495
+ },
+ "kbank-line-points": {
+  "colour": "#434546",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/KBank%20-%20LINE%20POINTS.png",
+  "height": 479,
+  "width": 760
+ },
+ "kbank-shopee": {
+  "colour": "#ec5435",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/KBank%20-%20Shopee.png",
+  "height": 129,
+  "width": 205
+ },
+ "mc-classic": {
+  "colour": "#9ba1a6",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/MC%20Classic.png",
+  "height": 156,
+  "width": 243
+ },
+ "mc-gold": {
+  "colour": "#a98949",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/MC%20Gold.png",
+  "height": 165,
+  "width": 259
+ },
+ "mc-platinum": {
+  "colour": "#4a4d52",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/MC%20Platinum.png",
+  "height": 166,
+  "width": 264
+ },
+ "mc-titanium": {
+  "colour": "#a0a1a3",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/MC%20Titanium.png",
+  "height": 203,
+  "width": 300
+ },
+ "mtl-pinkgold": {
+  "colour": "#20494f",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/MTL%20Pinkgold.png",
+  "height": 210,
+  "width": 334
+ },
+ "mtl-platinum": {
+  "colour": "#e7237d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/MTL%20Platinum.png",
+  "height": 209,
+  "width": 331
+ },
+ "onesiam-infinite": {
+  "colour": "#0f1c35",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/OneSiam%20Infinite.png",
+  "height": 200,
+  "width": 315
+ },
+ "onesiam-platinum": {
+  "colour": "#c5c5c5",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/OneSiam%20Platinum.png",
+  "height": 198,
+  "width": 314
+ },
+ "onesiam-signature": {
+  "colour": "#575a5d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/OneSiam%20Signature.png",
+  "height": 181,
+  "width": 286
+ },
+ "tu-classic": {
+  "colour": "#e0e6e8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/TU%20Classic.png",
+  "height": 155,
+  "width": 246
+ },
+ "tu-gold": {
+  "colour": "#c1ae60",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/TU%20Gold.png",
+  "height": 157,
+  "width": 249
+ },
+ "tu-platinum": {
+  "colour": "#43625e",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/TU%20Platinum.png",
+  "height": 181,
+  "width": 289
+ },
+ "up-classic": {
+  "colour": "#a71a2c",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/UP%20Classic.png",
+  "height": 152,
+  "width": 242
+ },
+ "up-gold": {
+  "colour": "#a38247",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/UP%20Gold.png",
+  "height": 312,
+  "width": 496
+ },
+ "up-platinum": {
+  "colour": "#67686a",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/UP%20Platinum.png",
+  "height": 151,
+  "width": 241
+ },
+ "visa-classic": {
+  "colour": "#a4a7a8",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20Classic.png",
+  "height": 162,
+  "width": 255
+ },
+ "visa-gold": {
+  "colour": "#a98f64",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20Gold.png",
+  "height": 163,
+  "width": 256
+ },
+ "visa-k-wave": {
+  "colour": "#79afa4",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20K-WAVE.png",
+  "height": 257,
+  "width": 162
+ },
+ "visa-passion": {
+  "colour": "#b16f6d",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20Passion.png",
+  "height": 149,
+  "width": 235
+ },
+ "visa-platinum": {
+  "colour": "#154225",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20Platinum.png",
+  "height": 200,
+  "width": 322
+ },
+ "visa-premier": {
+  "colour": "#9eaaab",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20Premier.png",
+  "height": 160,
+  "width": 251
+ },
+ "visa-the-wisdom": {
+  "colour": "#b2b3b2",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20THE%20WISDOM.png",
+  "height": 474,
+  "width": 754
+ },
+ "visa-the-wisdom-infinite": {
+  "colour": "#b09168",
+  "from": "https://app.bot.or.th/1213/MCPD/Resources/Images/credit-fi/4_5096613/Visa%20THE%20WISDOM%20INFINITE.png",
+  "height": 474,
+  "width": 754
+ }
+}

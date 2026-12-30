@@ -1,0 +1,17 @@
+[project]
+name = "card-points"
+version = "0.1.0"
+description = "A wiki of Thai credit cards from an official source, and a calculator for which card gives the most back"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pillow>=11"]  # trims the card pictures and finds their colour
+
+[project.scripts]
+card-points = "card_points.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

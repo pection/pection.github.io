@@ -1,0 +1,106 @@
+# Offers with a last day. The Bank of Thailand's data has none of these, and KBank's site refuses programs.
+# So each one was seen in a web search that showed KBank's own page, and nobody has opened that page yet.
+# After reading the page in a browser, set confirmed = true. The website hides an offer after its last day.
+#
+# kind   "new"   for people without a KBank card
+#        "card"  only for the cards named in "cards"
+#        "all"   for KBank cards in general. The page of the bank says which ones join
+
+[[promo]]
+kind = "new"
+en = "Up to 50,000 K Points for a first KBank card"
+th = "บัตรใบแรกกับ KBank รับสูงสุด 50,000 K Point"
+more_en = "Spend 15,000 baht within 30 days of approval for 7,000 points, 30,000 baht for 15,000 points, or 80,000 baht for 50,000 points. Also open to those who cancelled at least 6 months ago."
+more_th = "ใช้จ่ายสะสมภายใน 30 วันหลังบัตรอนุมัติ ครบ 15,000 บาท รับ 7,000 คะแนน, 30,000 บาท รับ 15,000 คะแนน หรือ 80,000 บาท รับ 50,000 คะแนน ผู้ที่ยกเลิกบัตรไปแล้วไม่น้อยกว่า 6 เดือนก็ร่วมได้"
+start = 2026-08-01
+until = 2027-01-31
+url = "https://www.kasikornbank.com/th/personal/creditcard/pages/supplement-card.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "card"
+cards = ["visa-passion", "visa-premier", "visa-the-wisdom", "visa-the-wisdom-infinite", "visa-the-wisdom-private-banking-infinite-50", "visa-the-wisdom-private-banking-infinite-150"]
+en = "Special currency rate, equal to 1%"
+th = "เรทสกุลเงินต่างประเทศพิเศษ เทียบเท่า 1%"
+more_en = "For payments in another currency. The normal fee is up to 2.5%."
+more_th = "เมื่อใช้จ่ายเป็นสกุลเงินต่างประเทศ ปกติค่าความเสี่ยงไม่เกิน 2.5%"
+start = 2026-11-01
+until = 2027-02-28
+url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/travel-interspend.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "card"
+cards = ["visa-passion", "visa-premier"]
+en = "Four Priority Pass lounge visits"
+th = "เข้าเลานจ์ Priority Pass 4 ครั้ง"
+more_en = "After spending 500,000 baht in total. Registration ends on the last day."
+more_th = "เมื่อใช้จ่ายสะสมครบ 500,000 บาท ต้องลงทะเบียนภายในวันสุดท้าย"
+start = 2026-07-01
+until = 2026-12-31
+url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/affluent-promotion.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "card"
+cards = ["onesiam-platinum", "onesiam-signature", "onesiam-infinite"]
+en = "Split a payment over 4 months at 0%"
+th = "แบ่งจ่าย 0% นาน 4 เดือน"
+more_en = "With KBank Smart Pay By Phone. Online payments and e-wallets do not count."
+more_th = "ผ่าน KBank Smart Pay By Phone ไม่รวมการชำระเงินออนไลน์และ e-wallet"
+start = 2026-02-01
+until = 2027-01-31
+url = "https://www.kasikornbank.com/th/personal/creditcard/pages/kbank-onesiam.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Power Buy: 0% for up to 10 months"
+th = "Power Buy ผ่อน 0% นานสูงสุด 10 เดือน"
+more_en = "And up to 15,000 baht back."
+more_th = "และรับเครดิตเงินคืนสูงสุด 15,000 บาท"
+start = 2026-11-01
+until = 2027-01-31
+url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/electronic-powerbuy-installment.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Supermarkets: up to 10% back"
+th = "ซูเปอร์มาร์เก็ต รับเงินคืนสูงสุด 10%"
+more_en = "When you redeem as many K Points as the baht you spend."
+more_th = "เมื่อใช้คะแนน K Point แลกเท่ากับยอดใช้จ่าย"
+start = 2026-12-01
+until = 2027-02-28
+url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/shopping-supermarket.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Home and electronics: 0% and money back"
+th = "ของใช้ในบ้านและเครื่องใช้ไฟฟ้า ผ่อน 0% พร้อมเงินคืน"
+more_en = "At Power Buy, Power Mall, HomePro and other shops."
+more_th = "ที่ Power Buy, Power Mall, HomePro และร้านอื่น ๆ"
+start = 2026-12-20
+until = 2027-01-17
+url = "https://www.kasikornbank.com/th/promotion/creditcard/pages/index.aspx"
+seen = 2026-12-30
+confirmed = false
+
+[[promo]]
+kind = "all"
+en = "Airport exchange booths: 0% for 3 months"
+th = "บูธแลกเงินสนามบิน ผ่อน 0% นาน 3 เดือน"
+more_en = "Not on 20 to 31 December 2026."
+more_th = "ยกเว้นวันที่ 20 – 31 ธันวาคม 2569"
+start = 2026-10-01
+until = 2027-07-31
+url = "https://www.kasikornbank.com/th/promotion/pages/currency-exchange-booth-campaign.aspx"
+seen = 2026-12-30
+confirmed = false
