@@ -1,6 +1,5 @@
 /* The gallery, the picker and the card pages. The colours of the site come from site.css.
    --tint is the main colour of one card. pictures.py finds it in the picture. */
-.nav .in{flex-wrap:nowrap}
 .i{display:block;width:24px;height:24px;flex:none}
 .cardpage,.answer,.found,.gallery li{--tint:#8d86a8}
 .stage,.answer,.found{--stage:color-mix(in oklab,var(--tint) 34%,#150c2b);--text:#fff;--muted:#e2dcef;--accent:#fff;--on:#1d1238;--raise:#ffffff1f;--line:#ffffff2e;--line2:#ffffff66;color:#fff;background:radial-gradient(90% 130% at 78% 20%,color-mix(in oklab,var(--tint) 62%,#150c2b),transparent 70%),var(--stage)}
@@ -213,7 +212,6 @@ details h3{margin:26px 0 6px}
 #fee .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(min-width:1100px){.route{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(max-width:960px){
-  .nav .in{flex-wrap:wrap}
   .show .in{grid-template-columns:minmax(0,1fr);gap:0}
   .say{padding-block:36px 0}
   .wall{height:400px;margin-top:34px;overflow:clip;margin-inline:-20px}
@@ -221,7 +219,8 @@ details h3{margin:26px 0 6px}
   .hush{right:20px}
   .bench,.answer,.stage .in{grid-template-columns:minmax(0,1fr)}
   .stage .hold{order:-1;max-width:430px;width:100%;margin-inline:auto;padding:8px 0}
-  .tabs{top:0}
+  .tabs{top:57px}
+  .wallet{bottom:calc(var(--dock,0px) + env(safe-area-inset-bottom));padding-bottom:12px}
 }
 @media(max-width:640px){
   .tools,.perks{grid-template-columns:minmax(0,1fr)}
@@ -285,7 +284,7 @@ details h3{margin:26px 0 6px}
 .hand .seek{flex:1 1 100%}
 .firm .i{width:20px;height:20px}
 .jump{display:none}
-@media(max-width:960px){.jump{display:flex;justify-content:center;position:sticky;bottom:14px;z-index:3}.hand{scroll-margin-top:16px}}
+@media(max-width:960px){.jump{display:flex;justify-content:center;position:sticky;bottom:calc(14px + var(--dock,0px) + env(safe-area-inset-bottom));z-index:3}.hand{scroll-margin-top:16px}}
 .gain{display:block;margin-top:5px;font-size:15px;line-height:1.35;font-weight:750;color:var(--accent)}
 .gain small{display:block;font-size:13px;font-weight:500;color:var(--muted)}
 .value .sum{margin-bottom:12px}
@@ -359,3 +358,17 @@ details h3{margin:26px 0 6px}
 .shown{touch-action:pan-y}
 .value>.note,#sortnote{margin:0 0 12px;font-size:15px}
 #sortnote{margin:12px 0 0}
+/* The phone style: what goes on for many screens turns into rows that move sideways */
+@media(max-width:640px){
+  .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}
+  .gallery .shelf{margin-bottom:10px;padding:12% 9%;border-radius:16px}
+  .gallery strong{font-size:1.1rem}
+  .gallery p{font-size:14.5px}
+  .banktiles,.tickets,#promos .chips,.filters .firms,.quiz .firms{display:flex;flex-wrap:nowrap;overflow-x:auto;margin-inline:-20px;padding:4px 20px 10px;scroll-padding-inline:20px;scrollbar-width:none}
+  .banktiles{gap:12px;scroll-snap-type:x proximity}
+  .banktiles li{flex:0 0 210px;scroll-snap-align:start}
+  .tickets{gap:12px;scroll-snap-type:x proximity}
+  .tickets>li{flex:0 0 min(84%,320px);scroll-snap-align:start}
+  #promos .chips>*,.filters .firms>*,.quiz .firms>*{flex:none}
+  .places .place>span{min-height:48px}
+}
