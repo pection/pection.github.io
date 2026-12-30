@@ -2,6 +2,7 @@
 #
 # id       the id in _data/kickstart.yml, if it is there. The finished steps are then counted from _days/.
 # steps    how many steps the plan has, only for a project that is not in _data/kickstart.yml
+# done     how many of them are finished, only for a project that is not in _data/kickstart.yml
 # ground, ink    the colours of its own site, from kickstart-project/site.css
 - name: Mini harness
   id: harness
@@ -45,3 +46,11 @@
   ground: "#ffd51f"
   ink: "#1f1600"
   mark: "#b5122f"
+- name: Card points
+  steps: 10
+  done: 7
+  url: /kickstart-project/08-card-points/
+  about: Which of 288 Thai credit cards gives the most back? Pictures, benefits, fees and a card finder.
+  ground: "#dcd3fb"
+  ink: "#1d1238"
+  mark: "#5a1fb8"

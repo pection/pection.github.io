@@ -14,3 +14,9 @@ where = ["abroad"]
 points = 4
 below = 100000
 quote = "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี"
+
+# Points that become miles. points: how many for one mile, left out when the official text does not say it
+[[swap]]
+airline = "Royal Orchid Plus"
+points = 2
+quote = "ใช้จ่ายทุก 25 บาทได้ 2 คะแนน ซึ่งสามารถแลกได้ 1 ไมล์ ROP"

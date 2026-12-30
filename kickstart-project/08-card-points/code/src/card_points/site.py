@@ -118,7 +118,7 @@ class Shop:
 
     def __init__(self, today, docs=DOCS, root=store.ROOT):
         self.today, self.docs, self.cards, self.names, self.bank_of = today, docs, {}, {}, {}
-        self.by_card, self.pictures, self.history, self.promos, self.banks, self.values = {}, {}, [], [], {}, []
+        self.by_card, self.swaps, self.pictures, self.history, self.promos, self.banks, self.values = {}, {}, {}, [], [], {}, []
         self.dates = {}
         for bank in store.BANKS:
             data = store.load(bank, root)
@@ -130,6 +130,7 @@ class Shop:
             self.cards |= data["cards"]
             self.bank_of |= dict.fromkeys(data["cards"], bank)
             self.by_card |= calc.rules_for(data, rules, today)
+            self.swaps |= calc.swaps_for(data, rules)
             self.values += rules["value"]
             self.pictures |= pictures.load(bank, root)
             self.history += store.changes(bank, root)
@@ -430,6 +431,7 @@ def build(today, docs=DOCS, root=store.ROOT):
         "cards": [{"slug": c, "name": shop.title(c), "face": shop.face(c), "rules": plain[c]} for c in shop.order if c in plain],
         "quotes": quotes,
         "perks": [{"key": k, "en": en, "th": th} for k, (en, th, _, _) in words.PERKS.items()],
+        "swap": shop.swaps,
         "lounge": {c: v for c in shop.order if (v := words.visits(shop.cards[c], today))},
         "salary": {c: words.salary(shop.cards[c]) for c in shop.order},
         "fee": {c: words.fee(shop.cards[c]) for c in shop.order},

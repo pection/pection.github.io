@@ -113,3 +113,12 @@ where = ["supermarket"]
 percent = 5
 cap = 500
 quote = "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C"
+
+# Points that become miles. points: how many for one mile, left out when the official text does not say it
+[[swap]]
+airline = "Royal Orchid Plus"
+quote = "รับ 1 ไมล์สะสม"
+
+[[swap]]
+airline = "Royal Orchid Plus"
+quote = "1 คะแนนไมล์สะสม"

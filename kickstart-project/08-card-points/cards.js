@@ -1368,8 +1368,6 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "per": 50,
-     "unit": "mile",
      "quote": 26
     }
    ]
@@ -1384,8 +1382,6 @@ const WIKI = {
       "any"
      ],
      "points": 1,
-     "per": 50,
-     "unit": "mile",
      "quote": 26
     }
    ]
@@ -4273,6 +4269,122 @@ const WIKI = {
    "th": "ไม่มีค่ารายปี"
   }
  ],
+ "swap": {
+  "ktc-003-ktc-vs-rop-inf": {
+   "airline": "Royal Orchid Plus",
+   "points": 2
+  },
+  "ktc-005-ktc-wmc-rop": {
+   "airline": "Royal Orchid Plus",
+   "points": 2
+  },
+  "ktc-049-ktc-vs-rop": {
+   "airline": "Royal Orchid Plus",
+   "points": 2
+  },
+  "ktc-050-ktc-mc-rop": {
+   "airline": "Royal Orchid Plus",
+   "points": 2
+  },
+  "ktc-016-ktc-vs-bkk-xsig": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "ktc-017-ktc-vs-bkk-sig": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "ktc-018-ktc-mc-bkk-xwrd": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "ktc-019-ktc-mc-bkk-wrd": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "ktc-029-ktc-vs-bkk": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "ktc-030-ktc-mc-bkk": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "ktc-031-ktc-jcb-bkk": {
+   "airline": "FlyerBonus",
+   "points": 1.5
+  },
+  "uob-krisflyer-world": {
+   "airline": "KrisFlyer"
+  },
+  "uob-krisflyer-world-elite": {
+   "airline": "KrisFlyer"
+  },
+  "uob-privi-miles": {
+   "airline": "Royal Orchid Plus"
+  },
+  "uob-privi-miles-pvb": {
+   "airline": "Royal Orchid Plus"
+  },
+  "uob-privi-miles-wb": {
+   "airline": "Royal Orchid Plus"
+  },
+  "uob-rop": {
+   "airline": "Royal Orchid Plus"
+  },
+  "uob-rop-preferred": {
+   "airline": "Royal Orchid Plus"
+  },
+  "uob-rop-preferred-vs": {
+   "airline": "Royal Orchid Plus"
+  },
+  "uob-rop-vs": {
+   "airline": "Royal Orchid Plus"
+  },
+  "aeon-ropplatinum01": {
+   "airline": "Royal Orchid Plus"
+  },
+  "aeon-royal-orchid-plus-jcb-platinum-card": {
+   "airline": "Royal Orchid Plus"
+  },
+  "aeon-royal-orchid-plus-world-mastercard": {
+   "airline": "Royal Orchid Plus"
+  },
+  "bbl-02-platinum-leader": {
+   "airline": "Royal Orchid Plus"
+  },
+  "bbl-03-platinum-mass": {
+   "airline": "Royal Orchid Plus"
+  },
+  "bbl-15-sawadee-mc-platinum": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-1-gsb-premium-credit-card-gold": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-2-gsb-precious-credit-card-platinum": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-3-gsb-precious-credit-card-platinum": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-4-tqm-infinity-credit-card": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-5-gsb-prestige-credit-card-signature": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-7-gsb-world-credit-card": {
+   "airline": "Royal Orchid Plus"
+  },
+  "gsb-8-gsb-world-elite-credit-card": {
+   "airline": "Royal Orchid Plus"
+  },
+  "amex-6": {
+   "airline": "Royal Orchid Plus",
+   "points": 2
+  }
+ },
  "lounge": {
   "jcb-platinum": [
    2,

@@ -168,3 +168,14 @@ quote = "รับ 3 คะแนนสะสมเมื่อใช้จ่�
 where = ["thailand"]
 points = 2
 quote = "รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเทศ"
+
+# Points that become miles. points: how many for one mile, left out when the official text does not say it
+[[swap]]
+airline = "KrisFlyer"
+quote = "รับ 1 ไมล์ ในทุกการใช้จ่าย"
+
+# UOB's own pages say that the points of these cards become miles, but not at which rate: uob.co.th/personal-en/credit-cards/travel.
+# Read on 31 December 2026. Other papers of UOB give 1.2, 2 and 2.7 points for a mile, so we state none.
+[[swap]]
+airline = "Royal Orchid Plus"
+cards = ["uob-rop", "uob-rop-vs", "uob-rop-preferred", "uob-rop-preferred-vs", "uob-privi-miles", "uob-privi-miles-pvb", "uob-privi-miles-wb"]

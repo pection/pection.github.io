@@ -61,9 +61,9 @@ On the front page, choose places, benefits such as a lounge or coffee, and compa
 
 ## Find your matching card / หาบัตรที่เหมาะกับคุณ
 
-Type a salary, what you spend in a normal month at seven kinds of places, and what the card must have. The page counts the baht back in a year, takes off the yearly fee unless your spending waives it, and shows the best card first with the reasons. It leaves out rates that end on a certain day. It counts one month at one kind of place as one payment, so many small bills can give a little less. Cards whose text states no rate are counted but not ranked.
+Type a salary, what you spend in a normal month at seven kinds of places, and what the card must have. The page counts the baht back in a year, takes off the yearly fee unless your spending waives it, and shows the best card first with the reasons. It leaves out rates that end on a certain day. It counts one month at one kind of place as one payment, so many small bills can give a little less. All cards that fit stand in one row under the title. Press an arrow or a small card, or swipe on a phone, and that card takes the big place without moving the page. Cards whose text states no rate stand last.
 
-ใส่เงินเดือน ยอดใช้จ่ายต่อเดือนในร้านเจ็ดแบบ และสิทธิ์ที่ต้องมี หน้าเว็บจะคิดเงินที่ได้คืนทั้งปี หักค่ารายปีถ้ายอดใช้จ่ายไม่ถึงเกณฑ์ยกเว้น แล้วแสดงใบที่ดีที่สุดพร้อมเหตุผล ไม่นับอัตราที่มีวันหมดเขต และนับยอดทั้งเดือนของร้านแต่ละแบบเป็นการจ่ายครั้งเดียว ถ้าจ่ายเป็นบิลเล็ก ๆ หลายใบอาจได้น้อยกว่านี้เล็กน้อย บัตรที่ไม่ได้บอกอัตราจะถูกนับแต่ไม่อยู่ในลำดับ
+ใส่เงินเดือน ยอดใช้จ่ายต่อเดือนในร้านเจ็ดแบบ และสิทธิ์ที่ต้องมี หน้าเว็บจะคิดเงินที่ได้คืนทั้งปี หักค่ารายปีถ้ายอดใช้จ่ายไม่ถึงเกณฑ์ยกเว้น แล้วแสดงใบที่ดีที่สุดพร้อมเหตุผล ไม่นับอัตราที่มีวันหมดเขต และนับยอดทั้งเดือนของร้านแต่ละแบบเป็นการจ่ายครั้งเดียว ถ้าจ่ายเป็นบิลเล็ก ๆ หลายใบอาจได้น้อยกว่านี้เล็กน้อย บัตรทุกใบที่ตรงเงื่อนไขเรียงเป็นแถวเดียวใต้หัวข้อ กดลูกศร กดบัตรใบเล็ก หรือปัดบนมือถือ บัตรนั้นจะมาแสดงแทนโดยหน้าไม่เลื่อน บัตรที่ไม่ได้บอกอัตราจะอยู่ท้ายสุด
 
 ## English and Thai / ภาษาอังกฤษและไทย
 
@@ -73,15 +73,15 @@ The source gives the 41 facts in Thai only. `src/card_points/english.json` holds
 
 ## Filter by salary / กรองตามเงินเดือน
 
-Type a monthly salary, and only the cards whose lowest income is not above it stay. 48 cards are left out as soon as a salary is typed, because they also need an invitation, a deposit or a certain customer group. Both come from the official data. The company still decides on each application. From a salary of 50,000 baht, the 171 cards that ask for less than 30,000 are hidden, and one click brings them back.
+Type two amounts, or press a button such as 0–50,000 or 40,000–50,000. Only the cards whose lowest income lies between them stay. 48 cards are left out as soon as an amount is typed, because they also need an invitation, a deposit or a certain customer group. Both come from the official data. The company still decides on each application. A "from" amount hides the cards made for lower salaries, and one click brings them back.
 
-ใส่เงินเดือน แล้วจะเหลือเฉพาะบัตรที่รายได้ขั้นต่ำไม่เกินนั้น เมื่อใส่เงินเดือน บัตร 48 ใบจะไม่ถูกนับ เพราะต้องได้รับเชิญ มีเงินฝาก หรือเป็นกลุ่มลูกค้าที่กำหนดด้วย ทั้งสองอย่างมาจากข้อมูลทางการ และบริษัทเป็นผู้พิจารณาอนุมัติเอง ตั้งแต่เงินเดือน 50,000 บาท จะซ่อน 171 ใบที่ขอรายได้ไม่ถึง 30,000 บาท กดครั้งเดียวก็แสดงกลับมาได้
+ใส่จำนวนเงินสองช่อง หรือกดปุ่ม เช่น 0–50,000 หรือ 40,000–50,000 แล้วจะเหลือเฉพาะบัตรที่ขอรายได้ขั้นต่ำอยู่ในช่วงนั้น เมื่อใส่จำนวนเงิน บัตร 48 ใบจะไม่ถูกนับ เพราะต้องได้รับเชิญ มีเงินฝาก หรือเป็นกลุ่มลูกค้าที่กำหนดด้วย ทั้งสองอย่างมาจากข้อมูลทางการ และบริษัทเป็นผู้พิจารณาอนุมัติเอง ช่อง "ตั้งแต่" ใช้ซ่อนบัตรสำหรับรายได้ต่ำกว่านั้น กดครั้งเดียวก็แสดงกลับมาได้
 
 ## Best value first / เรียงตามความคุ้ม
 
-Type an amount, and the best card for it appears right below. The cards are sorted by the baht they give back at the places you chose. The list can also be sorted by lounge visits a year or by yearly fee. The rates are in `rules/<bank>.toml`, each with the sentence it was read from. 203 of the 288 cards have one. "At most" means that the text says "up to", or does not name the shops. When the source does not say what a point is worth, the page shows the number of points only.
+Type an amount, and the best card for it appears right below. The cards are sorted by the baht they give back at the places you chose. The list can also be sorted by points, airline miles, lounge visits a year or yearly fee. Miles are counted only when the official text says how many you get. The other cards with miles come next, with the words "rate not stated". The rates are in `rules/<bank>.toml`, each with the sentence it was read from. 203 of the 288 cards have one. "At most" means that the text says "up to", or does not name the shops. When the source does not say what a point is worth, the page shows the number of points only.
 
-ใส่ยอดเงิน แล้วบัตรที่คุ้มที่สุดจะขึ้นใต้ช่องนั้นทันที บัตรเรียงตามเงินที่ได้คืนจากที่ที่เลือก หรือเรียงตามจำนวนครั้งที่เข้าเลานจ์ต่อปีหรือค่ารายปีก็ได้ อัตราอยู่ใน `rules/<bank>.toml` พร้อมประโยคที่อ่านมา มีครบ 203 จาก 288 ใบ คำว่า "ไม่เกิน" หมายถึงข้อความเขียนว่า "สูงสุด" หรือไม่ได้บอกชื่อร้าน ถ้าแหล่งข้อมูลไม่ได้บอกมูลค่าคะแนน หน้าเว็บจะแสดงแค่จำนวนคะแนน
+ใส่ยอดเงิน แล้วบัตรที่คุ้มที่สุดจะขึ้นใต้ช่องนั้นทันที บัตรเรียงตามเงินที่ได้คืนจากที่ที่เลือก หรือเรียงตามคะแนน ไมล์สะสม จำนวนครั้งที่เข้าเลานจ์ต่อปี หรือค่ารายปีก็ได้ ไมล์จะนับเฉพาะเมื่อข้อความทางการบอกว่าได้เท่าไร บัตรอื่นที่มีไมล์จะอยู่ถัดไปพร้อมคำว่า "ไม่ได้บอกอัตรา" อัตราอยู่ใน `rules/<bank>.toml` พร้อมประโยคที่อ่านมา มีครบ 203 จาก 288 ใบ คำว่า "ไม่เกิน" หมายถึงข้อความเขียนว่า "สูงสุด" หรือไม่ได้บอกชื่อร้าน ถ้าแหล่งข้อมูลไม่ได้บอกมูลค่าคะแนน หน้าเว็บจะแสดงแค่จำนวนคะแนน
 
 ## Details of a card / รายละเอียดบัตร
 

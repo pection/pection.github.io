@@ -40,7 +40,8 @@ def page(shop):
     places = "".join(f'<label class="place"><input type="checkbox" name="place" value="{key}">'
                      f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key not in ("other", "coffee"))
     sorts = "".join(f'<label class="place firm"><input type="radio" name="sort" value="{key}"{" checked" if key == "back" else ""}><span>{icon(look)}{t(en, th)}</span></label>'
-                    for key, look, en, th in (("back", "cash", "Most money back", "ได้คืนมากสุด"), ("lounge", "lounge", "Most lounge visits", "เข้าเลานจ์ได้มากสุด"),
+                    for key, look, en, th in (("back", "cash", "Most money back", "ได้คืนมากสุด"), ("points", "points", "Most points", "ได้คะแนนมากสุด"),
+                                              ("miles", "miles", "Most airline miles", "ได้ไมล์มากสุด"), ("lounge", "lounge", "Most lounge visits", "เข้าเลานจ์ได้มากสุด"),
                                               ("fee", "nofee", "Lowest yearly fee", "ค่ารายปีต่ำสุด")))
     perks = "".join(f'<label class="place firm"><input type="checkbox" name="perk" value="{key}"><span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>'
                     for key, (en, th, _, _) in words.PERKS.items())
@@ -54,7 +55,13 @@ def page(shop):
     offers = sorted(shop.promos, key=lambda p: (p["until"], list(shop.banks).index(p["bank"])))
     givers = [b for b in shop.banks if any(p["bank"] == b for p in offers)]
     by_bank = "".join(f'<button type="button" class="chip" data-giver="{b}" aria-pressed="false">{t(*store.BANKS[b][1:])} <small class="num">{sum(p["bank"] == b for p in offers)}</small></button>' for b in givers)
-    pay = "".join(f'<button type="button" class="chip" data-salary="{n}" aria-pressed="false">{n:,}</button>' for n in (15000, 20000, 30000, 50000, 70000, 100000))
+    pay = "".join(f'<button type="button" class="chip" data-low="{low}" data-high="{high}" aria-pressed="false">{low:,}–{high:,}</button>'
+                  for low, high in ((0, 15000), (0, 30000), (0, 50000), (30000, 50000), (40000, 50000), (50000, 100000)))
+
+    def between(value=""):
+        """Two amounts for the lowest salary that a card asks for."""
+        box = '<label class="spend"><span>{}</span><input type="number" inputmode="numeric" min="0" max="10000000" step="any" name="{}" placeholder="{}" value="{}"></label>'
+        return '<div class="between">' + box.format(t("From", "ตั้งแต่"), "low", "0", "") + box.format(t("To, your salary", "ถึง เงินเดือนของคุณ"), "high", "", value) + "</div>"
     shop_kinds = {"online": ("Online shops", "ร้านออนไลน์"), "other": ("Everything else in Thailand", "อย่างอื่นในไทย"), "abroad": ("In another country", "ต่างประเทศ"), "fuel": ("Fuel", "เติมน้ำมัน")}
     spends = "".join(f'<label class="spend"><span>{icon(key)}{t(*shop_kinds.get(key, calc.PLACES[key][1:]))}</span><input type="number" inputmode="numeric" min="0" max="10000000" step="any" data-spend="{key}" value="{baht}"></label>'
                      for key, baht in (("dining", 3000), ("supermarket", 3000), ("fuel", 2000), ("online", 2000), ("shopee", 0), ("abroad", 0), ("other", 5000)))
@@ -74,14 +81,15 @@ def page(shop):
   <form class="quiz" id="quiz">
     <div class="asks">
       <fieldset><legend>1. {t("Your monthly salary", "เงินเดือนของคุณ")}</legend>
-        <label class="spend wide"><span>{t("Baht a month", "บาทต่อเดือน")}</span><input type="number" inputmode="numeric" min="0" max="10000000" step="any" name="earn" value="30000"></label>
+        {between(30000)}
+        <p class="soft note">{t("Baht a month. Type a “from” amount to leave out the cards made for lower salaries.", "บาทต่อเดือน ใส่ช่อง “ตั้งแต่” ถ้าไม่อยากเห็นบัตรสำหรับรายได้ต่ำกว่านั้น")}</p>
         <p class="soft note" data-floor hidden></p></fieldset>
       <fieldset><legend>2. {t("What you spend in a month", "ยอดใช้จ่ายต่อเดือน")}</legend>
         <p class="soft note">{t("These numbers are only an example. Change them to yours.", "ตัวเลขนี้เป็นแค่ตัวอย่าง เปลี่ยนเป็นของคุณได้เลย")}</p>
         <div class="spends">{spends}</div></fieldset>
       <fieldset><legend>3. {t("What it must have, if anything", "สิทธิ์ที่ต้องมี ถ้าไม่มีข้ามได้")}</legend><div class="firms">{wishes}</div></fieldset>
     </div>
-    <div class="found" id="found" aria-live="polite"></div>
+    <div class="found" id="matched" aria-live="polite"></div>
   </form>
 </div></section>
 
@@ -98,9 +106,10 @@ def page(shop):
         <div class="sum"><label><span>{t("Amount in baht", "ยอดเงิน (บาท)")}</span><input name="amount" type="number" inputmode="decimal" min="0" max="10000000" step="any" value="1000"></label><div class="chips">{sums}</div></div>
         <button type="button" class="best" id="best" aria-live="polite" hidden></button></fieldset>
       <fieldset class="value"><legend>{t("What is your monthly salary?", "เงินเดือนเท่าไร")}</legend>
-        <div class="sum"><label><span>{t("Baht a month. Leave it empty to see all cards.", "บาทต่อเดือน เว้นว่างไว้เพื่อดูทุกใบ")}</span><input name="salary" type="number" inputmode="numeric" min="0" max="10000000" step="any"></label></div>
+        <p class="soft note">{t("Baht a month. You see the cards whose lowest salary is between the two amounts. Leave both empty to see all cards.", "บาทต่อเดือน แสดงบัตรที่ขอรายได้ขั้นต่ำอยู่ระหว่างสองจำนวนนี้ เว้นว่างทั้งสองช่องเพื่อดูทุกใบ")}</p>
+        {between()}
         <div class="chips">{pay}</div><p class="soft note" data-floor hidden></p><p class="soft note" id="paynote" hidden></p></fieldset>
-      <fieldset><legend>{t("Which cards come first?", "เรียงบัตรแบบไหนก่อน")}</legend><div class="firms">{sorts}</div></fieldset>
+      <fieldset><legend>{t("Which cards come first?", "เรียงบัตรแบบไหนก่อน")}</legend><div class="firms">{sorts}</div><p class="soft note" id="sortnote" hidden></p></fieldset>
       <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
       <fieldset><legend>{t("What do you want from it?", "อยากได้สิทธิ์อะไร")}</legend><div class="firms">{perks}</div></fieldset>
       <fieldset><legend>{t("Which company?", "บัตรของบริษัทไหน")}</legend><div class="firms">{firms}</div></fieldset>

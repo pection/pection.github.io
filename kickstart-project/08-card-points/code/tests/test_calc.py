@@ -12,6 +12,7 @@ DATA, RULES = store.load("kbank"), calc.load_rules("kbank")
 CARDS = calc.rules_for(DATA, RULES, DAY)
 EVERY = {b: (store.load(b), calc.load_rules(b)) for b in store.BANKS}
 ALL = {card: mine for data, rules in EVERY.values() for card, mine in calc.rules_for(data, rules, DAY).items()}
+SWAPS = {card: s for data, rules in EVERY.values() for card, s in calc.swaps_for(data, rules).items()}
 
 
 def sure(card, amount, place, point=0.10):
@@ -134,3 +135,41 @@ console.log(JSON.stringify(cards.map((c) => months.map((m) => month(c, m, 0.1)))
     given = json.dumps([plain, [[{"kinds": calc.PLACES[p][0], "baht": b} for p, b in m.items()] for m in months]])
     out = subprocess.run(["node", "-e", script], input=given, capture_output=True, text=True, check=True).stdout
     assert json.loads(out) == [[list(calc.month(rs, m)) for m in months] for rs in ALL.values()]
+
+
+# Worked out on paper from the official text: (points), (miles)
+@pytest.mark.parametrize("card, amount, place, points, miles", [
+    ("ktc-049-ktc-vs-rop", 1000, "other", (40, 40), (20, 20)),  # 2 KTC ROP points are 1 mile
+    ("ktc-049-ktc-vs-rop", 1249, "other", (49, 49), (24, 24)),  # half a mile does not exist
+    ("amex-6", 1000, "other", (80, 80), (40, 40)),
+    ("aeon-ropplatinum01", 1000, "other", (0, 0), (50, 50)),  # earns miles directly
+    ("uob-krisflyer-world", 1000, "other", (0, 0), (25, 25)),
+    ("uob-krisflyer-world", 1000, "abroad", (0, 0), (40, 40)),
+    ("uob-privi-miles", 1000, "other", (66, 66), (0, 0)),  # its points become miles, but the text gives no rate
+    ("visa-platinum", 1000, "other", (40, 120), (0, 0)),  # X3 is only "up to"
+    ("mc-titanium", 1000, "dining", (0, 0), (0, 0)),  # money back only
+    ("icbc-cup-classic", 1000, "other", (1000, 1000), (0, 0)),  # many points, and nobody says what one is worth
+])
+def test_points_and_miles(card, amount, place, points, miles):
+    assert calc.points(ALL[card], amount, place) == points
+    assert calc.miles(ALL[card], amount, place, SWAPS.get(card, {}).get("points")) == miles
+
+
+def test_a_mile_needs_words_in_the_official_text_or_a_named_card():
+    assert SWAPS["ktc-029-ktc-vs-bkk"] == {"airline": "FlyerBonus", "points": 1.5}
+    assert SWAPS["uob-rop"] == {"airline": "Royal Orchid Plus"}  # no rate, because UOB's own papers disagree
+    assert "visa-classic" not in SWAPS
+    earns = {c for c, rules in ALL.items() if any(r.get("unit") == "mile" for r in rules)}
+    assert earns <= set(SWAPS)  # the page names the airline of every mile
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs Node to run the browser code")
+def test_the_browser_counts_points_and_miles_the_same_way():
+    asked = [(card, amount, place) for card in ALL for place in calc.PLACES for amount in (24, 799, 1234.56, 87654)]
+    plain = {c: [{k: v for k, v in r.items() if k not in ("until", "cards", "quote")} for r in rs] for c, rs in ALL.items()}
+    script = f"""const {{points, miles}} = require({json.dumps(str(site.DOCS / 'calc.js'))});
+const [cards, places, swaps, asked] = JSON.parse(require("fs").readFileSync(0, "utf8"));
+console.log(JSON.stringify(asked.map(([c, a, p]) => [points(cards[c], a, places[p]), miles(cards[c], a, places[p], swaps[c]?.points)])));"""
+    given = json.dumps([plain, {p: k for p, (k, _, _) in calc.PLACES.items()}, SWAPS, asked])
+    out = subprocess.run(["node", "-e", script], input=given, capture_output=True, text=True, check=True).stdout
+    assert json.loads(out) == [[list(calc.points(ALL[c], a, p)), list(calc.miles(ALL[c], a, p, SWAPS.get(c, {}).get("points")))] for c, a, p in asked]

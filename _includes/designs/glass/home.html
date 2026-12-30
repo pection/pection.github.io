@@ -59,10 +59,10 @@
 <section id="daily" aria-labelledby="daily-title">
   <div class="heading">
     <h2 id="daily-title">Kickstart project</h2>
-    <p>Six small AI tools, built in the open one step at a time. Each has its own site, in English and Thai. <a href="{{ '/kickstart-project/' | relative_url }}">Project home</a>, <a href="{{ '/kickstart-project/diary/' | relative_url }}">diary</a>, <a href="{{ '/Kickstart/' | relative_url }}">day {{ today_number }}: {{ today.title | escape }}</a></p>
+    <p>Seven small tools, built in the open one step at a time. Each has its own site, in English and Thai. <a href="{{ '/kickstart-project/' | relative_url }}">Project home</a>, <a href="{{ '/kickstart-project/diary/' | relative_url }}">diary</a>, <a href="{{ '/Kickstart/' | relative_url }}">day {{ today_number }}: {{ today.title | escape }}</a></p>
   </div>
   <ol class="strips">
-    {% for t in site.data.tools %}{% assign plan = site.data.kickstart | where: "id", t.id | first %}{% assign all = t.steps | default: plan.steps.size %}{% assign last = all | minus: 1 %}{% assign done = 0 %}{% capture marks %}{% for i in (0..last) %}{% assign s = i | plus: 1 %}{% assign on = false %}{% if t.id %}{% for day in days %}{% if day.steps[t.id] contains s %}{% assign on = true %}{% break %}{% endif %}{% endfor %}{% endif %}<i{% if on %} class="on"{% endif %}></i>{% endfor %}{% endcapture %}{% assign done = marks | split: "on" | size | minus: 1 %}
+    {% for t in site.data.tools %}{% assign plan = site.data.kickstart | where: "id", t.id | first %}{% assign all = t.steps | default: plan.steps.size %}{% assign last = all | minus: 1 %}{% assign done = 0 %}{% capture marks %}{% for i in (0..last) %}{% assign s = i | plus: 1 %}{% assign on = false %}{% if t.id %}{% for day in days %}{% if day.steps[t.id] contains s %}{% assign on = true %}{% break %}{% endif %}{% endfor %}{% elsif t.done and s <= t.done %}{% assign on = true %}{% endif %}<i{% if on %} class="on"{% endif %}></i>{% endfor %}{% endcapture %}{% assign done = marks | split: "on" | size | minus: 1 %}
     <li style="--ground: {{ t.ground }}; --ink: {{ t.ink }}; --mark: {{ t.mark }}">
       <h3><a href="{{ t.url | relative_url }}">{{ t.name }}</a></h3>
       <p>{{ t.about }}</p>

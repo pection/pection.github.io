@@ -15,3 +15,8 @@ where = ["any"]
 percent = 2
 up_to = true
 quote = "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี"
+
+# Points that become miles. points: how many for one mile, left out when the official text does not say it
+[[swap]]
+airline = "Royal Orchid Plus"
+quote = "รับคะแนนสะสมพิเศษเพื่อนำไปแลกไมล์เดินทางจากการบินไทย"

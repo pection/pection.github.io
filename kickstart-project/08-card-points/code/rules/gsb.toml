@@ -13,3 +13,8 @@ quote = "ทุก 25 บาท รับคะแนน GSB Reward Point 1 ค�
 where = ["abroad"]
 percent = 1
 quote = "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ"
+
+# Points that become miles. points: how many for one mile, left out when the official text does not say it
+[[swap]]
+airline = "Royal Orchid Plus"
+quote = "ROP Mileage อภิสิทธิ์เหนือระดับด้วยไมล์สะสมรอยัล ออร์คิด พลัส"

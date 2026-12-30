@@ -13,7 +13,7 @@ All content is in `_data/`. You do not need to touch any HTML.
 | New job or new bullets | `_data/experience.yml` |
 | New paper | `_data/publications.yml` |
 | Selected work | `_data/projects.yml` |
-| The six Kickstart projects on the home page | `_data/tools.yml` |
+| The seven Kickstart projects on the home page | `_data/tools.yml` |
 | A new day of the Kickstart project | `_days/`, see below |
 | Skills | `_data/skills.yml` |
 | Award | `_data/awards.yml` |

@@ -31,7 +31,7 @@ PLACES = {
 def load_rules(bank, root=ROOT):
     """The rules of one bank. The calculator leaves out a card without any."""
     file = root / "rules" / f"{bank}.toml"
-    return {"rule": [], "value": [], "names": {}, "base": None} | (tomllib.loads(file.read_text("utf-8")) if file.exists() else {})
+    return {"rule": [], "value": [], "swap": [], "names": {}, "base": None} | (tomllib.loads(file.read_text("utf-8")) if file.exists() else {})
 
 
 def load_promos(bank, root=ROOT):
@@ -59,6 +59,12 @@ def rules_for(data, rules, today):
     return found
 
 
+def swaps_for(data, rules):
+    """{card: {"airline", "points" for one mile}} for the cards whose miles we know about. Without "points" the rate is not stated."""
+    return {card: {k: s[k] for k in ("airline", "points") if k in s} for s in rules["swap"] for card, info in data["cards"].items()
+            if not info.get("gone") and (card in s["cards"] if "cards" in s else s["quote"] in text_of(data, card))}
+
+
 def problems(data, rules, today, soon=14):
     """What a person should look at: (kind, card, quote)."""
     found = []
@@ -77,6 +83,10 @@ def problems(data, rules, today, soon=14):
                 found.append(("ended", card, r["quote"]))
             elif left <= soon:
                 found.append((f"ends {r['until']}", card, r["quote"]))
+    for s in rules["swap"]:
+        if "quote" in s and not any(s["quote"] in text_of(data, card) for card in data["cards"]):
+            found.append(("text changed", "all", s["quote"]))
+        found += [("card gone", card, s["airline"]) for card in s.get("cards", []) if card not in data["cards"]]
     for v in rules["value"]:
         if v["quote"] not in text_of(data, v["card"]):
             found.append(("text changed", v["card"], v["quote"]))
@@ -91,27 +101,50 @@ def satang(baht):
     return math.floor(baht * 100 + 0.5 + 1e-9) / 100
 
 
-def worth(rule, amount, point):
-    """Baht back from one rule. The cap is for one month, so this assumes nothing was used before this payment."""
-    if amount < rule.get("min", 0) or rule.get("unit") == "other":
+def earned(rule, amount):
+    """What one rule gives in its own unit: baht, points or miles. The cap is for one month, so this assumes nothing was used before this payment."""
+    if amount < rule.get("min", 0):
         return 0.0
     part = max(0, min(amount, rule.get("below", math.inf)) - rule.get("above", 0))
     if "each" in rule:
         part = part // rule["each"] * rule["each"]
     if "percent" in rule:
         return min(part * rule["percent"] / 100, rule.get("cap", math.inf))
-    one = point * MILE if rule.get("unit") == "mile" else point
-    return min(part // rule.get("per", 25) * rule["points"], rule.get("cap", math.inf)) * one
+    return min(part // rule.get("per", 25) * rule["points"], rule.get("cap", math.inf))
 
 
-def back(card_rules, amount, place, point):
-    """(baht we can count on, baht at the very most). One normal rule wins, and "stack" rules come on top."""
-    kinds = PLACES[place][0]
-    fits = [(r, worth(r, amount, point)) for r in card_rules if set(r["where"]) & set(kinds)]
+def worth(rule, amount, point):
+    """The same in baht. Points that nobody has priced count as nothing."""
+    unit = rule.get("unit")
+    return 0.0 if unit == "other" else earned(rule, amount) * (1 if "percent" in rule else point * MILE if unit == "mile" else point)
+
+
+def strongest(card_rules, place, value):
+    """(what we can count on, the very most) for the value of each rule. One normal rule wins, and "stack" rules come on top."""
+    fits = [(r, value(r)) for r in card_rules if set(r["where"]) & set(PLACES[place][0])]
 
     def total(these):
         return max([w for r, w in these if not r.get("stack")], default=0) + sum(w for r, w in these if r.get("stack"))
     return satang(total([f for f in fits if not f[0].get("up_to")])), satang(total(fits))
+
+
+def back(card_rules, amount, place, point):
+    """(baht we can count on, baht at the very most)"""
+    return strongest(card_rules, place, lambda r: worth(r, amount, point))
+
+
+def points(card_rules, amount, place):
+    """The number of points, whatever one is worth. Miles and money back are not points."""
+    return strongest(card_rules, place, lambda r: earned(r, amount) if "points" in r and r.get("unit") != "mile" else 0)
+
+
+def miles(card_rules, amount, place, swap=None):
+    """The number of whole miles: earned as miles, or as points that the text says can become miles."""
+    def one(r):
+        if r.get("unit") == "mile":
+            return earned(r, amount)
+        return math.floor(earned(r, amount) / swap) if swap and "points" in r and "unit" not in r else 0
+    return strongest(card_rules, place, one)
 
 
 def month(card_rules, spent, point=0.10):

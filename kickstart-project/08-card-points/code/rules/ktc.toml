@@ -19,12 +19,9 @@ where = ["any"]
 points = 1
 quote = "ทุก25บาทที่ใช้จ่ายผ่านบัตรรับ1คะแนน"
 
-# 2 KTC ROP points are 1 mile, so 1 mile for 50 baht
 [[rule]]
 where = ["any"]
 points = 1
-per = 50
-unit = "mile"
 quote = "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตรฯ รับ 1 คะแนน KTC ROP"
 
 [[rule]]
@@ -60,3 +57,14 @@ where = ["fuel-other"]
 percent = 1
 below = 3000
 quote = "รับส่วนลดน้ำมันใส 1%"
+
+# Points that become miles. points: how many for one mile, left out when the official text does not say it
+[[swap]]
+airline = "Royal Orchid Plus"
+points = 2
+quote = "2 คะแนน KTC ROP = 1"
+
+[[swap]]
+airline = "FlyerBonus"
+points = 1.5
+quote = "คะแนนสะสมฟลายเออร์โบนัส"

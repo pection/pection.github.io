@@ -4,21 +4,33 @@ const satang = (baht) => Math.floor(baht * 100 + 0.5 + 1e-9) / 100;
 
 const MILE = 2; // points for one mile, as in calc.py
 
-function worth(rule, amount, point) {
-  if (amount < (rule.min ?? 0) || rule.unit === "other") return 0;
+// What one rule gives in its own unit: baht, points or miles
+function earned(rule, amount) {
+  if (amount < (rule.min ?? 0)) return 0;
   let part = Math.max(0, Math.min(amount, rule.below ?? Infinity) - (rule.above ?? 0));
   if (rule.each) part = Math.floor(part / rule.each) * rule.each;
   if ("percent" in rule) return Math.min(part * rule.percent / 100, rule.cap ?? Infinity);
-  return Math.min(Math.floor(part / (rule.per ?? 25)) * rule.points, rule.cap ?? Infinity) * (rule.unit === "mile" ? point * MILE : point);
+  return Math.min(Math.floor(part / (rule.per ?? 25)) * rule.points, rule.cap ?? Infinity);
 }
 
-// [baht we can count on, baht at the very most]. One normal rule wins, and "stack" rules come on top.
-function back(rules, amount, kinds, point) {
-  const fits = rules.filter((r) => r.where.some((w) => kinds.includes(w))).map((r) => [r, worth(r, amount, point)]);
+// The same in baht. Points that nobody has priced count as nothing.
+const worth = (rule, amount, point) => (rule.unit === "other" ? 0 : earned(rule, amount) * ("percent" in rule ? 1 : rule.unit === "mile" ? point * MILE : point));
+
+// [what we can count on, the very most] for the value of each rule. One normal rule wins, and "stack" rules come on top.
+function strongest(rules, kinds, value) {
+  const fits = rules.filter((r) => r.where.some((w) => kinds.includes(w))).map((r) => [r, value(r)]);
   const total = (these) => Math.max(0, ...these.filter(([r]) => !r.stack).map(([, w]) => w))
     + these.filter(([r]) => r.stack).reduce((sum, [, w]) => sum + w, 0);
   return [satang(total(fits.filter(([r]) => !r.up_to))), satang(total(fits))];
 }
+
+const back = (rules, amount, kinds, point) => strongest(rules, kinds, (r) => worth(r, amount, point));
+
+// The number of points, whatever one is worth. Miles and money back are not points.
+const points = (rules, amount, kinds) => strongest(rules, kinds, (r) => ("points" in r && r.unit !== "mile" ? earned(r, amount) : 0));
+
+// The number of whole miles: earned as miles, or as points that the text says can become miles
+const miles = (rules, amount, kinds, swap) => strongest(rules, kinds, (r) => (r.unit === "mile" ? earned(r, amount) : swap && "points" in r && !r.unit ? Math.floor(earned(r, amount) / swap) : 0));
 
 // [baht we can count on, baht at the very most] for a normal month, from [{kinds, baht}]. The same as month() in calc.py.
 function month(rules, spent, point) {
@@ -54,4 +66,4 @@ function rank(cards, amount, kinds, point) {
 // Does the official text of a card name a benefit at every one of these places that has not ended?
 const suits = (spots, places, today) => places.every((p) => spots[p] && (!spots[p][0] || spots[p][0] >= today));
 
-if (typeof module !== "undefined") module.exports = { back, month, rank, suits, worth };
+if (typeof module !== "undefined") module.exports = { back, miles, month, points, rank, suits, worth };
