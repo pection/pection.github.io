@@ -59,10 +59,16 @@ On the front page, choose places, benefits such as a lounge or coffee, and compa
 
 ที่หน้าแรก เลือกร้าน สิทธิ์ เช่น เลานจ์หรือกาแฟ และบริษัทได้หลายข้อ บัตรจะเหลืออยู่เมื่อข้อความทางการระบุครบทุกข้อที่เลือก และเป็นของบริษัทใดบริษัทหนึ่งที่เลือก ใต้บัตรมีข้อความของธนาคารให้อ่าน คำที่ใช้แทนแต่ละที่และแต่ละสิทธิ์อยู่ใน `SPOTS` และ `PERKS` ของ `words.py`
 
-## Rules for one more bank / เพิ่มกฎของอีกธนาคาร
+## Best value first / เรียงตามความคุ้ม
 
-The calculator knows KBank only. Every company counts points in its own way: one point for 25 baht at one, for 30, 15 or 1 baht at another. To add one, write `rules/<bank>.toml` like `rules/kbank.toml`, and make `calc.py`, `calc.js` and the front page ready for more than one bank.
+Type an amount, and the cards are sorted by the baht they give back at the places you chose. The list can also be sorted by lounge visits a year or by yearly fee. The rates are in `rules/<bank>.toml`, each with the sentence it was read from. 203 of the 288 cards have one. "At most" means that the text says "up to", or does not name the shops. When the source does not say what a point is worth, the page shows the number of points only.
 
-เครื่องคำนวณรู้จักแค่ KBank เพราะแต่ละบริษัทนับคะแนนไม่เหมือนกัน บางที่ 25 บาทต่อคะแนน บางที่ 30, 15 หรือ 1 บาท ถ้าจะเพิ่ม ให้เขียน `rules/<bank>.toml` แบบเดียวกับ `rules/kbank.toml` แล้วแก้ `calc.py`, `calc.js` และหน้าแรกให้รองรับหลายธนาคาร
+ใส่ยอดเงิน แล้วบัตรจะเรียงตามเงินที่ได้คืนจากที่ที่เลือก หรือเรียงตามจำนวนครั้งที่เข้าเลานจ์ต่อปีหรือค่ารายปีก็ได้ อัตราอยู่ใน `rules/<bank>.toml` พร้อมประโยคที่อ่านมา มีครบ 203 จาก 288 ใบ คำว่า "ไม่เกิน" หมายถึงข้อความเขียนว่า "สูงสุด" หรือไม่ได้บอกชื่อร้าน ถ้าแหล่งข้อมูลไม่ได้บอกมูลค่าคะแนน หน้าเว็บจะแสดงแค่จำนวนคะแนน
+
+## Details of a card / รายละเอียดบัตร
+
+Click a card on the front page to see what it gives back for the amount, its lounge visits, its yearly fee and the words of the bank. Press "I have this card" on the ones you own, and the answer at the bottom compares only those. The list stays in your browser.
+
+คลิกบัตรที่หน้าแรกเพื่อดูว่ายอดนั้นได้คืนเท่าไร เข้าเลานจ์ได้กี่ครั้ง ค่ารายปี และข้อความของธนาคาร กด "ฉันมีบัตรนี้" กับบัตรที่คุณถือ แล้วคำตอบด้านล่างจะเทียบเฉพาะบัตรเหล่านั้น รายการเก็บอยู่ในเบราว์เซอร์ของคุณ
 
 Design, results and failures / การออกแบบ ผลลัพธ์ และสิ่งที่พลาด: [DESIGN.md](DESIGN.md)

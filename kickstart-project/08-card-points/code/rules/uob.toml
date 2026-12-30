@@ -1,0 +1,170 @@
+# What a payment with a card of UOB gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+percent = 1
+quote = "และรับ Cashback 1% สำหรับทุกการใช้จ่ายในหมวดอื่นๆ"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "รีวอร์ด 1 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ"
+
+[[rule]]
+where = ["dining", "online-other", "shopee"]
+points = 3
+below = 10000
+quote = "รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์"
+
+[[rule]]
+where = ["dining"]
+points = 3
+below = 10000
+quote = "รีวอร์ด 3 เท่าในหมวดแฟชั่น, ห้างสรรพสินค้า และร้านอาหาร"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 40
+unit = "mile"
+quote = "รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่ายหมวดอื่นๆ"
+
+[[rule]]
+where = ["abroad"]
+points = 1
+unit = "mile"
+quote = "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 35
+unit = "mile"
+quote = "รับ 1 ไมล์ ในทุกการใช้จ่าย 35 บาท สำหรับการใช้จ่ายในหมวดอื่นๆ"
+
+[[rule]]
+where = ["abroad"]
+points = 1
+per = 20
+unit = "mile"
+quote = "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 2
+each = 800
+quote = "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 3
+each = 800
+quote = "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 1
+each = 800
+below = 1600
+quote = "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท"
+
+[[rule]]
+where = ["fuel"]
+percent = 3
+each = 1000
+below = 2000
+quote = "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท"
+
+[[rule]]
+where = ["supermarket"]
+percent = 5
+up_to = true
+quote = "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด"
+
+[[rule]]
+where = ["supermarket"]
+percent = 5
+up_to = true
+quote = "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "1 คะแนน สำหรับทุก 25 บาท ของยอดใช้จ่ายอื่นๆ"
+
+[[rule]]
+where = ["abroad"]
+points = 3
+quote = "3 เท่า สำหรับสกุลเงินต่างประเทศ"
+
+[[rule]]
+where = ["any"]
+points = 2
+quote = "2 เท่า สำหรับการใช้จ่ายอื่นๆ"
+
+[[rule]]
+where = ["coffee"]
+percent = 10
+cap = 500
+quote = "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS"
+
+[[rule]]
+where = ["any"]
+percent = 1
+cap = 2000
+quote = "รับเครดิตเงินคืน 1% สำหรับการใช้จ่ายอื่นๆ"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 15
+quote = "รับ 1คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรครบทุกๆ 15 บาท"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 8
+quote = "รีวอร์ด 1 คะแนน เมื่อใช้จ่ายผ่านบัตรฯครบทุก 8 บาทภายในประเทศและ"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 20
+quote = "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ"
+
+[[rule]]
+where = ["dining", "abroad"]
+points = 1
+per = 15
+quote = "ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 20
+quote = "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ"
+
+[[rule]]
+where = ["dining", "online-other", "shopee", "abroad"]
+points = 5
+below = 20000
+quote = "รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร"
+
+[[rule]]
+where = ["any"]
+points = 2
+quote = "รีวอร์ด 2 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ"
+
+[[rule]]
+where = ["abroad"]
+points = 3
+quote = "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ"
+
+[[rule]]
+where = ["thailand"]
+points = 2
+quote = "รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเทศ"

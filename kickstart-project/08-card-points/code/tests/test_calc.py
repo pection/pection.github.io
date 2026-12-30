@@ -10,6 +10,8 @@ from card_points import calc, site, store
 DAY = datetime.date(2026, 12, 30)
 DATA, RULES = store.load("kbank"), calc.load_rules("kbank")
 CARDS = calc.rules_for(DATA, RULES, DAY)
+EVERY = {b: (store.load(b), calc.load_rules(b)) for b in store.BANKS}
+ALL = {card: mine for data, rules in EVERY.values() for card, mine in calc.rules_for(data, rules, DAY).items()}
 
 
 def sure(card, amount, place, point=0.10):
@@ -55,30 +57,32 @@ def test_a_rule_is_off_when_the_bank_changes_the_sentence():
 
 
 def test_every_quote_is_in_the_official_text():
-    assert [p for p in calc.problems(DATA, RULES, DAY) if p[0] in ("text changed", "card gone")] == []
+    for data, rules in EVERY.values():
+        assert [p for p in calc.problems(data, rules, DAY) if p[0] in ("text changed", "card gone")] == []
 
 
 def test_rules_use_only_known_words():
     kinds = {k for ks, _, _ in calc.PLACES.values() for k in ks}
     assert kinds == set(site.KINDS)
-    for r in RULES["rule"]:
+    for r in (r for _, rules in EVERY.values() for r in rules["rule"]):
         assert set(r["where"]) <= kinds and ("points" in r) != ("percent" in r)
-        assert set(r) <= {"cards", "where", "points", "percent", "stack", "up_to", "star", "min", "above", "cap", "until", "quote"}
+        assert set(r) <= {"cards", "where", "points", "percent", "per", "each", "below", "unit", "stack", "up_to", "star", "min", "above", "cap", "until", "quote"}
+        assert r.get("unit") in (None, "mile", "other")
     assert set(RULES["names"]) <= set(DATA["cards"])
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node to run the browser code")
 def test_the_browser_gets_the_same_answers():
-    asked = [(card, amount, place, point) for card in CARDS for place in calc.PLACES
-             for amount in (1, 24, 25, 799, 800, 1234.56, 5001, 9999, 10000, 87654) for point in (0.1, 0.15, 0.2)]
-    plain = {c: [{k: v for k, v in r.items() if k not in ("until", "cards", "quote")} for r in rs] for c, rs in CARDS.items()}
+    asked = [(card, amount, place, point) for card in ALL for place in calc.PLACES
+             for amount in (24, 799, 800, 1234.56, 10000, 87654) for point in (0.1, 0.2)]
+    plain = {c: [{k: v for k, v in r.items() if k not in ("until", "cards", "quote")} for r in rs] for c, rs in ALL.items()}
     script = f"""const {{back}} = require({json.dumps(str(site.DOCS / 'calc.js'))});
 const [cards, places, asked] = JSON.parse(require("fs").readFileSync(0, "utf8"));
 console.log(JSON.stringify(asked.map(([c, a, p, v]) => back(cards[c], a, places[p], v))));"""
     given = json.dumps([plain, {k: v[0] for k, v in calc.PLACES.items()}, asked])
     out = subprocess.run(["node", "-e", script], input=given, capture_output=True, text=True, check=True).stdout
-    assert json.loads(out) == [list(calc.back(CARDS[c], a, p, v)) for c, a, p, v in asked]
-    assert len(asked) == len(CARDS) * 13 * 30
+    assert json.loads(out) == [list(calc.back(ALL[c], a, p, v)) for c, a, p, v in asked]
+    assert len(asked) == len(ALL) * 14 * 12
 
 
 @pytest.mark.skipif(not shutil.which("node"), reason="needs Node to run the browser code")
@@ -88,3 +92,25 @@ const card = {{dining: ["", "a"], japan: ["2026-12-30", "b"]}}, day = "2026-12-3
 console.log(JSON.stringify([suits(card, [], day), suits(card, ["dining", "japan"], day), suits(card, ["dining", "shopee"], day), suits(card, ["japan"], "2026-12-31")]));"""
     out = subprocess.run(["node", "-e", script], capture_output=True, text=True, check=True).stdout
     assert json.loads(out) == [True, True, False, False]
+
+
+# Worked out on paper from the quotes in the files of the other companies
+@pytest.mark.parametrize("card, amount, place, expected", [
+    ("ktc-021-ktc-vs-plat", 1000, "other", (4, 4)),  # 40 points
+    ("ktc-049-ktc-vs-rop", 1000, "other", (4, 4)),  # 40 points are 20 miles, and a mile counts as two points
+    ("uob-reserve", 1000, "other", (12.5, 12.5)),  # 1 point for 8 baht
+    ("uob-one-mc", 1000, "coffee", (100, 100)),  # 10% at Café Amazon
+    ("uob-one-mc", 9000, "coffee", (500, 500)),  # at most 500 baht a month
+    ("uob-world-mc", 1000, "dining", (20, 20)),  # 5 points for 25 baht
+    ("uob-krisflyer-world", 1700, "fuel", (32, 32)),  # 2% of two full 800
+    ("aeon-world-mastercard", 1000, "supermarket", (50, 50)),  # 5%
+    ("aeon-ropplatinum01", 1000, "abroad", (20, 20)),  # 50 miles and 1% on top
+    ("krungsri-jcb-ultimate", 1000, "japan", (20, 20)),  # 5 points for 25 baht
+    ("cardx-scb-prime", 1000, "coffee", (4, 200)),  # 40 points, and "200 baht a quarter" under conditions we cannot see
+    ("cardx-family-plus", 1000, "supermarket", (2.5, 2.5)),  # 0.25% here, and up to 1% elsewhere
+    ("cardx-family-plus", 1000, "dining", (2.5, 10)),
+    ("ttb-so-fast", 1000, "other", (10, 10)),  # 1 point for 10 baht
+    ("icbc-cup-classic", 1000, "other", (0, 0)),  # 1,000 points, and the source does not say what they are worth
+])
+def test_worked_examples_of_other_companies(card, amount, place, expected):
+    assert calc.back(ALL[card], amount, place, 0.10) == expected

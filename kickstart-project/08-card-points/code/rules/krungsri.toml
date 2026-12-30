@@ -1,0 +1,99 @@
+# What a payment with a card of Krungsri gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ใช้จ่ายผ่านบัตรทุก 25 บาทรับ 1 กรุงศรีพอยต์"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ผ่านบัตรนอกห้างสรรพสินค้าสยาม ทาคาชิมายะ 25 บาท = 1 พอยต์"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 3.5
+each = 700
+up_to = true
+until = 2027-05-31
+quote = "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 5
+each = 700
+up_to = true
+until = 2027-05-31
+quote = "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 2
+each = 700
+star = true
+until = 2027-05-31
+quote = "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 1
+each = 700
+star = true
+until = 2027-05-31
+quote = "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก"
+
+[[rule]]
+where = ["japan"]
+points = 3
+star = true
+until = 2027-12-31
+quote = "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ประเทศญี่ปุ่น"
+
+[[rule]]
+where = ["dining"]
+points = 3
+star = true
+until = 2027-12-31
+quote = "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก"
+
+[[rule]]
+where = ["japan"]
+points = 5
+star = true
+until = 2027-12-31
+quote = "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ประเทศญี่ปุ่น"
+
+[[rule]]
+where = ["dining"]
+points = 5
+star = true
+until = 2027-12-31
+quote = "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก"
+
+[[rule]]
+where = ["online-other", "shopee"]
+percent = 5
+each = 500
+cap = 300
+star = true
+until = 2026-12-31
+quote = "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน"
+
+[[rule]]
+where = ["dining"]
+points = 2
+min = 500
+star = true
+until = 2026-12-31
+quote = "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก*"
+
+[[rule]]
+where = ["supermarket"]
+points = 2
+star = true
+until = 2026-12-31
+quote = "รับกรุงศรี พอยต์สะสม 2 เท่า* ที่ Big C, Lotus’s, Tops และ Gourmet Market"

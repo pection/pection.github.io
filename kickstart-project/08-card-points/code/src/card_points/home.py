@@ -35,10 +35,13 @@ def page(shop):
     facts = sum(len(c["facts"]) for c in cards.values())
     wall = "".join('<div class="lane">' + "".join(f'<a href="cards/{c}.html" tabindex="-1">{shop.face(c, lazy=False)}</a>'
                                                   for c in lane if c in cards) + "</div>" for lane in WALL)
-    deck = "".join(f'<li data-card="{c}" data-bank="{shop.bank_of[c]}" data-find="{esc(" ".join([shop.name(c), cards[c]["network"], *shop.bank(c)]).lower())}"><button type="button" class="pick" data-star="{c}" aria-pressed="false">'
-                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="why keep" lang="th"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
+    deck = "".join(f'<li data-card="{c}" data-bank="{shop.bank_of[c]}" data-find="{esc(" ".join([shop.name(c), cards[c]["network"], *shop.bank(c)]).lower())}"><button type="button" class="pick" data-open="{c}" aria-haspopup="dialog">'
+                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="gain"></span><span class="why keep" lang="th"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
     places = "".join(f'<label class="place"><input type="checkbox" name="place" value="{key}">'
-                     f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key != "other")
+                     f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key not in ("other", "coffee"))
+    sorts = "".join(f'<label class="place firm"><input type="radio" name="sort" value="{key}"{" checked" if key == "back" else ""}><span>{icon(look)}{t(en, th)}</span></label>'
+                    for key, look, en, th in (("back", "cash", "Most money back", "ได้คืนมากสุด"), ("lounge", "lounge", "Most lounge visits", "เข้าเลานจ์ได้มากสุด"),
+                                              ("fee", "nofee", "Lowest yearly fee", "ค่ารายปีต่ำสุด")))
     perks = "".join(f'<label class="place firm"><input type="checkbox" name="perk" value="{key}"><span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>'
                     for key, (en, th, _, _) in words.PERKS.items())
     firms = "".join(f'<label class="place firm"><input type="checkbox" name="bank" value="{b}"><span>{t(*store.BANKS[b][1:])}<small class="num"></small></span></label>'
@@ -66,9 +69,12 @@ def page(shop):
 </div></section>
 
 <section class="desk" id="try"><div class="in">
-  <div class="top"><h2>{t("Which card should I use?", "จ่ายด้วยบัตรใบไหนดี")}</h2><p>{t("Choose where you pay and what you want, such as a lounge or coffee. The cards change with it, and only those with everything you chose stay. Tap a card to put it in your wallet.", "เลือกว่าจ่ายที่ไหนและอยากได้อะไร เช่น เลานจ์หรือกาแฟ บัตรจะเปลี่ยนตาม และเหลือเฉพาะใบที่มีครบทุกข้อ แตะบัตรเพื่อเก็บเข้ากระเป๋า")}</p></div>
+  <div class="top"><h2>{t("Which card should I use?", "จ่ายด้วยบัตรใบไหนดี")}</h2><p>{t("Choose where you pay and what you want, such as a lounge or coffee. The cards change with it, and only those with everything you chose stay. Tap a card to see its details.", "เลือกว่าจ่ายที่ไหนและอยากได้อะไร เช่น เลานจ์หรือกาแฟ บัตรจะเปลี่ยนตาม และเหลือเฉพาะใบที่มีครบทุกข้อ แตะบัตรเพื่อดูรายละเอียด")}</p></div>
   <form class="bench" id="ask">
     <div class="filters">
+      <fieldset class="value"><legend>{t("Best value first", "เรียงตามความคุ้ม")}</legend>
+        <div class="sum"><label><span>{t("Amount in baht", "ยอดเงิน (บาท)")}</span><input name="amount" type="number" inputmode="decimal" min="0" max="10000000" step="any" value="1000"></label><div class="chips">{sums}</div></div>
+        <div class="firms">{sorts}</div></fieldset>
       <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
       <fieldset><legend>{t("What do you want from it?", "อยากได้สิทธิ์อะไร")}</legend><div class="firms">{perks}</div></fieldset>
       <fieldset><legend>{t("Which company?", "บัตรของบริษัทไหน")}</legend><div class="firms">{firms}</div></fieldset>
@@ -79,14 +85,14 @@ def page(shop):
       <ul class="deck">{deck}</ul>
       <p class="soft" id="nofit" hidden>{t("No card names all of these in its official text. Take one filter away.", "ไม่มีบัตรที่ข้อความทางการระบุครบทุกข้อ ลองเอาตัวกรองออกหนึ่งข้อ")}</p>
       <p class="soft note">{t("The filter reads the official text of each card. Some of these are free, others are a discount or need a certain spend, so read the words under the card. A card that does not name a place can still earn its normal points there.", "ตัวกรองอ่านจากข้อความทางการของแต่ละบัตร บางสิทธิ์ฟรี บางสิทธิ์เป็นส่วนลดหรือต้องมียอดใช้จ่ายก่อน จึงควรอ่านข้อความใต้บัตร บัตรที่ไม่ได้ระบุร้านนั้นไว้อาจยังได้คะแนนตามปกติ")}</p>
-      <div class="chosen"><div class="pile" id="pile"></div><p id="held" role="status"></p><button type="button" class="btn" id="clear" hidden>{t("Empty the wallet", "ล้างกระเป๋า")}</button></div>
+      <div class="chosen"><div class="pile" id="pile"></div><p id="held" role="status"></p><button type="button" class="btn" id="clear" hidden>{t("Remove them all", "เอาออกทั้งหมด")}</button></div>
     </div>
     <div class="pay">
-      <div class="sum"><label><span>{t("Amount in baht", "ยอดเงิน (บาท)")}</span><input name="amount" type="number" inputmode="decimal" min="0" max="10000000" step="any" value="1000"></label><div class="chips">{sums}</div></div>
-      <fieldset><legend>{t("What is one point worth to you?", "หนึ่งคะแนนมีค่ากี่บาทสำหรับคุณ")}</legend><div class="worths">{points}</div></fieldset>
+      <fieldset><legend>{t("What is one point worth to you?", "หนึ่งคะแนนมีค่ากี่บาทสำหรับคุณ")}</legend><div class="worths">{points}</div><p class="soft note">{t("The same value is used for the points of every company. One mile counts as two points, as KTC and American Express exchange them.", "ใช้มูลค่าเดียวกันกับคะแนนของทุกบริษัท หนึ่งไมล์นับเป็นสองคะแนน ตามอัตราแลกของ KTC และ American Express")}</p></fieldset>
     </div>
     <div class="answer" id="answer" aria-live="polite"></div>
   </form>
+  <dialog class="detail" id="detail" aria-labelledby="detailname"></dialog>
 </div></section>
 
 <section class="sec"><div class="in">

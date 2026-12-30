@@ -3,6 +3,7 @@
 In that folder only cards.css, page.js and calc.js are written by hand.
 """
 
+import hashlib
 import html
 import json
 import re
@@ -26,6 +27,8 @@ KINDS = {  # the words for "where" in a rule
     "dining": ("in restaurants", "ในร้านอาหาร"), "supermarket": ("in supermarkets", "ในซูเปอร์มาร์เก็ต"),
     "lineman": ("at LINE MAN and LINE Pay", "ที่ LINE MAN และ LINE Pay"),
     "mtl": ("on Muang Thai Life insurance", "ค่าเบี้ยเมืองไทยประกันชีวิต"),
+    "coffee": ("at the cafés named below", "ที่ร้านกาแฟที่ระบุด้านล่าง"), "fuel-other": ("at the fuel stations named below", "ที่ปั๊มที่ระบุด้านล่าง"),
+    "other": ("in ordinary shops", "ในร้านทั่วไป"),
 }
 
 
@@ -39,12 +42,13 @@ def t(en, th):
 
 def in_words(rule):
     """One rule as a sentence in both languages."""
-    en_where, th_where = KINDS[rule["where"][0]]
+    en_where, th_where = (", ".join(KINDS[w][i] for w in rule["where"]) for i in (0, 1))
     if "percent" in rule:
         en, th = f"{rule['percent']}% back", f"คืน {rule['percent']}%"
     else:
-        points = rule["points"]
-        en, th = f"{points} point{'' if points == 1 else 's'} for every 25 baht", f"{points} คะแนน ทุก 25 บาท"
+        points, per = rule["points"], rule.get("per", 25)
+        thing = ("mile", "ไมล์") if rule.get("unit") == "mile" else ("point", "คะแนน")
+        en, th = f"{points} {thing[0]}{'' if points == 1 else 's'} for every {per} baht", f"{points} {thing[1]} ทุก {per} บาท"
     if rule.get("stack"):
         en, th = f"{en} on top", f"เพิ่มอีก {th}"
     if rule.get("up_to"):
@@ -52,6 +56,10 @@ def in_words(rule):
     en, th = f"{en}, {en_where}", f"{th} {th_where}"
     if "min" in rule:
         en, th = f"{en}, from {rule['min']:,} baht", f"{th} ตั้งแต่ {rule['min']:,} บาท"
+    if "each" in rule:
+        en, th = f"{en}, for every full {rule['each']:,} baht", f"{th} ทุก {rule['each']:,} บาทเต็ม"
+    if "below" in rule:
+        en, th = f"{en}, counting only the first {rule['below']:,}", f"{th} คิดเฉพาะ {rule['below']:,} บาทแรก"
     if "above" in rule:
         en, th = f"{en}, counting only the part above {rule['above']:,}", f"{th} คิดเฉพาะส่วนที่เกิน {rule['above']:,}"
     if "cap" in rule:
@@ -209,13 +217,13 @@ def official(last, kind, text):
 
 def star(card):
     return (f'<button type="button" class="star" data-star="{card}" aria-pressed="false">{icon("plus")}{icon("check")}'
-            f'<span class="off">{t("Put in my wallet", "เก็บเข้ากระเป๋า")}</span><span class="on">{t("In my wallet", "อยู่ในกระเป๋าแล้ว")}</span></button>')
+            f'<span class="off">{t("I have this card", "ฉันมีบัตรนี้")}</span><span class="on">{t("You have this card", "คุณมีบัตรนี้แล้ว")}</span></button>')
 
 
 def gives(shop, card):
     rows = []
     if card not in shop.by_card:
-        return f"<p>{t('The points of this bank are not turned into baht yet. Its own words are below.', 'ยังไม่ได้แปลงคะแนนของธนาคารนี้เป็นบาท อ่านข้อความของธนาคารด้านล่าง')}</p>"
+        return f"<p>{t('The official text of this card states no earning rate. Its own words are below.', 'ข้อความทางการของบัตรนี้ไม่ได้บอกอัตราการได้คืน อ่านข้อความของธนาคารด้านล่าง')}</p>"
     for r in shop.by_card.get(card, []):
         en, th = in_words(r)
         if "quote" in r:
@@ -377,13 +385,13 @@ def gallery(shop):
   <h1>{t(f"{count} credit cards", f"บัตรเครดิต {count} ใบ")}</h1>
   <p class="lede">{t(f"From {len(shop.banks)} companies in Thailand, as each one reports them to the Bank of Thailand.", f"จาก {len(shop.banks)} บริษัทในไทย ตามที่แต่ละแห่งรายงานให้ธนาคารแห่งประเทศไทย")}</p>
   <div class="tools"><label>{t("Search by name", "ค้นหาชื่อบัตร")}<input type="search" id="find" autocomplete="off"></label>
-  <div class="chips">{nets}<button type="button" class="chip" id="mine" aria-pressed="false">{t("My wallet", "กระเป๋าของฉัน")}</button></div></div>
+  <div class="chips">{nets}<button type="button" class="chip" id="mine" aria-pressed="false">{t("Cards I have", "บัตรที่ฉันมี")}</button></div></div>
   <div class="chips banks">{banks}</div>
   <p class="soft" id="count" role="status"></p>
   {rooms}
 </div></section>
 <section class="sec sheet"><div class="in"><h2>{t("Latest changes", "การเปลี่ยนแปลงล่าสุด")}</h2>{recent}</div></section>
-<div class="wallet" id="wallet" hidden><div class="in"><div class="pile"></div><p></p><a class="btn go" href="index.html#try">{t("Which KBank card should I use?", "จ่ายด้วยบัตร KBank ใบไหนดี")}</a></div></div>
+<div class="wallet" id="wallet" hidden><div class="in"><div class="pile"></div><p></p><a class="btn go" href="index.html#try">{t("Which of them should I use?", "จ่ายด้วยใบไหนดี")}</a></div></div>
 <script src="page.js"></script>"""
     return frame("All credit cards", f"{count} credit cards from {len(shop.banks)} companies in Thailand, with pictures, benefits, fees and conditions.", body)
 
@@ -391,18 +399,29 @@ def gallery(shop):
 def build(today, docs=DOCS, root=store.ROOT):
     from . import home  # home.py uses the parts above
     shop = Shop(today, docs, root)
-    plain = {card: [{k: (v.isoformat() if k == "until" else v) for k, v in r.items() if k not in ("cards", "quote")} for r in mine]
+    quotes = list(dict.fromkeys(r["quote"].strip() for mine in shop.by_card.values() for r in mine if "quote" in r))
+    plain = {card: [{k: (v.isoformat() if k == "until" else quotes.index(v.strip()) if k == "quote" else v) for k, v in r.items() if k != "cards"} for r in mine]
              for card, mine in shop.by_card.items()}
     shared = {
         "cards": [{"slug": c, "name": shop.name(c), "face": shop.face(c), "rules": plain[c]} for c in shop.order if c in plain],
+        "quotes": quotes,
+        "perks": [{"key": k, "en": en, "th": th} for k, (en, th, _, _) in words.PERKS.items()],
+        "lounge": {c: v for c in shop.order if (v := words.visits(shop.cards[c], today))},
+        "fee": {c: words.fee(shop.cards[c]) for c in shop.order},
         "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in
                       (words.spots(shop.cards[c], today) | words.treats(shop.cards[c], today)).items()}
                   for c in shop.order},
         "places": [{"key": k, "en": en, "th": th, "kinds": kinds} for k, (kinds, en, th) in calc.PLACES.items()],
     }
     store.write(docs / "cards.js", "// Written by `card-points build`.\nconst WIKI = " + json.dumps(shared, ensure_ascii=False, indent=1) + ";\n")
-    store.write(docs / "index.html", home.page(shop))
-    store.write(docs / "wiki.html", gallery(shop))
+    stamps = {name: hashlib.sha256((docs if name == "cards.js" else DOCS).joinpath(name).read_bytes()).hexdigest()[:8]
+              for name in ("cards.js", "page.js", "calc.js", "cards.css")}
+
+    def save(file, page):
+        """A new script gets a new address, so that a browser never runs an old one from its cache on a new page."""
+        store.write(docs / file, re.sub(r'(?<=[/"])(cards\.js|page\.js|calc\.js|cards\.css)"', lambda m: f'{m[1]}?v={stamps[m[1]]}"', page))
+    save("index.html", home.page(shop))
+    save("wiki.html", gallery(shop))
     for card in shop.cards:
-        store.write(docs / "cards" / f"{card}.html", card_page(shop, card))
+        save(f"cards/{card}.html", card_page(shop, card))
     return shop

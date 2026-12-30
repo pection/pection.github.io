@@ -72,11 +72,11 @@ def short(text, size=70):
 
 def check(bank):
     data, rules = store.load(bank), calc.load_rules(bank)
-    if not rules["base"]:
+    if not rules["rule"]:
         return
     found = calc.problems(data, rules, datetime.date.today())
     print(f"Rules of {store.BANKS[bank][1]}")
-    if not rules["base"]["confirmed"]:
+    if rules["base"] and not rules["base"]["confirmed"]:
         print(f"To confirm by hand, 25 baht = 1 point: {rules['base']['proof']}")
     today = datetime.date.today()
     for p in calc.load_promos(bank):
@@ -91,7 +91,7 @@ def check(bank):
 
 def which(bank, amount, place, point, everyone):
     data, rules = store.load(bank), calc.load_rules(bank)
-    if not rules["base"]:
+    if not rules["rule"]:
         sys.exit(f"No rules for {store.BANKS[bank][1]} yet. Write rules/{bank}.toml first.")
     only = None
     if MINE.exists() and not everyone:

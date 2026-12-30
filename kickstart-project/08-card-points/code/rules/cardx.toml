@@ -1,0 +1,108 @@
+# What a payment with a card of CardX gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "รับคะแนน POINTX 1 คะแนน ทุกการใช้จ่าย 25 บาท"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ทุกการใช้จ่าย 25 บาท รับคะแนน POINTX 1 คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "รับคะแนน POINTX 1 คะแนน เมื่อใช้จ่ายทุก 25 บาท"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "รับ POINTX 1 คะแนน สำหรับทุกยอดการใช้จ่าย 25 บาท"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "รับคะแนน POINTX เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป รับคะแนน POINTX 1 คะแนน"
+
+[[rule]]
+where = ["any"]
+percent = 0.25
+below = 5000
+quote = "ค่าเบี้ยประกันจะได้รับเครดิตเงินคืน 0.25%"
+
+[[rule]]
+where = ["other", "dining", "online-other", "shopee", "coffee", "siam", "abroad"]
+percent = 1
+below = 5000
+up_to = true
+quote = "รับเครดิตเงินคืนสูงสุด 1% สำหรับยอดการซื้อสินค้าและบริการ"
+
+[[rule]]
+where = ["japan", "hongkong"]
+percent = 3
+each = 1000
+cap = 1800
+quote = "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง"
+
+[[rule]]
+where = ["dining"]
+points = 3
+below = 30000
+up_to = true
+quote = "รับคะแนน POINTX สูงสุด 3 เท่า เมื่อใช้จ่ายในหมวดท่องเที่ยวและร้านอาหาร"
+
+[[rule]]
+where = ["abroad"]
+points = 2
+below = 30000
+up_to = true
+quote = "รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศ"
+
+[[rule]]
+where = ["abroad"]
+points = 2
+below = 30000
+quote = "รับคะแนน POINTX 2 เท่า (เท่ากับ 2 คะแนน) เมื่อใช้จ่ายผ่านบัตรที่ King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศ"
+
+[[rule]]
+where = ["coffee"]
+percent = 100
+cap = 700
+up_to = true
+quote = "รับเครดิตเงินคืนสูงสุด 700 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ร้านค้าในเครือ Maguro Group หรือ After You หรือ Starbucks"
+
+[[rule]]
+where = ["coffee"]
+percent = 100
+cap = 200
+up_to = true
+quote = "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks"
+
+[[rule]]
+where = ["coffee"]
+percent = 100
+cap = 1200
+up_to = true
+quote = "Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส"
+
+[[rule]]
+where = ["fuel"]
+points = 2
+quote = "เมื่อใช้จ่ายผ่านบัตรในศูนย์บริการโตโยต้า หมวดรถยนต์ และสถานีบริการน้ำมัน"
+
+[[rule]]
+where = ["dining", "online-other", "shopee"]
+points = 5
+below = 5000
+quote = "รับคะแนน POINTX X5 เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์"
+
+[[rule]]
+where = ["dining"]
+points = 3
+up_to = true
+quote = "รับคะแนน POINTX สูงสุด X3 เมื่อใช้จ่ายในหมวดที่ลูกค้าเลือกเอง"

@@ -1,0 +1,62 @@
+# What a payment with a card of KTC gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตร รับ 1 คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ทุก25บาท ที่ใช้จ่ายรับ1คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ทุก25บาทที่ใช้จ่ายผ่านบัตรรับ1คะแนน"
+
+# 2 KTC ROP points are 1 mile, so 1 mile for 50 baht
+[[rule]]
+where = ["any"]
+points = 1
+per = 50
+unit = "mile"
+quote = "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตรฯ รับ 1 คะแนน KTC ROP"
+
+[[rule]]
+where = ["japan"]
+points = 2
+quote = "รับคะแนน KTC FOREVER x2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น"
+
+[[rule]]
+where = ["japan"]
+points = 2
+quote = "รับคะแนน KTC FOREVERx2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น"
+
+[[rule]]
+where = ["any"]
+percent = 0.4
+quote = "น้อยกว่า 30,001 บาท อัตราการคืนเงิน 0.40%"
+
+[[rule]]
+where = ["any"]
+percent = 0.8
+up_to = true
+quote = "รับเงินคืนสูงสุด 0.8%"
+
+[[rule]]
+where = ["any"]
+percent = 1
+cap = 1000
+up_to = true
+quote = "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ"
+
+[[rule]]
+where = ["fuel-other"]
+percent = 1
+below = 3000
+quote = "รับส่วนลดน้ำมันใส 1%"

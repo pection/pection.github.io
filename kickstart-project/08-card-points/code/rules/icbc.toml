@@ -1,0 +1,30 @@
+# What a payment with a card of ICBC gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 1
+unit = "other"
+quote = "ใช้จ่ายผ่านบัตรเครดิต 1 บาท ได้รับคะแนนสะสม 1 คะแนน"
+
+[[rule]]
+where = ["online-other", "shopee"]
+percent = 6
+up_to = true
+quote = "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์"
+
+[[rule]]
+where = ["dining"]
+percent = 4
+up_to = true
+quote = "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร"
+
+[[rule]]
+where = ["fuel"]
+percent = 5
+up_to = true
+quote = "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน"

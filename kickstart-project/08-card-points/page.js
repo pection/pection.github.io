@@ -17,7 +17,6 @@
     mine.has(b.dataset.star) ? mine.delete(b.dataset.star) : mine.add(b.dataset.star);
     keep();
   });
-  const held = () => WIKI.cards.filter((c) => mine.has(c.slug));
 
   // Offers leave after their last day
   for (const el of all("[data-until]")) {
@@ -51,12 +50,12 @@
       }
       for (const room of all(".room")) room.hidden = !room.querySelector("li:not([hidden])");
       for (const c of all(".chip[data-bank]")) c.setAttribute("aria-pressed", c.dataset.bank === bank);
-      one("count").innerHTML = own && !mine.size ? both("Your wallet is empty. Put a card in it first.", "กระเป๋ายังว่าง เก็บบัตรเข้ากระเป๋าก่อน")
+      one("count").innerHTML = own && !mine.size ? both("Nothing here yet. Open a card and press “I have this card”.", "ยังไม่มีบัตร เปิดบัตรแล้วกด “ฉันมีบัตรนี้”")
         : shown ? both(`${shown} shown`, `แสดง ${shown} ใบ`) : both("No card fits. Try a shorter word.", "ไม่พบบัตร ลองใช้คำที่สั้นลง");
       const cards = all(".gallery>li").filter((li) => mine.has(li.dataset.card));
       wallet.hidden = !cards.length;
       wallet.querySelector(".pile").innerHTML = cards.slice(-6).map((li) => li.querySelector(".face").outerHTML).join("");
-      wallet.querySelector("p").innerHTML = both(`${cards.length} in your wallet`, `ในกระเป๋า ${cards.length} ใบ`);
+      wallet.querySelector("p").innerHTML = both(`You have ${cards.length} of these cards`, `คุณมีบัตรเหล่านี้ ${cards.length} ใบ`);
     };
     find.addEventListener("input", filter);
     for (const b of all(".chip[data-net]")) b.addEventListener("click", () => {
@@ -79,15 +78,64 @@
   const form = one("ask");
   if (form) {
     const { amount } = form.elements, picked = (name) => all(`[name=${name}]:checked`, form).map((i) => i.value);
-    const deck = all(".deck li"), seek = one("seek");
+    const list = document.querySelector(".deck"), deck = all("li", list), seek = one("seek");
+    const cards = WIKI.cards.map((c) => ({ ...c, rules: c.rules.filter((r) => !r.until || r.until >= today) })), known = new Map(cards.map((c) => [c.slug, c]));
+    const baht = (n) => n.toLocaleString("en", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+    const size = () => Math.min(Math.max(Number(amount.value) || 0, 0), 1e7), point = () => Number(picked("point")[0]);
+    // Where the money is spent. Coffee is a wish and a place at the same time. With nothing chosen it is an ordinary shop.
+    const spots = () => {
+      const chosen = [...picked("place"), ...picked("perk").filter((p) => p === "coffee")];
+      return WIKI.places.filter((p) => (chosen.length ? chosen.includes(p.key) : p.key === "other"));
+    };
+    const fits = (rules, where) => rules.filter((r) => r.where.some((w) => where.kinds.includes(w)));
+
+    // What one card gives: baht at every chosen place together, points that nobody has priced, and the sentences behind it
+    const value = (slug) => {
+      const card = known.get(slug), sum = { sure: 0, most: 0, loose: 0, quotes: new Map(), rated: false };
+      for (const where of card ? spots() : []) {
+        const mine = fits(card.rules, where), [sure, most] = back(mine, size(), where.kinds, point());
+        const loose = mine.filter((r) => r.unit === "other").map((r) => Math.floor(size() / r.per) * r.points);
+        sum.rated ||= mine.length > 0; sum.sure += sure; sum.most += most; sum.loose += Math.max(0, ...loose);
+        const top = [...mine].sort((a, b) => worth(b, size(), point()) - worth(a, size(), point()))[0];
+        if (top?.quote !== undefined) sum.quotes.set(where.key, WIKI.quotes[top.quote]);
+      }
+      return sum;
+    };
+    const gain = (slug, v, sort) => {
+      const lines = [];
+      if (sort === "lounge" && WIKI.lounge[slug]) {
+        const [many, needs] = WIKI.lounge[slug];
+        lines.push((many === 999 ? both("No limit on lounge visits", "เข้าเลานจ์ไม่จำกัดครั้ง") : many ? both(`${many} lounge visits a year`, `เลานจ์ ${many} ครั้งต่อปี`) : both("Lounge, number of visits not stated", "มีเลานจ์ ไม่ได้บอกจำนวนครั้ง"))
+          + (needs ? `<small>${both("needs a certain spend or deposit", "ต้องมียอดใช้จ่ายหรือเงินฝากตามกำหนด")}</small>` : ""));
+      } else if (sort === "lounge") lines.push(both("No airport lounge in its text", "ไม่ได้ระบุเลานจ์สนามบิน"));
+      if (sort === "fee") lines.push(WIKI.fee[slug] === 0 ? both("No yearly fee", "ไม่มีค่ารายปี") : WIKI.fee[slug] ? both(`${baht(WIKI.fee[slug])} baht a year`, `${baht(WIKI.fee[slug])} บาทต่อปี`) : both("See the fee on its page", "ดูค่ารายปีในหน้าบัตร"));
+      if (sort === "back") lines.push(v.sure ? both(`${baht(v.sure)} baht back`, `ได้คืน ${baht(v.sure)} บาท`) + (v.most > v.sure ? `<small>${both(`at most ${baht(v.most)}`, `ไม่เกิน ${baht(v.most)}`)}</small>` : "")
+        : v.most ? both(`At most ${baht(v.most)} baht back`, `ได้คืนไม่เกิน ${baht(v.most)} บาท`)
+        : v.loose ? both(`${baht(v.loose)} points, value not known`, `${baht(v.loose)} คะแนน ไม่ทราบมูลค่า`)
+        : v.rated ? both("Nothing back for this payment", "ยอดนี้ไม่ได้อะไรคืน") : slug.startsWith("citi-") ? both("Now a UOB card", "ย้ายไปยูโอบีแล้ว") : both("Rate not stated", "ไม่ได้บอกอัตรา"));
+      return lines.join("");
+    };
+
+    let last = "", left = deck, manual = false;
     const filter = () => {
-      const places = [...picked("place"), ...picked("perk")], banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const places = [...picked("place"), ...picked("perk")], banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean), sort = picked("sort")[0];
       const named = deck.filter((li) => words.every((w) => li.dataset.find.includes(w)));
       const inBank = (li) => !banks.length || banks.includes(li.dataset.bank), at = (li, where) => suits(WIKI.spots[li.dataset.card], where, today);
-      const left = new Set(named.filter((li) => inBank(li) && at(li, places)));
+      const values = new Map(deck.map((li) => [li, value(li.dataset.card)])), fits = new Set(named.filter((li) => inBank(li) && at(li, places)));
+      const keys = (li) => {
+        const v = values.get(li), slug = li.dataset.card, [many, needs] = WIKI.lounge[slug] ?? [-1, true], money = [v.sure, v.most, v.loose, v.rated ? 1 : 0];
+        return [slug.startsWith("citi-") ? 0 : 1, ...(sort === "lounge" ? [many ?? 0, needs ? 0 : 1] : sort === "fee" ? [-(WIKI.fee[slug] ?? 1e9)] : []), ...money]; // nobody can apply for a Citi card any more
+      };
+      const order = new Map(deck.map((li) => [li, keys(li)]));
+      const sorted = [...deck].sort((a, b) => { const x = order.get(a), y = order.get(b), i = x.findIndex((n, k) => n !== y[k]); return i < 0 ? 0 : y[i] - x[i]; });
+      list.append(...sorted);
+      left = sorted.filter((li) => fits.has(li));
       for (const li of deck) {
-        li.hidden = !left.has(li);
-        const quotes = left.has(li) ? [...new Set(places.map((p) => WIKI.spots[li.dataset.card][p][1]))] : [];
+        li.hidden = !fits.has(li);
+        const slug = li.dataset.card, v = values.get(li);
+        li.querySelector(".gain").innerHTML = gain(slug, v, sort);
+        // The sentence behind the number, or the bank's words about the wish
+        const quotes = fits.has(li) ? [...new Set(places.map((p) => (p !== "coffee" && v.quotes.get(p)) || WIKI.spots[slug][p][1]))] : [];
         li.querySelector(".why").replaceChildren(...quotes.map((q) => { const line = document.createElement("span"); line.textContent = q; return line; }));
       }
       // The number on a filter is how many cards would be left with it
@@ -96,34 +144,34 @@
         box.parentElement.querySelector(".num").textContent = n;
         box.disabled = !n && !box.checked;
       }
-      one("fits").innerHTML = left.size === deck.length ? both(`All ${deck.length} cards`, `บัตรทั้งหมด ${deck.length} ใบ`) : both(`${left.size} of ${deck.length} cards`, `${left.size} จาก ${deck.length} ใบ`);
-      one("jump").innerHTML = both(`Show ${left.size} cards`, `ดูบัตร ${left.size} ใบ`);
-      one("nofit").hidden = left.size > 0;
+      one("fits").innerHTML = left.length === deck.length ? both(`All ${deck.length} cards`, `บัตรทั้งหมด ${deck.length} ใบ`) : both(`${left.length} of ${deck.length} cards`, `${left.length} จาก ${deck.length} ใบ`);
+      one("jump").innerHTML = both(`Show ${left.length} cards`, `ดูบัตร ${left.length} ใบ`);
+      one("nofit").hidden = left.length > 0;
       one("reset").hidden = !(places.length || banks.length || words.length);
-      document.querySelector(".deck").scrollTop = 0;
+      list.scrollTop = 0;
     };
-    const cards = WIKI.cards.map((c) => ({ ...c, rules: c.rules.filter((r) => !r.until || r.until >= today) }));
-    const baht = (n) => n.toLocaleString("en", { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
+
     const names = (g) => `<a href="cards/${g.cards[0].slug}.html">${g.cards[0].name}</a>`
       + (g.cards.length > 1 ? `<small>${both(`and ${g.cards.length - 1} more with the same result`, `และอีก ${g.cards.length - 1} ใบที่ได้เท่ากัน`)}</small>` : "");
-    const upTo = (g) => (g.most > g.sure ? `<small>${both(`The bank says “up to”, so at most ${baht(g.most)} baht.`, `ธนาคารใช้คำว่า “สูงสุด” จึงได้ไม่เกิน ${baht(g.most)} บาท`)}</small>` : "");
-    let last = "";
+    const upTo = (g) => (g.most > g.sure ? `<small>${both(`At most ${baht(g.most)} baht. The text says “up to”, or does not name the shops.`, `ได้ไม่เกิน ${baht(g.most)} บาท เพราะข้อความใช้คำว่า “สูงสุด” หรือไม่ได้บอกชื่อร้าน`)}</small>` : "");
     const show = () => {
-      const size = Math.min(Math.max(Number(amount.value) || 0, 0), 1e7), chosen = picked("place"), spots = WIKI.places.filter((p) => (chosen.length ? chosen.includes(p.key) : p.key === "other"));
-      const wallet = held(), from = wallet.length ? cards.filter((c) => mine.has(c.slug)) : cards;
-      const best = (where) => rank(from, size, where.kinds, Number(picked("point")[0])).filter((g) => g.most > 0).slice(0, 4);
-      const groups = best(spots[0]), [win, ...rest] = groups, pile = deck.filter((li) => mine.has(li.dataset.card));
+      const pile = deck.filter((li) => mine.has(li.dataset.card)), wallet = pile.filter((li) => known.has(li.dataset.card)), where = spots();
+      const from = (wallet.length ? wallet : left).map((li) => known.get(li.dataset.card)).filter(Boolean);
+      const best = (p) => rank(from, size(), p.kinds, point()).filter((g) => g.most > 0).slice(0, 4);
+      const groups = best(where[0]), [win, ...rest] = groups;
       one("pile").innerHTML = pile.slice(-6).map((li) => li.querySelector(".face").outerHTML).join("");
-      one("held").innerHTML = pile.length ? both(`${pile.length} in your wallet`, `ในกระเป๋า ${pile.length} ใบ`) : both("Your wallet is empty.", "กระเป๋ายังว่าง");
+      one("held").innerHTML = pile.length ? both(`You have ${pile.length} of these cards`, `คุณมีบัตรเหล่านี้ ${pile.length} ใบ`) + (wallet.length ? `<small>${both("The answer below compares only the cards you have.", "คำตอบด้านล่างเทียบเฉพาะบัตรที่คุณมี")}</small>` : "")
+        : both("Which cards do you have?", "คุณมีบัตรใบไหนบ้าง") + `<small>${both("Open a card and press “I have this card”. The answer below then compares only yours.", "เปิดบัตรแล้วกด “ฉันมีบัตรนี้” คำตอบด้านล่างจะเทียบเฉพาะบัตรของคุณ")}</small>`;
+      for (const li of deck) li.firstElementChild.classList.toggle("mine", mine.has(li.dataset.card));
       const other = pile.length - wallet.length;
-      if (other > 0) one("held").innerHTML += `<small>${both(`${other} not from KBank, so not in the sum below`, `${other} ใบไม่ใช่ KBank จึงไม่อยู่ในการคำนวณด้านล่าง`)}</small>`;
+      if (other > 0) one("held").innerHTML += `<small>${both(`${other} without a rate in the official text, so not in the answer below`, `${other} ใบไม่มีอัตราในข้อความทางการ จึงไม่อยู่ในคำตอบด้านล่าง`)}</small>`;
       one("clear").hidden = !mine.size;
-      const head = `<p class="among">${wallet.length ? both("Most money back, among the KBank cards in your wallet", "ได้คืนมากที่สุด ในบัตร KBank ที่อยู่ในกระเป๋า") : both("Most money back, among all KBank cards. The points of other companies are not worked out yet.", "ได้คืนมากที่สุด ในบัตร KBank ทุกใบ ยังไม่ได้คิดคะแนนของบริษัทอื่น")}</p>`;
-      const cost = spots.some((p) => p.kinds.includes("abroad")) ? `<p class="cost">${both(`Paying in another currency can cost up to 2.5%. Here that is ${baht(satang(size * 0.025))} baht.`, `การจ่ายเป็นสกุลเงินอื่นมีค่าความเสี่ยงไม่เกิน 2.5% ยอดนี้คือ ${baht(satang(size * 0.025))} บาท`)}</p>` : "";
+      const head = `<p class="among">${wallet.length ? both("Most money back, among the cards you have", "ได้คืนมากที่สุด ในบัตรที่คุณมี") : both(`Most money back, among the ${from.length} cards on the list with a known rate`, `ได้คืนมากที่สุด ในบัตร ${from.length} ใบในรายการที่ทราบอัตรา`)}</p>`;
+      const cost = where.some((p) => p.kinds.includes("abroad")) ? `<p class="cost">${both(`Paying in another currency can cost up to 2.5%. Here that is ${baht(satang(size() * 0.025))} baht.`, `การจ่ายเป็นสกุลเงินอื่นมีค่าความเสี่ยงไม่เกิน 2.5% ยอดนี้คือ ${baht(satang(size() * 0.025))} บาท`)}</p>` : "";
       const box = one("answer");
-      box.classList.toggle("many", spots.length > 1);
-      if (spots.length > 1) { // one line for each place, with the best card there
-        box.innerHTML = head + `<ol class="next">${spots.map((p) => { const g = best(p)[0]; return `<li>${g ? g.cards[0].face : "<span></span>"}<div><small>${both(p.en, p.th)}</small><p>${g ? names(g) : both("Nothing back here", "ไม่ได้อะไรคืน")}</p>${g ? upTo(g) : ""}</div><b class="num">${g ? baht(g.sure) : 0}</b></li>`; }).join("")}</ol>` + cost;
+      box.classList.toggle("many", where.length > 1);
+      if (where.length > 1) { // one line for each place, with the best card there
+        box.innerHTML = head + `<ol class="next">${where.map((p) => { const g = best(p)[0]; return `<li>${g ? g.cards[0].face : "<span></span>"}<div><small>${both(p.en, p.th)}</small><p>${g ? names(g) : both("Nothing back here", "ไม่ได้อะไรคืน")}</p>${g ? upTo(g) : ""}</div><b class="num">${g ? baht(g.sure) : 0}</b></li>`; }).join("")}</ol>` + cost;
         box.style.removeProperty("--tint"); last = "";
         return;
       }
@@ -135,10 +183,41 @@
       box.style.setProperty("--tint", box.querySelector(".hold .face").style.getPropertyValue("--tint"));
       last = slug;
     };
-    form.addEventListener("input", (e) => { if (["seek", "place", "perk", "bank"].includes(e.target.id || e.target.name)) filter(); if (e.target.id !== "seek" && !["perk", "bank"].includes(e.target.name)) show(); });
-    one("reset").addEventListener("click", () => { for (const box of all("[name=place]:checked,[name=perk]:checked,[name=bank]:checked", form)) box.checked = false; seek.value = ""; filter(); show(); });
+    // A click on a card opens its details
+    const detail = one("detail");
+    const open = (li) => {
+      const slug = li.dataset.card, v = value(slug), label = new Map([...WIKI.places, ...WIKI.perks].map((p) => [p.key, p])), said = new Map();
+      for (const [key, [until, text]] of Object.entries(WIKI.spots[slug])) if (!until || until >= today) said.set(text, [...(said.get(text) ?? []), label.get(key)]);
+      const where = spots(), row = (en, th, what) => `<div><dt>${both(en, th)}</dt><dd>${what}</dd></div>`;
+      const at = both(where.map((p) => p.en).join(", "), where.map((p) => p.th).join(", "));
+      detail.innerHTML = `<button type="button" class="btn shut" data-shut>${both("Close", "ปิด")}</button>
+        <div class="head">${li.querySelector(".face").outerHTML}<div><h3 id="detailname">${li.querySelector("b").innerHTML}</h3><p>${li.querySelector(".firmname").innerHTML}</p></div></div>
+        <dl>${row(`${baht(size())} baht spent`, `ใช้จ่าย ${baht(size())} บาท`, `${gain(slug, v, "back")}<small>${at}</small>`)}${row("Airport lounge", "เลานจ์สนามบิน", gain(slug, v, "lounge"))}${row("Yearly fee from year 2", "ค่ารายปี ปีถัดไป", gain(slug, v, "fee"))}</dl>
+        ${said.size ? `<ul>${[...said].map(([text, at_]) => `<li><strong>${both(at_.map((p) => p.en).join(", "), at_.map((p) => p.th).join(", "))}</strong><q lang="th" class="keep"></q></li>`).join("")}</ul>` : `<p>${both("Its text names none of the places and benefits on this page.", "ข้อความของบัตรไม่ได้ระบุร้านหรือสิทธิ์ที่อยู่ในหน้านี้")}</p>`}
+        <p class="acts"><button type="button" class="btn go" data-own></button><a class="btn" href="cards/${slug}.html">${both("Everything about this card", "ดูข้อมูลทั้งหมดของบัตร")}</a></p>`;
+      detail.querySelectorAll("q").forEach((q, i) => { q.textContent = [...said.keys()][i]; });
+      const own = detail.querySelector("[data-own]"), say = () => { own.innerHTML = mine.has(slug) ? both("I do not have this card", "ฉันไม่มีบัตรนี้แล้ว") : both("I have this card", "ฉันมีบัตรนี้"); };
+      own.addEventListener("click", () => { mine.has(slug) ? mine.delete(slug) : mine.add(slug); keep(); say(); });
+      say();
+      detail.showModal();
+      detail.scrollTop = 0;
+    };
+    for (const li of deck) li.firstElementChild.addEventListener("click", () => open(li));
+    detail.addEventListener("click", (e) => { if (e.target === detail || e.target.closest("[data-shut]")) detail.close(); });
+
+    const sortBy = (key) => { form.querySelector(`[name=sort][value=${key}]`).checked = true; };
+    const redo = () => { filter(); show(); };
+    form.addEventListener("input", (e) => {
+      if (e.target.name === "sort") manual = true;
+      if (e.target.name === "perk" && e.target.value === "lounge" && !manual) sortBy(e.target.checked ? "lounge" : "back"); // compare lounges by visits
+      redo();
+    });
     form.addEventListener("submit", (e) => e.preventDefault());
-    for (const b of all("[data-sum]")) b.addEventListener("click", () => { amount.value = b.dataset.sum; show(); });
+    for (const b of all("[data-sum]")) b.addEventListener("click", () => { amount.value = b.dataset.sum; redo(); });
+    one("reset").addEventListener("click", () => {
+      for (const box of all("[name=place]:checked,[name=perk]:checked,[name=bank]:checked", form)) box.checked = false;
+      seek.value = ""; manual = false; sortBy("back"); redo();
+    });
     one("clear").addEventListener("click", () => { mine = new Set(); keep(); });
     filter();
     after.push(show);

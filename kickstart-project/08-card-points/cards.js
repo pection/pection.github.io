@@ -121,7 +121,8 @@ const WIKI = {
       "japan"
      ],
      "points": 2,
-     "cap": 2000
+     "cap": 2000,
+     "quote": 0
     }
    ]
   },
@@ -141,7 +142,8 @@ const WIKI = {
       "japan"
      ],
      "points": 2,
-     "cap": 2000
+     "cap": 2000,
+     "quote": 0
     }
    ]
   },
@@ -160,7 +162,8 @@ const WIKI = {
      "where": [
       "japan"
      ],
-     "points": 2
+     "points": 2,
+     "quote": 1
     }
    ]
   },
@@ -213,14 +216,16 @@ const WIKI = {
       "lineman"
      ],
      "percent": 5,
-     "up_to": true
+     "up_to": true,
+     "quote": 2
     },
     {
      "where": [
       "any"
      ],
      "percent": 1,
-     "up_to": true
+     "up_to": true,
+     "quote": 3
     }
    ]
   },
@@ -241,7 +246,8 @@ const WIKI = {
      ],
      "points": 4,
      "stack": true,
-     "cap": 800
+     "cap": 800,
+     "quote": 4
     },
     {
      "where": [
@@ -251,14 +257,16 @@ const WIKI = {
      "stack": true,
      "min": 10000,
      "above": 5000,
-     "cap": 1800
+     "cap": 1800,
+     "quote": 5
     },
     {
      "where": [
       "online-other"
      ],
      "points": 1,
-     "stack": true
+     "stack": true,
+     "quote": 6
     }
    ]
   },
@@ -310,25 +318,29 @@ const WIKI = {
      "where": [
       "fuel"
      ],
-     "percent": 1
+     "percent": 1,
+     "quote": 7
     },
     {
      "where": [
       "dining"
      ],
-     "percent": 1
+     "percent": 1,
+     "quote": 8
     },
     {
      "where": [
       "supermarket"
      ],
-     "percent": 1
+     "percent": 1,
+     "quote": 9
     },
     {
      "where": [
       "any"
      ],
-     "percent": 0.25
+     "percent": 0.25,
+     "quote": 10
     }
    ]
   },
@@ -350,7 +362,8 @@ const WIKI = {
      "percent": 1,
      "stack": true,
      "min": 800,
-     "cap": 160
+     "cap": 160,
+     "quote": 11
     },
     {
      "where": [
@@ -358,7 +371,8 @@ const WIKI = {
      ],
      "percent": 0.25,
      "stack": true,
-     "star": true
+     "star": true,
+     "quote": 12
     }
    ]
   },
@@ -379,7 +393,8 @@ const WIKI = {
      ],
      "percent": 0.25,
      "stack": true,
-     "star": true
+     "star": true,
+     "quote": 12
     }
    ]
   },
@@ -398,7 +413,8 @@ const WIKI = {
      "where": [
       "siam"
      ],
-     "points": 3
+     "points": 3,
+     "quote": 13
     }
    ]
   },
@@ -417,7 +433,8 @@ const WIKI = {
      "where": [
       "siam"
      ],
-     "points": 1.5
+     "points": 1.5,
+     "quote": 14
     }
    ]
   },
@@ -436,7 +453,8 @@ const WIKI = {
      "where": [
       "siam"
      ],
-     "points": 2
+     "points": 2,
+     "quote": 15
     }
    ]
   },
@@ -458,7 +476,8 @@ const WIKI = {
      "points": 3,
      "up_to": true,
      "star": true,
-     "until": "2026-12-31"
+     "until": "2026-12-31",
+     "quote": 18
     }
    ]
   },
@@ -529,14 +548,16 @@ const WIKI = {
      "where": [
       "abroad"
      ],
-     "points": 3
+     "points": 3,
+     "quote": 16
     },
     {
      "where": [
       "thailand"
      ],
      "points": 2,
-     "star": true
+     "star": true,
+     "quote": 17
     }
    ]
   },
@@ -669,8 +690,3745 @@ const WIKI = {
      "points": 1
     }
    ]
+  },
+  {
+   "slug": "ktc-028-ktc-mc-bchak",
+   "name": "KTC - BANGCHAK PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#6bac86\"><img src=\"img/ktc-028-ktc-mc-bchak.webp\" width=\"277\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 1,
+     "below": 3000,
+     "quote": 23
+    }
+   ]
+  },
+  {
+   "slug": "ktc-027-ktc-vs-bchak",
+   "name": "KTC - BANGCHAK VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#6dac87\"><img src=\"img/ktc-027-ktc-vs-bchak.webp\" width=\"266\" height=\"167\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 1,
+     "below": 3000,
+     "quote": 23
+    }
+   ]
+  },
+  {
+   "slug": "ktc-031-ktc-jcb-bkk",
+   "name": "KTC - BANGKOK AIRWAYS JCB PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#1c375b\"><img src=\"img/ktc-031-ktc-jcb-bkk.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "japan"
+     ],
+     "points": 2,
+     "quote": 24
+    }
+   ]
+  },
+  {
+   "slug": "ktc-033-ktc-mc-bhg",
+   "name": "KTC - BANGKOK HOSPITAL GROUP PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a5a7a5\"><img src=\"img/ktc-033-ktc-mc-bhg.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-032-ktc-vs-bhg",
+   "name": "KTC - BANGKOK HOSPITAL GROUP VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#eef3f6\"><img src=\"img/ktc-032-ktc-vs-bhg.webp\" width=\"350\" height=\"253\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-034-ktc-mc-bwt",
+   "name": "KTC - BEST WESTERN PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a6a6a7\"><img src=\"img/ktc-034-ktc-mc-bwt.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-036-ktc-mc-big",
+   "name": "KTC - BIG CAMERA PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#9f9fa1\"><img src=\"img/ktc-036-ktc-mc-big.webp\" width=\"277\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-035-ktc-vs-big",
+   "name": "KTC - BIG CAMERA VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#334956\"><img src=\"img/ktc-035-ktc-vs-big.webp\" width=\"277\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-039-ktc-mc-cuea",
+   "name": "KTC - CHULA ENGINEER ALUMNI PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a4a1a3\"><img src=\"img/ktc-039-ktc-mc-cuea.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-040-ktc-mc-dhip",
+   "name": "KTC - DHIPAYA INSURANCE PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#367fa0\"><img src=\"img/ktc-040-ktc-mc-dhip.webp\" width=\"297\" height=\"186\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-041-ktc-mc-fairy",
+   "name": "KTC - FAIRY PLAZA PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a9a9aa\"><img src=\"img/ktc-041-ktc-mc-fairy.webp\" width=\"296\" height=\"186\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-042-ktc-vs-fco",
+   "name": "KTC - FICO VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#284653\"><img src=\"img/ktc-042-ktc-vs-fco.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-044-ktc-mc-klang",
+   "name": "KTC - KLANG PLAZA PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a7a6a5\"><img src=\"img/ktc-044-ktc-mc-klang.webp\" width=\"297\" height=\"186\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-045-ktc-mc-mini",
+   "name": "KTC - MINI PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#1c3643\"><img src=\"img/ktc-045-ktc-mc-mini.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-046-ktc-mc-ndsi",
+   "name": "KTC - NATIONAL DEFENCE STUDIES INSTITUTE PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a3a0a3\"><img src=\"img/ktc-046-ktc-mc-ndsi.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-048-ktc-mc-rev",
+   "name": "KTC - REV PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#581d1e\"><img src=\"img/ktc-048-ktc-mc-rev.webp\" width=\"277\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-047-ktc-vs-rev",
+   "name": "KTC - REV VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#56181c\"><img src=\"img/ktc-047-ktc-vs-rev.webp\" width=\"251\" height=\"157\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-057-ktc-mc-snp",
+   "name": "KTC - SNP2000 PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a8a1a2\"><img src=\"img/ktc-057-ktc-mc-snp.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-056-ktc-vs-snp",
+   "name": "KTC - SNP2000 VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#3d585f\"><img src=\"img/ktc-056-ktc-vs-snp.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-058-ktc-mc-ssc",
+   "name": "KTC - SSC PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#4b4d4c\"><img src=\"img/ktc-058-ktc-mc-ssc.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-059-ktc-mc-subaru",
+   "name": "KTC - SUBARU PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#55595c\"><img src=\"img/ktc-059-ktc-mc-subaru.webp\" width=\"276\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-060-ktc-mc-taweekit",
+   "name": "KTC - TAWEEKIT COMPLEX PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a8a7a8\"><img src=\"img/ktc-060-ktc-mc-taweekit.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-061-ktc-mc-burirum",
+   "name": "KTC - TAWEEKIT SUPERCENTER PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#926135\"><img src=\"img/ktc-061-ktc-mc-burirum.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-062-ktc-vs-thaipa",
+   "name": "KTC - THAI PILOT ASSOCIATION VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#7c97a5\"><img src=\"img/ktc-062-ktc-vs-thaipa.webp\" width=\"277\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-065-ktc-mc-thon",
+   "name": "KTC - THONBURI AUTO PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#2f3a41\"><img src=\"img/ktc-065-ktc-mc-thon.webp\" width=\"287\" height=\"181\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-064-ktc-vs-thon",
+   "name": "KTC - THONBURI AUTO VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#2d4854\"><img src=\"img/ktc-064-ktc-vs-thon.webp\" width=\"287\" height=\"181\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-066-ktc-mc-toyata-sasa",
+   "name": "KTC - TOYOTA SASA PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#403727\"><img src=\"img/ktc-066-ktc-mc-toyata-sasa.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-067-ktc-mc-vejthani",
+   "name": "KTC - VEJTHANI HOSPITAL PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a2a4a4\"><img src=\"img/ktc-067-ktc-mc-vejthani.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 28
+    }
+   ]
+  },
+  {
+   "slug": "ktc-070-ktc-agoda-plat-mc",
+   "name": "KTC AGODA PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#eaeef0\"><img src=\"img/ktc-070-ktc-agoda-plat-mc.webp\" width=\"306\" height=\"193\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-026-ktc-mc-cb",
+   "name": "KTC CASH BACK PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#9ea4a3\"><img src=\"img/ktc-026-ktc-mc-cb.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 0.4,
+     "quote": 21
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 0.8,
+     "up_to": true,
+     "quote": 22
+    }
+   ]
+  },
+  {
+   "slug": "ktc-025-ktc-vs-cb",
+   "name": "KTC CASH BACK VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#2e5251\"><img src=\"img/ktc-025-ktc-vs-cb.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 0.4,
+     "quote": 21
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 0.8,
+     "up_to": true,
+     "quote": 22
+    }
+   ]
+  },
+  {
+   "slug": "ktc-073-ktc-dig-mc-pla",
+   "name": "KTC DIGITAL MASTERCARD PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#a9a7a6\"><img src=\"img/ktc-073-ktc-dig-mc-pla.webp\" width=\"498\" height=\"311\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-072-ktc-dig-vs-pla",
+   "name": "KTC DIGITAL VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#afaead\"><img src=\"img/ktc-072-ktc-dig-vs-pla.webp\" width=\"498\" height=\"311\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-043-ktc-mc-iam",
+   "name": "KTC I AM PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#0c625d\"><img src=\"img/ktc-043-ktc-mc-iam.webp\" width=\"277\" height=\"173\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-023-ktc-jcb-plat",
+   "name": "KTC JCB PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#1f2d45\"><img src=\"img/ktc-023-ktc-jcb-plat.webp\" width=\"266\" height=\"167\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    },
+    {
+     "where": [
+      "japan"
+     ],
+     "points": 2,
+     "quote": 20
+    }
+   ]
+  },
+  {
+   "slug": "ktc-022-ktc-mc-plat",
+   "name": "KTC PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#404548\"><img src=\"img/ktc-022-ktc-mc-plat.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-055-ktc-mc-senior",
+   "name": "KTC SENIOR PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#615f63\"><img src=\"img/ktc-055-ktc-mc-senior.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "cap": 1000,
+     "up_to": true,
+     "quote": 27
+    }
+   ]
+  },
+  {
+   "slug": "ktc-054-ktc-vs-senior",
+   "name": "KTC SENIOR VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#3e535d\"><img src=\"img/ktc-054-ktc-vs-senior.webp\" width=\"287\" height=\"181\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "cap": 1000,
+     "up_to": true,
+     "quote": 27
+    }
+   ]
+  },
+  {
+   "slug": "ktc-024-ktc-upi-plat",
+   "name": "KTC UNIONPAY PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#b9bbbc\"><img src=\"img/ktc-024-ktc-upi-plat.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-021-ktc-vs-plat",
+   "name": "KTC VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#e4dfdc\"><img src=\"img/ktc-021-ktc-vs-plat.webp\" width=\"246\" height=\"154\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-071-ktc-bcsk-plat-vc",
+   "name": "KTC – BANGCHAK - SUANKULARB VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#585757\"><img src=\"img/ktc-071-ktc-bcsk-plat-vc.webp\" width=\"251\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 1,
+     "below": 3000,
+     "quote": 23
+    }
+   ]
+  },
+  {
+   "slug": "ktc-038-ktc-mc-bnh",
+   "name": "KTC – BNH HOSPITAL PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a5a7a5\"><img src=\"img/ktc-038-ktc-mc-bnh.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-037-ktc-vs-bnh",
+   "name": "KTC – BNH HOSPITAL VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#3c5458\"><img src=\"img/ktc-037-ktc-vs-bnh.webp\" width=\"287\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "ktc-051-ktc-jcb-rop",
+   "name": "KTC – ROYAL ORCHID PLUS JCB PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#474748\"><img src=\"img/ktc-051-ktc-jcb-rop.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "japan"
+     ],
+     "points": 2,
+     "quote": 20
+    }
+   ]
+  },
+  {
+   "slug": "ktc-050-ktc-mc-rop",
+   "name": "KTC – ROYAL ORCHID PLUS PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a7a8ac\"><img src=\"img/ktc-050-ktc-mc-rop.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 50,
+     "unit": "mile",
+     "quote": 25
+    }
+   ]
+  },
+  {
+   "slug": "ktc-049-ktc-vs-rop",
+   "name": "KTC – ROYAL ORCHID PLUS VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#789aad\"><img src=\"img/ktc-049-ktc-vs-rop.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 50,
+     "unit": "mile",
+     "quote": 25
+    }
+   ]
+  },
+  {
+   "slug": "ktc-053-ktc-mc-smh",
+   "name": "KTC – SAMITIVEJ HOSPITALS PLATINUM MASTERCARD",
+   "face": "<span class=\"face\" style=\"--tint:#a5a7a5\"><img src=\"img/ktc-053-ktc-mc-smh.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 26
+    }
+   ]
+  },
+  {
+   "slug": "ktc-052-ktc-vs-smh",
+   "name": "KTC – SAMITIVEJ HOSPITALS VISA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#3c5459\"><img src=\"img/ktc-052-ktc-vs-smh.webp\" width=\"286\" height=\"180\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 19
+    }
+   ]
+  },
+  {
+   "slug": "uob-credit-card-tmrw-1",
+   "name": "TMRW",
+   "face": "<span class=\"face tall\" style=\"--tint:#e74f97\"><img src=\"img/uob-credit-card-tmrw-1.webp\" width=\"479\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "quote": 29
+    }
+   ]
+  },
+  {
+   "slug": "uob-ladys-solitaire",
+   "name": "UOB Lady's Solitaire",
+   "face": "<span class=\"face\" style=\"--tint:#2a2a6a\"><img src=\"img/uob-ladys-solitaire.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "supermarket"
+     ],
+     "percent": 5,
+     "up_to": true,
+     "quote": 38
+    }
+   ]
+  },
+  {
+   "slug": "uob-one-mc",
+   "name": "UOB ONE (Mastercard)",
+   "face": "<span class=\"face tall\" style=\"--tint:#cacbcd\"><img src=\"img/uob-one-mc.webp\" width=\"479\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "coffee"
+     ],
+     "percent": 10,
+     "cap": 500,
+     "quote": 45
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "cap": 2000,
+     "quote": 46
+    }
+   ]
+  },
+  {
+   "slug": "uob-one-vs",
+   "name": "UOB ONE (VISA)",
+   "face": "<span class=\"face tall\" style=\"--tint:#cacbcd\"><img src=\"img/uob-one-vs.webp\" width=\"479\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "coffee"
+     ],
+     "percent": 10,
+     "cap": 500,
+     "quote": 45
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "cap": 2000,
+     "quote": 46
+    }
+   ]
+  },
+  {
+   "slug": "uob-premier",
+   "name": "UOB Premier (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#8d8e95\"><img src=\"img/uob-premier.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "supermarket"
+     ],
+     "percent": 5,
+     "up_to": true,
+     "quote": 47
+    }
+   ]
+  },
+  {
+   "slug": "uob-premier-vs",
+   "name": "UOB Premier (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#8d8e95\"><img src=\"img/uob-premier-vs.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "supermarket"
+     ],
+     "percent": 5,
+     "up_to": true,
+     "quote": 47
+    }
+   ]
+  },
+  {
+   "slug": "uob-privi-miles",
+   "name": "UOB PRIVI Miles",
+   "face": "<span class=\"face\" style=\"--tint:#3d3e3c\"><img src=\"img/uob-privi-miles.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 15,
+     "quote": 48
+    }
+   ]
+  },
+  {
+   "slug": "uob-privi-miles-pvb",
+   "name": "UOB PRIVI Miles Privilege Banking",
+   "face": "<span class=\"face\" style=\"--tint:#96644c\"><img src=\"img/uob-privi-miles-pvb.webp\" width=\"254\" height=\"160\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 15,
+     "quote": 48
+    }
+   ]
+  },
+  {
+   "slug": "uob-privi-miles-wb",
+   "name": "UOB PRIVI Miles WB",
+   "face": "<span class=\"face\" style=\"--tint:#473933\"><img src=\"img/uob-privi-miles-wb.webp\" width=\"254\" height=\"159\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 15,
+     "quote": 48
+    }
+   ]
+  },
+  {
+   "slug": "uob-world-mc",
+   "name": "UOB WORLD (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#126da7\"><img src=\"img/uob-world-mc.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "dining",
+      "online-other",
+      "shopee",
+      "abroad"
+     ],
+     "points": 5,
+     "below": 20000,
+     "quote": 53
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 2,
+     "quote": 54
+    }
+   ]
+  },
+  {
+   "slug": "uob-world-vs",
+   "name": "UOB WORLD (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#126da7\"><img src=\"img/uob-world-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "dining",
+      "online-other",
+      "shopee",
+      "abroad"
+     ],
+     "points": 5,
+     "below": 20000,
+     "quote": 53
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 2,
+     "quote": 54
+    }
+   ]
+  },
+  {
+   "slug": "uob-yolo",
+   "name": "UOB YOLO Platinum",
+   "face": "<span class=\"face\" style=\"--tint:#133058\"><img src=\"img/uob-yolo.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "coffee"
+     ],
+     "percent": 10,
+     "cap": 500,
+     "quote": 45
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "cap": 2000,
+     "quote": 46
+    }
+   ]
+  },
+  {
+   "slug": "uob-zenith-mc",
+   "name": "UOB Zenith (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#202a2f\"><img src=\"img/uob-zenith-mc.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 3,
+     "quote": 55
+    },
+    {
+     "where": [
+      "thailand"
+     ],
+     "points": 2,
+     "quote": 56
+    }
+   ]
+  },
+  {
+   "slug": "uob-zenith-vs",
+   "name": "UOB Zenith (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#202a2f\"><img src=\"img/uob-zenith-vs.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 3,
+     "quote": 55
+    },
+    {
+     "where": [
+      "thailand"
+     ],
+     "points": 2,
+     "quote": 56
+    }
+   ]
+  },
+  {
+   "slug": "uob-krisflyer-world",
+   "name": "ยูโอบี คริสฟลายเออร์ เวิลด์",
+   "face": "<span class=\"face\" style=\"--tint:#533a35\"><img src=\"img/uob-krisflyer-world.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 40,
+     "unit": "mile",
+     "quote": 32
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 1,
+     "unit": "mile",
+     "quote": 33
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 2,
+     "each": 800,
+     "quote": 34
+    }
+   ]
+  },
+  {
+   "slug": "uob-krisflyer-world-elite",
+   "name": "ยูโอบี คริสฟลายเออร์ เวิลด์ อีลีท",
+   "face": "<span class=\"face\" style=\"--tint:#534b49\"><img src=\"img/uob-krisflyer-world-elite.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 35,
+     "unit": "mile",
+     "quote": 35
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 1,
+     "per": 20,
+     "unit": "mile",
+     "quote": 36
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3,
+     "each": 800,
+     "quote": 37
+    }
+   ]
+  },
+  {
+   "slug": "uob-rop",
+   "name": "ยูโอบี รอยัล ออร์คิด พลัส (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#989fa6\"><img src=\"img/uob-rop.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "quote": 50
+    }
+   ]
+  },
+  {
+   "slug": "uob-rop-vs",
+   "name": "ยูโอบี รอยัล ออร์คิด พลัส (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#989fa6\"><img src=\"img/uob-rop-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "quote": 50
+    }
+   ]
+  },
+  {
+   "slug": "uob-rop-preferred",
+   "name": "ยูโอบี รอยัล ออร์คิด พลัส พรีเฟอร์ (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#57585e\"><img src=\"img/uob-rop-preferred.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "dining",
+      "abroad"
+     ],
+     "points": 1,
+     "per": 15,
+     "quote": 51
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "quote": 52
+    }
+   ]
+  },
+  {
+   "slug": "uob-rop-preferred-vs",
+   "name": "ยูโอบี รอยัล ออร์คิด พลัส พรีเฟอร์ (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#57585e\"><img src=\"img/uob-rop-preferred-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "dining",
+      "abroad"
+     ],
+     "points": 1,
+     "per": 15,
+     "quote": 51
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "quote": 52
+    }
+   ]
+  },
+  {
+   "slug": "uob-reserve",
+   "name": "ยูโอบี รีเสิร์ฟ",
+   "face": "<span class=\"face\" style=\"--tint:#cbb793\"><img src=\"img/uob-reserve.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 8,
+     "quote": 49
+    }
+   ]
+  },
+  {
+   "slug": "uob-lazada-mc",
+   "name": "ยูโอบี ลาซาด้า มาสเตอร์การ์ด",
+   "face": "<span class=\"face tall\" style=\"--tint:#462e6d\"><img src=\"img/uob-lazada-mc.webp\" width=\"312\" height=\"496\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 30
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "points": 3,
+     "below": 10000,
+     "quote": 39
+    }
+   ]
+  },
+  {
+   "slug": "uob-mercedes-vs",
+   "name": "ยูโอบี เมอร์เซเดส วีซ่า",
+   "face": "<span class=\"face\" style=\"--tint:#050505\"><img src=\"img/uob-mercedes-vs.webp\" width=\"497\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel"
+     ],
+     "percent": 3,
+     "each": 1000,
+     "below": 2000,
+     "quote": 42
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 3,
+     "quote": 43
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 2,
+     "quote": 44
+    }
+   ]
+  },
+  {
+   "slug": "uob-grab-vs",
+   "name": "ยูโอบี แกร็บ วีซ่า",
+   "face": "<span class=\"face\" style=\"--tint:#080904\"><img src=\"img/uob-grab-vs.webp\" width=\"497\" height=\"310\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 30
+    },
+    {
+     "where": [
+      "dining",
+      "online-other",
+      "shopee"
+     ],
+     "points": 3,
+     "below": 10000,
+     "quote": 31
+    }
+   ]
+  },
+  {
+   "slug": "uob-makro-vs",
+   "name": "ยูโอบี แม็คโคร วีซ่า",
+   "face": "<span class=\"face\" style=\"--tint:#010103\"><img src=\"img/uob-makro-vs.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 1,
+     "each": 800,
+     "below": 1600,
+     "quote": 40
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 41
+    }
+   ]
+  },
+  {
+   "slug": "aeon-jcb-gold",
+   "name": "AEON GOLD JCB",
+   "face": "<span class=\"face tall\" style=\"--tint:#0e1821\"><img src=\"img/aeon-jcb-gold.webp\" width=\"144\" height=\"229\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 30,
+     "quote": 60
+    }
+   ]
+  },
+  {
+   "slug": "aeon-gold-mastercard",
+   "name": "AEON GOLD Mastercard",
+   "face": "<span class=\"face tall\" style=\"--tint:#101721\"><img src=\"img/aeon-gold-mastercard.webp\" width=\"144\" height=\"229\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 30,
+     "quote": 60
+    }
+   ]
+  },
+  {
+   "slug": "aeon-gold-visa-card",
+   "name": "AEON GOLD VISA",
+   "face": "<span class=\"face tall\" style=\"--tint:#0e1821\"><img src=\"img/aeon-gold-visa-card.webp\" width=\"144\" height=\"229\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 30,
+     "quote": 60
+    }
+   ]
+  },
+  {
+   "slug": "aeon-classic-jcb-card",
+   "name": "AEON JCB CLASSIC",
+   "face": "<span class=\"face tall\" style=\"--tint:#766aae\"><img src=\"img/aeon-classic-jcb-card.webp\" width=\"144\" height=\"229\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 35,
+     "quote": 58
+    }
+   ]
+  },
+  {
+   "slug": "aeon-classic-mastercard",
+   "name": "AEON Mastercard CLASSIC",
+   "face": "<span class=\"face tall\" style=\"--tint:#7569ae\"><img src=\"img/aeon-classic-mastercard.webp\" width=\"144\" height=\"229\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 35,
+     "quote": 58
+    }
+   ]
+  },
+  {
+   "slug": "aeon-next-gen-card-2",
+   "name": "AEON NextGen Digital Credit Card",
+   "face": "<span class=\"face\" style=\"--tint:#d8dded\"><img src=\"img/aeon-next-gen-card-2.webp\" width=\"760\" height=\"490\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "online-other",
+      "shopee"
+     ],
+     "percent": 5,
+     "min": 500,
+     "cap": 1000,
+     "quote": 63
+    }
+   ]
+  },
+  {
+   "slug": "aeon-petster-visa",
+   "name": "AEON Petster Visa Platinum Credit card",
+   "face": "<span class=\"face\" style=\"--tint:#a8aaad\"><img src=\"img/aeon-petster-visa.webp\" width=\"200\" height=\"126\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 35,
+     "quote": 64
+    }
+   ]
+  },
+  {
+   "slug": "aeon-rabbit-credit-card",
+   "name": "AEON Rabbit Credit Card",
+   "face": "<span class=\"face\" style=\"--tint:#040404\"><img src=\"img/aeon-rabbit-credit-card.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "lineman"
+     ],
+     "percent": 5,
+     "cap": 1000,
+     "quote": 65
+    }
+   ]
+  },
+  {
+   "slug": "aeon-royal-orchid-plus-jcb-platinum-card",
+   "name": "AEON Royal Orchid Plus JCB Platinum Card",
+   "face": "<span class=\"face\" style=\"--tint:#a3a2a4\"><img src=\"img/aeon-royal-orchid-plus-jcb-platinum-card.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "unit": "mile",
+     "quote": 66
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "percent": 1,
+     "cap": 3000,
+     "stack": true,
+     "quote": 67
+    }
+   ]
+  },
+  {
+   "slug": "aeon-ropplatinum01",
+   "name": "AEON Royal Orchid Plus Visa Platinum Card",
+   "face": "<span class=\"face\" style=\"--tint:#9c9c9d\"><img src=\"img/aeon-ropplatinum01.webp\" width=\"185\" height=\"116\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "unit": "mile",
+     "quote": 66
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "percent": 1,
+     "cap": 3000,
+     "stack": true,
+     "quote": 67
+    }
+   ]
+  },
+  {
+   "slug": "aeon-royal-orchid-plus-world-mastercard",
+   "name": "AEON Royal Orchid Plus World Mastercard",
+   "face": "<span class=\"face\" style=\"--tint:#535055\"><img src=\"img/aeon-royal-orchid-plus-world-mastercard.webp\" width=\"244\" height=\"153\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "abroad"
+     ],
+     "percent": 1,
+     "cap": 3000,
+     "stack": true,
+     "quote": 67
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 1,
+     "per": 15,
+     "unit": "mile",
+     "quote": 68
+    },
+    {
+     "where": [
+      "thailand"
+     ],
+     "points": 1,
+     "per": 20,
+     "unit": "mile",
+     "quote": 69
+    }
+   ]
+  },
+  {
+   "slug": "aeon-classic-visa-card",
+   "name": "AEON VISA CLASSIC",
+   "face": "<span class=\"face tall\" style=\"--tint:#766aae\"><img src=\"img/aeon-classic-visa-card.webp\" width=\"144\" height=\"229\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 35,
+     "quote": 58
+    }
+   ]
+  },
+  {
+   "slug": "aeon-visa-platinum-card",
+   "name": "Aeon Visa Platinum card",
+   "face": "<span class=\"face tall\" style=\"--tint:#9a99a2\"><img src=\"img/aeon-visa-platinum-card.webp\" width=\"126\" height=\"200\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 35,
+     "quote": 71
+    },
+    {
+     "where": [
+      "supermarket"
+     ],
+     "percent": 3,
+     "cap": 300,
+     "quote": 72
+    }
+   ]
+  },
+  {
+   "slug": "aeon-world-mastercard",
+   "name": "Aeon World Mastercard",
+   "face": "<span class=\"face tall\" style=\"--tint:#9a9aa3\"><img src=\"img/aeon-world-mastercard.webp\" width=\"126\" height=\"200\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 30,
+     "quote": 73
+    },
+    {
+     "where": [
+      "supermarket"
+     ],
+     "percent": 5,
+     "cap": 500,
+     "quote": 74
+    }
+   ]
+  },
+  {
+   "slug": "aeon-unionpay-platinum",
+   "name": "AEON-UnionPay Platinum Card",
+   "face": "<span class=\"face\" style=\"--tint:#0b0b0b\"><img src=\"img/aeon-unionpay-platinum.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "hongkong"
+     ],
+     "percent": 3,
+     "quote": 70
+    }
+   ]
+  },
+  {
+   "slug": "aeon-b-quik-visa-card",
+   "name": "B-Quik Visa Card",
+   "face": "<span class=\"face\" style=\"--tint:#57585a\"><img src=\"img/aeon-b-quik-visa-card.webp\" width=\"244\" height=\"153\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 2,
+     "up_to": true,
+     "quote": 57
+    }
+   ]
+  },
+  {
+   "slug": "aeon-club-thailand-jcb-card",
+   "name": "Club Thailand Card (JCB)",
+   "face": "<span class=\"face\" style=\"--tint:#1164a8\"><img src=\"img/aeon-club-thailand-jcb-card.webp\" width=\"238\" height=\"149\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 59
+    }
+   ]
+  },
+  {
+   "slug": "aeon-club-thailand-mastercard",
+   "name": "Club Thailand Card (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#116cb0\"><img src=\"img/aeon-club-thailand-mastercard.webp\" width=\"244\" height=\"153\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 59
+    }
+   ]
+  },
+  {
+   "slug": "aeon-club-thailand-visa-card",
+   "name": "Club Thailand Card (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#106cb1\"><img src=\"img/aeon-club-thailand-visa-card.webp\" width=\"244\" height=\"153\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 59
+    }
+   ]
+  },
+  {
+   "slug": "aeon-jcb-j-premier",
+   "name": "J-Premier Platinum Card",
+   "face": "<span class=\"face\" style=\"--tint:#a7a6ae\"><img src=\"img/aeon-jcb-j-premier.webp\" width=\"398\" height=\"250\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "japan"
+     ],
+     "percent": 2,
+     "quote": 61
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "percent": 12,
+     "up_to": true,
+     "quote": 62
+    }
+   ]
+  },
+  {
+   "slug": "bbl-04-titanium",
+   "name": "ไทเทเนียม ธนาคารกรุงเทพ",
+   "face": "<span class=\"face\" style=\"--tint:#474440\"><img src=\"img/bbl-04-titanium.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 2,
+     "up_to": true,
+     "quote": 75
+    }
+   ]
+  },
+  {
+   "slug": "bbl-10-rama",
+   "name": "ไทเทเนียม โรงพยาบาลรามาธิบดี ธนาคารกรุงเทพ",
+   "face": "<span class=\"face\" style=\"--tint:#4b4b4a\"><img src=\"img/bbl-10-rama.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 2,
+     "up_to": true,
+     "quote": 76
+    }
+   ]
+  },
+  {
+   "slug": "bbl-11-piyavate",
+   "name": "ไทเทเนียมโรงพยาบาลปิยะเวท ธนาคารกรุงเทพ",
+   "face": "<span class=\"face\" style=\"--tint:#040609\"><img src=\"img/bbl-11-piyavate.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 2,
+     "up_to": true,
+     "quote": 76
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-signature",
+   "name": "กรุงศรี ซิกเนเจอร์",
+   "face": "<span class=\"face\" style=\"--tint:#010101\"><img src=\"img/krungsri-signature.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 78
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-now-platinum",
+   "name": "กรุงศรี นาว แพลทินัม",
+   "face": "<span class=\"face tall\" style=\"--tint:#050709\"><img src=\"img/krungsri-now-platinum.webp\" width=\"478\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "online-other",
+      "shopee"
+     ],
+     "percent": 5,
+     "each": 500,
+     "cap": 300,
+     "star": true,
+     "until": "2026-12-31",
+     "quote": 84
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "points": 2,
+     "min": 500,
+     "star": true,
+     "until": "2026-12-31",
+     "quote": 85
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-visa-platinum",
+   "name": "กรุงศรี วีซ่า แพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#b89883\"><img src=\"img/krungsri-visa-platinum.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3.5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 77
+    },
+    {
+     "where": [
+      "supermarket"
+     ],
+     "points": 2,
+     "star": true,
+     "until": "2026-12-31",
+     "quote": 89
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-jcb-ultimate",
+   "name": "กรุงศรี เจซีบี อัลติเมท",
+   "face": "<span class=\"face\" style=\"--tint:#484948\"><img src=\"img/krungsri-jcb-ultimate.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 78
+    },
+    {
+     "where": [
+      "japan"
+     ],
+     "points": 5,
+     "star": true,
+     "until": "2027-12-31",
+     "quote": 81
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "points": 5,
+     "star": true,
+     "until": "2027-12-31",
+     "quote": 82
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-jcb-platinum",
+   "name": "กรุงศรี เจซีบี แพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#999292\"><img src=\"img/krungsri-jcb-platinum.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3.5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 77
+    },
+    {
+     "where": [
+      "japan"
+     ],
+     "points": 3,
+     "star": true,
+     "until": "2027-12-31",
+     "quote": 79
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "points": 3,
+     "star": true,
+     "until": "2027-12-31",
+     "quote": 80
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-lady-titanium",
+   "name": "กรุงศรี เลดี้ ไทเทเนี่ยม",
+   "face": "<span class=\"face\" style=\"--tint:#f19c9e\"><img src=\"img/krungsri-lady-titanium.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 83
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3.5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 77
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-exclusive-signature",
+   "name": "กรุงศรี เอ็กซ์คลูซีฟ ซิกเนเจอร์",
+   "face": "<span class=\"face\" style=\"--tint:#594b48\"><img src=\"img/krungsri-exclusive-signature.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 78
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-manchester-united-visa-platinum",
+   "name": "กรุงศรี แมนเชสเตอร์ ยูไนเต็ด วีซ่า แพลทินัม (ไม่รับสมัครใหม่)",
+   "face": "<span class=\"face\" style=\"--tint:#b23131\"><img src=\"img/krungsri-manchester-united-visa-platinum.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3.5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 77
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-private-banking",
+   "name": "กรุงศรี ไพรเวท แบงก์กิ้ง",
+   "face": "<span class=\"face\" style=\"--tint:#444544\"><img src=\"img/krungsri-private-banking.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 78
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-siam-takashimaya-visa",
+   "name": "สยามทาคาชิมายะ วีซ่า",
+   "face": "<span class=\"face\" style=\"--tint:#b7363a\"><img src=\"img/krungsri-siam-takashimaya-visa.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 86
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 1,
+     "each": 700,
+     "star": true,
+     "until": "2027-05-31",
+     "quote": 88
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-siam-takashimaya-jcb",
+   "name": "สยามทาคาชิมายะ เจซีบี",
+   "face": "<span class=\"face\" style=\"--tint:#b6373b\"><img src=\"img/krungsri-siam-takashimaya-jcb.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 86
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 1,
+     "each": 700,
+     "star": true,
+     "until": "2027-05-31",
+     "quote": 88
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-siam-takashimaya-finesse",
+   "name": "สยามทาคาชิมายะ ไฟน์เนส",
+   "face": "<span class=\"face\" style=\"--tint:#c2c1c1\"><img src=\"img/krungsri-siam-takashimaya-finesse.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 86
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 2,
+     "each": 700,
+     "star": true,
+     "until": "2027-05-31",
+     "quote": 87
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-siam-takashimaya-finesse-invitation-only",
+   "name": "สยามทาคาชิมายะ ไฟน์เนส - อินวิเทชั่น โอนลี่",
+   "face": "<span class=\"face\" style=\"--tint:#181819\"><img src=\"img/krungsri-siam-takashimaya-finesse-invitation-only.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 86
+    },
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 78
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-aia-visa-platinum",
+   "name": "เอไอเอ วีซ่า แพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#b5b9ba\"><img src=\"img/krungsri-aia-visa-platinum.webp\" width=\"760\" height=\"479\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3.5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 77
+    }
+   ]
+  },
+  {
+   "slug": "krungsri-homepro-visa-platinum",
+   "name": "โฮมโปร วีซ่า แพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#293748\"><img src=\"img/krungsri-homepro-visa-platinum.webp\" width=\"760\" height=\"478\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel-other"
+     ],
+     "percent": 3.5,
+     "each": 700,
+     "up_to": true,
+     "until": "2027-05-31",
+     "quote": 77
+    }
+   ]
+  },
+  {
+   "slug": "icbc-any-mastercard",
+   "name": "ไอซีบีซี (ไทย) ANY มาสเตอร์การ์ด",
+   "face": "<span class=\"face\" style=\"--tint:#131313\"><img src=\"img/icbc-any-mastercard.webp\" width=\"249\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    },
+    {
+     "where": [
+      "online-other",
+      "shopee"
+     ],
+     "percent": 6,
+     "up_to": true,
+     "quote": 91
+    }
+   ]
+  },
+  {
+   "slug": "icbc-horoscope-unionpay",
+   "name": "ไอซีบีซี (ไทย) Horoscope ยูเนี่ยนเพย์",
+   "face": "<span class=\"face\" style=\"--tint:#231916\"><img src=\"img/icbc-horoscope-unionpay.webp\" width=\"248\" height=\"159\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "percent": 4,
+     "up_to": true,
+     "quote": 92
+    },
+    {
+     "where": [
+      "fuel"
+     ],
+     "percent": 5,
+     "up_to": true,
+     "quote": 93
+    }
+   ]
+  },
+  {
+   "slug": "icbc-cup-shine-future",
+   "name": "ไอซีบีซี (ไทย) ไชน์ ฟิวเจอร์ ยูเนี่ยนเพย์",
+   "face": "<span class=\"face\" style=\"--tint:#f8f8f8\"><img src=\"img/icbc-cup-shine-future.webp\" width=\"256\" height=\"161\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-cup-splendorplus-guangxi-platinum",
+   "name": "ไอซีบีซี SplendorPlus ยูเนี่ยนเพย์ กว่างซีแพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#bbb78a\"><img src=\"img/icbc-cup-splendorplus-guangxi-platinum.webp\" width=\"247\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-cup-splendorplus-platinum",
+   "name": "ไอซีบีซี SplendorPlus ยูเนี่ยนเพย์ แพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#e1e5e7\"><img src=\"img/icbc-cup-splendorplus-platinum.webp\" width=\"247\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-cup-classic",
+   "name": "ไอซีบีซี ยูเนี่ยนเพย์ คลาสสิค",
+   "face": "<span class=\"face\" style=\"--tint:#b5b1b2\"><img src=\"img/icbc-cup-classic.webp\" width=\"246\" height=\"157\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-cup-platinum",
+   "name": "ไอซีบีซี ยูเนี่ยนเพย์ แพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#131212\"><img src=\"img/icbc-cup-platinum.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-cup-gold",
+   "name": "ไอซีบีซี ยูเนี่ยนเพย์ โกลด์",
+   "face": "<span class=\"face\" style=\"--tint:#ae871b\"><img src=\"img/icbc-cup-gold.webp\" width=\"246\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-visa-gold",
+   "name": "ไอซีบีซี วีซ่า โกลด์",
+   "face": "<span class=\"face\" style=\"--tint:#b99f5c\"><img src=\"img/icbc-visa-gold.webp\" width=\"238\" height=\"153\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-visa-global-travel-gold",
+   "name": "ไอซีบีซี วีซ่า โกลบอล ทราเวล โกลด์",
+   "face": "<span class=\"face\" style=\"--tint:#a0895b\"><img src=\"img/icbc-visa-global-travel-gold.webp\" width=\"278\" height=\"174\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-visa-global-travel-platinum",
+   "name": "ไอซีบีซี วีซ่า โกลบอล ทราเวลแพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#3b78a4\"><img src=\"img/icbc-visa-global-travel-platinum.webp\" width=\"246\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-visa-classic",
+   "name": "ไอซีบีซี วีซ่าคลาสสิค",
+   "face": "<span class=\"face\" style=\"--tint:#364548\"><img src=\"img/icbc-visa-classic.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "icbc-visa-platinum",
+   "name": "ไอซีบีซี วีซ่าแพลทินัม",
+   "face": "<span class=\"face\" style=\"--tint:#060606\"><img src=\"img/icbc-visa-platinum.webp\" width=\"246\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 1,
+     "unit": "other",
+     "quote": 90
+    }
+   ]
+  },
+  {
+   "slug": "cardx-beyond",
+   "name": "CardX BEYOND",
+   "face": "<span class=\"face\" style=\"--tint:#1c2344\"><img src=\"img/cardx-beyond.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 94
+    }
+   ]
+  },
+  {
+   "slug": "cardx-family-plus",
+   "name": "CardX FAMILY PLUS",
+   "face": "<span class=\"face\" style=\"--tint:#52a6ca\"><img src=\"img/cardx-family-plus.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 0.25,
+     "below": 5000,
+     "quote": 95
+    },
+    {
+     "where": [
+      "other",
+      "dining",
+      "online-other",
+      "shopee",
+      "coffee",
+      "siam",
+      "abroad"
+     ],
+     "percent": 1,
+     "below": 5000,
+     "up_to": true,
+     "quote": 96
+    }
+   ]
+  },
+  {
+   "slug": "cardx-jcb-platinum",
+   "name": "CardX JCB PLATINUM",
+   "face": "<span class=\"face tall\" style=\"--tint:#1ecaca\"><img src=\"img/cardx-jcb-platinum.webp\" width=\"313\" height=\"497\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "japan",
+      "hongkong"
+     ],
+     "percent": 3,
+     "each": 1000,
+     "cap": 1800,
+     "quote": 97
+    }
+   ]
+  },
+  {
+   "slug": "cardx-king-power-platinum-mc",
+   "name": "CardX KING POWER PLATINUM (Mastercard)",
+   "face": "<span class=\"face\" style=\"--tint:#112d52\"><img src=\"img/cardx-king-power-platinum-mc.webp\" width=\"242\" height=\"151\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 98
+    },
+    {
+     "where": [
+      "dining"
+     ],
+     "points": 3,
+     "below": 30000,
+     "up_to": true,
+     "quote": 99
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 2,
+     "below": 30000,
+     "up_to": true,
+     "quote": 100
+    }
+   ]
+  },
+  {
+   "slug": "cardx-king-power-platinum-visa",
+   "name": "CardX KING POWER PLATINUM (VISA)",
+   "face": "<span class=\"face\" style=\"--tint:#234ba5\"><img src=\"img/cardx-king-power-platinum-visa.webp\" width=\"498\" height=\"313\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 98
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 2,
+     "below": 30000,
+     "quote": 101
+    }
+   ]
+  },
+  {
+   "slug": "cardx-my-travel",
+   "name": "CardX MY TRAVEL",
+   "face": "<span class=\"face\" style=\"--tint:#acd7f6\"><img src=\"img/cardx-my-travel.webp\" width=\"498\" height=\"312\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 102
+    }
+   ]
+  },
+  {
+   "slug": "cardx-toyota-platinum",
+   "name": "CardX TOYOTA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#191a1a\"><img src=\"img/cardx-toyota-platinum.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 98
+    },
+    {
+     "where": [
+      "fuel"
+     ],
+     "points": 2,
+     "quote": 107
+    }
+   ]
+  },
+  {
+   "slug": "cardx-ultra-platinum",
+   "name": "CardX ULTRA PLATINUM",
+   "face": "<span class=\"face\" style=\"--tint:#000029\"><img src=\"img/cardx-ultra-platinum.webp\" width=\"298\" height=\"187\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 108
+    },
+    {
+     "where": [
+      "dining",
+      "online-other",
+      "shopee"
+     ],
+     "points": 5,
+     "below": 5000,
+     "quote": 109
+    }
+   ]
+  },
+  {
+   "slug": "cardx-up2me",
+   "name": "CardX UP2ME",
+   "face": "<span class=\"face tall\" style=\"--tint:#fcc816\"><img src=\"img/cardx-up2me.webp\" width=\"313\" height=\"498\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "dining"
+     ],
+     "points": 3,
+     "up_to": true,
+     "quote": 110
+    }
+   ]
+  },
+  {
+   "slug": "cardx-scb-prime",
+   "name": "SCB PRIME",
+   "face": "<span class=\"face\" style=\"--tint:#9f4f25\"><img src=\"img/cardx-scb-prime.webp\" width=\"454\" height=\"285\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 104
+    },
+    {
+     "where": [
+      "coffee"
+     ],
+     "percent": 100,
+     "cap": 200,
+     "up_to": true,
+     "quote": 105
+    }
+   ]
+  },
+  {
+   "slug": "cardx-scb-private-banking",
+   "name": "SCB PRIVATE BANKING",
+   "face": "<span class=\"face\" style=\"--tint:#efcab3\"><img src=\"img/cardx-scb-private-banking.webp\" width=\"423\" height=\"266\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "coffee"
+     ],
+     "percent": 100,
+     "cap": 1200,
+     "up_to": true,
+     "quote": 106
+    }
+   ]
+  },
+  {
+   "slug": "cardx-scb-first",
+   "name": "SCR FIRST",
+   "face": "<span class=\"face\" style=\"--tint:#150951\"><img src=\"img/cardx-scb-first.webp\" width=\"329\" height=\"206\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "coffee"
+     ],
+     "percent": 100,
+     "cap": 700,
+     "up_to": true,
+     "quote": 103
+    }
+   ]
+  },
+  {
+   "slug": "ttb-absolute",
+   "name": "ttb absolute",
+   "face": "<span class=\"face\" style=\"--tint:#3f66af\"><img src=\"img/ttb-absolute.webp\" width=\"298\" height=\"187\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 20,
+     "quote": 111
+    },
+    {
+     "where": [
+      "online-other",
+      "shopee"
+     ],
+     "points": 2,
+     "per": 20,
+     "quote": 112
+    }
+   ]
+  },
+  {
+   "slug": "ttb-disney",
+   "name": "ttb Disney",
+   "face": "<span class=\"face\" style=\"--tint:#1c375f\"><img src=\"img/ttb-disney.webp\" width=\"292\" height=\"184\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "dining",
+      "supermarket",
+      "online-other",
+      "shopee"
+     ],
+     "points": 1,
+     "min": 1000,
+     "cap": 3000,
+     "up_to": true,
+     "quote": 113
+    }
+   ]
+  },
+  {
+   "slug": "ttb-global-house",
+   "name": "ttb Global House",
+   "face": "<span class=\"face\" style=\"--tint:#1f295b\"><img src=\"img/ttb-global-house.webp\" width=\"300\" height=\"188\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "cap": 20000,
+     "quote": 114
+    }
+   ]
+  },
+  {
+   "slug": "ttb-ikea",
+   "name": "ttb IKEA",
+   "face": "<span class=\"face\" style=\"--tint:#125ca9\"><img src=\"img/ttb-ikea.webp\" width=\"288\" height=\"181\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 115
+    }
+   ]
+  },
+  {
+   "slug": "ttb-reserve-infinite",
+   "name": "ttb reserve infinite",
+   "face": "<span class=\"face\" style=\"--tint:#020405\"><img src=\"img/ttb-reserve-infinite.webp\" width=\"278\" height=\"168\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 10,
+     "cap": 20000,
+     "quote": 116
+    },
+    {
+     "where": [
+      "online-other",
+      "shopee"
+     ],
+     "points": 2,
+     "per": 10,
+     "quote": 117
+    }
+   ]
+  },
+  {
+   "slug": "ttb-reserve-signature",
+   "name": "ttb reserve signature",
+   "face": "<span class=\"face\" style=\"--tint:#020406\"><img src=\"img/ttb-reserve-signature.webp\" width=\"278\" height=\"168\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 10,
+     "cap": 20000,
+     "quote": 116
+    },
+    {
+     "where": [
+      "online-other",
+      "shopee"
+     ],
+     "points": 2,
+     "per": 10,
+     "quote": 117
+    }
+   ]
+  },
+  {
+   "slug": "ttb-royal-top-brass",
+   "name": "ttb royal top brass",
+   "face": "<span class=\"face\" style=\"--tint:#413218\"><img src=\"img/ttb-royal-top-brass.webp\" width=\"302\" height=\"190\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 10,
+     "cap": 20000,
+     "quote": 116
+    }
+   ]
+  },
+  {
+   "slug": "ttb-so-fast",
+   "name": "ttb so fast",
+   "face": "<span class=\"face\" style=\"--tint:#151443\"><img src=\"img/ttb-so-fast.webp\" width=\"302\" height=\"190\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 10,
+     "cap": 20000,
+     "quote": 116
+    }
+   ]
+  },
+  {
+   "slug": "ttb-so-smart",
+   "name": "ttb so smart",
+   "face": "<span class=\"face\" style=\"--tint:#b2b2b3\"><img src=\"img/ttb-so-smart.webp\" width=\"301\" height=\"190\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "percent": 1,
+     "cap": 2000,
+     "quote": 118
+    }
+   ]
+  },
+  {
+   "slug": "gsb-4-tqm-infinity-credit-card",
+   "name": "ธนาคารออมสิน ทีคิวเอ็ม อินฟินิตี้",
+   "face": "<span class=\"face tall\" style=\"--tint:#413f40\"><img src=\"img/gsb-4-tqm-infinity-credit-card.webp\" width=\"155\" height=\"248\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    }
+   ]
+  },
+  {
+   "slug": "gsb-2-gsb-precious-credit-card-platinum",
+   "name": "ธนาคารออมสิน พรีเชียส",
+   "face": "<span class=\"face\" style=\"--tint:#959598\"><img src=\"img/gsb-2-gsb-precious-credit-card-platinum.webp\" width=\"247\" height=\"154\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    }
+   ]
+  },
+  {
+   "slug": "gsb-3-gsb-precious-credit-card-platinum",
+   "name": "ธนาคารออมสิน พรีเชียส ลายโอลิมปิก",
+   "face": "<span class=\"face\" style=\"--tint:#c1af8c\"><img src=\"img/gsb-3-gsb-precious-credit-card-platinum.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    }
+   ]
+  },
+  {
+   "slug": "gsb-1-gsb-premium-credit-card-gold",
+   "name": "ธนาคารออมสิน พรีเมี่ยม",
+   "face": "<span class=\"face\" style=\"--tint:#c98875\"><img src=\"img/gsb-1-gsb-premium-credit-card-gold.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    }
+   ]
+  },
+  {
+   "slug": "gsb-6-gsb-e-commerce-credit-card",
+   "name": "ธนาคารออมสิน อีคอมเมิร์ซ",
+   "face": "<span class=\"face\" style=\"--tint:#e1dadb\"><img src=\"img/gsb-6-gsb-e-commerce-credit-card.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    }
+   ]
+  },
+  {
+   "slug": "gsb-5-gsb-prestige-credit-card-signature",
+   "name": "ธนาคารออมสิน เพรสทีจ",
+   "face": "<span class=\"face\" style=\"--tint:#932d4f\"><img src=\"img/gsb-5-gsb-prestige-credit-card-signature.webp\" width=\"248\" height=\"156\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    }
+   ]
+  },
+  {
+   "slug": "gsb-7-gsb-world-credit-card",
+   "name": "ธนาคารออมสิน เวิลด์",
+   "face": "<span class=\"face\" style=\"--tint:#363535\"><img src=\"img/gsb-7-gsb-world-credit-card.webp\" width=\"248\" height=\"155\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "percent": 1,
+     "quote": 120
+    }
+   ]
+  },
+  {
+   "slug": "gsb-8-gsb-world-elite-credit-card",
+   "name": "ธนาคารออมสิน เวิลด์ อีลิท",
+   "face": "<span class=\"face\" style=\"--tint:#bc897d\"><img src=\"img/gsb-8-gsb-world-elite-credit-card.webp\" width=\"242\" height=\"152\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "quote": 119
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "percent": 1,
+     "quote": 120
+    }
+   ]
+  },
+  {
+   "slug": "amex-6",
+   "name": "แพลทินัม การบินไทย อเมริกัน เอ็กซ์เพรส",
+   "face": "<span class=\"face\" style=\"--tint:#e0e0e2\"><img src=\"img/amex-6.webp\" width=\"478\" height=\"302\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 2,
+     "quote": 121
+    },
+    {
+     "where": [
+      "abroad"
+     ],
+     "points": 4,
+     "below": 100000,
+     "quote": 122
+    }
+   ]
+  },
+  {
+   "slug": "boc-052-mcc",
+   "name": "Great Wall International MasterCard Classic",
+   "face": "<span class=\"face\" style=\"--tint:#e8ecf0\"><img src=\"img/boc-052-mcc.webp\" width=\"248\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 5,
+     "unit": "other",
+     "quote": 123
+    }
+   ]
+  },
+  {
+   "slug": "boc-052-mcg",
+   "name": "Great Wall International MasterCard Gold",
+   "face": "<span class=\"face\" style=\"--tint:#c1a952\"><img src=\"img/boc-052-mcg.webp\" width=\"248\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 5,
+     "unit": "other",
+     "quote": 123
+    }
+   ]
+  },
+  {
+   "slug": "boc-052-mcp",
+   "name": "Great Wall International MasterCard Platinum",
+   "face": "<span class=\"face\" style=\"--tint:#b4b4b4\"><img src=\"img/boc-052-mcp.webp\" width=\"248\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 2,
+     "per": 5,
+     "unit": "other",
+     "quote": 124
+    }
+   ]
+  },
+  {
+   "slug": "boc-052-cupc",
+   "name": "Great Wall International UnionPay Classic",
+   "face": "<span class=\"face\" style=\"--tint:#e6eaef\"><img src=\"img/boc-052-cupc.webp\" width=\"248\" height=\"148\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 5,
+     "unit": "other",
+     "quote": 123
+    }
+   ]
+  },
+  {
+   "slug": "boc-052-cupg",
+   "name": "Great Wall International UnionPay Gold",
+   "face": "<span class=\"face\" style=\"--tint:#c1a951\"><img src=\"img/boc-052-cupg.webp\" width=\"248\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 1,
+     "per": 5,
+     "unit": "other",
+     "quote": 123
+    }
+   ]
+  },
+  {
+   "slug": "boc-052-cupp",
+   "name": "Great Wall International UnionPay Platinum",
+   "face": "<span class=\"face\" style=\"--tint:#b6b5b5\"><img src=\"img/boc-052-cupp.webp\" width=\"248\" height=\"158\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "any"
+     ],
+     "points": 2,
+     "per": 5,
+     "unit": "other",
+     "quote": 124
+    }
+   ]
+  },
+  {
+   "slug": "lotuss-lmpplatinumbeyondmc",
+   "name": "Lotus's Platinum Beyond Credit Card",
+   "face": "<span class=\"face tall\" style=\"--tint:#1a1a1b\"><img src=\"img/lotuss-lmpplatinumbeyondmc.webp\" width=\"473\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel"
+     ],
+     "percent": 3,
+     "up_to": true,
+     "until": "2027-12-31",
+     "quote": 125
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 0.25,
+     "per": 50,
+     "unit": "other",
+     "up_to": true,
+     "until": "2027-12-31",
+     "quote": 126
+    }
+   ]
+  },
+  {
+   "slug": "lotuss-lmpplatinumrewardmc",
+   "name": "Lotus's Platinum Reward Credit Card",
+   "face": "<span class=\"face tall\" style=\"--tint:#3c3f42\"><img src=\"img/lotuss-lmpplatinumrewardmc.webp\" width=\"474\" height=\"760\" alt=\"\" loading=\"lazy\"></span>",
+   "rules": [
+    {
+     "where": [
+      "fuel"
+     ],
+     "percent": 2,
+     "until": "2027-12-31",
+     "quote": 127
+    },
+    {
+     "where": [
+      "any"
+     ],
+     "points": 0.25,
+     "per": 50,
+     "unit": "other",
+     "up_to": true,
+     "until": "2027-12-31",
+     "quote": 126
+    }
+   ]
   }
  ],
+ "quotes": [
+  "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25บาท และสงวนสิทธิ์มอบคะแนนสะสมสำหรับยอดใช้จ่ายผ่านบัตรสูงสุด 2,000 คะแนน/ท่าน/รอบบัญชี",
+  "รับคะแนนสะสม K Point 2 เท่า ทุกยอดการใช้จ่ายสกุลเงินญี่ปุ่น 25 บาท",
+  "รับ LINE POINTS คืนสูงสุด 5% จากการใช้จ่ายที่ LINE MAN และ LINE Pay",
+  "รับ LINE POINTS คืนสูงสุด 1% จากการใช้จ่ายที่ร้านค้าออฟไลน์และออนไลน์อื่นๆ",
+  "เมื่อมียอดใช้จ่ายสะสมตั้งแต่ 1 - 5,000 บาท ภายใน 1 รอบบัญชี ทุกๆ 25 บาท จะได้รับคะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน (จำกัดการให้คะแนนสะสม KRP พิเศษเพิ่ม 4 คะแนน สูงสุด 800 คะแนน /บัตร/รอบบัญชี)",
+  "จะเริ่มคิดคำนวณจากยอดใช้จ่ายตั้งแต่ 5,001 บาท ขึ้นไป (จำกัดการให้คะแนนสะสม KRP พิเศษสูงสุด 1,800 คะแนน/บัตร/รอบบัญชี)",
+  "(นอกเหนือจากแพลตฟอร์มของ Shopee) จะได้รับคะแนน KRP สะสมเพิ่ม 1 คะแนน",
+  "สถานีบริการน้ำมัน รับเงินคืน 1%",
+  "ร้านอาหาร รับเงินคืน 1%",
+  "ซูเปอร์มาร์เก็ต รับเงินคืน 1%",
+  "อื่นๆ รับเงินคืน 0.25%",
+  "รับเครดิตเงินคืน 1% เมื่อชำระค่าเติมน้ำมันที่ PTT Station ตั้งแต่ 800 บาท ขึ้นไป/เซลล์สลิป (จำกัดเครดิตเงินคืน 160 บาท/ท่าน/เดือน)",
+  "รับเครดิตเงินคืน 0.25%* ของค่าเบี้ยประกันภัยที่ชำระของ บมจ. เมืองไทยประกันชีวิต",
+  "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 3 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
+  "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 1.5 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
+  "ทุกๆ 25 บาท รับคะแนนสะสม K Point x 2 เมื่อใช้จ่ายที่ศูนย์การค้าสยามพารากอน",
+  "คะแนน K Point X3 เมื่อใช้จ่ายต่างประเทศ",
+  "คะแนน K Point X2 เมื่อใช้จ่ายในประเทศ*",
+  "คะแนน K Point สูงสุด X3 : รับคะแนน K Point รวมสูงสุด 3 เท่า*",
+  "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตร รับ 1 คะแนน",
+  "รับคะแนน KTC FOREVER x2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+  "น้อยกว่า 30,001 บาท อัตราการคืนเงิน 0.40%",
+  "รับเงินคืนสูงสุด 0.8%",
+  "รับส่วนลดน้ำมันใส 1%",
+  "รับคะแนน KTC FOREVERx2 แบบไม่จำกัดยอดรับคะแนนสะสมสูงสุด เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น",
+  "ทุก 25 บาท ที่ใช้จ่ายผ่านบัตรฯ รับ 1 คะแนน KTC ROP",
+  "ทุก25บาท ที่ใช้จ่ายรับ1คะแนน",
+  "รับเงินคืนกลับเข้าบัญชีง่าย ๆ สูงสุด 1%* เมื่อใช้จ่ายในวันพุธ",
+  "ทุก25บาทที่ใช้จ่ายผ่านบัตรรับ1คะแนน",
+  "และรับ Cashback 1% สำหรับทุกการใช้จ่ายในหมวดอื่นๆ",
+  "รีวอร์ด 1 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ",
+  "รีวอร์ด 3 เท่าในหมวดร้านอาหาร, หมวดร้านค้าออนไลน์",
+  "รับ 1 ไมล์ ในทุกการใช้จ่าย 40 บาท สำหรับการใช้จ่ายหมวดอื่นๆ",
+  "รับ 1 ไมล์ ในทุกการใช้จ่าย 25 บาท สำหรับการใช้จ่าย duty free และสกุลเงินต่างประเทศ",
+  "รับเครดิตเงินคืน 2% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท",
+  "รับ 1 ไมล์ ในทุกการใช้จ่าย 35 บาท สำหรับการใช้จ่ายในหมวดอื่นๆ",
+  "รับ 1 ไมล์ ในทุกการใช้ 20 บาท สำหรับการใช้จ่ายใน Duty Free และ สกุลเงินต่างประเทศ",
+  "รับ cashback 3% ที่ปั๊มน้ำมันเชลล์ หรือคาลเท๊กซ์ เมื่อใช้จ่ายทุกๆ 800 บาท",
+  "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
+  "รีวอร์ด 3 เท่าในหมวดแฟชั่น, ห้างสรรพสินค้า และร้านอาหาร",
+  "รับเครดิตเงินคืน 1% ณ สถานีบริการน้ำมันเชลล์ และคาลเท็กซ์ทั่วประเทศ เมื่อใช้จ่ายทุกๆ 800 บาท",
+  "1 คะแนน สำหรับทุก 25 บาท ของยอดใช้จ่ายอื่นๆ",
+  "รับเครดิตเงินคืน 3% เมื่อเติมน้ำมัน ที่สถานีบริการน้ำมันทั่วประเทศ ทุกๆ 1,000 บาท",
+  "3 เท่า สำหรับสกุลเงินต่างประเทศ",
+  "2 เท่า สำหรับการใช้จ่ายอื่นๆ",
+  "รับเครดิตเงินคืน 10% สำหรับการใช้จ่ายที่ BTS",
+  "รับเครดิตเงินคืน 1% สำหรับการใช้จ่ายอื่นๆ",
+  "รับเครดิตเงินคืน 5% เมื่อใช้จ่ายตามที่ธนาคารกำหนด ณ ซูปเปอร์มาร์เก็ตที่กำหนด",
+  "รับ 1คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรครบทุกๆ 15 บาท",
+  "รีวอร์ด 1 คะแนน เมื่อใช้จ่ายผ่านบัตรฯครบทุก 8 บาทภายในประเทศและ",
+  "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรทั้งในและต่างประเทศ",
+  "ทุกยอดใช้จ่าย 15 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดร้านอาหาร",
+  "ทุกยอดใช้จ่าย 20 บาท เมื่อใช้จ่ายผ่านบัตรในหมวดอื่นๆ",
+  "รีวอร์ด 5 เท่า สำหรับยอดใช้จ่ายออนไลน์, e-Wallet, หมวดร้านอาหาร",
+  "รีวอร์ด 2 เท่า สำหรับการใช้จ่ายในหมวดอื่นๆ",
+  "รับ 3 คะแนนสะสมเมื่อใช้จ่ายผ่านบัตรเครดิต ครบทุก 25 บาท สำหรับสกุลเงินต่างประเทศ",
+  "รับ 2 คะแนนสะสมเมื่อใช้จ่าย ครบทุก 25 บาท สำหรับการใช้จ่ายภายในประเทศ",
+  "รับเครดิตเงินคืน 2% เครดิตเงินคืนเมื่อชำระค่าสินค้าและบริการผ่านบัตรเครดิตอิออน บี-ควิก วีซ่า",
+  "ครบทุก 35 บาท รับคะแนนสะสม 1 คะแนน",
+  "ทุกๆ 25 บาท เมื่อซื้อสินค้า / บริการผ่านบัตรเครดิตรับทันที 1 คะแนนสะสม",
+  "ครบทุก 30 บาท รับคะแนนสะสม 1 คะแนน",
+  "รับเงินคืนสูงสุด 12% ณ ร้านค้าทั่วประเทศญี่ปุ่น โดยขอเงินคืนภาษีสูงสุด 10% และเครดิตเงินคืน 2% จากอิออน",
+  "รับส่วนลดและเครดิตเงินคืนสูงสุด 12% ที่ร้านอาหารที่ร่วมรายการ",
+  "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท",
+  "ครบทุก 35 บาท จะได้รับคะแนนสะสม 1 คะแนน",
+  "รับเครดิตเงินคืน 5% เมื่อใช้บริการ/ชำระเงินผ่านช่องทางแรบบิท",
+  "ทุก 20 บาท รับ 1 ไมล์สะสม",
+  "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก",
+  "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสม",
+  "ทุกการใช้จ่าย 20 บาทแลกรับ 1 คะแนนไมล์สะสม",
+  "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน",
+  "ยอดใช้จ่ายทุกๆ 35 บาท รับ 1 คะแนนสะสม",
+  "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C",
+  "ยอดใช้จ่ายทุกๆ 30 บาท รับ 1 คะแนนสะสม",
+  "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C",
+  "รับเงินคืนเข้าบัญชีบัตรเครดิตสูงสุด 2% ต่อรอบบัญชี",
+  "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี",
+  "รับเครดิตเงินคืนรวมสูงสุด 3.5%* ที่สถานีบริการน้ำมันบางจาก",
+  "รับเครดิตเงินคืนรวมสูงสุด 5%* ที่สถานีบริการน้ำมันบางจาก",
+  "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ประเทศญี่ปุ่น",
+  "รับกรุงศรี พอยต์สะสม 3 เท่า* ณ ร้านอาหารทั่วโลก",
+  "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ประเทศญี่ปุ่น",
+  "รับกรุงศรี พอยต์สะสม 5 เท่า* ณ ร้านอาหารทั่วโลก",
+  "ใช้จ่ายผ่านบัตรทุก 25 บาทรับ 1 กรุงศรีพอยต์",
+  "รับเครดิตเงินคืน 5%* เมื่อช้อปออนไลน์ผ่านเว็บไซต์หรือผ่านแอปพลิเคชัน",
+  "รับกรุงศรี พอยต์ 2 เท่า ที่ร้านอาหารทั่วโลก*",
+  "ผ่านบัตรนอกห้างสรรพสินค้าสยาม ทาคาชิมายะ 25 บาท = 1 พอยต์",
+  "รับเครดิตเงินคืน 2%* ที่สถานีบริการน้ำมันบางจาก",
+  "รับเครดิตเงินคืน 1%* ที่สถานีบริการน้ำมันบางจาก",
+  "รับกรุงศรี พอยต์สะสม 2 เท่า* ที่ Big C, Lotus’s, Tops และ Gourmet Market",
+  "ใช้จ่ายผ่านบัตรเครดิต 1 บาท ได้รับคะแนนสะสม 1 คะแนน",
+  "รับเครดิตเงินคืน 6% สำหรับการใช้จ่ายออนไลน์",
+  "รับเครดิตเงินคืน 4% เมื่อมียอดใช้จ่าย ณ ร้านอาหาร",
+  "รับเครดิตเงินคืน 5% เมื่อเติมน้ำมันที่สถานีบริการน้ำมัน",
+  "รับคะแนน POINTX 1 คะแนน ทุกการใช้จ่าย 25 บาท",
+  "ค่าเบี้ยประกันจะได้รับเครดิตเงินคืน 0.25%",
+  "รับเครดิตเงินคืนสูงสุด 1% สำหรับยอดการซื้อสินค้าและบริการ",
+  "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายที่ญี่ปุ่น เกาหลีใต้ ฮ่องกง",
+  "ทุกการใช้จ่าย 25 บาท รับคะแนน POINTX 1 คะแนน",
+  "รับคะแนน POINTX สูงสุด 3 เท่า เมื่อใช้จ่ายในหมวดท่องเที่ยวและร้านอาหาร",
+  "รับคะแนน POINTX สูงสุด 2 เท่า เมื่อใช้จ่ายผ่านบัตรที่ต่างประเทศ",
+  "รับคะแนน POINTX 2 เท่า (เท่ากับ 2 คะแนน) เมื่อใช้จ่ายผ่านบัตรที่ King Power เป็นสกุลเงินบาท (ไม่จำกัดยอด) และใช้จ่ายผ่านบัตรที่ต่างประเทศ",
+  "รับคะแนน POINTX 1 คะแนน เมื่อใช้จ่ายทุก 25 บาท",
+  "รับเครดิตเงินคืนสูงสุด 700 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ร้านค้าในเครือ Maguro Group หรือ After You หรือ Starbucks",
+  "รับ POINTX 1 คะแนน สำหรับทุกยอดการใช้จ่าย 25 บาท",
+  "รับเครดิตเงินคืน 200 บาท/ไตรมาส เมื่ออิ่มอร่อยที่ Starbucks",
+  "Starbucks และรับเครดิตเงินคืนสูงสุด 1,200 บาท/ไตรมาส",
+  "เมื่อใช้จ่ายผ่านบัตรในศูนย์บริการโตโยต้า หมวดรถยนต์ และสถานีบริการน้ำมัน",
+  "รับคะแนน POINTX เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป รับคะแนน POINTX 1 คะแนน",
+  "รับคะแนน POINTX X5 เมื่อใช้จ่ายทุก 25 บาท/เซลล์สลิป ในหมวดร้านอาหาร ช้อปปิ้งออนไลน์",
+  "รับคะแนน POINTX สูงสุด X3 เมื่อใช้จ่ายในหมวดที่ลูกค้าเลือกเอง",
+  "รับ 1 คะแนนสะสม ทุกการใช้จ่าย 20 บาท",
+  "รับ 2 คะแนนสะสม ทุกการใช้จ่าย 20 บาท เมื่อ",
+  "ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์",
+  "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท สูงสุด 20,000 คะแนน",
+  "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท",
+  "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
+  "รับ 2 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท",
+  "รับเงินคืน 1% ทุกการใช้จ่าย",
+  "ทุก 25 บาท รับคะแนน GSB Reward Point 1 คะแนน",
+  "Cash Back 1% เมื่อใช้จ่ายในหมวดสกุลเงินตราต่างประเทศ",
+  "ใช้จ่ายทุก 25 บาทได้ 2 คะแนน",
+  "รับคะแนน 2 เท่าสำหรับการใช้จ่ายต่างประเทศ สูงสุด 100,000 บาท ต่อปี",
+  "และ 1 คะแนนสำหรับบัตรทองและคลาสสิก",
+  "เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม",
+  "รับเครดิตเงินคืนสูงสุด 3% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย",
+  "โดยรับสูงสุด 0.25 คอยน์ เมื่อมียอดใช้จ่ายครบทุก 50 บาท",
+  "รับเครดิตเงินคืน 2% เมื่อชำระค่าเติมน้ำมันด้วยการใช้บัตรแตะเพื่อจ่าย"
+ ],
+ "perks": [
+  {
+   "key": "lounge",
+   "en": "Airport lounge",
+   "th": "เลานจ์สนามบิน"
+  },
+  {
+   "key": "coffee",
+   "en": "Coffee and drinks",
+   "th": "กาแฟและเครื่องดื่ม"
+  },
+  {
+   "key": "meal",
+   "en": "Free meal or dish",
+   "th": "อาหารฟรี"
+  },
+  {
+   "key": "movie",
+   "en": "Cinema",
+   "th": "ดูหนัง"
+  },
+  {
+   "key": "golf",
+   "en": "Golf",
+   "th": "กอล์ฟ"
+  },
+  {
+   "key": "spa",
+   "en": "Spa and fitness",
+   "th": "สปาและฟิตเนส"
+  },
+  {
+   "key": "limo",
+   "en": "Airport car",
+   "th": "รถรับส่งสนามบิน"
+  },
+  {
+   "key": "parking",
+   "en": "Parking",
+   "th": "ที่จอดรถ"
+  },
+  {
+   "key": "hotel",
+   "en": "Hotel",
+   "th": "โรงแรม"
+  },
+  {
+   "key": "travel",
+   "en": "Travel insurance",
+   "th": "ประกันการเดินทาง"
+  },
+  {
+   "key": "health",
+   "en": "Hospital",
+   "th": "โรงพยาบาล"
+  },
+  {
+   "key": "assistant",
+   "en": "Personal assistant",
+   "th": "ผู้ช่วยส่วนตัว"
+  },
+  {
+   "key": "miles",
+   "en": "Air miles",
+   "th": "สะสมไมล์"
+  },
+  {
+   "key": "cash",
+   "en": "Money back",
+   "th": "เงินคืน"
+  },
+  {
+   "key": "part",
+   "en": "Pay in parts",
+   "th": "ผ่อนชำระ"
+  },
+  {
+   "key": "nofee",
+   "en": "No yearly fee",
+   "th": "ไม่มีค่ารายปี"
+  }
+ ],
+ "lounge": {
+  "jcb-platinum": [
+   2,
+   false
+  ],
+  "k-home-smile-club-platinum": [
+   2,
+   false
+  ],
+  "mc-platinum": [
+   2,
+   false
+  ],
+  "mtl-pinkgold": [
+   2,
+   false
+  ],
+  "onesiam-infinite": [
+   2,
+   false
+  ],
+  "onesiam-signature": [
+   2,
+   false
+  ],
+  "visa-platinum": [
+   2,
+   false
+  ],
+  "visa-passion": [
+   null,
+   false
+  ],
+  "visa-premier": [
+   2,
+   false
+  ],
+  "up-platinum": [
+   2,
+   false
+  ],
+  "ktc-017-ktc-vs-bkk-sig": [
+   2,
+   false
+  ],
+  "ktc-019-ktc-mc-bkk-wrd": [
+   4,
+   false
+  ],
+  "ktc-003-ktc-vs-rop-inf": [
+   null,
+   false
+  ],
+  "ktc-005-ktc-wmc-rop": [
+   null,
+   false
+  ],
+  "ktc-069-ktc-agoda-wrm": [
+   2,
+   false
+  ],
+  "ktc-015-ktc-upi-dm": [
+   2,
+   false
+  ],
+  "ktc-002-ktc-vs-fico-inf": [
+   null,
+   false
+  ],
+  "ktc-001-ktc-vsinf": [
+   null,
+   false
+  ],
+  "ktc-011-ktc-vs-sig": [
+   2,
+   false
+  ],
+  "ktc-004-ktc-wmc": [
+   null,
+   false
+  ],
+  "ktc-013-ktc-mc-wrd": [
+   2,
+   false
+  ],
+  "ktc-016-ktc-vs-bkk-xsig": [
+   4,
+   false
+  ],
+  "ktc-018-ktc-mc-bkk-xwrd": [
+   4,
+   false
+  ],
+  "ktc-068-ktc-agoda-x-wrm": [
+   2,
+   false
+  ],
+  "ktc-010-ktc-vs-xsig": [
+   2,
+   false
+  ],
+  "ktc-012-ktc-mc-xwrd": [
+   2,
+   false
+  ],
+  "ktc-009-ktc-vs-ktb-sig": [
+   2,
+   false
+  ],
+  "ktc-008-ktc-vs-ktbpp-sig": [
+   2,
+   false
+  ],
+  "ktc-007-ktc-vs-ktbpp-sig": [
+   2,
+   false
+  ],
+  "ktc-020-ktc-vs-vj-sig": [
+   2,
+   false
+  ],
+  "uob-ladys-solitaire": [
+   null,
+   true
+  ],
+  "uob-premier": [
+   2,
+   true
+  ],
+  "uob-premier-vs": [
+   2,
+   true
+  ],
+  "uob-zenith-mc": [
+   12,
+   false
+  ],
+  "uob-zenith-vs": [
+   12,
+   false
+  ],
+  "uob-krisflyer-world": [
+   2,
+   true
+  ],
+  "uob-krisflyer-world-elite": [
+   6,
+   false
+  ],
+  "uob-rop": [
+   2,
+   false
+  ],
+  "uob-rop-vs": [
+   2,
+   false
+  ],
+  "uob-rop-preferred": [
+   999,
+   false
+  ],
+  "uob-rop-preferred-vs": [
+   999,
+   false
+  ],
+  "uob-reserve": [
+   999,
+   false
+  ],
+  "uob-mercedes-vs": [
+   2,
+   false
+  ],
+  "aeon-unionpay-platinum": [
+   null,
+   false
+  ],
+  "citi-ultima-mc": [
+   999,
+   false
+  ],
+  "citi-ultima-vs": [
+   999,
+   false
+  ],
+  "citi-prestige-mc": [
+   999,
+   false
+  ],
+  "citi-prestige-vs": [
+   999,
+   false
+  ],
+  "bbl-18-bangkok-bank-m-luxe": [
+   2,
+   false
+  ],
+  "bbl-17-bangkok-bank-m-legend": [
+   4,
+   false
+  ],
+  "bbl-01-infinite-card": [
+   null,
+   false
+  ],
+  "krungsri-jcb-ultimate": [
+   null,
+   false
+  ],
+  "krungsri-jcb-platinum": [
+   null,
+   false
+  ],
+  "krungsri-exclusive-signature": [
+   null,
+   true
+  ],
+  "krungsri-private-banking": [
+   null,
+   true
+  ],
+  "icbc-horoscope-unionpay": [
+   6,
+   false
+  ],
+  "cardx-beyond": [
+   2,
+   true
+  ],
+  "cardx-jcb-platinum": [
+   null,
+   false
+  ],
+  "cardx-scb-prime": [
+   null,
+   false
+  ],
+  "cardx-scb-private-banking": [
+   null,
+   false
+  ],
+  "cardx-scb-first": [
+   null,
+   false
+  ],
+  "ttb-absolute": [
+   2,
+   true
+  ],
+  "ttb-reserve-infinite": [
+   2,
+   false
+  ],
+  "ttb-reserve-signature": [
+   2,
+   false
+  ],
+  "gsb-5-gsb-prestige-credit-card-signature": [
+   2,
+   false
+  ],
+  "gsb-7-gsb-world-credit-card": [
+   null,
+   false
+  ],
+  "gsb-8-gsb-world-elite-credit-card": [
+   null,
+   false
+  ],
+  "amex-1": [
+   null,
+   false
+  ],
+  "amex-2": [
+   null,
+   false
+  ],
+  "amex-6": [
+   2,
+   false
+  ],
+  "central-the-black": [
+   999,
+   false
+  ],
+  "central-black": [
+   null,
+   false
+  ]
+ },
+ "fee": {
+  "amway-classic": 1050.0,
+  "amway-gold": 1050.0,
+  "amway-platinum": 1050.0,
+  "bdms-gold": 1050.0,
+  "bdms-platinum": 1050.0,
+  "cga-classic": 1050.0,
+  "cga-gold": 1050.0,
+  "cga-platinum": 1050.0,
+  "jcb-classic": 1050.0,
+  "jcb-gold": 1050.0,
+  "jcb-platinum": 1050.0,
+  "k-home-smile-club-gold": 1050.0,
+  "k-home-smile-club-platinum": 1050.0,
+  "visa-k-wave": 1050.0,
+  "kbank-line-points": 1050.0,
+  "kbank-shopee": 1050.0,
+  "mc-classic": 1050.0,
+  "mc-gold": 1050.0,
+  "mc-platinum": 1050.0,
+  "mc-titanium": 1600.0,
+  "mtl-pinkgold": 10000.0,
+  "mtl-platinum": 1050.0,
+  "onesiam-infinite": 30000.0,
+  "onesiam-platinum": 1050.0,
+  "onesiam-signature": 4000.0,
+  "visa-platinum": 1250.0,
+  "blue-platinum": 1050.0,
+  "tu-classic": 1050.0,
+  "tu-gold": 1050.0,
+  "tu-platinum": 1050.0,
+  "visa-passion": 4000.0,
+  "visa-premier": 0,
+  "visa-the-wisdom": 0,
+  "visa-the-wisdom-infinite": 0,
+  "visa-the-wisdom-private-banking-infinite-150": 0,
+  "visa-the-wisdom-private-banking-infinite-50": 0,
+  "up-classic": 1050.0,
+  "up-gold": 1050.0,
+  "up-platinum": 1050.0,
+  "visa-classic": 1050.0,
+  "visa-gold": 1050.0,
+  "ktc-028-ktc-mc-bchak": 0,
+  "ktc-027-ktc-vs-bchak": 0,
+  "ktc-031-ktc-jcb-bkk": 0,
+  "ktc-030-ktc-mc-bkk": 0,
+  "ktc-029-ktc-vs-bkk": 0,
+  "ktc-017-ktc-vs-bkk-sig": 0,
+  "ktc-019-ktc-mc-bkk-wrd": 0,
+  "ktc-033-ktc-mc-bhg": 0,
+  "ktc-032-ktc-vs-bhg": 0,
+  "ktc-034-ktc-mc-bwt": 0,
+  "ktc-036-ktc-mc-big": 0,
+  "ktc-035-ktc-vs-big": 0,
+  "ktc-039-ktc-mc-cuea": 0,
+  "ktc-040-ktc-mc-dhip": 0,
+  "ktc-041-ktc-mc-fairy": 0,
+  "ktc-042-ktc-vs-fco": 0,
+  "ktc-044-ktc-mc-klang": 0,
+  "ktc-045-ktc-mc-mini": 0,
+  "ktc-046-ktc-mc-ndsi": 0,
+  "ktc-048-ktc-mc-rev": 0,
+  "ktc-047-ktc-vs-rev": 0,
+  "ktc-003-ktc-vs-rop-inf": 5000.0,
+  "ktc-005-ktc-wmc-rop": 5000.0,
+  "ktc-057-ktc-mc-snp": 0,
+  "ktc-056-ktc-vs-snp": 0,
+  "ktc-058-ktc-mc-ssc": 0,
+  "ktc-059-ktc-mc-subaru": 0,
+  "ktc-060-ktc-mc-taweekit": 0,
+  "ktc-061-ktc-mc-burirum": 0,
+  "ktc-062-ktc-vs-thaipa": 0,
+  "ktc-063-ktc-mc-nbc": 0,
+  "ktc-065-ktc-mc-thon": 0,
+  "ktc-064-ktc-vs-thon": 0,
+  "ktc-066-ktc-mc-toyata-sasa": 0,
+  "ktc-067-ktc-mc-vejthani": 0,
+  "ktc-070-ktc-agoda-plat-mc": 0,
+  "ktc-069-ktc-agoda-wrm": 0,
+  "ktc-026-ktc-mc-cb": 0,
+  "ktc-025-ktc-vs-cb": 0,
+  "ktc-073-ktc-dig-mc-pla": 0,
+  "ktc-072-ktc-dig-vs-pla": 0,
+  "ktc-043-ktc-mc-iam": 0,
+  "ktc-023-ktc-jcb-plat": 0,
+  "ktc-014-ktc-jcb-ultimate": 0,
+  "ktc-022-ktc-mc-plat": 0,
+  "ktc-055-ktc-mc-senior": 0,
+  "ktc-054-ktc-vs-senior": 0,
+  "ktc-006-ktc-upi-apd": 5000.0,
+  "ktc-015-ktc-upi-dm": 0,
+  "ktc-024-ktc-upi-plat": 0,
+  "ktc-002-ktc-vs-fico-inf": 5000.0,
+  "ktc-001-ktc-vsinf": 5000.0,
+  "ktc-021-ktc-vs-plat": 0,
+  "ktc-011-ktc-vs-sig": 0,
+  "ktc-004-ktc-wmc": 5000.0,
+  "ktc-013-ktc-mc-wrd": 0,
+  "ktc-016-ktc-vs-bkk-xsig": 5000.0,
+  "ktc-018-ktc-mc-bkk-xwrd": 5000.0,
+  "ktc-068-ktc-agoda-x-wrm": 5000.0,
+  "ktc-010-ktc-vs-xsig": 5000.0,
+  "ktc-012-ktc-mc-xwrd": 5000.0,
+  "ktc-071-ktc-bcsk-plat-vc": 0,
+  "ktc-038-ktc-mc-bnh": 0,
+  "ktc-037-ktc-vs-bnh": 0,
+  "ktc-051-ktc-jcb-rop": 0,
+  "ktc-050-ktc-mc-rop": 0,
+  "ktc-049-ktc-vs-rop": 0,
+  "ktc-053-ktc-mc-smh": 0,
+  "ktc-052-ktc-vs-smh": 0,
+  "ktc-009-ktc-vs-ktb-sig": 0,
+  "ktc-008-ktc-vs-ktbpp-sig": 0,
+  "ktc-007-ktc-vs-ktbpp-sig": 0,
+  "ktc-020-ktc-vs-vj-sig": 0,
+  "uob-credit-card-tmrw-1": 2000.0,
+  "uob-infinite": 36500.0,
+  "uob-infinite-pvr": 25000.0,
+  "uob-ladys-platinum": 3000.0,
+  "uob-ladys-solitaire": 4000.0,
+  "uob-corporate-card-mc": 1200.0,
+  "uob-one-mc": 2000.0,
+  "uob-one-vs": 2000.0,
+  "uob-preferred": 3000.0,
+  "uob-premier": 5000.0,
+  "uob-premier-vs": 5000.0,
+  "uob-privi-miles": 4000.0,
+  "uob-privi-miles-pvb": 4000.0,
+  "uob-privi-miles-wb": 4000.0,
+  "uob-simple-mc": 0,
+  "uob-simple-vs": 0,
+  "uob-corporate-card-vs": 1200.0,
+  "uob-world-mc": 3800.0,
+  "uob-world-vs": 3800.0,
+  "uob-yolo": 2000.0,
+  "uob-zenith-mc": 7900.0,
+  "uob-zenith-vs": 7900.0,
+  "uob-krisflyer-world": 4000.0,
+  "uob-krisflyer-world-elite": 10000.0,
+  "uob-rop": 4000.0,
+  "uob-rop-vs": 4000.0,
+  "uob-rop-preferred": 10000.0,
+  "uob-rop-preferred-vs": 10000.0,
+  "uob-reserve": 99000.0,
+  "uob-lazada-mc": 2000.0,
+  "uob-mercedes-vs": 5000.0,
+  "uob-grab-vs": 2000.0,
+  "uob-makro-vs": 1900.0,
+  "aeon-jcb-gold": 500.0,
+  "aeon-gold-mastercard": 500.0,
+  "aeon-gold-visa-card": 500.0,
+  "aeon-classic-jcb-card": 200.0,
+  "aeon-m-gen": 200.0,
+  "aeon-classic-mastercard": 200.0,
+  "aeon-next-gen-card-2": 0,
+  "aeon-petster-visa": 500.0,
+  "aeon-primo-card-size-202x128px": 0,
+  "aeon-rabbit-credit-card": 200.0,
+  "aeon-royal-orchid-plus-jcb-platinum-card": 3000.0,
+  "aeon-ropplatinum01": 3000.0,
+  "aeon-royal-orchid-plus-world-mastercard": 12000.0,
+  "aeon-classic-visa-card": 200.0,
+  "aeon-visa-platinum-card": 1000.0,
+  "aeon-wellness-platinum-credit-card": 1500.0,
+  "aeon-world-mastercard": 1500.0,
+  "aeon-unionpay-platinum": 1500.0,
+  "aeon-b-quik-visa-card": 200.0,
+  "aeon-club-thailand-jcb-card": 1200.0,
+  "aeon-club-thailand-mastercard": 1200.0,
+  "aeon-club-thailand-visa-card": 1200.0,
+  "aeon-jcb-j-premier": 500.0,
+  "citi-simpli-mc": 0,
+  "citi-simpli-vs": 0,
+  "citi-premier-mc": 5000.0,
+  "citi-premier-vs": 5000.0,
+  "citi-rop-select-mc": 4000.0,
+  "citi-rop-select-vs": 4000.0,
+  "citi-rop-prefer-mc": 10000.0,
+  "citi-rop-prefer-vs": 10000.0,
+  "citi-rw-mc": 3800.0,
+  "citi-rw-vs": 3800.0,
+  "citi-rw-gold-vs": 1250.0,
+  "citi-lazada-mc": 2000.0,
+  "citi-ultima-mc": 29000.0,
+  "citi-ultima-vs": 99000.0,
+  "citi-prestige-mc": 7900.0,
+  "citi-prestige-vs": 7900.0,
+  "citi-mercedes-vs": 5000.0,
+  "citi-grab-vs": 2000.0,
+  "citi-cb-plat-mc": 2000.0,
+  "citi-cb-plat-vs": 2000.0,
+  "citi-makro-vs": 1900.0,
+  "bbl-18-bangkok-bank-m-luxe": 4280.0,
+  "bbl-17-bangkok-bank-m-legend": 10700.0,
+  "bbl-19-bangkok-bank-m-live": 1070.0,
+  "bbl-02-platinum-leader": 4280.0,
+  "bbl-01-infinite-card": 32100.0,
+  "bbl-05-unionpay": 1605.0,
+  "bbl-03-platinum-mass": 3210.0,
+  "bbl-07-siriraj": 3210.0,
+  "bbl-12-toyota-platinum": 3210.0,
+  "bbl-14-amex-gold": 802.5,
+  "bbl-15-sawadee-mc-platinum": 3210.0,
+  "bbl-06-brr": 4280.0,
+  "bbl-09-tat-mc-platinum": 3210.0,
+  "bbl-08-tat-visa-platinum": 3210.0,
+  "bbl-13-airasia": 3210.0,
+  "bbl-04-titanium": 1605.0,
+  "bbl-10-rama": 321.0,
+  "bbl-11-piyavate": 1605.0,
+  "bbl-16-private-bank-pinnacle-card": 107000.0,
+  "krungsri-signature": 4280.0,
+  "krungsri-now-platinum": 4280.0,
+  "krungsri-visa-platinum": 4280.0,
+  "krungsri-jcb-ultimate": 2675.0,
+  "krungsri-jcb-platinum": 4280.0,
+  "krungsri-lady-titanium": 802.5,
+  "krungsri-exclusive-signature": 4280.0,
+  "krungsri-manchester-united-visa-platinum": 802.5,
+  "krungsri-private-banking": 4280.0,
+  "krungsri-siam-takashimaya-visa": 4280.0,
+  "krungsri-siam-takashimaya-jcb": 4280.0,
+  "krungsri-siam-takashimaya-finesse": 4280.0,
+  "krungsri-siam-takashimaya-finesse-invitation-only": 4280.0,
+  "krungsri-aia-visa-platinum": 4280.0,
+  "krungsri-homepro-visa-platinum": 802.5,
+  "icbc-any-mastercard": 3210.0,
+  "icbc-horoscope-unionpay": 3210.0,
+  "icbc-cup-shine-future": 4280.0,
+  "icbc-cup-splendorplus-guangxi-platinum": 4280.0,
+  "icbc-cup-splendorplus-platinum": 4280.0,
+  "icbc-cup-classic": 535.0,
+  "icbc-cup-platinum": 4280.0,
+  "icbc-cup-gold": 1070.0,
+  "icbc-visa-gold": 1070.0,
+  "icbc-visa-global-travel-gold": 1070.0,
+  "icbc-visa-global-travel-platinum": 4280.0,
+  "icbc-visa-classic": 535.0,
+  "icbc-visa-platinum": 4280.0,
+  "cardx-beyond": 5350.0,
+  "cardx-family-plus": 2140.0,
+  "cardx-jcb-platinum": 0,
+  "cardx-king-power-platinum-mc": 2140.0,
+  "cardx-king-power-platinum-visa": 2140.0,
+  "cardx-my-travel": 3210.0,
+  "cardx-toyota-platinum": 2140.0,
+  "cardx-ultra-platinum": 5350.0,
+  "cardx-up2me": 0,
+  "cardx-scb-prime": 0,
+  "cardx-scb-private-banking": 0,
+  "cardx-scb-first": 0,
+  "ttb-absolute": 0,
+  "ttb-disney": 500.0,
+  "ttb-global-house": 0,
+  "ttb-ikea": 0,
+  "ttb-reserve-infinite": 0,
+  "ttb-reserve-signature": 0,
+  "ttb-royal-top-brass": 0,
+  "ttb-so-chill": 0,
+  "ttb-so-fast": 0,
+  "ttb-so-smart": 0,
+  "gsb-4-tqm-infinity-credit-card": 1500.0,
+  "gsb-2-gsb-precious-credit-card-platinum": 1500.0,
+  "gsb-3-gsb-precious-credit-card-platinum": 1500.0,
+  "gsb-1-gsb-premium-credit-card-gold": 500.0,
+  "gsb-6-gsb-e-commerce-credit-card": 1500.0,
+  "gsb-5-gsb-prestige-credit-card-signature": 5000.0,
+  "gsb-7-gsb-world-credit-card": 3000.0,
+  "gsb-8-gsb-world-elite-credit-card": 10000.0,
+  "amex-4": 3210.0,
+  "amex-3": 1765.0,
+  "amex-1": 40000.0,
+  "amex-2": 40000.0,
+  "amex-5": 1926.0,
+  "amex-6": 5350.0,
+  "boc-052-mcc": 800.0,
+  "boc-052-mcg": 1300.0,
+  "boc-052-mcp": 3500.0,
+  "boc-052-cupc": 800.0,
+  "boc-052-cupg": 1300.0,
+  "boc-052-cupp": 3500.0,
+  "central-luxe": 4280.0,
+  "central-the-black": 21400.0,
+  "central-redz": 535.0,
+  "central-black": 9630.0,
+  "lotuss-lmpplatinumbeyondmc": 1284.0,
+  "lotuss-lmpplatinumrewardmc": 642.0,
+  "firstchoice-kfv-platinum": 535.0,
+  "firstchoice-dfv-xu": 535.0
+ },
  "spots": {
   "amway-classic": {
    "travel": [
@@ -1198,10 +4956,6 @@ const WIKI = {
     "",
     "…เมื่อช้อป ชิม ชิลล์ ใช้จ่ายผ่านบัตรฯ ที่ประเทศญี่ปุ่น"
    ],
-   "lounge": [
-    "",
-    "รับส่วนลด10%สําหรับการอัพเกรดห้องรับรองที่เคาน์เตอร์ Blue Ribbon Club Lounge ที่สนามบินสุวรรณภูมิ, สมุย, เชียงใหม่และภู…"
-   ],
    "part": [
     "",
     "อัตราดอกเบี้ยพิเศษ0.69%สำหรับรายการใช้จ่ายที่ญี่ปุ่นเมื่อใช้บริการแบ่งชำระทางโทรศัพท์"
@@ -1224,10 +4978,6 @@ const WIKI = {
     "",
     "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอินโดนีเซีย"
    ],
-   "lounge": [
-    "",
-    "รับส่วนลด10%สําหรับการอัพเกรดห้องรับรองที่เคาน์เตอร์ Blue Ribbon Club Lounge ที่ท่าอากาศยานสุวรรณภูมิ, สนามบินสมุย, สนา…"
-   ],
    "part": [
     "",
     "สิทธิพิเศษผ่อนชำระด้วยอัตราดอกเบี้ยพิเศษ 0.69% สำหรับรายการใช้จ่ายที่ฮ่องกง สิงคโปร์ มาเลเซีย และอิน…"
@@ -1238,10 +4988,6 @@ const WIKI = {
    ]
   },
   "ktc-029-ktc-vs-bkk": {
-   "lounge": [
-    "",
-    "รับส่วนลด 10% สําหรับการอัพเกรดห้องรับรองที่เคาน์เตอร์ Blue Ribbon Club Lounge ที่ท่าอากาศยานสุวรรณภูมิ, สนามบินสมุย, สนา…"
-   ],
    "nofee": [
     "",
     "ค่ารายปี: ไม่มีค่าธรรมเนียม"
@@ -5015,7 +8761,8 @@ const WIKI = {
    "th": "ร้านอื่น ๆ ในไทย",
    "kinds": [
     "any",
-    "thailand"
+    "thailand",
+    "other"
    ]
   },
   {
@@ -5045,7 +8792,8 @@ const WIKI = {
    "kinds": [
     "any",
     "thailand",
-    "fuel"
+    "fuel",
+    "fuel-other"
    ]
   },
   {
@@ -5057,6 +8805,16 @@ const WIKI = {
     "thailand",
     "fuel",
     "ptt"
+   ]
+  },
+  {
+   "key": "coffee",
+   "en": "Coffee shop the card names",
+   "th": "ร้านกาแฟที่บัตรระบุ",
+   "kinds": [
+    "any",
+    "thailand",
+    "coffee"
    ]
   },
   {

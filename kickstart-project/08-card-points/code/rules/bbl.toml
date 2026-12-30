@@ -1,0 +1,17 @@
+# What a payment with a card of Bangkok Bank gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+percent = 2
+up_to = true
+quote = "รับเงินคืนเข้าบัญชีบัตรเครดิตสูงสุด 2% ต่อรอบบัญชี"
+
+[[rule]]
+where = ["any"]
+percent = 2
+up_to = true
+quote = "รับเงินคืนสูงสุด 2% ทุกรอบบัญชี"

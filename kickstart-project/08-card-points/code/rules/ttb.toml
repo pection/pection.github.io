@@ -1,0 +1,56 @@
+# What a payment with a card of ttb gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 20
+quote = "รับ 1 คะแนนสะสม ทุกการใช้จ่าย 20 บาท"
+
+[[rule]]
+where = ["online-other", "shopee"]
+points = 2
+per = 20
+quote = "รับ 2 คะแนนสะสม ทุกการใช้จ่าย 20 บาท เมื่อ"
+
+[[rule]]
+where = ["dining", "supermarket", "online-other", "shopee"]
+points = 1
+min = 1000
+cap = 3000
+up_to = true
+quote = "ทุกการใช้จ่ายผ่านบัตร 25 บาท ในหมวดร้านอาหาร, ซูเปอร์มาร์เก็ต, และออนไลน์"
+
+[[rule]]
+cards = ["ttb-ikea"]
+where = ["any"]
+points = 1
+quote = "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท\n"
+
+[[rule]]
+where = ["any"]
+points = 1
+cap = 20000
+quote = "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 25 บาท สูงสุด 20,000 คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 10
+cap = 20000
+quote = "รับ 1 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท"
+
+[[rule]]
+where = ["online-other", "shopee"]
+points = 2
+per = 10
+quote = "รับ 2 คะแนนสะสม ทีทีบี รีวอร์ด พลัส ทุกการใช้จ่ายผ่านบัตร 10 บาท"
+
+[[rule]]
+where = ["any"]
+percent = 1
+cap = 2000
+quote = "รับเงินคืน 1% ทุกการใช้จ่าย"

@@ -1,0 +1,21 @@
+# What a payment with a card of Bank of China gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+cards = ["boc-052-cupp", "boc-052-mcp"]
+where = ["any"]
+points = 2
+per = 5
+unit = "other"
+quote = "เมื่อใช้จ่ายผ่านบัตรทุก 5 บาทหรือ 1 หยวน จะได้รับ 2 คะแนนสำหรับบัตรแพลทินัม"
+
+[[rule]]
+cards = ["boc-052-cupc", "boc-052-cupg", "boc-052-mcc", "boc-052-mcg"]
+where = ["any"]
+points = 1
+per = 5
+unit = "other"
+quote = "และ 1 คะแนนสำหรับบัตรทองและคลาสสิก"

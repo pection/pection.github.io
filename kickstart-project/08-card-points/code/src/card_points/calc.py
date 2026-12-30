@@ -11,11 +11,12 @@ from .store import ROOT
 
 # Each place and the kinds it counts as. A rule matches when its "where" is one of the kinds.
 PLACES = {
-    "other": (["any", "thailand"], "Any other shop in Thailand", "ร้านอื่น ๆ ในไทย"),
+    "other": (["any", "thailand", "other"], "Any other shop in Thailand", "ร้านอื่น ๆ ในไทย"),
     "dining": (["any", "thailand", "dining"], "Restaurant", "ร้านอาหาร"),
     "supermarket": (["any", "thailand", "supermarket"], "Supermarket", "ซูเปอร์มาร์เก็ต"),
-    "fuel": (["any", "thailand", "fuel"], "Fuel, not PTT", "เติมน้ำมัน ปั๊มอื่น"),
+    "fuel": (["any", "thailand", "fuel", "fuel-other"], "Fuel, not PTT", "เติมน้ำมัน ปั๊มอื่น"),
     "ptt": (["any", "thailand", "fuel", "ptt"], "Fuel at PTT Station", "เติมน้ำมันที่ PTT Station"),
+    "coffee": (["any", "thailand", "coffee"], "Coffee shop the card names", "ร้านกาแฟที่บัตรระบุ"),
     "shopee": (["any", "thailand", "shopee"], "Shopee", "Shopee"),
     "lineman": (["any", "thailand", "online-other", "lineman"], "LINE MAN or LINE Pay", "LINE MAN หรือ LINE Pay"),
     "online": (["any", "thailand", "online-other"], "Another online shop", "ร้านออนไลน์อื่น"),
@@ -28,9 +29,9 @@ PLACES = {
 
 
 def load_rules(bank, root=ROOT):
-    """The rules of one bank. Only a bank with a file has rules, and the calculator leaves out the others."""
+    """The rules of one bank. The calculator leaves out a card without any."""
     file = root / "rules" / f"{bank}.toml"
-    return tomllib.loads(file.read_text("utf-8")) if file.exists() else {"rule": [], "value": [], "names": {}, "base": None}
+    return {"rule": [], "value": [], "names": {}, "base": None} | (tomllib.loads(file.read_text("utf-8")) if file.exists() else {})
 
 
 def load_promos(bank, root=ROOT):
@@ -45,17 +46,16 @@ def text_of(data, card):
 def rules_for(data, rules, today):
     """{card: its rules that hold today}. A rule whose quote is gone from the official text is left out."""
     found = {}
-    if not rules["base"]:
-        return found
     for card, info in data["cards"].items():
         if info.get("gone"):
             continue
         text = text_of(data, card)
-        mine = [r for r in rules["rule"] if card in r["cards"] and r["quote"] in text
+        mine = [r for r in rules["rule"] if card in r.get("cards", [card]) and r["quote"] in text
                 and today <= r.get("until", datetime.date.max)]
-        if card not in rules["base"]["without"]:
+        if rules["base"] and card not in rules["base"]["without"]:
             mine.insert(0, {"where": ["any"], "points": rules["base"]["points"]})
-        found[card] = mine
+        if mine:
+            found[card] = mine
     return found
 
 
@@ -64,7 +64,11 @@ def problems(data, rules, today, soon=14):
     found = []
     for r in rules["rule"]:
         left = (r["until"] - today).days if "until" in r else soon + 1
-        for card in r["cards"]:
+        if "cards" not in r and not any(r["quote"] in text_of(data, card) for card in data["cards"]):
+            found.append(("text changed", "all", r["quote"]))
+        elif "cards" not in r and left <= soon:
+            found.append((f"ends {r['until']}", "all", r["quote"]))
+        for card in r.get("cards", []):
             if card not in data["cards"] or data["cards"][card].get("gone"):
                 found.append(("card gone", card, r["quote"]))
             elif r["quote"] not in text_of(data, card):
@@ -79,6 +83,9 @@ def problems(data, rules, today, soon=14):
     return found
 
 
+MILE = 2  # points for one mile. The official texts of KTC ROP and of American Express both say so.
+
+
 def satang(baht):
     """Round to two places. Python's round() and JavaScript's differ on halves, so both sides use this."""
     return math.floor(baht * 100 + 0.5 + 1e-9) / 100
@@ -86,12 +93,15 @@ def satang(baht):
 
 def worth(rule, amount, point):
     """Baht back from one rule. The cap is for one month, so this assumes nothing was used before this payment."""
-    if amount < rule.get("min", 0):
+    if amount < rule.get("min", 0) or rule.get("unit") == "other":
         return 0.0
-    part = max(0, amount - rule.get("above", 0))
+    part = max(0, min(amount, rule.get("below", math.inf)) - rule.get("above", 0))
+    if "each" in rule:
+        part = part // rule["each"] * rule["each"]
     if "percent" in rule:
         return min(part * rule["percent"] / 100, rule.get("cap", math.inf))
-    return min(part // 25 * rule["points"], rule.get("cap", math.inf)) * point
+    one = point * MILE if rule.get("unit") == "mile" else point
+    return min(part // rule.get("per", 25) * rule["points"], rule.get("cap", math.inf)) * one
 
 
 def back(card_rules, amount, place, point):

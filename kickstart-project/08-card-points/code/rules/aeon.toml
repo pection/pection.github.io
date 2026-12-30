@@ -1,0 +1,115 @@
+# What a payment with a card of AEON gives back, read from the official text. The words are explained in kbank.toml.
+# A rule without "cards" counts for every card whose text holds the quote.
+# per    baht for one step (25 when missing)      each   only every full amount of this size counts
+# below  only the part up to this counts          unit   "mile", or "other" when nobody says what one is worth
+# up_to  also used when the text names no shops ("participating", "as the bank decides"), so it is never promised
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 35
+quote = "ครบทุก 35 บาท รับคะแนนสะสม 1 คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 35
+quote = "ครบทุก 35 บาท จะได้รับคะแนนสะสม 1 คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 35
+quote = "ยอดใช้จ่ายทุกๆ 35 บาท รับ 1 คะแนนสะสม"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 30
+quote = "ครบทุก 30 บาท รับคะแนนสะสม 1 คะแนน"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 30
+quote = "ยอดใช้จ่ายทุกๆ 30 บาท รับ 1 คะแนนสะสม"
+
+[[rule]]
+where = ["any"]
+points = 1
+quote = "ทุกๆ 25 บาท เมื่อซื้อสินค้า / บริการผ่านบัตรเครดิตรับทันที 1 คะแนนสะสม"
+
+[[rule]]
+where = ["any"]
+percent = 2
+up_to = true
+quote = "รับเครดิตเงินคืน 2% เครดิตเงินคืนเมื่อชำระค่าสินค้าและบริการผ่านบัตรเครดิตอิออน บี-ควิก วีซ่า"
+
+[[rule]]
+where = ["japan"]
+percent = 2
+quote = "รับเงินคืนสูงสุด 12% ณ ร้านค้าทั่วประเทศญี่ปุ่น โดยขอเงินคืนภาษีสูงสุด 10% และเครดิตเงินคืน 2% จากอิออน"
+
+[[rule]]
+where = ["dining"]
+percent = 12
+up_to = true
+quote = "รับส่วนลดและเครดิตเงินคืนสูงสุด 12% ที่ร้านอาหารที่ร่วมรายการ"
+
+[[rule]]
+where = ["online-other", "shopee"]
+percent = 5
+min = 500
+cap = 1000
+quote = "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่ายชำระค่าสินค้า/บริการ ผ่านร้านค้าออนไลน์ ตั้งแต่ 500 บาท"
+
+[[rule]]
+where = ["lineman"]
+percent = 5
+cap = 1000
+quote = "รับเครดิตเงินคืน 5% เมื่อใช้บริการ/ชำระเงินผ่านช่องทางแรบบิท"
+
+[[rule]]
+where = ["any"]
+points = 1
+per = 20
+unit = "mile"
+quote = "ทุก 20 บาท รับ 1 ไมล์สะสม"
+
+[[rule]]
+where = ["abroad"]
+percent = 1
+cap = 3000
+stack = true
+quote = "รับเครดิตเงินคืน 1% ทุกการใช้จ่ายในต่างประเทศทั่วโลก"
+
+[[rule]]
+where = ["abroad"]
+points = 1
+per = 15
+unit = "mile"
+quote = "ทุกการใช้จ่าย 15 บาทแลกรับ 1 คะแนนไมล์สะสม"
+
+[[rule]]
+where = ["thailand"]
+points = 1
+per = 20
+unit = "mile"
+quote = "ทุกการใช้จ่าย 20 บาทแลกรับ 1 คะแนนไมล์สะสม"
+
+[[rule]]
+where = ["hongkong"]
+percent = 3
+quote = "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่ายในประเทศจีน/ฮ่องกง/มาเก๊า/ไต้หวัน"
+
+[[rule]]
+where = ["supermarket"]
+percent = 3
+cap = 300
+quote = "รับเครดิตเงินคืน 3% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C"
+
+[[rule]]
+where = ["supermarket"]
+percent = 5
+cap = 500
+quote = "รับเครดิตเงินคืน 5% เมื่อมียอดใช้จ่าย เฉพาะซูเปอร์มาร์เก็ตที่ร่วมรายการ ได้แก่ Big C"

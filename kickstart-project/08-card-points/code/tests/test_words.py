@@ -101,3 +101,14 @@ def test_perks_come_from_the_official_text():
 def test_a_lounge_in_a_mall_and_an_ended_perk_do_not_count():
     assert not wants("- สิทธิ์ใช้บริการห้องพักรับรองอิออน")
     assert not wants("- บริการห้องรับรองสนามบิน 2 ครั้ง (1 ม.ค. 66 - 31 ธ.ค. 66)")
+
+
+def test_lounge_visits_and_fees_are_read_from_the_text():
+    def lounge(text):
+        return words.visits({"facts": {"productBenefitMain": {"text": text}}}, datetime.date(2026, 12, 30))
+    assert lounge("- บริการห้องรับรอง Miracle Lounge 2 ครั้ง/ปี") == (2, False)
+    assert lounge("- บริการห้องรับรองสนามบินทั่วโลก ไม่จำกัดจำนวนครั้ง") == (words.UNLIMITED, False)
+    assert lounge("- Miracle Lounge 2 ครั้ง/ปี เมื่อมียอดใช้จ่ายตามกำหนด") == (2, True)
+    assert lounge("- Priority Pass Lounge") == (None, False)
+    assert lounge("- รับส่วนลด 10% สำหรับห้องรับรองที่สนามบินสมุย") is None
+    assert words.fee({"facts": {"primaryHolderAnnualFee": {"text": "ปีแรก: ไม่มีค่าธรรมเนียม ปีถัดไป: 1,050 บาท"}}}) == 1050

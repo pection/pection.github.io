@@ -105,6 +105,31 @@ PERKS = {
 AIRPORT = r"สนามบิน|ท่าอากาศยาน|สุวรรณภูมิ|airport|dragon pass|miracle|priority pass|loungekey|blue ribbon|royal silk"
 
 
+def opens_lounge(text):
+    """A lounge at an airport, and not only a discount on one."""
+    return re.search(PERKS["lounge"][2], text, re.I) and re.search(AIRPORT, text, re.I) and not re.search(r"ส่วนลด ?\d+ ?%[^\n]*ห้องรับรอง", text)
+
+
+UNLIMITED = 999
+
+
+def visits(info, today):
+    """(visits to an airport lounge in a year or None, whether a certain spend or deposit is needed), or None without a lounge."""
+    best = None
+    for _, items in benefits(fact(info, "productBenefitMain")):
+        for _, text in items:
+            last = last_day(text)
+            if not opens_lounge(text) or (last and last < today):
+                continue
+            after = text[re.search(PERKS["lounge"][2], text, re.I).start():]
+            number = re.search(r"(\d+) ?ครั้ง ?(?:ต่อท่าน)? ?(?:/|ต่อ) ?ปี", after)
+            many = UNLIMITED if "ไม่จำกัดจำนวนครั้ง" in after else int(number[1]) if number else None
+            needs = bool(re.search(r"ยอดใช้จ่าย|เมื่อใช้จ่าย|ยอดเงินฝาก", text))
+            if best is None or (many or 0, not needs) > (best[0] or 0, not best[1]):
+                best = (many, needs)
+    return best
+
+
 def treats(info, today):
     """{perk: (last day or None, the bank's own words)} for the extras in PERKS that the official text names."""
     found = {}
@@ -115,7 +140,7 @@ def treats(info, today):
                 continue
             for perk, (_, _, shows, elsewhere) in PERKS.items():
                 hit = shows and re.search(shows, text, re.I)
-                if not hit or kind in elsewhere or (perk == "lounge" and not re.search(AIRPORT, text, re.I)):
+                if not hit or kind in elsewhere or (perk == "lounge" and not opens_lounge(text)):
                     continue
                 if perk not in found or (found[perk][0] and not last):
                     found[perk] = (last, clip(text, hit.start()))
@@ -179,6 +204,13 @@ def yearly(info):
     head, rules = split_rules(fact(info, "primaryHolderAnnualFee"))
     first, _, later = head.partition("ปีถัดไป:")
     return first.replace("ปีแรก:", "").strip(), later.strip(), " ".join(rules)
+
+
+def fee(info):
+    """The yearly fee from the second year in baht, or None when the field holds no plain amount."""
+    later = yearly(info)[1]
+    amount = re.fullmatch(r"([\d,.]+) ?บาท(?:/ปี)?", later)
+    return 0 if later == "ไม่มีค่าธรรมเนียม" else float(amount[1].replace(",", "")) if amount else None
 
 
 def english(text):

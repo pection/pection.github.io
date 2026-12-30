@@ -2,11 +2,14 @@
 // tests/test_calc.py runs both and compares them, so change the two together.
 const satang = (baht) => Math.floor(baht * 100 + 0.5 + 1e-9) / 100;
 
+const MILE = 2; // points for one mile, as in calc.py
+
 function worth(rule, amount, point) {
-  if (amount < (rule.min ?? 0)) return 0;
-  const part = Math.max(0, amount - (rule.above ?? 0));
+  if (amount < (rule.min ?? 0) || rule.unit === "other") return 0;
+  let part = Math.max(0, Math.min(amount, rule.below ?? Infinity) - (rule.above ?? 0));
+  if (rule.each) part = Math.floor(part / rule.each) * rule.each;
   if ("percent" in rule) return Math.min(part * rule.percent / 100, rule.cap ?? Infinity);
-  return Math.min(Math.floor(part / 25) * rule.points, rule.cap ?? Infinity) * point;
+  return Math.min(Math.floor(part / (rule.per ?? 25)) * rule.points, rule.cap ?? Infinity) * (rule.unit === "mile" ? point * MILE : point);
 }
 
 // [baht we can count on, baht at the very most]. One normal rule wins, and "stack" rules come on top.
@@ -32,4 +35,4 @@ function rank(cards, amount, kinds, point) {
 // Does the official text of a card name a benefit at every one of these places that has not ended?
 const suits = (spots, places, today) => places.every((p) => spots[p] && (!spots[p][0] || spots[p][0] >= today));
 
-if (typeof module !== "undefined") module.exports = { back, rank, suits };
+if (typeof module !== "undefined") module.exports = { back, rank, suits, worth };
