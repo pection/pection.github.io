@@ -2,7 +2,7 @@ import datetime
 import json
 import re
 
-from card_points import calc, home, site
+from card_points import calc, home, site, words
 
 DAY = datetime.date(2026, 12, 30)
 
@@ -78,6 +78,7 @@ def test_every_filter_leaves_a_card_and_every_card_has_an_entry(tmp_path):
     shared = json.loads((tmp_path / "cards.js").read_text("utf-8").split("const WIKI = ")[1].rstrip(";\n"))
     assert set(shared["spots"]) == set(shop.cards)
     page = (tmp_path / "index.html").read_text("utf-8")
-    offered = re.findall(r'name="place" value="(\w+)"', page)
-    assert set(offered) == set(calc.PLACES) - {"other"} == {p for places in shared["spots"].values() for p in places}
+    offered = re.findall(r'name="(?:place|perk)" value="(\w+)"', page)
+    assert len(offered) == len(set(offered))  # both kinds of filter share one list of keys
+    assert set(offered) == set(calc.PLACES) - {"other"} | set(words.PERKS) == {p for places in shared["spots"].values() for p in places}
     assert re.findall(r'name="bank" value="(\w+)"', page) == list(shop.banks)

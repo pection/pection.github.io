@@ -83,6 +83,56 @@ OTHER_FUEL = r"บางจาก|เชลล์|shell|คาลเท|caltex|�
 LEFT_OUT = re.compile(r"\((?:จำกัดยอดใช้จ่าย|[^()]*(?:ยกเว้น(?!ค่าธรรมเนียม)|ไม่รวม))[^()]*\)|(?:ยกเว้น(?!ค่าธรรมเนียม)|ไม่รวม)[^\n]*")
 
 
+# what a person may want from a card: (English, Thai, words that show it, kinds of benefit where those words mean something else)
+PERKS = {
+    "lounge": ("Airport lounge", "เลานจ์สนามบิน", r"lounge|เลานจ์|ห้องพักรับรอง|ห้องรับรอง", ()),
+    "coffee": ("Coffee and drinks", "กาแฟและเครื่องดื่ม", r"กาแฟ|coffee|คาเฟ่|starbucks|สตาร์บัคส์|เครื่องดื่มฟรี|welcome drink", ("lounge",)),
+    "meal": ("Free meal or dish", "อาหารฟรี", r"เมนูฟรี|dines free|ฟรี ?อาหาร|อภินันทนาการ(?:อาหาร|บุฟเฟ|ชุดน้ำชา)|บริการชุดน้ำชา|ฟรีเค้ก", ()),
+    "movie": ("Cinema", "ดูหนัง", r"ภาพยนตร์", ("points",)),
+    "golf": ("Golf", "กอล์ฟ", r"กรีนฟี|กอล์ฟ|\bgolf", ("points",)),
+    "spa": ("Spa and fitness", "สปาและฟิตเนส", r"สปา|นวดไทย|ฟิตเนส|fitness", ("points", "part")),
+    "limo": ("Airport car", "รถรับส่งสนามบิน", r"ลีมูซีน|ลิมูซีน|limousine|รถรับ ?- ?ส่ง", ()),
+    "parking": ("Parking", "ที่จอดรถ", r"จอดรถ|ที่จอด", ()),
+    "hotel": ("Hotel", "โรงแรม", r"(?<!ใน)(?<!ของ)(?<!ตามที่)(?<!ณ )โรงแรม|ห้องพัก(?!รับรอง|ผู้ป่วย)", ("points", "lounge", "travel", "part")),
+    "travel": ("Travel insurance", "ประกันการเดินทาง", KINDS["travel"][2], ()),
+    "health": ("Hospital", "โรงพยาบาล", r"รพ\.|โรงพยาบาล|ตรวจสุขภาพ", ("points", "travel", "shield", "part")),
+    "assistant": ("Personal assistant", "ผู้ช่วยส่วนตัว", r"ผู้ช่วยส่วน|เลขาส่วนตัว|concierge", ()),
+    "miles": ("Air miles", "สะสมไมล์", r"ไมล์|\bmiles?\b|mileage", ("lounge", "travel")),
+    "cash": ("Money back", "เงินคืน", r"เงินคืน|cash ?back", ("travel", "shield")),
+    "part": ("Pay in parts", "ผ่อนชำระ", KINDS["part"][2], ()),
+    "nofee": ("No yearly fee", "ไม่มีค่ารายปี", None, ()),  # not from the benefits, but from the field of the yearly fee
+}
+AIRPORT = r"สนามบิน|ท่าอากาศยาน|สุวรรณภูมิ|airport|dragon pass|miracle|priority pass|loungekey|blue ribbon|royal silk"
+
+
+def treats(info, today):
+    """{perk: (last day or None, the bank's own words)} for the extras in PERKS that the official text names."""
+    found = {}
+    for _, items in benefits(fact(info, "productBenefitMain")):
+        for kind, text in items:
+            last, text = last_day(text), LEFT_OUT.sub("", text)
+            if last and last < today:
+                continue
+            for perk, (_, _, shows, elsewhere) in PERKS.items():
+                hit = shows and re.search(shows, text, re.I)
+                if not hit or kind in elsewhere or (perk == "lounge" and not re.search(AIRPORT, text, re.I)):
+                    continue
+                if perk not in found or (found[perk][0] and not last):
+                    found[perk] = (last, clip(text, hit.start()))
+    if yearly(info)[0] == yearly(info)[1] == "ไม่มีค่าธรรมเนียม":
+        found["nofee"] = (None, "ค่ารายปี: ไม่มีค่าธรรมเนียม")
+    return found
+
+
+def clip(text, at):
+    """The words around one place in a text. It begins after a space, so that no Thai word is cut in the middle."""
+    start = max(0, at - 50) if at > 70 else 0
+    if start:
+        gap = re.search(r"\s", text[start:at])
+        start = start + gap.end() if gap else at
+    return ("…" if start else "") + " ".join(text[start:at + 90].split()) + ("…" if len(text) > at + 90 else "")
+
+
 def spots(info, today):
     """{place: (last day or None, the bank's own words)} for the places where this card gives something special.
 
@@ -92,11 +142,7 @@ def spots(info, today):
 
     def add(place, last, text, at):
         if place not in found or (found[place][0] and not last):  # words without a last day are the better proof
-            start = max(0, at - 50)
-            if start:  # begin after a space, so that no Thai word is cut in the middle
-                gap = re.search(r"\s", text[start:at])
-                start = start + gap.end() if gap else at
-            found[place] = (last, ("…" if start else "") + " ".join(text[start:at + 90].split()) + ("…" if len(text) > at + 90 else ""))
+            found[place] = (last, clip(text, at))
     for _, items in benefits(fact(info, "productBenefitMain")):
         for kind, text in items:
             last, text = last_day(text), LEFT_OUT.sub("", text)

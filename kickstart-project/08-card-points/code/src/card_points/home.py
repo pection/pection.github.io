@@ -2,7 +2,7 @@
 
 from pathlib import Path
 
-from . import calc, store
+from . import calc, store, words
 from .icons import icon
 from .site import DOCS, esc, frame, t, ticket
 
@@ -39,6 +39,8 @@ def page(shop):
                    f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="why keep" lang="th"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
     places = "".join(f'<label class="place"><input type="checkbox" name="place" value="{key}">'
                      f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key != "other")
+    perks = "".join(f'<label class="place firm"><input type="checkbox" name="perk" value="{key}"><span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>'
+                    for key, (en, th, _, _) in words.PERKS.items())
     firms = "".join(f'<label class="place firm"><input type="checkbox" name="bank" value="{b}"><span>{t(*store.BANKS[b][1:])}<small class="num"></small></span></label>'
                     for b in shop.banks)
     sums = "".join(f'<button type="button" class="chip" data-sum="{n}">{n:,}</button>' for n in (300, 1000, 5000, 30000))
@@ -64,17 +66,19 @@ def page(shop):
 </div></section>
 
 <section class="desk" id="try"><div class="in">
-  <div class="top"><h2>{t("Which card should I use?", "จ่ายด้วยบัตรใบไหนดี")}</h2><p>{t("Choose where you pay, and the cards change with it. Choose several places to keep only the cards with a benefit at all of them. Tap a card to put it in your wallet.", "เลือกว่าจ่ายที่ไหน แล้วบัตรจะเปลี่ยนตาม เลือกหลายที่จะเหลือเฉพาะบัตรที่มีสิทธิ์ครบทุกที่ แตะบัตรเพื่อเก็บเข้ากระเป๋า")}</p></div>
+  <div class="top"><h2>{t("Which card should I use?", "จ่ายด้วยบัตรใบไหนดี")}</h2><p>{t("Choose where you pay and what you want, such as a lounge or coffee. The cards change with it, and only those with everything you chose stay. Tap a card to put it in your wallet.", "เลือกว่าจ่ายที่ไหนและอยากได้อะไร เช่น เลานจ์หรือกาแฟ บัตรจะเปลี่ยนตาม และเหลือเฉพาะใบที่มีครบทุกข้อ แตะบัตรเพื่อเก็บเข้ากระเป๋า")}</p></div>
   <form class="bench" id="ask">
     <div class="filters">
       <fieldset><legend>{t("Where do you pay?", "จ่ายที่ไหน")}</legend><div class="places">{places}</div></fieldset>
+      <fieldset><legend>{t("What do you want from it?", "อยากได้สิทธิ์อะไร")}</legend><div class="firms">{perks}</div></fieldset>
       <fieldset><legend>{t("Which company?", "บัตรของบริษัทไหน")}</legend><div class="firms">{firms}</div></fieldset>
+      <a class="btn go jump" href="#hand" id="jump"></a>
     </div>
-    <div class="hand">
+    <div class="hand" id="hand">
       <header><h3 id="fits" role="status"></h3><button type="button" class="btn" id="reset" hidden>{t("Clear filters", "ล้างตัวกรอง")}</button><label class="seek"><input type="search" id="seek" autocomplete="off" aria-label="Search by name / ค้นหาชื่อบัตร" placeholder="PASSION, JCB, Shopee"></label></header>
       <ul class="deck">{deck}</ul>
       <p class="soft" id="nofit" hidden>{t("No card names all of these in its official text. Take one filter away.", "ไม่มีบัตรที่ข้อความทางการระบุครบทุกข้อ ลองเอาตัวกรองออกหนึ่งข้อ")}</p>
-      <p class="soft note">{t("The filter reads the official text of each card. A card that does not name a place can still earn its normal points there.", "ตัวกรองอ่านจากข้อความทางการของแต่ละบัตร บัตรที่ไม่ได้ระบุร้านนั้นไว้อาจยังได้คะแนนตามปกติ")}</p>
+      <p class="soft note">{t("The filter reads the official text of each card. Some of these are free, others are a discount or need a certain spend, so read the words under the card. A card that does not name a place can still earn its normal points there.", "ตัวกรองอ่านจากข้อความทางการของแต่ละบัตร บางสิทธิ์ฟรี บางสิทธิ์เป็นส่วนลดหรือต้องมียอดใช้จ่ายก่อน จึงควรอ่านข้อความใต้บัตร บัตรที่ไม่ได้ระบุร้านนั้นไว้อาจยังได้คะแนนตามปกติ")}</p>
       <div class="chosen"><div class="pile" id="pile"></div><p id="held" role="status"></p><button type="button" class="btn" id="clear" hidden>{t("Empty the wallet", "ล้างกระเป๋า")}</button></div>
     </div>
     <div class="pay">

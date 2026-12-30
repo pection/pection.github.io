@@ -81,21 +81,23 @@
     const { amount } = form.elements, picked = (name) => all(`[name=${name}]:checked`, form).map((i) => i.value);
     const deck = all(".deck li"), seek = one("seek");
     const filter = () => {
-      const places = picked("place"), banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const places = [...picked("place"), ...picked("perk")], banks = picked("bank"), words = seek.value.toLowerCase().split(/\s+/).filter(Boolean);
       const named = deck.filter((li) => words.every((w) => li.dataset.find.includes(w)));
       const inBank = (li) => !banks.length || banks.includes(li.dataset.bank), at = (li, where) => suits(WIKI.spots[li.dataset.card], where, today);
       const left = new Set(named.filter((li) => inBank(li) && at(li, places)));
       for (const li of deck) {
         li.hidden = !left.has(li);
-        li.querySelector(".why").textContent = left.has(li) ? [...new Set(places.map((p) => WIKI.spots[li.dataset.card][p][1]))].join("\n") : "";
+        const quotes = left.has(li) ? [...new Set(places.map((p) => WIKI.spots[li.dataset.card][p][1]))] : [];
+        li.querySelector(".why").replaceChildren(...quotes.map((q) => { const line = document.createElement("span"); line.textContent = q; return line; }));
       }
       // The number on a filter is how many cards would be left with it
-      for (const box of all("[name=place],[name=bank]", form)) {
+      for (const box of all("[name=place],[name=perk],[name=bank]", form)) {
         const n = named.filter((li) => (box.name === "bank" ? li.dataset.bank === box.value && at(li, places) : inBank(li) && at(li, [...places, box.value]))).length;
         box.parentElement.querySelector(".num").textContent = n;
         box.disabled = !n && !box.checked;
       }
       one("fits").innerHTML = left.size === deck.length ? both(`All ${deck.length} cards`, `บัตรทั้งหมด ${deck.length} ใบ`) : both(`${left.size} of ${deck.length} cards`, `${left.size} จาก ${deck.length} ใบ`);
+      one("jump").innerHTML = both(`Show ${left.size} cards`, `ดูบัตร ${left.size} ใบ`);
       one("nofit").hidden = left.size > 0;
       one("reset").hidden = !(places.length || banks.length || words.length);
       document.querySelector(".deck").scrollTop = 0;
@@ -133,8 +135,8 @@
       box.style.setProperty("--tint", box.querySelector(".hold .face").style.getPropertyValue("--tint"));
       last = slug;
     };
-    form.addEventListener("input", (e) => { if (["seek", "place", "bank"].includes(e.target.id || e.target.name)) filter(); if (e.target.id !== "seek" && e.target.name !== "bank") show(); });
-    one("reset").addEventListener("click", () => { for (const box of all("[name=place]:checked,[name=bank]:checked", form)) box.checked = false; seek.value = ""; filter(); show(); });
+    form.addEventListener("input", (e) => { if (["seek", "place", "perk", "bank"].includes(e.target.id || e.target.name)) filter(); if (e.target.id !== "seek" && !["perk", "bank"].includes(e.target.name)) show(); });
+    one("reset").addEventListener("click", () => { for (const box of all("[name=place]:checked,[name=perk]:checked,[name=bank]:checked", form)) box.checked = false; seek.value = ""; filter(); show(); });
     form.addEventListener("submit", (e) => e.preventDefault());
     for (const b of all("[data-sum]")) b.addEventListener("click", () => { amount.value = b.dataset.sum; show(); });
     one("clear").addEventListener("click", () => { mine = new Set(); keep(); });

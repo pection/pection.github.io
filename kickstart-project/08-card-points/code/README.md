@@ -55,9 +55,9 @@ The official data has no monthly offers, and KBank's site refuses programs. So o
 
 ## Filter the cards / กรองบัตร
 
-On the front page, choose one or more places and companies. A card stays when its official text names a benefit at every chosen place, and when it belongs to one of the chosen companies. The words of the bank stand under the card. `SPOTS` in `words.py` holds the words that stand for each place.
+On the front page, choose places, benefits such as a lounge or coffee, and companies. A card stays when its official text names everything you chose, and when it belongs to one of the chosen companies. The words of the bank stand under the card. `SPOTS` and `PERKS` in `words.py` hold the words that stand for each place and each benefit.
 
-ที่หน้าแรก เลือกร้านและบริษัทได้หลายข้อ บัตรจะเหลืออยู่เมื่อข้อความทางการระบุสิทธิ์ครบทุกที่ที่เลือก และเป็นของบริษัทใดบริษัทหนึ่งที่เลือก ใต้บัตรมีข้อความของธนาคารให้อ่าน คำที่ใช้แทนแต่ละที่อยู่ใน `SPOTS` ของ `words.py`
+ที่หน้าแรก เลือกร้าน สิทธิ์ เช่น เลานจ์หรือกาแฟ และบริษัทได้หลายข้อ บัตรจะเหลืออยู่เมื่อข้อความทางการระบุครบทุกข้อที่เลือก และเป็นของบริษัทใดบริษัทหนึ่งที่เลือก ใต้บัตรมีข้อความของธนาคารให้อ่าน คำที่ใช้แทนแต่ละที่และแต่ละสิทธิ์อยู่ใน `SPOTS` และ `PERKS` ของ `words.py`
 
 ## Rules for one more bank / เพิ่มกฎของอีกธนาคาร
 

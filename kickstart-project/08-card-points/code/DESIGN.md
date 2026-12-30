@@ -15,7 +15,8 @@ Card benefits change often and are written in long sentences. How can one person
 | The product code is the key of a card | The number that the source gives a card may change. Nothing promises that it stays. | If a bank renames a code, it looks like one card gone and one new. |
 | Every key starts with the bank, except for KBank | Four product codes of other banks are the same as codes of KBank. KBank came first, and its old links must keep working. | One exception to remember. |
 | All 288 cards have a page, but only KBank has rules | A wrong rule is worse than no rule, and each company counts points in its own way. | The calculator cannot compare two banks yet. |
-| The filter looks for words in the official text | It works for all 16 companies without point rules, and the page shows the words it found. | It knows that a benefit is named, not how much it is worth. Places are joined with "and", companies with "or". |
+| The filter looks for words in the official text | It works for all 16 companies without point rules, and the page shows the words it found. | It knows that a benefit is named, not how much it is worth. Places and benefits are joined with "and", companies with "or". |
+| "Airport lounge" leaves out lounges in malls and offices | The two are not the same thing to a traveller. | A lounge whose text names no airport and no known lounge programme is missing. |
 | Dates are read out of the official text | Some companies leave ended offers in their report. The site marks a benefit whose last day has passed. | A date in a form we do not know is not marked. |
 | Facts are copied word for word, rules are a separate file | A wrong answer can be traced to the bank's text or to our reading of it. | Someone has to write the rules. |
 | Every rule carries a quote | When the sentence changes, the rule switches off by itself instead of giving an old answer. | A corrected typing mistake also switches it off. |

@@ -83,3 +83,21 @@ def test_a_place_that_is_left_out_limited_or_over_does_not_count():
     assert not places("- รับคะแนนสะสม 2 เท่า (จำกัดยอดใช้จ่าย ณ สถานีบริการน้ำมัน 20,000 บาท)")
     assert not places("- รับเครดิตเงินคืน 5% ที่ร้านอาหาร 1 ม.ค. 66 - 31 ธ.ค. 66")
     assert places("- รับเครดิตเงินคืน 5% ที่ร้านอาหาร 1 ม.ค. 69 - 31 ธ.ค. 69")["dining"][0] == datetime.date(2026, 12, 31)
+
+
+def wants(text, fee="ปีแรก: 500 บาท ปีถัดไป: 500 บาท"):
+    facts = {"productBenefitMain": {"text": text}, "primaryHolderAnnualFee": {"text": fee}}
+    return set(words.treats({"facts": facts}, datetime.date(2026, 12, 30)))
+
+
+def test_perks_come_from_the_official_text():
+    assert wants("- บริการห้องรับรอง Miracle Lounge 2 ครั้ง/ปี") == {"lounge"}
+    assert wants("- รับเครดิตเงินคืน 200 บาท ที่ Starbucks") == {"coffee", "cash"}
+    assert wants("- บริการรถลีมูซีนไปสนามบิน\n- ส่วนลด 50% ค่ากรีนฟี") == {"limo", "golf"}
+    assert wants("- รับคะแนน", "ปีแรก: ไม่มีค่าธรรมเนียม ปีถัดไป: ไม่มีค่าธรรมเนียม") == {"nofee"}
+    assert not wants("- รับคะแนน", "ปีแรก: ไม่มีค่าธรรมเนียม ปีถัดไป: 500 บาท")
+
+
+def test_a_lounge_in_a_mall_and_an_ended_perk_do_not_count():
+    assert not wants("- สิทธิ์ใช้บริการห้องพักรับรองอิออน")
+    assert not wants("- บริการห้องรับรองสนามบิน 2 ครั้ง (1 ม.ค. 66 - 31 ธ.ค. 66)")

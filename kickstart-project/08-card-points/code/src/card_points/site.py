@@ -395,7 +395,8 @@ def build(today, docs=DOCS, root=store.ROOT):
              for card, mine in shop.by_card.items()}
     shared = {
         "cards": [{"slug": c, "name": shop.name(c), "face": shop.face(c), "rules": plain[c]} for c in shop.order if c in plain],
-        "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in words.spots(shop.cards[c], today).items()}
+        "spots": {c: {place: [last.isoformat() if last else "", text] for place, (last, text) in
+                      (words.spots(shop.cards[c], today) | words.treats(shop.cards[c], today)).items()}
                   for c in shop.order},
         "places": [{"key": k, "en": en, "th": th, "kinds": kinds} for k, (kinds, en, th) in calc.PLACES.items()],
     }
