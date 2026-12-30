@@ -30,7 +30,7 @@ h1{font-size:clamp(3rem,8vw,6.4rem);line-height:.95}
 .paper h3{margin:44px 0 12px}
 .paper .lede{margin-top:0}
 .paper .status{border-radius:16px;padding:8px 16px 8px 8px;background:none}
-.sheet .status b{color:#fff}
+.sheet .status b,.sheet .btn.go{color:#fff}
 .text li{margin-bottom:10px;max-width:66ch}.text ol,.text ul{margin:0;padding-left:1.3em}
 .src{color:var(--muted);font-size:15px;margin-top:14px}
 .ask{margin:28px 0;padding:22px 24px;border:1px solid var(--line2);border-radius:16px}
@@ -109,7 +109,7 @@ figcaption small{font-weight:400;color:var(--muted);font-size:15px}
 </div></section>
 <section class="sec" id="paper-4"><div class="in paper">
   <header><h2 lang="en" class="keep">4. Sfumato Supervision: Learning Instance Segmentation with Noisy Labels</h2>
-  <p class="src">Moshe Kimhi, Ehud Rivlin, Chaim Baskin (Technion, Ben-Gurion University). <a href="https://arxiv.org/abs/2406.10891">arXiv 2406.10891, version 4, 16 Nov 2026</a></p></header>
+  <p class="src">Moshe Kimhi, Ehud Rivlin, Chaim Baskin (Technion, Ben-Gurion University). <a href="https://arxiv.org/abs/2406.10891">arXiv 2406.10891, version 4, 16 Nov 2026</a></p><p><a class="btn go" href="sfumato.html"><span lang="en">Step by step, with pictures</span><span lang="th">ทีละขั้น พร้อมภาพ</span></a></p></header>
   <div class="text">
     <p class="lede"><span lang="en">Two teams of people outlined the same objects. They agree on the inside and disagree at the edge. A model can use that: do not trust the edge of a label blindly, and check your labels before you blame the network.</span><span lang="th">คนสองทีมวาดขอบวัตถุเดียวกัน ข้างในตรงกัน แต่ขอบไม่ตรงกัน โมเดลใช้เรื่องนี้ได้: อย่าเชื่อขอบของ label ทั้งหมด และตรวจ label ก่อนจะโทษโมเดล</span></p>
     <div class="ask"><h3><span lang="en">Guess first</span><span lang="th">ทายก่อน</span></h3><p><span lang="en">COCO and LVIS are two sets of outlines drawn by people on the same photos. For the same object, how much do the two outlines overlap on average? 100% means identical.</span><span lang="th">COCO กับ LVIS คือเส้นขอบสองชุดที่คนวาดบนรูปเดียวกัน วัตถุชิ้นเดียวกัน เส้นขอบสองชุดซ้อนกันเฉลี่ยกี่เปอร์เซ็นต์ ถ้า 100% คือเหมือนกันทุกจุด</span></p>
@@ -124,7 +124,7 @@ figcaption small{font-weight:400;color:var(--muted);font-size:15px}
 </div></section>
 <section class="sec sheet" id="paper-5"><div class="in paper">
   <header><h2 lang="en" class="keep">5. Improving X-Ray Baggage Instance Segmentation with Shared Point-Based Mask Refinement</h2>
-  <p class="src">Abdulaziz Alqahtani, Qasim Umer (King Fahd University of Petroleum &amp; Minerals). <a href="https://arxiv.org/abs/2611.20476">arXiv 2611.20476, version 2, 11 Dec 2026</a></p></header>
+  <p class="src">Abdulaziz Alqahtani, Qasim Umer (King Fahd University of Petroleum &amp; Minerals). <a href="https://arxiv.org/abs/2611.20476">arXiv 2611.20476, version 2, 11 Dec 2026</a></p><p><a class="btn go" href="xray.html"><span lang="en">Step by step, with pictures</span><span lang="th">ทีละขั้น พร้อมภาพ</span></a></p></header>
   <div class="text">
     <p class="lede"><span lang="en">The first mask is only 28 × 28 squares. A small extra network looks again at the points where the model is least sure and draws them finer. The edges get better. The model does not find more objects.</span><span lang="th">mask แรกมีแค่ 28 × 28 ช่อง เครือข่ายเล็ก ๆ อีกตัวกลับไปดูจุดที่โมเดลไม่แน่ใจที่สุดแล้ววาดให้ละเอียดขึ้น ขอบดีขึ้น แต่ไม่ได้หาวัตถุเจอเพิ่ม</span></p>
     <div class="ask"><h3><span lang="en">Guess first</span><span lang="th">ทายก่อน</span></h3><p><span lang="en">In one version the unsure points can look at each other (a transformer). In the other each point decides alone (an MLP). Without the extra network, mask AP is 70.50. What do the two versions get?</span><span lang="th">แบบหนึ่งให้จุดที่ไม่แน่ใจดูกันเองได้ (transformer) อีกแบบให้แต่ละจุดตัดสินคนเดียว (MLP) ถ้าไม่มีเครือข่ายเสริม mask AP คือ 70.50 สองแบบนี้จะได้เท่าไร</span></p>
@@ -139,7 +139,7 @@ figcaption small{font-weight:400;color:var(--muted);font-size:15px}
 </div></section>
 <section class="sec" id="paper-6"><div class="in paper">
   <header><h2 lang="en" class="keep">6. RCPT: Towards Reliable Confidence Post-Training in Object Detection</h2>
-  <p class="src">Xiaohan Zhang, Wangping Xu, Xiaokai Bai and five others (Zhejiang University and others). <a href="https://arxiv.org/abs/2612.05020">arXiv 2612.05020, version 2, 16 Dec 2026</a></p></header>
+  <p class="src">Xiaohan Zhang, Wangping Xu, Xiaokai Bai and five others (Zhejiang University and others). <a href="https://arxiv.org/abs/2612.05020">arXiv 2612.05020, version 2, 16 Dec 2026</a></p><p><a class="btn go" href="rcpt.html"><span lang="en">Step by step, with pictures</span><span lang="th">ทีละขั้น พร้อมภาพ</span></a></p></header>
   <div class="text">
     <p class="lede"><span lang="en">A detector says &quot;90% sure&quot; and is wrong. Freeze everything except the last layer that gives the score, and teach only that layer when the model was right. The scores become much more honest, and the results a little better.</span><span lang="th">โมเดลบอกว่า &quot;มั่นใจ 90%&quot; แล้วผิด วิธีนี้ล็อกทุกอย่างไว้ เหลือแค่ชั้นสุดท้ายที่ให้คะแนน แล้วสอนชั้นนั้นว่าตอนไหนโมเดลถูก คะแนนจะซื่อตรงขึ้นมาก และผลดีขึ้นเล็กน้อย</span></p>
     <div class="ask"><h3><span lang="en">Guess first</span><span lang="th">ทายก่อน</span></h3><p><span lang="en">Faster R-CNN gets a box AP of 37.2 on COCO. Now only its last score layer is trained again, and the boxes stay the same. What is the new AP?</span><span lang="th">Faster R-CNN ได้ box AP 37.2 บน COCO ถ้าเทรนใหม่แค่ชั้นสุดท้ายที่ให้คะแนน โดยกรอบเหมือนเดิม AP ใหม่จะเป็นเท่าไร</span></p>
