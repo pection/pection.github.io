@@ -160,12 +160,8 @@ legend,.sum label span{padding:0;margin-bottom:10px;font-weight:700;font-size:17
 .stage .star[aria-pressed=true]{background:#fff;color:#1d1238}
 .crumb{margin-bottom:18px}
 .gone{font-weight:700}
-.hold{perspective:1100px}
 .stage .hold{padding:26px 0}
-.hold .face{transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out}
 .hold .face img{box-shadow:0 44px 60px -26px #000000b3}
-.stage .hold .face::after{content:"";position:absolute;inset:0;border-radius:4.6%/7.3%;background:radial-gradient(circle at var(--gx,20%) var(--gy,0%),#ffffff59,transparent 46%);pointer-events:none}
-.stage .hold .face.tall::after{display:none}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:0}
 .tiles>div{display:flex;flex-direction:column;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:color-mix(in oklab,var(--tint) 12%,#fff)}
 .tiles dt{font-size:15px;line-height:1.4;color:var(--muted)}
@@ -284,7 +280,7 @@ details h3{margin:26px 0 6px}
 .hand .seek{flex:1 1 100%}
 .firm .i{width:20px;height:20px}
 .jump{display:none}
-@media(max-width:960px){.jump{display:flex;justify-content:center;position:sticky;bottom:calc(14px + var(--dock,0px) + env(safe-area-inset-bottom));z-index:3}.hand{scroll-margin-top:16px}}
+@media(max-width:960px){.jump{display:flex;justify-content:center;position:sticky;bottom:calc(14px + var(--dock,0px) + var(--tray,0px) + env(safe-area-inset-bottom));z-index:3}.hand{scroll-margin-top:16px}}
 .gain{display:block;margin-top:5px;font-size:15px;line-height:1.35;font-weight:750;color:var(--accent)}
 .gain small{display:block;font-size:13px;font-weight:500;color:var(--muted)}
 .value .sum{margin-bottom:12px}
@@ -358,6 +354,131 @@ details h3{margin:26px 0 6px}
 .shown{touch-action:pan-y}
 .value>.note,#sortnote{margin:0 0 12px;font-size:15px}
 #sortnote{margin:12px 0 0}
+/* A picture that turns, with Atropos. Some pictures have see-through edges, so the shadow follows the picture and not its box */
+.atropos-inner{overflow:visible}
+.atropos .atropos-rotate{filter:drop-shadow(0 20px 18px #00000059)}
+.atropos.tall{width:min(214px,72%);margin-inline:auto}
+.rivals .atropos.tall{width:min(150px,66%);margin-inline:0}
+.atropos.tall .face{width:100%;height:auto;aspect-ratio:.63}
+.atropos.tall .face img{position:static;translate:none;width:100%;height:100%;object-fit:contain}
+.atropos .face img{box-shadow:none}
+
+/* The cards to compare: a button at each card, a bar at the bottom, and the comparison */
+.versus{margin-top:8px}
+.stage .versus{margin:0}
+.deck .versus{width:100%;min-height:44px;margin-top:8px;padding:4px 8px;justify-content:center;font-size:14px}
+.deck .versus .i{width:17px;height:17px}
+.deck li{display:flex;flex-direction:column}
+.deck .versus{margin-top:auto}
+.deck .pick{margin-bottom:8px}
+.tray{--tray:76px}
+.rivalbar{z-index:8}
+.rivalbar .face{width:58px;animation:none}
+.rivalbar .face img{width:100%;height:100%;object-fit:contain;border-radius:4px;box-shadow:none}
+.rivalbar .pile .face+.face{margin-left:-22px}
+.rivalbar .link{min-height:44px;padding-inline:6px}
+.tray .wallet:not(.rivalbar){display:none}
+.tray body{padding-bottom:calc(var(--dock,0px) + var(--tray) + env(safe-area-inset-bottom))}
+.comparehead{padding-block:clamp(36px,5vw,60px)}
+.comparehead h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1}
+[data-lang=th] .comparehead h1{line-height:1.25;letter-spacing:0}
+.rivals,.vsrow,.vsbar{display:grid;grid-template-columns:190px repeat(var(--n),minmax(0,1fr));gap:0 28px}
+.rivals{list-style:none;margin:36px 0 0;padding:0;align-items:start}
+.rivals .hold{max-width:300px;margin-bottom:22px}
+.rivals h2{font-size:1.4rem;line-height:1.25;letter-spacing:0}
+.rivals h2 a{color:inherit}
+.rivals .firmname{margin:4px 0 12px;font-size:15px;color:var(--muted)}
+.edge p{margin:0 0 10px;font-size:15px;line-height:1.5}
+.edge strong{display:block;color:var(--accent)}
+.edge small{display:block;color:var(--muted)}
+.edge .num{font-size:1.5rem;line-height:1.3}
+.rivals .link{min-height:44px;font-size:15px}
+.adder{display:grid;justify-items:start;gap:6px}
+.add{display:grid;place-items:center;align-content:center;gap:8px;width:100%;aspect-ratio:1.586;border:1.5px dashed var(--line2);border-radius:12px;background:none;font-weight:650}
+.add:hover{border-color:var(--accent);color:var(--accent)}
+.empty .lede{margin:28px 0 0}
+.comparison{padding-top:36px}
+.stakes{display:grid;grid-template-columns:repeat(3,minmax(0,230px));gap:16px 28px;align-items:end;margin-bottom:12px}
+.stakes select{width:100%;height:52px;padding:0 12px;border:1px solid var(--line2);border-radius:12px;background:var(--paper);color:inherit;font:inherit;font-size:1.2rem;font-weight:700;appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-size:7px 7px;background-position:calc(100% - 23px) 55%,calc(100% - 16px) 55%;background-repeat:no-repeat}
+.vsbar .face img,.mini .face img{box-shadow:none}
+.vsbar{position:sticky;top:69px;z-index:3;padding:12px 0;background:var(--paper);border-bottom:1px solid var(--line2)}
+.vsbar>div{display:flex;align-items:center;gap:12px}
+.vsbar .face{width:62px;flex:none}
+.vsbar b{font-size:15px;line-height:1.3;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.vspart{padding-top:44px;scroll-margin-top:76px}
+.vspart h2{margin-bottom:10px;font-size:clamp(1.8rem,3vw,2.5rem)}
+.vsrow{padding:16px 0;border-top:1px solid var(--line)}
+.vsrow.quiet{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.what{display:flex;gap:10px;font-size:15px;line-height:1.45;font-weight:600;color:var(--muted)}
+.what .i{width:21px;height:21px}
+.cell{font-size:16px;line-height:1.5}
+.cell .num{font-size:1.3rem;line-height:1.25}
+.cell small{display:block;font-size:14px;line-height:1.45;color:var(--muted)}
+.cell .none{color:var(--muted)}
+.cell .bar{height:6px;margin-top:9px;max-width:210px;--fill:var(--line2)}
+.cell q{display:block;quotes:none;overflow-wrap:anywhere}
+.cell b+q,.cell small+q{margin-top:6px}
+.win .num{color:var(--accent)}
+.win .bar{--fill:var(--accent)}
+.win .i{display:inline-block;vertical-align:-4px;width:20px;height:20px;margin-right:5px;color:var(--accent)}
+.win .i path{stroke-width:3}
+.cell .long q{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.cell .link{min-height:32px;font-size:15px;color:var(--accent)}
+.cell .deal{display:block;margin-bottom:8px}
+.mini{display:none}
+.cell,.edge,.rivals h2,.vsbar b{overflow-wrap:anywhere}
+.same{border-top:1px solid var(--line)}
+.same summary{padding:15px 0;font-weight:650;cursor:pointer}
+.same summary small{display:block;font-size:15px;font-weight:500;color:var(--muted)}
+.vspart>.soft{margin:16px 0 0;font-size:15px}
+.vspart>h2+.soft{margin:0 0 14px}
+.vspart>.same{margin-top:16px}
+.comparison .in>.soft{margin-top:52px}
+.gallery .versus{align-self:stretch}
+.gallery .star:not(.versus){align-self:stretch}
+.chooser{width:min(900px,calc(100vw - 24px));padding-top:0}
+.choosehead{position:sticky;top:0;z-index:2;display:flex;gap:12px;margin-inline:calc(-1*clamp(20px,4vw,36px));padding:16px clamp(20px,4vw,36px);background:var(--paper)}
+.choosehead .seek{flex:1}
+.chooser .deck{max-height:none;overflow:visible}
+.chooser li{padding:0;border:0}
+@media(max-width:960px){
+  .rivals{grid-template-columns:repeat(min(var(--n),4),minmax(0,1fr));gap:20px}
+  .adder{grid-column:1/-1;order:9;grid-auto-flow:column;align-items:center;justify-content:start;gap:20px}
+  .add{width:auto;min-height:50px;padding:0 20px;aspect-ratio:auto;grid-auto-flow:column}
+  .vsrow,.vsbar{grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px 20px}
+  .vsbar{top:57px}
+  .vsbar>div:first-child{display:none}
+  .what{grid-column:1/-1}
+}
+@media(max-width:640px){
+  .rivals{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 16px}
+  .rivals .hold{margin-bottom:14px}
+  .rivals h2{font-size:1.15rem}
+  .stakes{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .stakes label:last-child{grid-column:1/-1}
+  .vsrow,.vsbar{gap:8px 12px}
+  .vsbar>div{display:grid;gap:5px;justify-items:start;align-content:start}
+  .vsbar b{font-size:13px}
+  .cell .num{font-size:1.1rem}
+  .cell small{font-size:13px}
+  /* Words need the whole width, so each card gets its own line with a small picture */
+  .texts{grid-template-columns:minmax(0,1fr)}
+  .texts .cell{display:grid;grid-template-columns:54px minmax(0,1fr);gap:14px;padding-top:4px}
+  .texts .mini{display:block}
+  .texts .mini .face{width:54px}
+  /* Four cards do not fit next to each other here, so they stand two by two */
+  .four .vsbar b{font-size:11.5px;overflow-wrap:anywhere}
+  .four .vsrow:not(.texts){grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+  .four .vsrow:not(.texts) .cell{display:grid;grid-template-columns:40px minmax(0,1fr);gap:9px}
+  .four .mini{display:block}
+  .four .vsrow:not(.texts) .mini .face{width:40px}
+  .rivalbar .in{gap:10px}
+  .rivalbar p{font-size:15px;line-height:1.3}
+  .rivalbar .pile{display:flex}
+  .rivalbar .face{width:44px}
+  .rivalbar .btn{min-height:46px;padding:6px 16px}
+}
+
 /* The phone style: what goes on for many screens turns into rows that move sideways */
 @media(max-width:640px){
   .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}

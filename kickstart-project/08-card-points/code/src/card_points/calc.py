@@ -171,6 +171,17 @@ def month(card_rules, spent, point=0.10):
     return satang(total([r for r in lasting if not r.get("up_to") and "min" not in r])), satang(total(lasting))
 
 
+def year(card_rules, spent, point=0.10, fee=0, waiver=(None, None)):
+    """(baht back, baht back at the very most, baht left after the yearly fee, whether the fee is waived) for twelve normal months.
+
+    waiver is (baht to spend in a year, times to pay in a year). Money is spent every month, so that is at least twelve payments.
+    """
+    sure, most = month(card_rules, spent, point)
+    total, (spend, times) = 12 * sum(spent.values()), waiver
+    free = total > 0 and bool(spend and total >= spend or times)
+    return satang(sure * 12), satang(most * 12), satang(sure * 12 - (0 if free else fee)), free
+
+
 def rank(by_card, amount, place, point=0.10, only=None):
     """[(sure, most, [cards])], best first. Cards that give the same share one line."""
     groups = {}

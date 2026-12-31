@@ -23,6 +23,9 @@ Card benefits change often and are written in long sentences. How can one person
 | A mile counts only with a rate in the official text | Papers of UOB from different years give 1.2, 2 and 2.7 points for a mile, and Thai Airways gives 1.7 on one page and 2 on others in search results. | Only a few cards have a number of miles. The others say "rate not stated". |
 | All matching cards stand in one row, and a click changes the big one | "See all cards" jumped down to the filter, and the reader lost the place. | With many matching cards the row is long. |
 | The matcher counts a month as one payment at each place | Nobody knows the size of their bills, but most people know their month. | Rules like "for every full 800 baht" give a little too much. Rules that need a large bill count only for "at most". |
+| The comparison shows only what differs | Most cards give the same at most of the 14 places. One line for each place filled a whole screen with equal numbers. | A reader who wants every row has to open the folded part. |
+| The comparison names what is missing, too | "Not in its text" is honest: the bank may still offer it. | It is not a "no", and the page has to say so. |
+| Four cards at most | More do not fit next to each other, not even on a wide screen. On a phone, four stand two by two. | Five cards need two comparisons. |
 | Several places are added up | Each place gets the full amount. | A monthly limit that covers two of the places is counted twice. |
 | The filter looks for words in the official text | It works for all 16 companies without point rules, and the page shows the words it found. | It knows that a benefit is named, not how much it is worth. Places and benefits are joined with "and", companies with "or". |
 | "Airport lounge" leaves out lounges in malls and offices | The two are not the same thing to a traveller. | A lounge whose text names no airport and no known lounge programme is missing. |
@@ -63,6 +66,8 @@ Measured on 30 December 2026.
 - While the cards were sorted by yearly fee or lounge visits, a new amount changed nothing on them. The best card for the amount now stands right below it, and every card shows its baht in every order.
 - The first update of all companies took 73 seconds. Some pictures are very large, and the program looked at every pixel. It now makes them small first.
 - The first comparison with Excel showed 83 differences for KBank and 18 more for the others. All but two were text that Excel leaves out or adds.
+- The first comparison showed offers for KrisFlyer World Elite and UOB Grab under UOB Reserve, because offers for new customers belong to the whole bank. Only offers that name the card are compared now.
+- The first comparison printed the Thai conditions of the yearly fee under the English ones. A style for cutting long texts had switched the hidden language on again. The browser test now looks for Thai on every English comparison.
 - One company typed `uob.co,th` as its address. The site shows no button for an address that cannot work.
 
 ## Not checked

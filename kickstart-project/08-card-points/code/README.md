@@ -65,6 +65,14 @@ Type a salary, what you spend in a normal month at seven kinds of places, and wh
 
 ใส่เงินเดือน ยอดใช้จ่ายต่อเดือนในร้านเจ็ดแบบ และสิทธิ์ที่ต้องมี หน้าเว็บจะคิดเงินที่ได้คืนทั้งปี หักค่ารายปีถ้ายอดใช้จ่ายไม่ถึงเกณฑ์ยกเว้น แล้วแสดงใบที่ดีที่สุดพร้อมเหตุผล ไม่นับอัตราที่มีวันหมดเขต และนับยอดทั้งเดือนของร้านแต่ละแบบเป็นการจ่ายครั้งเดียว ถ้าจ่ายเป็นบิลเล็ก ๆ หลายใบอาจได้น้อยกว่านี้เล็กน้อย บัตรทุกใบที่ตรงเงื่อนไขเรียงเป็นแถวเดียวใต้หัวข้อ กดลูกศร กดบัตรใบเล็ก หรือปัดบนมือถือ บัตรนั้นจะมาแสดงแทนโดยหน้าไม่เลื่อน บัตรที่ไม่ได้บอกอัตราจะอยู่ท้ายสุด
 
+## Compare cards / เทียบบัตร
+
+Press "Compare" on two to four cards, on any page. A bar at the bottom keeps them, and [compare.html](https://pection.github.io/kickstart-project/08-card-points/compare.html) puts them next to each other: benefits in the words of each bank, extras at certain places, money back, points, miles, a whole year after the fee, and who can apply. Under each picture stands what only that card has. Rows that are the same on all cards are folded away. The address holds the cards, so a comparison can be sent to somebody. The matching card result has a button that compares its first three.
+
+กด "เทียบ" ที่บัตรสองถึงสี่ใบจากหน้าไหนก็ได้ แถบด้านล่างจะจำไว้ แล้วหน้า [compare.html](https://pection.github.io/kickstart-project/08-card-points/compare.html) จะวางบัตรข้างกัน ทั้งสิทธิประโยชน์ตามข้อความของธนาคาร สิ่งที่ได้เพิ่มในบางร้าน เงินคืน คะแนน ไมล์ ยอดทั้งปีหลังหักค่ารายปี และคุณสมบัติผู้สมัคร ใต้รูปแต่ละใบบอกว่ามีอะไรที่ใบอื่นไม่มี แถวที่เหมือนกันทุกใบจะพับเก็บไว้ รายชื่อบัตรอยู่ในที่อยู่เว็บ จึงส่งลิงก์ให้คนอื่นดูได้ และผลหาบัตรที่เหมาะกับคุณมีปุ่มเทียบสามใบแรก
+
+The card pictures turn towards the mouse with [Atropos](https://atroposjs.com) (MIT), kept in `lib/atropos/` of the website. / รูปบัตรหันตามเมาส์ด้วย [Atropos](https://atroposjs.com) (MIT) ซึ่งเก็บไว้ใน `lib/atropos/` ของเว็บ
+
 ## English and Thai / ภาษาอังกฤษและไทย
 
 The source gives the 41 facts in Thai only. `src/card_points/english.json` holds our English for each different line of that text, 1,552 of them, and for the Thai names of cards. The numbers are not in that file: they are taken from the official line each time, and a Thai year becomes 543 less. The Thai text is the official one. When a pull brings a new line, the page shows it in Thai until `card-points check` has named it and somebody has added its English.

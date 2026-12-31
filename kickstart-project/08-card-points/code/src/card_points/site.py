@@ -1,6 +1,6 @@
 """The website in docs/08-card-points/: the gallery and one page for each card. The front page is in home.py.
 
-In that folder only cards.css, page.js and calc.js are written by hand.
+In that folder only cards.css, page.js, calc.js and compare.js are written by hand, and lib/ holds the Atropos library.
 """
 
 import hashlib
@@ -86,6 +86,7 @@ def frame(title, about, body, deep=0, others=""):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Noto+Sans+Thai:wdth,wght@62.5..100,400..900&display=swap">
 <link rel="stylesheet" href="{up}site.css">
+<link rel="stylesheet" href="{here}lib/atropos/atropos.min.css">
 <link rel="stylesheet" href="{here}cards.css">
 <script src="{up}lang.js"></script>
 <script src="{up}site.js"></script>
@@ -94,7 +95,7 @@ def frame(title, about, body, deep=0, others=""):
 <header class="nav"><div class="in">
   <a class="main" href="https://pection.github.io/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>{t("Main site", "เว็บหลัก")}</a>
   <div class="brand"><a href="{up}index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.5 10.5A12 12 0 1 0 28 17" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round"/><path d="M27.5 3.5v8.5H19" fill="none" stroke="var(--accent)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ลองทำไมค์</a><b>Card points</b></div>
-  <nav aria-label="Pages / หน้า"><a href="{here}index.html#try">{t("Which card?", "ใช้ใบไหนดี")}</a><a href="{here}wiki.html">{t("All cards", "บัตรทั้งหมด")}</a><a href="{here}index.html#promos">{t("Offers", "โปรโมชัน")}</a><a href="{here}index.html#how">{t("How it works", "ทำงานอย่างไร")}</a></nav>
+  <nav aria-label="Pages / หน้า"><a href="{here}index.html#try">{t("Which card?", "ใช้ใบไหนดี")}</a><a href="{here}wiki.html">{t("All cards", "บัตรทั้งหมด")}</a><a href="{here}compare.html">{t("Compare", "เทียบบัตร")}</a><a href="{here}index.html#promos">{t("Offers", "โปรโมชัน")}</a><a href="{here}index.html#how">{t("How it works", "ทำงานอย่างไร")}</a></nav>
   <div class="lang" role="group" aria-label="Language / ภาษา"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="th">ไทย</button></div>
 </div></header>
 
@@ -234,6 +235,12 @@ def star(card):
             f'<span class="off">{t("I have this card", "ฉันมีบัตรนี้")}</span><span class="on">{t("You have this card", "คุณมีบัตรนี้แล้ว")}</span></button>')
 
 
+def versus(shop, card):
+    """The button that puts a card into the comparison. page.js keeps the list in the browser."""
+    return (f'<button type="button" class="star versus" data-vs="{card}" aria-pressed="false" aria-label="Compare / เทียบ: {html.escape(shop.label(card))}">{icon("plus")}{icon("check")}'
+            f'<span class="off">{t("Compare", "เทียบ")}</span><span class="on">{t("Added", "เลือกแล้ว")}</span></button>')
+
+
 def gives(shop, card):
     rows = []
     if card not in shop.by_card:
@@ -352,7 +359,7 @@ def card_page(shop, card):
     <p class="crumb"><a href="../wiki.html">{t("All cards", "บัตรทั้งหมด")}</a> / <a href="../wiki.html?bank={key}">{t(bank, bank_th)}</a></p>
     <h1>{name}</h1>
     {official_name}{gone}
-    <p class="acts">{star(card)}{link}</p>
+    <p class="acts">{star(card)}{versus(shop, card)}{link}</p>
   </div>
   <div class="hold" data-tilt style="view-transition-name:c-{card}">{shop.face(card, "../", False, True)}</div>
   {quick}{extra}
@@ -373,6 +380,7 @@ def card_page(shop, card):
 <section class="part" id="change"><div class="in"><h2>{t("Changes", "การเปลี่ยนแปลง")}</h2>{log}{note}
   <p class="soft">{t(f"Facts and picture: Bank of Thailand, reported by {bank}, data of", f"ข้อมูลและรูป: ธนาคารแห่งประเทศไทย รายงานโดย{bank_th} ข้อมูลวันที่")} {shop.dates[key]}</p></div></section>
 </div>
+<script src="../lib/atropos/atropos.min.js"></script>
 <script src="../page.js"></script>"""
     return frame(f"{shop.label(card)}, {bank}", f"Offers, points, fees and who can apply for {shop.label(card)}, from official data of {shop.dates[key]}.", body, 1)
 
@@ -389,7 +397,7 @@ def tile(shop, card):
     return f"""<li data-card="{card}" data-find="{find}" data-net="{html.escape(info['network'])}" style="--tint:{shop.colour(card)}">
   <a href="cards/{card}.html"><span class="shelf">{shop.face(card)}</span>{flag}<strong>{shop.title(card)}</strong></a>
   <p>{t("; ".join(s[0] for s in said) or "–", "; ".join(s[1] for s in said) or "–")}</p>
-  <p class="fee">{t("Yearly fee from year 2", "ค่ารายปี ปีถัดไป")} <b>{both(words.yearly(info)[1] or "–")}</b></p>{star(card)}</li>"""
+  <p class="fee">{t("Yearly fee from year 2", "ค่ารายปี ปีถัดไป")} <b>{both(words.yearly(info)[1] or "–")}</b></p>{star(card)}{versus(shop, card)}</li>"""
 
 
 def gallery(shop):
@@ -419,7 +427,7 @@ def gallery(shop):
 
 
 def build(today, docs=DOCS, root=store.ROOT):
-    from . import home  # home.py uses the parts above
+    from . import compare, home  # they use the parts above
     shop = Shop(today, docs, root)
 
     def quote(card, text):  # the same words can stand in two different sentences, so the English belongs to the pair
@@ -442,14 +450,16 @@ def build(today, docs=DOCS, root=store.ROOT):
         "places": [{"key": k, "en": en, "th": th, "kinds": kinds} for k, (kinds, en, th) in calc.PLACES.items()],
     }
     store.write(docs / "cards.js", "// Written by `card-points build`.\nconst WIKI = " + json.dumps(shared, ensure_ascii=False, indent=1) + ";\n")
-    stamps = {name: hashlib.sha256((docs if name == "cards.js" else DOCS).joinpath(name).read_bytes()).hexdigest()[:8]
-              for name in ("cards.js", "page.js", "calc.js", "cards.css")}
+    store.write(docs / "compare-cards.js", compare.data(shop))
+    stamps = {name: hashlib.sha256((docs if name in ("cards.js", "compare-cards.js") else DOCS).joinpath(name).read_bytes()).hexdigest()[:8]
+              for name in ("cards.js", "compare-cards.js", "page.js", "calc.js", "compare.js", "cards.css")}
 
     def save(file, page):
         """A new script gets a new address, so that a browser never runs an old one from its cache on a new page."""
-        store.write(docs / file, re.sub(r'(?<=[/"])(cards\.js|page\.js|calc\.js|cards\.css)"', lambda m: f'{m[1]}?v={stamps[m[1]]}"', page))
+        store.write(docs / file, re.sub(r'(?<=[/"])(cards\.js|compare-cards\.js|page\.js|calc\.js|compare\.js|cards\.css)"', lambda m: f'{m[1]}?v={stamps[m[1]]}"', page))
     save("index.html", home.page(shop))
     save("wiki.html", gallery(shop))
+    save("compare.html", compare.page(shop))
     for card in shop.cards:
         save(f"cards/{card}.html", card_page(shop, card))
     return shop

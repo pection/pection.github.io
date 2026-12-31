@@ -51,6 +51,14 @@ function month(rules, spent, point) {
   return [satang(total(lasting.filter((r) => !r.up_to && !r.min))), satang(total(lasting))];
 }
 
+// {sure, most, net, free} for twelve normal months: baht back, and baht left after the yearly fee. The same as year() in calc.py.
+function year(rules, spent, point, fee = 0, [spend, times] = []) {
+  const [sure, most] = month(rules, spent, point), total = 12 * spent.reduce((sum, p) => sum + p.baht, 0);
+  const free = total > 0 && ((!!spend && total >= spend) || !!times); // money is spent every month, so at least 12 payments a year
+  const minus = (n) => (n < 0 ? -satang(-n) : satang(n));
+  return { sure: satang(sure * 12), most: satang(most * 12), net: minus(sure * 12 - (free ? 0 : fee)), free };
+}
+
 // [{sure, most, cards}], best first. Cards that give the same share one line.
 function rank(cards, amount, kinds, point) {
   const groups = new Map();
@@ -66,4 +74,4 @@ function rank(cards, amount, kinds, point) {
 // Does the official text of a card name a benefit at every one of these places that has not ended?
 const suits = (spots, places, today) => places.every((p) => spots[p] && (!spots[p][0] || spots[p][0] >= today));
 
-if (typeof module !== "undefined") module.exports = { back, miles, month, points, rank, suits, worth };
+if (typeof module !== "undefined") module.exports = { back, miles, month, points, rank, suits, worth, year };

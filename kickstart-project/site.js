@@ -12,7 +12,7 @@
     [/wiki\.html$/, "M3 7h18v11H3zM3 11h18"], [/#(try|find)$/, "M11 4a7 7 0 1 0 0 14 7 7 0 1 0 0-14M16 16l4.500 4.500"],
     [/learn\/(index\.html)?$|#(lessons|weeks|seven)$/, "M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14"], [/diary\/(index\.html)?$/, "M5 4h11l3 3v13H5zM9 10h6M9 14h6"],
     [/#plan$/, "M4 6l1.500 1.500L8 5M4 13l1.500 1.500L8 12M4 20l1.500 1.500L8 19M12 6.500h8M12 13.500h8M12 20.500h8"], [/#(live|day|results|cost)$/, "M4 19h16M6 15l4-5 4 3 5-7"],
-    [/#run$/, "M7 4l12 8-12 8z"], [/#(how|shape)$/, "M4 7h9M17 7h3M4 17h3M11 17h9M13 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0M7 17a2 2 0 1 0 4 0 2 2 0 1 0-4 0"], [/#(read|rules|files)$/, "M6 3h9l4 4v14H6zM10 12h5M10 16h5"],
+    [/compare\.html$/, "M3 6h8v12H3zM13 6h8v12h-8z"], [/#run$/, "M7 4l12 8-12 8z"], [/#(how|shape)$/, "M4 7h9M17 7h3M4 17h3M11 17h9M13 7a2 2 0 1 0 4 0 2 2 0 1 0-4 0M7 17a2 2 0 1 0 4 0 2 2 0 1 0-4 0"], [/#(read|rules|files)$/, "M6 3h9l4 4v14H6zM10 12h5M10 16h5"],
   ];
   const plain = (url) => url.replace(/index\.html(?=$|#|\?)/, "").replace(/\?.*$/, "").replace(/#.*$/, "");
 

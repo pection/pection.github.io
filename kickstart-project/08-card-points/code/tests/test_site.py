@@ -86,7 +86,27 @@ def test_every_filter_leaves_a_card_and_every_card_has_an_entry(tmp_path):
 
 def test_a_changed_script_gets_a_new_address(tmp_path):
     site.build(DAY, tmp_path)
-    for file in ("index.html", "wiki.html", "cards/visa-passion.html"):
+    for file in ("index.html", "wiki.html", "compare.html", "cards/visa-passion.html"):
         page = (tmp_path / file).read_text("utf-8")
         assert re.search(r'cards\.css\?v=[0-9a-f]{8}"', page)
-        assert not re.search(r'(?:cards|page|calc)\.(?:js|css)"', page)
+        assert not re.search(r'(?:cards|page|calc|compare)\.(?:js|css)"', page)
+
+
+def test_every_card_can_be_compared(tmp_path):
+    shop = site.build(DAY, tmp_path)
+    page = {f: (tmp_path / f).read_text("utf-8") for f in ("index.html", "wiki.html", "compare.html")}
+    assert sorted(re.findall(r'data-put="([^"]+)"', page["compare.html"])) == sorted(shop.order)
+    for file in ("index.html", "wiki.html"):
+        assert sorted(re.findall(r'data-vs="([^"]+)"', page[file])) == sorted(shop.order), file
+    more = json.loads((tmp_path / "compare-cards.js").read_text("utf-8").split("const MORE = ")[1].rstrip(";\n"))
+    assert set(more["cards"]) == set(shop.order)
+    assert all(0 <= i < len(more["texts"]) for facts, offers in more["cards"].values() for i in facts + [n for _, a, b in offers for n in (a, b)])
+    assert set(calc.PLACES) | set(words.PERKS) <= set(more["icons"])
+
+
+def test_an_offer_for_other_cards_of_the_bank_is_not_compared(tmp_path):
+    shop = site.build(DAY, tmp_path)
+    more = json.loads((tmp_path / "compare-cards.js").read_text("utf-8").split("const MORE = ")[1].rstrip(";\n"))
+    for card, (_, offers) in more["cards"].items():
+        assert len(offers) == sum(p["kind"] == "card" and card in p["cards"] for p in shop.promos), card
+    assert any(offers for _, offers in more["cards"].values())

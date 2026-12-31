@@ -4,7 +4,7 @@ from pathlib import Path
 
 from . import calc, store, words
 from .icons import icon
-from .site import DOCS, esc, frame, t, ticket
+from .site import DOCS, esc, frame, t, ticket, versus
 
 CODE = "https://github.com/pection/pection.github.io/tree/main/kickstart-project/08-card-points/code"
 WALL = [["visa-platinum", "ttb-absolute", "krungsri-jcb-ultimate", "onesiam-infinite", "tu-gold"],
@@ -36,7 +36,7 @@ def page(shop):
     wall = "".join('<div class="lane">' + "".join(f'<a href="cards/{c}.html" tabindex="-1">{shop.face(c, lazy=False)}</a>'
                                                   for c in lane if c in cards) + "</div>" for lane in WALL)
     deck = "".join(f'<li data-card="{c}" data-bank="{shop.bank_of[c]}" data-find="{esc(" ".join([shop.label(c), cards[c]["network"], *shop.bank(c)]).lower())}"><button type="button" class="pick" data-open="{c}" aria-haspopup="dialog">'
-                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="gain"></span><span class="why"></span></button></li>' for c in shop.order if not cards[c].get("gone"))
+                   f'{shop.face(c)}<i>{icon("check")}</i><b>{shop.title(c)}</b><small class="firmname">{t(*shop.bank(c))}</small><span class="gain"></span><span class="why"></span></button>{versus(shop, c)}</li>' for c in shop.order if not cards[c].get("gone"))
     places = "".join(f'<label class="place"><input type="checkbox" name="place" value="{key}">'
                      f'<span>{icon(key)}{t(en, th)}<small class="num"></small></span></label>' for key, (_, en, th) in calc.PLACES.items() if key not in ("other", "coffee"))
     sorts = "".join(f'<label class="place firm"><input type="radio" name="sort" value="{key}"{" checked" if key == "back" else ""}><span>{icon(look)}{t(en, th)}</span></label>'
@@ -71,7 +71,7 @@ def page(shop):
     <h1>Card points</h1>
     <p class="lede">{t("I am about to pay. Which card gives the most back?", "กำลังจะจ่ายเงิน ใช้บัตรใบไหนได้คืนมากที่สุด")}</p>
     <p class="soft">{t(f"{len(cards)} credit cards from {len(shop.banks)} companies in Thailand in one wiki: pictures, benefits, fees and who can apply. The next pull updates it and remembers what changed.", f"รวมบัตรเครดิต {len(cards)} ใบจาก {len(shop.banks)} บริษัทในไทยไว้ในวิกิเดียว มีรูป สิทธิประโยชน์ ค่าธรรมเนียม และคุณสมบัติผู้สมัคร ดึงครั้งต่อไปจะอัปเดตให้และจำไว้ว่าอะไรเปลี่ยน")}</p>
-    <p class="acts"><a class="btn go" href="#match">{t("Find my matching card", "หาบัตรที่เหมาะกับฉัน")}</a><a class="btn" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Filter the cards", "กรองหาบัตร")}</a><a class="btn" href="{CODE}">{t("Code", "โค้ด")}</a></p>
+    <p class="acts"><a class="btn go" href="#match">{t("Find my matching card", "หาบัตรที่เหมาะกับฉัน")}</a><a class="btn" href="wiki.html">{t(f"See all {len(cards)} cards", f"ดูบัตรทั้ง {len(cards)} ใบ")}</a><a class="btn" href="#try">{t("Filter the cards", "กรองหาบัตร")}</a><a class="btn" href="compare.html">{t("Compare cards", "เทียบบัตร")}</a></p>
   </div>
   <div class="wall" id="wall"><div class="lanes" aria-hidden="true">{wall}</div><button type="button" class="btn hush" id="hush" hidden></button></div>
 </div></section>

@@ -137,6 +137,29 @@ console.log(JSON.stringify(cards.map((c) => months.map((m) => month(c, m, 0.1)))
     assert json.loads(out) == [[list(calc.month(rs, m)) for m in months] for rs in ALL.values()]
 
 
+def test_a_year_takes_off_the_fee_unless_the_spending_waives_it():
+    one = [{"where": ["any"], "percent": 1}]
+    assert calc.year(one, {"other": 1000}, fee=500) == (120, 120, -380, False)
+    assert calc.year(one, {"other": 1000}, fee=500, waiver=(12000, None)) == (120, 120, 120, True)
+    assert calc.year(one, {"other": 1000}, fee=500, waiver=(12001, None)) == (120, 120, -380, False)
+    assert calc.year(one, {"other": 1000}, fee=500, waiver=(None, 12)) == (120, 120, 120, True)
+    assert calc.year(one, {}, fee=500, waiver=(None, 12)) == (0, 0, -500, False)  # no payment, no waiver
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="needs Node to run the browser code")
+def test_the_browser_counts_a_year_the_same_way():
+    asked = [(card, {"other": spend}, fee, waiver) for card in ALL for spend in (0, 123.45, 15000) for fee, waiver in ((0, (None, None)), (1605.5, (100000, None)), (99000, (None, None)), (500, (None, 1)))]
+    plain = {c: [{k: (str(v) if k == "until" else v) for k, v in r.items() if k not in ("cards", "quote")} for r in rs] for c, rs in ALL.items()}
+    script = f"""const {{year}} = require({json.dumps(str(site.DOCS / 'calc.js'))});
+const [cards, asked] = JSON.parse(require("fs").readFileSync(0, "utf8"));
+console.log(JSON.stringify(asked.map(([c, spent, fee, waiver]) => {{ const y = year(cards[c], spent, 0.1, fee, waiver); return [y.sure, y.most, y.net, y.free]; }})));"""
+    given = json.dumps([plain, [[c, [{"kinds": calc.PLACES[p][0], "baht": b} for p, b in spent.items()], fee, waiver] for c, spent, fee, waiver in asked]])
+    out = subprocess.run(["node", "-e", script], input=given, capture_output=True, text=True, check=True).stdout
+    for (c, spent, fee, waiver), got in zip(asked, json.loads(out)):
+        want = calc.year(ALL[c], spent, fee=fee, waiver=waiver)
+        assert got[3] == want[3] and got[:3] == pytest.approx(want[:3], abs=0.011), (c, spent, fee)
+
+
 # Worked out on paper from the official text: (points), (miles)
 @pytest.mark.parametrize("card, amount, place, points, miles", [
     ("ktc-049-ktc-vs-rop", 1000, "other", (40, 40), (20, 20)),  # 2 KTC ROP points are 1 mile

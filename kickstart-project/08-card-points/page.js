@@ -20,6 +20,54 @@
     keep();
   });
 
+  // The cards to compare, at most four. A bar at the bottom shows them on every page but the comparison itself.
+  const MOST = 4, BASE = new URL(".", document.currentScript.src).href, slugs = (list) => [...new Set(list)].filter((c) => /^[a-z0-9-]+$/.test(c)).slice(0, MOST);
+  const rivals = {
+    list: (() => { try { return slugs(JSON.parse(localStorage.getItem("compare-cards") || "[]")); } catch { return []; } })(),
+    set(list) { rivals.list = slugs(list); try { localStorage.setItem("compare-cards", JSON.stringify(rivals.list)); } catch {} rivals.show(); },
+    link: () => `${BASE}compare.html?cards=${rivals.list.join(",")}`,
+    show(full = false) {
+      for (const b of all("[data-vs]")) b.setAttribute("aria-pressed", rivals.list.includes(b.dataset.vs));
+      if (!tray) return;
+      const n = rivals.list.length;
+      tray.hidden = !n;
+      document.documentElement.classList.toggle("tray", n > 0);
+      tray.querySelector(".pile").innerHTML = rivals.list.map((c) => `<span class="face"><img src="${BASE}img/${c}.webp" alt=""></span>`).join("");
+      tray.querySelector("p").innerHTML = full ? both("Four cards at most. Take one away first.", "เทียบได้ไม่เกิน 4 ใบ เอาออกก่อนหนึ่งใบ") : n > 1 ? both(`${n} cards to compare`, `เทียบ ${n} ใบ`) : both("Add one more card to compare", "เลือกอีกหนึ่งใบเพื่อเทียบ");
+      const go = tray.querySelector("a");
+      go.hidden = n < 2;
+      go.href = rivals.link();
+    },
+  };
+  const tray = one("vs") ? null : document.createElement("div");
+  if (tray) {
+    tray.className = "wallet rivalbar";
+    tray.hidden = true;
+    tray.innerHTML = `<div class="in"><div class="pile"></div><p role="status"></p><button type="button" class="link">${both("Clear", "ล้าง")}</button><a class="btn go">${both("Compare", "เทียบเลย")}</a></div>`;
+    tray.querySelector("button").addEventListener("click", () => rivals.set([]));
+    document.body.append(tray);
+  }
+  document.addEventListener("click", (e) => {
+    const slug = e.target.closest("[data-vs]")?.dataset.vs;
+    if (!slug) return;
+    const has = rivals.list.includes(slug);
+    if (!has && rivals.list.length === MOST) return rivals.show(true);
+    rivals.set(has ? rivals.list.filter((c) => c !== slug) : [...rivals.list, slug]);
+  });
+  addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); }); // back from the comparison, where the list may have changed
+
+  // A picture of a card that turns towards the mouse or a finger, with the Atropos library in lib/
+  const tilt = (box) => {
+    const face = box.querySelector(".face"), shell = document.createElement("div");
+    if (calm || !window.Atropos || !face) return { destroy() {} };
+    shell.className = `atropos${face.classList.contains("tall") ? " tall" : ""}`;
+    shell.innerHTML = '<div class="atropos-scale"><div class="atropos-rotate"><div class="atropos-inner"></div></div></div>';
+    face.replaceWith(shell);
+    shell.querySelector(".atropos-inner").append(face);
+    return Atropos({ el: shell, rotateTouch: "scroll-y", activeOffset: 26, rotateXMax: 13, rotateYMax: 13, shadow: false, highlight: false });
+  };
+  globalThis.Cards = { both, tilt, today, rivals };
+
   // Offers leave after their last day
   for (const el of all("[data-until]")) {
     const left = Math.round((Date.parse(el.dataset.until) - Date.parse(today)) / 864e5);
@@ -262,7 +310,7 @@
       const where = spots(), row = (en, th, what) => `<div><dt>${both(en, th)}</dt><dd>${what}</dd></div>`;
       const at = both(where.map((p) => p.en).join(", "), where.map((p) => p.th).join(", "));
       detail.innerHTML = `<button type="button" class="btn shut" data-shut>${both("Close", "ปิด")}</button>
-        <div class="head">${li.querySelector(".face").outerHTML}<div><h3 id="detailname">${li.querySelector("b").innerHTML}</h3><p>${li.querySelector(".firmname").innerHTML}</p></div></div>
+        <div class="head">${li.querySelector(".face").outerHTML}<div><h3 id="detailname">${li.querySelector("b").innerHTML}</h3><p>${li.querySelector(".firmname").innerHTML}</p>${li.querySelector("[data-vs]").outerHTML}</div></div>
         <dl>${row(`${baht(size())} baht spent`, `ใช้จ่าย ${baht(size())} บาท`, `${gain(slug, v, "back")}<small>${at}</small>`)}${row("Points", "คะแนน", gain(slug, v, "points"))}${row("Airline miles", "ไมล์สะสม", gain(slug, v, "miles"))}${row("Airport lounge", "เลานจ์สนามบิน", gain(slug, v, "lounge"))}${row("Yearly fee from year 2", "ค่ารายปี ปีถัดไป", gain(slug, v, "fee"))}${row("Lowest salary", "เงินเดือนขั้นต่ำ", income(slug))}</dl>
         ${said.size ? `<ul>${[...said.values()].map((s) => `<li><strong>${both(s.at.map((p) => p.en).join(", "), s.at.map((p) => p.th).join(", "))}</strong><q></q></li>`).join("")}</ul>` : `<p>${both("Its text names none of the places and benefits on this page.", "ข้อความของบัตรไม่ได้ระบุร้านหรือสิทธิ์ที่อยู่ในหน้านี้")}</p>`}
         <p class="acts"><button type="button" class="btn go" data-own></button><a class="btn" href="cards/${slug}.html">${both("Everything about this card", "ดูข้อมูลทั้งหมดของบัตร")}</a></p>`;
@@ -333,23 +381,23 @@
     const match = () => {
       const range = [read(quiz.elements.low), read(quiz.elements.high)], wishes = all("[name=wish]:checked", quiz).map((i) => i.value);
       const spent = all("[data-spend]", quiz).map((i) => ({ kinds: WIKI.places.find((p) => p.key === i.dataset.spend).kinds, baht: Math.min(Math.max(Number(i.value) || 0, 0), 1e7) })).filter((p) => p.baht);
-      const year = 12 * spent.reduce((sum, p) => sum + p.baht, 0);
+      const total = 12 * spent.reduce((sum, p) => sum + p.baht, 0);
       tellFloor(quiz.querySelector("[data-floor]"), range);
       const judge = (li) => {
         const slug = li.dataset.card, card = known.get(slug), fee = WIKI.fee[slug] ?? 0, [spend, times] = WIKI.waiver[slug] ?? [];
-        const [sure, most] = card ? month(card.rules, spent, point()) : [0, 0], free = !!year && ((spend && year >= spend) || !!times); // money is spent every month, so at least 12 payments a year
+        const got = year(card?.rules ?? [], spent, point(), fee, WIKI.waiver[slug]);
         const rated = !!card?.rules.some((r) => r.unit !== "other" && !r.until);
-        return { li, slug, fee, spend, times, free, rated, sure: satang(sure * 12), most: satang(most * 12), net: satang(sure * 12 - (free ? 0 : fee)) };
+        return { li, slug, fee, spend, times, rated, ...got };
       };
       const able = (from) => deck.filter((li) => opens(li.dataset.card, [from, range[1]]) && suits(WIKI.spots[li.dataset.card], wishes, today)).map(judge);
       const sorted = (list_) => list_.filter((c) => c.rated).sort((a, b) => b.net - a.net || b.most - a.most || a.fee - b.fee);
       const fit = able(range[0]), ranked = sorted(fit), loose = fit.filter((c) => !c.rated);
-      if (!year || !range[1] || !fit.length) {
-        found.innerHTML = `<p class="lede">${!range[1] ? both("Type your salary.", "ใส่เงินเดือนก่อน") : !year ? both("Type what you spend in a month.", "ใส่ยอดใช้จ่ายต่อเดือน") : both("No card fits all of this. Take one wish away, or check the salary.", "ไม่มีบัตรที่ตรงทุกข้อ ลองเอาสิทธิ์ออกหนึ่งข้อ หรือตรวจเงินเดือนอีกครั้ง")}</p>`;
+      if (!total || !range[1] || !fit.length) {
+        found.innerHTML = `<p class="lede">${!range[1] ? both("Type your salary.", "ใส่เงินเดือนก่อน") : !total ? both("Type what you spend in a month.", "ใส่ยอดใช้จ่ายต่อเดือน") : both("No card fits all of this. Take one wish away, or check the salary.", "ไม่มีบัตรที่ตรงทุกข้อ ลองเอาสิทธิ์ออกหนึ่งข้อ หรือตรวจเงินเดือนอีกครั้ง")}</p>`;
         return;
       }
       const cost = (c) => !c.fee ? both("No yearly fee", "ไม่มีค่ารายปี")
-        : c.free ? (c.spend && year >= c.spend ? both(`Yearly fee of ${baht(c.fee)} baht is waived from ${baht(c.spend)} baht of spending a year. You spend ${baht(year)}.`, `ยกเว้นค่ารายปี ${baht(c.fee)} บาท เมื่อใช้ครบ ${baht(c.spend)} บาทต่อปี คุณใช้ ${baht(year)} บาท`)
+        : c.free ? (c.spend && total >= c.spend ? both(`Yearly fee of ${baht(c.fee)} baht is waived from ${baht(c.spend)} baht of spending a year. You spend ${baht(total)}.`, `ยกเว้นค่ารายปี ${baht(c.fee)} บาท เมื่อใช้ครบ ${baht(c.spend)} บาทต่อปี คุณใช้ ${baht(total)} บาท`)
           : c.times > 1 ? both(`Yearly fee of ${baht(c.fee)} baht is waived when you pay ${c.times} times a year`, `ยกเว้นค่ารายปี ${baht(c.fee)} บาท เมื่อใช้บัตร ${c.times} ครั้งต่อปี`) : both(`Yearly fee of ${baht(c.fee)} baht only when the card is not used for a year`, `คิดค่ารายปี ${baht(c.fee)} บาท เฉพาะเมื่อไม่ใช้บัตรเลยหนึ่งปี`))
         : both(`Yearly fee of ${baht(c.fee)} baht is taken off`, `หักค่ารายปี ${baht(c.fee)} บาทแล้ว`) + (c.spend ? `<small>${both(`waived from ${baht(c.spend)} baht of spending a year`, `ยกเว้นเมื่อใช้ครบ ${baht(c.spend)} บาทต่อปี`)}</small>` : "");
       const pack = [...ranked, ...loose], cheap = range[0] ? sorted(able(0))[0] : null, face = (c) => c.li.querySelector(".face").outerHTML;
@@ -358,6 +406,7 @@
         <ul class="strip">${pack.map((c, i) => `<li><button type="button" data-at="${i}" aria-label="${c.li.querySelector("b").textContent.replaceAll('"', "")}">${face(c)}<b class="num">${c.rated ? baht(c.net) : "?"}</b></button></li>`).join("")}</ul>
         <div class="shown"></div>
         ${cheap && (!ranked.length || cheap.net > ranked[0].net) ? `<p class="soft">${both(`A hidden card for lower salaries gives more: ${baht(cheap.net)} baht a year.`, `มีใบสำหรับรายได้ต่ำกว่าที่ซ่อนไว้และได้มากกว่า ${baht(cheap.net)} บาทต่อปี`)} <button type="button" class="link" data-wide>${both("Show them too", "แสดงด้วย")}</button></p>` : ""}
+        ${pack.length > 1 ? `<p class="acts"><a class="btn" href="compare.html?cards=${pack.slice(0, 3).map((c) => c.slug).join(",")}">${pack.length > 2 ? both("Compare the first 3", "เทียบ 3 ใบแรก") : both("Compare these two", "เทียบสองใบนี้")}</a></p>` : ""}
         ${loose.length ? `<p class="soft">${both(`${loose.length} of these cards stand last with a “?”, because their texts state no lasting rate.`, `${loose.length} ใบอยู่ท้ายสุดและมีเครื่องหมาย “?” เพราะข้อความไม่ได้บอกอัตราถาวร`)}</p>` : ""}`;
       const strip = found.querySelector(".strip"), buttons = [...strip.querySelectorAll("button")], steps = [...found.querySelectorAll("[data-step]")];
       // Another card takes the big place. Only the row of small cards scrolls, never the page.
@@ -416,15 +465,7 @@
     after.push(show);
   }
 
-  // The card on its own page turns towards the pointer
-  for (const box of calm ? [] : all("[data-tilt]")) {
-    box.addEventListener("pointermove", (e) => {
-      const r = box.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      box.style.setProperty("--ry", `${(x - 0.5) * 22}deg`); box.style.setProperty("--rx", `${(0.5 - y) * 18}deg`);
-      box.style.setProperty("--gx", `${x * 100}%`); box.style.setProperty("--gy", `${y * 100}%`);
-    });
-    box.addEventListener("pointerleave", () => { for (const v of ["--rx", "--ry"]) box.style.removeProperty(v); });
-  }
+  for (const box of all("[data-tilt]")) tilt(box); // the card on its own page
 
   // The tab of the part you are reading
   const tabs = all(".tabs a");
@@ -439,4 +480,5 @@
     mark();
   }
   stars();
+  rivals.show();
 }
