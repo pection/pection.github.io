@@ -78,6 +78,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .btn.go{background:var(--accent);border-color:var(--accent);color:var(--on)}
 .btn.go:hover{background:color-mix(in srgb,var(--accent) 84%,var(--text))}
 .btn:disabled{opacity:.4;cursor:default}
+.sheet .btn{--text:var(--paperink);--on:var(--paper);--raise:color-mix(in srgb,var(--paperink) 9%,var(--paper))} /* on a light section the words must be dark */
 
 /* The thing to play with */
 .console{padding:20px;border:1px solid var(--line2);border-radius:18px;background:var(--raise);box-shadow:0 40px 90px -50px #000}
