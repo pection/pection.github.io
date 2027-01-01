@@ -37,6 +37,10 @@ list:
 
 # The twenty-three trial designs. id = the folder in templates/ and the picture in templates/img/small/. The switch shows them first, and the four above last.
 templates:
+  - { id: summit, label: Summit }
+  - { id: deskbook, label: Book on a desk }
+  - { id: ribbon, label: Ribbon }
+  - { id: bubble, label: Bubble }
   - { id: car, label: Driving world }
   - { id: keyboard, label: 3D keyboard }
   - { id: computer, label: Old computer }
@@ -56,7 +60,3 @@ templates:
   - { id: cards, label: Card deck }
   - { id: chat, label: Chat }
   - { id: editor, label: Code editor }
-  - { id: summit, label: Summit }
-  - { id: deskbook, label: Book on a desk }
-  - { id: ribbon, label: Ribbon }
-  - { id: bubble, label: Bubble }
