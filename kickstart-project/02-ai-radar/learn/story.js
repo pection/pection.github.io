@@ -181,6 +181,17 @@ class Stage {
 }
 window.Stage = Stage; // look.py draws every scene at once with it
 
+// A cover is one scene on another page, for example on the list of papers. It is drawn when the reader gets there.
+for (const svg of document.querySelectorAll("svg[data-cover]")) {
+  new IntersectionObserver(([seen], self) => {
+    if (!seen.isIntersecting) return;
+    self.disconnect();
+    const { ground, draw } = JSON.parse(svg.dataset.cover);
+    new Stage(svg).show(draw, ground);
+  }, { threshold: 0.1 }).observe(svg);
+}
+if (!$("#story")) return;
+
 const story = JSON.parse($("#story").textContent);
 const pip = (n) => `<i${n ? ` class="${n}"` : ""}></i>`;
 
@@ -289,7 +300,7 @@ function ask() {
 function finish() {
   card.replaceChildren(
     paragraph({ en: "You got every idea right.", th: "ตอบถูกครบทุกเรื่องแล้ว" }, "question"),
-    paragraph({ en: "Now read the full lesson below. It says the same thing with math and code.", th: "ต่อไปลองอ่านบทเรียนเต็มด้านล่าง เรื่องเดียวกัน แต่เล่าด้วยสูตรและโค้ด" }, ""),
+    paragraph(story.after ?? { en: "Now read the full lesson below. It says the same thing with math and code.", th: "ต่อไปลองอ่านบทเรียนเต็มด้านล่าง เรื่องเดียวกัน แต่เล่าด้วยสูตรและโค้ด" }, ""),
     button({ en: "Ask me again", th: "ถามใหม่อีกรอบ" }, "btn", () => { right.clear(); queue = story.quiz.map((_, n) => n); ask(); }),
   );
   card.classList.add("passed");
