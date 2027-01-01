@@ -1,0 +1,87 @@
+@font-face { font-family: "Sofia Condensed"; src: url(sofia-condensed-latin.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Inter Tight"; src: url(/assets/fonts/inter-tight-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --air: #e6e9ec; --ink: #101317; --gray: #4b525b; --night: #0d0f12; --moon: #f1f4f6; --found: #16e05c; --big: "Sofia Condensed", "Arial Narrow", sans-serif; --text: "Inter Tight", system-ui, sans-serif; --side: clamp(20px, 3.4vw, 64px); }
+* { box-sizing: border-box; }
+html { background: var(--air); color: var(--ink); overflow-x: clip; scroll-padding-top: 90px; }
+body { margin: 0; overflow-x: clip; font: 450 17px/1.5 var(--text); }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+main { position: relative; }
+h1, h2, h3 { font-family: var(--big); font-weight: 850; line-height: .9; letter-spacing: -.01em; margin: 0; text-wrap: balance; overflow-wrap: break-word; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid #0058d3; outline-offset: 4px; }
+.button { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; background: var(--ink); color: var(--moon); font-weight: 600; text-decoration: none; transition: background-color .2s, color .2s; }
+.button:hover { background: var(--found); color: var(--ink); }
+
+header { position: fixed; z-index: 4; inset: 0 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 20px var(--side); pointer-events: none; }
+header a { pointer-events: auto; text-decoration: none; }
+nav { display: flex; gap: 4px; }
+nav a { padding: 9px 16px; background: var(--ink); color: var(--moon); font-weight: 550; transition: background-color .2s, color .2s; }
+nav a:hover { background: var(--found); color: var(--ink); }
+/* the name in a box. While the files load, the box closes around it in the middle of the screen. */
+#logo { position: relative; padding: 8px 12px; font-weight: 650; background: var(--air); transition: background-color .4s, color .4s, transform 1s cubic-bezier(.7, 0, .2, 1); transform-origin: 0 0; }
+#logo i { position: absolute; inset: 0; transform: scale(calc(1 + var(--left, 0) * 1.5), calc(1 + var(--left, 0) * 6)); transition: transform .5s cubic-bezier(.2, .8, .2, 1); border: 3px solid var(--found); }
+.js:not(.flat, .ready) #logo { transform: translate(calc(50vw - var(--side) - 100%), calc(50svh - 20px - 100%)) scale(2); }
+.js:not(.flat, .ready) nav, .js:not(.flat, .ready) .say { opacity: 0; }
+nav, .say { transition: opacity .6s .9s; }
+.night #logo { background: var(--night); color: var(--moon); }
+
+#fly { height: 540svh; }
+.pin { position: sticky; z-index: 4; top: 0; height: 100svh; overflow: clip; pointer-events: none; }   /* over the boxes, so that no box is drawn across the words */
+h1 { position: absolute; inset: 22svh var(--side) auto; font-size: clamp(90px, 20vw, 330px); }
+.js:not(.flat) h1 { opacity: 0; }
+.say { position: absolute; right: var(--side); bottom: 26px; display: flex; align-items: center; gap: 28px; max-width: 700px; pointer-events: auto; }
+.say p { background: var(--air); padding: 4px 8px; }
+.say .button { flex: none; }
+
+#boxes { position: fixed; z-index: 3; inset: 0; overflow: clip; pointer-events: none; }
+#boxes a { position: absolute; left: 0; top: 0; border: 3px solid var(--found); pointer-events: auto; }
+#boxes b { position: absolute; left: -3px; bottom: 100%; padding: 2px 8px 3px; background: var(--found); color: var(--ink); font-weight: 650; font-size: 15px; line-height: 1.3; white-space: nowrap; }
+#boxes a:hover { outline: 3px solid var(--found); }
+#boxes [hidden] { display: none; }
+
+#grid { padding: clamp(60px, 9vw, 150px) var(--side) 48svh; }
+#grid > h2, #works { max-width: 1480px; margin-inline: auto; }
+#grid > h2 { font-size: clamp(56px, 8.6vw, 150px); }
+#works { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 62px 28px; margin-top: clamp(40px, 5vw, 80px); padding: 0; list-style: none; scroll-margin-top: 110px; }
+#works a { display: block; text-decoration: none; }
+.hole { display: block; aspect-ratio: 1.6; margin-bottom: 20px; }
+.hole img { display: block; width: 100%; height: 100%; border-radius: 6px; }
+.js:not(.flat) .hole img { visibility: hidden; }
+#works h3 { font-size: 34px; }
+#works a:hover h3, #works a:focus-visible h3 { text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--found); text-underline-offset: .12em; }
+#works .line { margin-top: 8px; font-weight: 550; }
+#works .by, #works .result { color: var(--gray); font-size: 16px; }
+#works .by { margin-top: 6px; }
+
+#contact { min-height: 130svh; color: var(--moon); }
+#contact > div { position: sticky; top: 0; min-height: 100svh; display: flex; flex-direction: column; justify-content: center; align-items: start; gap: 20px; padding: 100px var(--side) 90px; }
+#contact h2 { font-size: clamp(64px, 11vw, 190px); max-width: 4.6em; line-height: .84; }
+#contact p { max-width: 24em; font-size: 18px; }
+#contact p:has(.mail) { max-width: none; }
+.mail { font: 800 clamp(26px, 3.2vw, 54px)/1.1 var(--big); overflow-wrap: anywhere; }
+.mail:hover { color: var(--found); }
+#contact ul { display: flex; flex-wrap: wrap; gap: 4px 24px; list-style: none; margin: 0; padding: 0; }
+#contact li a { display: inline-block; padding: 8px 0; }
+#contact :focus-visible { outline-color: var(--found); }
+
+@media (max-width: 1080px) { #works { grid-template-columns: repeat(3, minmax(0, 1fr)); } .say { bottom: 78px; } }
+@media (max-aspect-ratio: 19/20) { #contact > div { justify-content: end; padding-bottom: 96px; gap: 14px; } }
+@media (max-width: 760px) {
+  header { padding-block: 12px; }
+  #logo { padding: 7px 10px; }
+  nav a { padding: 8px 12px; }
+  .say { left: var(--side); bottom: 78px; flex-direction: column; align-items: start; gap: 12px; }
+  #works { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 16px; }
+  #works h3 { font-size: 27px; }
+  #works .result { display: none; }
+  .hole { margin-bottom: 12px; }
+  #contact h2 { font-size: 62px; }
+}
+@media (prefers-reduced-motion: reduce) { *, i { transition: none !important; } #fly { height: 130svh; } }
+
+/* without 3D the page is a plain list of the works */
+:is(.flat, :root:not(.js)) canvas, :is(.flat, :root:not(.js)) #boxes { display: none; }
+:is(.flat, :root:not(.js)) #fly { height: 100svh; }
+:is(.flat, :root:not(.js)) h1 { font-size: clamp(72px, 13vw, 210px); }
+:is(.flat, :root:not(.js)) #contact { min-height: 100svh; background: var(--night); }

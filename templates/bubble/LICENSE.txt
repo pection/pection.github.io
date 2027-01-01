@@ -1,0 +1,3 @@
+The code, text and pictures of this page belong to the site. Only the parts below come from outside.
+
+The 3D library is in ../lib, with its own licence. The fonts are in /assets/fonts, with their licence in OFL.txt.

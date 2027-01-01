@@ -31,8 +31,10 @@ After a content change, make the CV PDF again so it matches the site (see below)
 
 ### Trial designs
 
-`templates/` holds nineteen trial designs of this site, live at https://pection.github.io/templates/. Each folder is a finished page,
-built from an outside template with the text and papers of this site. The licence of each template is in its `LICENSE.txt`.
+`templates/` holds twenty-three trial designs of this site, live at https://pection.github.io/templates/. Each folder is a finished page.
+The first nineteen are built from an outside template with the text and papers of this site. The licence of each template is in its `LICENSE.txt`.
+The last four (`summit`, `deskbook`, `ribbon`, `bubble`) use no template, only ideas from other sites, which `templates/index.html` names. Each one is an `index.html`, a `.css` and a `.js` file.
+They share `templates/lib/`: `three.js` for 3D, `kit.js` with small helpers, and pictures and short films of the twelve works. `templates/lib/three.entry.js` says how to make `three.js` again with more parts.
 They do not read `_data/`, so a content change does not reach them. Search engines are told to skip them.
 The switch at the bottom of the home page opens them too, and `templates/bar.js` puts the same list on each of them. There the keys O and P open the design before and the next one (Alt + O or P inside a text field).
 To remove one, delete its folder, its line in `_data/designs.yml` and its entry in `templates/index.html`.
@@ -208,7 +210,7 @@ Open http://localhost:4000. The page reloads when you save a file.
 
 ## The four designs of the home page
 
-The home page exists in four designs with the same content. A switch at the bottom of the page opens the others, and its button "All 23" shows the nineteen trial designs and these four, with pictures.
+The home page exists in four designs with the same content. A switch at the bottom of the page opens the others, and its button "All 27" shows the twenty-three trial designs and these four, with pictures.
 
 | Design | Address | Look |
 |---|---|---|

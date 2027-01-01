@@ -1,0 +1,12 @@
+The code, text and pictures of this page belong to the site. Only the parts below come from outside.
+
+desk.glb: parts of five models from Poly Haven, made smaller, all CC0
+https://polyhaven.com/a/magnifying_glass_01
+https://polyhaven.com/a/tea_set_01
+https://polyhaven.com/a/potted_plant_04
+https://polyhaven.com/a/stationery_supplies
+https://polyhaven.com/a/round_spectacles
+
+wood-diff.webp, wood-nor.webp, wood-arm.webp: "Black Walnut Veneer 01" from Poly Haven, https://polyhaven.com/a/black_walnut_veneer_01, CC0
+
+The 3D library is in ../lib, with its own licence. The fonts are in /assets/fonts, with their licence in OFL.txt.

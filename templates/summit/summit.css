@@ -1,0 +1,80 @@
+@font-face { font-family: "Anybody"; src: url(/assets/fonts/anybody-latin.woff2) format("woff2"); font-weight: 100 900; font-stretch: 50% 150%; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url(/assets/fonts/dm-sans-latin.woff2) format("woff2"); font-weight: 100 1000; font-display: swap; }
+:root { --night: #07080a; --stone: #14161a; --line: #ffffff2e; --snow: #f2f4f6; --fog: #a9b0ba; --wide: "Anybody", "Arial Black", sans-serif; --text: "DM Sans", system-ui, sans-serif; --side: clamp(20px, 4vw, 64px); }
+* { box-sizing: border-box; }
+html { background: var(--night); color: var(--snow); overflow-x: clip; }
+body { margin: 0; overflow-x: clip; font: 400 17px/1.5 var(--text); }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; opacity: 0; transition: opacity 1.2s; }
+.ready canvas { opacity: 1; }
+canvas.over { cursor: pointer; }
+canvas.drag { cursor: grabbing; }
+#load { position: fixed; z-index: 5; left: 0; bottom: 0; width: 100%; height: 3px; background: var(--snow); transform: scaleX(0); transform-origin: left; transition: transform .3s, opacity .5s; }
+.ready #load { opacity: 0; }
+h1, h2, h3 { font-family: var(--wide); font-stretch: 130%; font-weight: 560; line-height: 1; margin: 0; letter-spacing: -.02em; text-wrap: balance; overflow-wrap: break-word; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--snow); outline-offset: 4px; border-radius: 4px; }
+main { position: relative; pointer-events: none; }
+main a, main button, #all { pointer-events: auto; }
+nav { position: fixed; z-index: 4; top: 0; right: 0; display: flex; gap: 8px; padding: 18px var(--side); }
+nav a { padding: 9px 18px; border-radius: 20px; background: #0a0b0ecc; text-decoration: none; transition: background-color .2s, color .2s; }
+nav a:hover { background: var(--snow); color: var(--night); }
+.button, button { display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; border: 1px solid var(--line); border-radius: 23px; background: #0a0b0ecc; color: var(--snow); font: 500 16px/1 var(--text); text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s; }
+.button:hover, button:hover { background: var(--snow); color: var(--night); }
+
+#fall { height: 520svh; }
+.pin { position: sticky; top: 0; height: 100svh; }
+#hero { position: absolute; inset: 0; padding-inline: 26px; display: grid; place-content: center; justify-items: center; gap: 20px; text-align: center; background: radial-gradient(closest-side, #07080af2 0, #07080ad9 34%, #07080a00 62%); }
+h1 { font-size: clamp(33px, 4.5vw, 74px); line-height: .96; }
+#hero p { max-width: 21em; font-size: 18px; color: var(--snow); }
+#hint { position: absolute; inset: auto 0 84px; text-align: center; font: 560 clamp(22px, 2.4vw, 36px)/1.1 var(--wide); font-stretch: 130%; opacity: 0; text-shadow: 0 0 24px var(--night), 0 0 6px var(--night); }
+.caption::before { content: ""; position: absolute; z-index: -1; inset: -190px calc(var(--side) * -1) -84px; background: radial-gradient(farthest-side at 0 100%, #07080af5 12%, #07080ab3 46%, #07080a00) 0 0 / 74% 100% no-repeat; }
+.caption { position: absolute; z-index: 1; inset: auto var(--side) 84px; display: flex; justify-content: space-between; align-items: end; gap: 24px; opacity: 0; }
+#now { max-width: 30em; text-shadow: 0 0 20px var(--night), 0 1px 3px var(--night); }
+#now h2 { font-size: clamp(30px, 3.6vw, 58px); }
+#now p { margin: 12px 0 18px; }
+.steps { display: flex; gap: 10px; }
+
+#all { position: relative; padding: clamp(80px, 11vw, 170px) var(--side); background: linear-gradient(#07080a00, var(--night) 90px); }
+#all h2, #contact h2 { font-size: clamp(32px, 4.6vw, 76px); max-width: 1320px; margin-inline: auto; }
+#works { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 56px 32px; max-width: 1320px; margin: clamp(40px, 5vw, 76px) auto 0; padding: 0; list-style: none; }
+#works li { min-width: 0; }
+#works a { display: block; text-decoration: none; }
+#works img { display: block; width: 100%; height: auto; border-radius: 6px; margin-bottom: 16px; filter: brightness(.86); transition: filter .25s; }
+#works a:hover img { filter: none; }
+#works a:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .2em; }
+#works h3 { font-size: 22px; margin-bottom: 8px; }
+#works .by, #works .result { color: var(--fog); font-size: 16px; }
+#works .by { margin-top: 8px; }
+
+#contact { position: relative; min-height: 100svh; display: flex; align-items: center; padding: 110px var(--side); background: linear-gradient(var(--night), #07080a00 34%), linear-gradient(90deg, #07080ae6, #07080a00 58%); }
+#contact > div { max-width: 1320px; width: 100%; margin-inline: auto; }
+#contact h2, #contact p { max-width: 12em; margin-left: 0; }
+#contact p { max-width: 27em; margin-top: 20px; }
+#contact p:has(.mail) { max-width: none; }
+.mail { font: 560 clamp(18px, 2vw, 30px)/1.2 var(--wide); font-stretch: 110%; overflow-wrap: anywhere; }
+#contact ul { display: flex; flex-wrap: wrap; gap: 6px 26px; list-style: none; margin: 22px 0 0; padding: 0; }
+#contact li a { display: inline-block; padding: 8px 0; }
+#contact .small { color: var(--fog); font-size: 15px; margin-top: 30px; }
+
+#tag { position: fixed; z-index: 3; left: 0; top: 0; pointer-events: none; opacity: 0; transition: opacity .15s; }
+#tag.on { opacity: 1; }
+#tag b, #tag span { position: relative; left: 20px; top: 16px; display: block; width: max-content; max-width: 17em; padding: 3px 9px; background: var(--snow); color: var(--night); font-weight: 600; }
+#tag.flip b, #tag.flip span { left: auto; right: 20px; margin-left: auto; }
+#tag span { font-weight: 400; font-size: 15px; line-height: 1.35; padding-bottom: 6px; }
+
+/* without 3D the page is a plain list of the works */
+:is(.flat, :root:not(.js)) canvas, :is(.flat, :root:not(.js)) #load, :is(.flat, :root:not(.js)) #hint, :is(.flat, :root:not(.js)) .caption { display: none; }
+:is(.flat, :root:not(.js)) #fall { height: 100svh; }
+:is(.flat, :root:not(.js)) #all, :is(.flat, :root:not(.js)) #contact { background: none; }
+
+@media (max-width: 760px) {
+  nav { inset: 0 0 auto; justify-content: space-between; padding-block: 12px; }
+  #hint, .caption { bottom: 78px; }
+  .caption { flex-direction: column; align-items: start; gap: 14px; }
+  #now p { margin: 8px 0 14px; max-width: 21em; }
+  #contact { align-items: end; padding-bottom: 100px; }
+}
+@media (max-height: 560px) { #hero { gap: 12px; } #hero p { max-width: 30em; } }
+@media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; } #fall { height: 200svh; } }

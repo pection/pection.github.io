@@ -1,0 +1,7 @@
+// The parts of three.js that the designs summit, deskbook, ribbon and bubble use. Add a name here when a page needs one more, then, in an empty folder:
+//   npm install three@0.188 esbuild && cp <this file> entry.js
+//   npx esbuild entry.js --bundle --minify --format=esm --legal-comments=none --outfile=three.js
+// and put the licence line from the top of the old three.js back.
+export { AdditiveBlending, AnimationMixer, BackSide, Box3, BoxGeometry, BufferAttribute, BufferGeometry, CanvasTexture, CatmullRomCurve3, CircleGeometry, Color, DataTexture, DirectionalLight, DoubleSide, DynamicDrawUsage, Euler, ExtrudeGeometry, Float32BufferAttribute, FloatType, FogExp2, FrontSide, Group, HalfFloatType, HemisphereLight, InstancedBufferAttribute, InstancedBufferGeometry, InstancedMesh, LinearFilter, LoadingManager, LoopOnce, Matrix3, Matrix4, Mesh, MeshBasicMaterial, MeshLambertMaterial, MeshStandardMaterial, NeutralToneMapping, NoToneMapping, Object3D, OrthographicCamera, PCFShadowMap, PMREMGenerator, PerspectiveCamera, Plane, PlaneGeometry, PointLight, Points, PointsMaterial, Quaternion, RGBAFormat, Ray, Raycaster, RepeatWrapping, SRGBColorSpace, Scene, ShaderMaterial, Shape, SpotLight, TextureLoader, Vector2, Vector3, Vector4, VideoTexture, WebGLRenderTarget, WebGLRenderer } from 'three';
+export { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+export { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';

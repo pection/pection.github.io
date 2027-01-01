@@ -1,0 +1,58 @@
+@font-face { font-family: "Besley"; src: url(/assets/fonts/besley-latin.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Literata"; src: url(/assets/fonts/literata-latin.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+:root { --room: #050302; --page: #f4f2ec; --ink: #121315; --glow: #ffe7c9; --line: #ffe7c940; --slab: "Besley", Georgia, serif; --text: "Literata", Georgia, serif; --side: clamp(20px, 3.4vw, 56px); }
+* { box-sizing: border-box; }
+html { background: var(--room); color: var(--page); overflow-x: clip; }
+body { margin: 0; overflow-x: clip; font: 400 17px/1.5 var(--text); }
+canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; opacity: 0; transition: opacity 1.4s; }
+.ready canvas { opacity: 1; }
+#load { position: fixed; z-index: 5; left: 0; bottom: 0; width: 100%; height: 3px; background: var(--glow); transform: scaleX(0); transform-origin: left; transition: transform .3s, opacity .5s; }
+.ready #load { opacity: 0; }
+main { position: relative; z-index: 1; pointer-events: none; }
+main a, main button { pointer-events: auto; }
+h1, h2, h3 { font-family: var(--slab); font-weight: 650; line-height: 1.05; letter-spacing: -.015em; margin: 0; text-wrap: balance; overflow-wrap: break-word; }
+p { margin: 0; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .22em; }
+:focus-visible { outline: 3px solid var(--glow); outline-offset: 3px; border-radius: 4px; }
+button, .button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 20px; border: 1px solid var(--line); border-radius: 8px; background: #140c07e0; color: var(--page); font: 500 16px/1 var(--text); text-decoration: none; cursor: pointer; transition: background-color .2s, color .2s; }
+button:hover, .button:hover, [aria-pressed=true] { background: var(--page); color: var(--ink); }
+button:disabled { opacity: .4; pointer-events: none; }
+[hidden] { display: none !important; }
+
+#hero { position: fixed; top: clamp(20px, 4vw, 60px); left: var(--side); max-width: 22em; transition: opacity .5s; }
+#hero h1 { font-size: clamp(36px, 4.5vw, 72px); max-width: 6em; }
+#hero p { margin: 18px 0 24px; text-shadow: 0 1px 8px var(--room); }
+.open #hero { opacity: 0; visibility: hidden; transition: opacity .5s, visibility 0s .5s; }
+#bar { position: fixed; right: var(--side); bottom: max(12px, env(safe-area-inset-bottom)); display: flex; align-items: center; gap: 10px; opacity: 0; transition: opacity .5s .6s; }
+.open #bar { opacity: 1; }
+.turn { display: flex; align-items: center; border: 1px solid var(--line); border-radius: 8px; background: #140c07e0; }
+.turn button { border: 0; background: none; }
+.turn button:hover { background: var(--page); }
+#where { min-width: 6.2em; text-align: center; font-size: 16px; }
+#go { min-width: 9.5em; gap: .3em; }
+#now { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#all { display: none; }
+
+/* without 3D the page is a plain list of the works */
+:is(.flat, :root:not(.js)) canvas, :is(.flat, :root:not(.js)) #load, :is(.flat, :root:not(.js)) #bar, :is(.flat, :root:not(.js)) #start { display: none; }
+:is(.flat, :root:not(.js)) #hero h1 { max-width: none; }
+:is(.flat, :root:not(.js)) #hero { position: static; width: auto; max-width: 40em; padding: 60px var(--side) 0; }
+:is(.flat, :root:not(.js)) #all { display: block; pointer-events: auto; padding: 60px var(--side) 120px; }
+#works { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 44px 32px; list-style: none; margin: 32px 0 60px; padding: 0; }
+#works img { display: block; width: 100%; height: auto; margin-bottom: 14px; }
+
+@media (max-width: 860px), (max-aspect-ratio: 1.05) {
+  #hero { top: 24px; right: var(--side); }
+  #hero p { margin: 12px 0 18px; max-width: 20em; }
+  #now { position: fixed; inset: auto var(--side) 142px; width: auto; height: auto; clip-path: none; overflow: visible; opacity: 0; transition: opacity .5s; }
+  .open #now { opacity: 1; }
+  #now h2 { font-size: 34px; }
+  #now p { margin-top: 8px; }
+  #bar { left: var(--side); right: var(--side); bottom: 76px; gap: 8px; }
+  #lens { display: none; }
+  .turn button { padding: 0 14px; }
+  #where { min-width: 4.8em; }
+  #go span { display: none; }
+  #go { margin-left: auto; min-width: 0; padding: 0 14px; white-space: nowrap; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
