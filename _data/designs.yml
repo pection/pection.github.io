@@ -60,7 +60,3 @@ templates:
   - { id: deskbook, label: Book on a desk }
   - { id: ribbon, label: Ribbon }
   - { id: bubble, label: Bubble }
-  - { id: summit, label: Summit }
-  - { id: deskbook, label: Book on a desk }
-  - { id: ribbon, label: Ribbon }
-  - { id: bubble, label: Bubble }
