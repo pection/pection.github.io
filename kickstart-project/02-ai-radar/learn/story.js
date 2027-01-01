@@ -12,9 +12,21 @@ function make(tag, attributes = {}, parent = null) {
   return node;
 }
 
-/** Both languages as text. site.css shows the chosen one. */
+/** Both languages as text. site.css shows the chosen one. A [[technical word]] becomes a button that explains it. */
+const MARK = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g;
 function speak(node, say) {
-  node.replaceChildren(...["en", "th"].map((l) => Object.assign(document.createElement("span"), { lang: l, textContent: say[l] })));
+  node.replaceChildren(...["en", "th"].map((l) => {
+    const span = Object.assign(document.createElement("span"), { lang: l });
+    let end = 0;
+    for (const m of say[l].matchAll(MARK)) {
+      const term = Object.assign(document.createElement("button"), { type: "button", className: "term", textContent: m[2] ?? m[1] });
+      term.dataset.term = m[1];
+      span.append(say[l].slice(end, m.index), term);
+      end = m.index + m[0].length;
+    }
+    span.append(say[l].slice(end));
+    return span;
+  }));
   return node;
 }
 
@@ -195,6 +207,30 @@ if (!$("#story")) return;
 const story = JSON.parse($("#story").textContent);
 const pip = (n) => `<i${n ? ` class="${n}"` : ""}></i>`;
 
+// ---- Technical words: listed under each picture, and explained everywhere else when somebody asks
+function define(list, text) {
+  const names = [...new Set([...text.matchAll(MARK)].map((m) => m[1]))];
+  list.replaceChildren(...names.map((name) => {
+    const row = document.createElement("div");
+    row.append(Object.assign(document.createElement("dt"), { textContent: name, lang: "en", className: "keep" }), speak(document.createElement("dd"), story.words[name]));
+    return row;
+  }));
+}
+if (story.words) {
+  const note = Object.assign(document.createElement("dl"), { id: "term", className: "terms", popover: "auto" });
+  document.body.append(note);
+  document.addEventListener("click", ({ target }) => {
+    const term = target.closest?.(".term");
+    if (!term) return;
+    define(note, `[[${term.dataset.term}]]`);
+    note.showPopover();
+    const at = term.getBoundingClientRect(), box = note.getBoundingClientRect(), edge = 12;
+    note.style.left = `${Math.max(edge, Math.min(at.left, innerWidth - box.width - edge))}px`;
+    note.style.top = `${at.bottom + box.height + edge > innerHeight - 70 ? Math.max(edge, at.top - box.height - 8) : at.bottom + 8}px`;
+  });
+  addEventListener("scroll", () => note.hidePopover(), { passive: true });
+}
+
 // ---- Watch
 const watch = $("#watch"), stage = new Stage($(".stage", watch)), captions = [...$(".captions", watch).children];
 let scene = -1, timer = 0;
@@ -204,6 +240,7 @@ function go(n, by = "hand") {
   const { draw, ground } = story.scenes[scene];
   stage.show(draw, ground);
   captions.forEach((caption, i) => { caption.hidden = i !== scene; });
+  if (story.words) define($(".terms", watch), story.scenes[scene].say.en);
   $(".back", watch).disabled = scene === 0;
   $(".pips", watch).innerHTML = captions.map((_, i) => pip(i === scene ? "on" : i < scene ? "done" : "")).join("");
 }

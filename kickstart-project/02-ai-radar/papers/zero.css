@@ -52,3 +52,23 @@
   .titled .status{display:none}
   .truth,.door{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Technical words: explained under the picture, and in a small note when somebody taps one */
+.term{font:inherit;font-stretch:inherit;color:inherit;letter-spacing:inherit;background:none;border:0;padding:0;margin:0;cursor:help;text-align:inherit;display:inline;text-decoration:underline dotted var(--second);text-decoration-thickness:.11em;text-underline-offset:.22em}
+.sheet .term,.card .term{text-decoration-color:var(--accent)}
+.term:hover{text-decoration-style:solid}
+.term:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.terms{margin:24px 0 0;display:grid;gap:12px}
+.terms>div{padding-left:14px;border-left:3px solid var(--second)}
+.terms dt{font-weight:750}
+.terms dd{margin:2px 0 0;font-size:16px;line-height:1.5;color:var(--muted)}
+#term{position:fixed;inset:auto;margin:0;width:min(360px,calc(100vw - 24px));padding:16px 18px;border:0;border-radius:14px;background:#fff;color:#1a2b3c;box-shadow:0 18px 50px -12px #0009}
+#term:not(:popover-open){display:none}
+#term>div{border-color:#00687a}#term dd{color:#33475a}
+#glance h2,#words h2,#deeper h2{font-size:clamp(1.8rem,3.2vw,2.7rem);margin-bottom:18px}
+#deeper .acts{margin:0 0 18px}
+.formula{display:block;padding:24px 26px;border-radius:14px;background:#fff;color:#06293d;overflow-wrap:break-word;font:500 clamp(1.15rem,2vw,1.55rem)/1.6 "STIX Two Math","Cambria Math",Georgia,serif;border:1px solid var(--line)}
+.formula+p{margin-top:18px}
+.signs{margin:0}.signs div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:11px 0;border-top:1px solid var(--line)}
+.signs dt{font:italic 500 1.15rem/1.5 "STIX Two Math","Cambria Math",Georgia,serif}.signs dd{margin:0}
+@media(min-width:900px){.two-up{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(40px,5vw,72px)}}
